@@ -166,6 +166,7 @@ def maturity_text(own: Dict[str, float], corpus: Dict[str, float]) -> str:
 
 
 def rising_terms(X, terms, mask: np.ndarray, recent: np.ndarray, prior: np.ndarray, texts: List[str], n: int = 5) -> List[dict]:
+    """Phrases used at least 1.5x more than expected. Single words are skipped: they are mostly filler."""
     r_all, p_all = int((mask & recent).sum()), int((mask & prior).sum())
     if r_all < 20 or p_all < 20:
         return []
@@ -173,8 +174,8 @@ def rising_terms(X, terms, mask: np.ndarray, recent: np.ndarray, prior: np.ndarr
     p = np.asarray(X[mask & prior].sum(axis=0)).ravel()
     expected = p * r_all / p_all
     z = (r - expected) / np.sqrt(expected + 1)
-    z[(r < 8) | (r < 1.3 * expected)] = 0
-    order = [i for i in z.argsort()[::-1][:60] if z[i] > 2]
+    z[(r < 8) | (r < 1.5 * expected)] = 0
+    order = [i for i in z.argsort()[::-1][:400] if z[i] > 2 and " " in terms[i] and terms[i] not in tx.GENERIC][:60]
     by_term = {str(terms[i]): i for i in order}
     picked = tx.pick_phrases(list(by_term), texts, n)
     out = []
@@ -279,18 +280,22 @@ def build_report(corpus: Corpus, end: date, state: Optional[dict], citations: bo
 
     # Vocabulary rising across the whole corpus, tied to the clusters it shows up in.
     patterns = []
+    covered: List[np.ndarray] = []
     everything = np.ones(len(papers), dtype=bool)
     recent_texts = [texts[i] for i in np.flatnonzero(recent)]
     col = {str(t): j for j, t in enumerate(terms)}
     for t in rising_terms(X, terms, everything, recent, prior, recent_texts, 14):
         j = col.get(t["term"], col.get(t["term"].lower()))
-        if j is None or (" " not in t["term"] and "-" not in t["term"] and t["term"] == t["term"].lower()):
+        if j is None:
             continue
         users = np.flatnonzero(np.asarray(X[:, j].todense()).ravel().astype(bool) & recent)
+        if any(len(np.intersect1d(users, u)) > 0.5 * len(users) for u in covered):
+            continue  # another name for something already listed
         homes = Counter(int(labels[i]) for i in users)
         spread = [c for c, m in homes.most_common() if m >= max(2, 0.08 * len(users))]
         if len(spread) < 2:
             continue
+        covered.append(users)
         patterns.append({
             "name": tx.sentence_case(t["term"]),
             "summary": (f"“{t['term']}” appears in {t['recent']} papers from the last four weeks, against about {t['prior_4wk']:g} per four weeks before "
@@ -300,11 +305,10 @@ def build_report(corpus: Corpus, end: date, state: Optional[dict], citations: bo
         if len(patterns) == 6:
             break
 
-    up = [c for c in clusters if c["growth_ratio"] >= 1.2]
     fading = [names[r["c"]] for r in sorted(rows, key=lambda r: r["surge"])[:3]]
     overview = (f"{len(papers):,} papers from the last {WINDOW_DAYS} days fall into {len(centers)} topics. "
                 f"Relative to arXiv as a whole, the strongest gains this month are in {tx.join_and([c['label'] for c in clusters[:3]])}. "
-                f"{len(up)} of the {len(clusters)} topics shown are up 20% or more. The largest losses of share are in {tx.join_and(fading)}.")
+                f"The largest losses of share are in {tx.join_and(fading)}.")
     if patterns:
         overview += f" Fastest-rising vocabulary: {tx.join_and([p['name'] for p in patterns[:4]])}."
 

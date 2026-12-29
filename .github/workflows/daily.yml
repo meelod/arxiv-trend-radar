@@ -65,4 +65,5 @@ jobs:
         env:
           GIT_EMAIL: ${{ vars.EMAIL }}
           GIT_NAME: ${{ vars.NAME }}
-        run: bash scripts/commit_data.sh "data: daily $(date -u -d yesterday +%F)"
+        run: |
+          bash scripts/commit_data.sh "data: daily $(date -u -d yesterday +%F)"

@@ -115,6 +115,7 @@ def build_themes(papers: List[dict], vecs: np.ndarray) -> List[dict]:
             summary += " Closest to the center of the group: " + " ".join(quotes)
         out.append({
             "name": tx.make_label(t["phrases"]),
+            "_inline": tx.join_and(t["phrases"][:2]),  # same name, as written mid-sentence
             "summary": summary,
             "paper_ids": [p["id"] for p in lead],
             "size": int(len(t["idx"])),
@@ -156,8 +157,7 @@ def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray]
 
     themes = build_themes(papers, vecs)
     cats = Counter((p.get("categories") or ["?"])[0] for p in papers)
-    lead = [t["name"] for t in themes[:3]]
-    names = [ln[:1].lower() + ln[1:] if ln[:2] != ln[:2].upper() else ln for ln in lead]
+    names = [t.pop("_inline") for t in themes][:3]
     headline = (
         f"{n:,} new papers, with concentrated work on {names[0]}"
         if themes else f"{n:,} new papers, no dominant theme"

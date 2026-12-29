@@ -34,6 +34,8 @@ BACKGROUND = ["computer science research paper", "a new machine learning method"
 WITH_VOCAB = 0.065   # margin over background needed when the vocabulary matches
 WITHOUT_VOCAB = 0.14  # ... and when it does not
 WITH_TITLE = 0.03    # ... and when the vocabulary is in the title
+HOME_BONUS = 0.03    # for papers in one of the topic's home categories
+AWAY_PENALTY = 0.015 # for the rest, when a topic has home categories
 MAX_PAPERS = 600     # per topic, newest first, unless keep_all
 
 
@@ -42,20 +44,28 @@ class Topic:
         self.cfg = cfg
         self.slug = cfg["slug"]
         self.strong = re.compile(cfg["strong"], re.I)
+        # Words that only signal the topic in its home categories: "governance"
+        # in a security paper usually means access control.
+        self.strong_home = re.compile(cfg["strong_home"], re.I) if cfg.get("strong_home") else None
+        self.home = set(cfg.get("home_categories", []))
         self.require = re.compile(cfg["require"], re.I) if cfg.get("require") else None
         self.subs = [(s["name"], re.compile(s["pattern"], re.I)) for s in cfg.get("subtopics", [])]
         self.q = embed_queries(cfg["queries"])
 
     def matches(self, papers: List[dict], vecs: np.ndarray, base: np.ndarray) -> List[tuple[int, float]]:
         margin = (vecs @ self.q.T).max(axis=1) - base
+        at_home = [bool(self.home & set(p.get("categories") or [])) for p in papers]
+        if self.home:
+            margin += np.where(at_home, HOME_BONUS, -AWAY_PENALTY)
         out = []
         for i in np.flatnonzero(margin > WITH_TITLE):
             p = papers[i]
             title, body = p.get("title") or "", p.get("summary") or ""
             if self.require and not self.require.search(f"{title} {body}"):
                 continue
-            hits = len({m.lower() for m in self.strong.findall(body)})
-            need = WITH_TITLE if self.strong.search(title) else WITH_VOCAB if hits else WITHOUT_VOCAB
+            vocab = [self.strong] + ([self.strong_home] if self.strong_home and at_home[i] else [])
+            hits = len({m.lower() for v in vocab for m in v.findall(body)})
+            need = WITH_TITLE if any(v.search(title) for v in vocab) else WITH_VOCAB if hits else WITHOUT_VOCAB
             if hits >= 3:
                 need = min(need, WITH_TITLE)
             if margin[i] >= need:
@@ -122,6 +132,8 @@ def main() -> None:
                 for old in json.load(f)["papers"]:
                     if old["date"] < first_day:
                         rows.setdefault(old["id"], old)
+                    elif old["id"] in rows:  # keep known citations if the lookup fails today
+                        rows[old["id"]].update({k: old[k] for k in ("citations", "affiliations") if k in old})
         papers = sorted(rows.values(), key=lambda e: (e["date"], e["score"], e["id"]), reverse=True)
         if not t.cfg.get("keep_all"):
             papers = papers[:MAX_PAPERS]

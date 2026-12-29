@@ -27,7 +27,7 @@ from typing import Dict, Iterable, List, Optional
 
 import requests
 
-CACHE_PATH_DEFAULT = "data/citations/cache.json"
+CACHE_PATH_DEFAULT = ".cache/citations.json"  # not committed: it is rewritten on every run
 BATCH_SIZE = 400  # Semantic Scholar allows 500 but we leave headroom
 CACHE_TTL_DAYS = 7  # re-fetch entries older than this
 REQUEST_TIMEOUT = 30
@@ -273,6 +273,6 @@ def enrich_paper_index(
 if __name__ == "__main__":
     # Smoke test: fetch a couple of well-known arxiv ids.
     test_ids = ["1706.03762", "2005.14165"]  # Attention Is All You Need; GPT-3
-    out = fetch_citations(test_ids, cache_path="data/citations/cache.json")
+    out = fetch_citations(test_ids, cache_path=CACHE_PATH_DEFAULT)
     for pid, rec in out.items():
         print(f"{pid}: {rec}")

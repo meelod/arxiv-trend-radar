@@ -4,6 +4,7 @@
     "name": "AI policy",
     "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
     "keep_all": true,
+    "home_categories": ["cs.CY"],
     "queries": [
       "AI policy, regulation and governance of artificial intelligence",
       "legal and regulatory compliance of AI systems under the EU AI Act",
@@ -11,10 +12,14 @@
       "auditing, accountability and transparency requirements for AI",
       "labor market and economic impact of artificial intelligence",
       "AI geopolitics, export controls and national security",
-      "government and public sector use of AI, democracy and elections"
+      "government and public sector use of AI, democracy and elections",
+      "algorithmic discrimination, fairness and civil rights",
+      "copyright, privacy law and data governance for generative AI",
+      "ethics and societal impact of artificial intelligence"
     ],
     "require": "\\b(?:AI|A\\.I\\.|artificial intelligence|machine learning|algorithm\\w*|LLMs?|language models?|chatbots?|generative|automated decision|facial recognition|deepfakes?|foundation models?|data cent(?:er|re)s?|autonomous (?:weapon|vehicle)s?)\\b",
-    "strong": "\\b(?:AI (?:policy|policies|governance|regulation|legislation|law|act|treaty|safety institutes?|sovereignty|incidents?|audits?|auditing|literacy policy)|(?:EU|European) (?:Union )?AI Act|AI Act|polic(?:y|ies) ?makers?|policymak\\w+|regulators?|regulatory|legislat\\w+|algorithmic (?:accountability|auditing|audits?|governance|discrimination)|GDPR|Digital Services Act|NIST AI|ISO/IEC 42001|executive order|export controls?|compute governance|civil rights|public policy|governance frameworks?|responsible scaling|safety cases?|national security|liability|copyright law|fair use|antitrust|human rights|public sector|labor markets?|labour markets?)\\b",
+    "strong": "\\b(?:AI (?:policy|policies|governance|regulation|legislation|law|act|treaty|safety institutes?|sovereignty|incidents?|audits?|auditing|literacy policy)|(?:EU|European) (?:Union )?AI Act|AI Act|polic(?:y|ies) ?makers?|policymak\\w+|regulators?|regulatory|legislat\\w+|algorithmic (?:accountability|auditing|audits?|governance|discrimination)|GDPR|Digital Services Act|NIST AI|ISO/IEC 42001|executive order|export controls?|compute governance|civil rights|public policy|governance frameworks?|responsible scaling|safety cases?|national security|liability|copyright law|fair use|antitrust|human rights|public sector|labor markets?|labour markets?|fiduciary|disinformation|geopolit\\w+|societal (?:impacts?|risks?|implications?)|AI ethics)\\b",
+    "strong_home": "\\b(?:accountab\\w+|governance|ethical standards?|workforce|democra\\w+|surveillance|copyright|discrimination|elections?|workers?|public trust|polic(?:y|ies)|ethic(?:s|al))\\b",
     "subtopics": [
       {"name": "Regulation and law", "pattern": "\\b(?:AI Act|regulat\\w+|legislat\\w+|statut\\w+|legal|law|laws|liability|complian\\w+|GDPR|Digital Services Act|court|antitrust|enforcement)\\b"},
       {"name": "Frontier AI safety governance", "pattern": "\\b(?:frontier (?:AI|model|safety)\\w*|catastroph\\w+|existential|safety cases?|responsible scaling|safety institutes?|loss of control|superintelligen\\w+|AGI|dangerous capabilit\\w+|biosecurity|CBRN)\\b"},

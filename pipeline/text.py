@@ -67,8 +67,11 @@ GENERIC = {"language model", "language models", "machine learning", "deep learni
            "deep neural networks", "deep neural", "generative models", "generative model", "artificial intelligence",
            "computer vision", "learning models", "reasoning models", "deep learning models", "machine learning models",
            "machine learning model", "global model", "error rate", "llm", "llms", "natural language", "language processing",
-           "natural language processing", "multi-agent", "long-horizon", "fine-tuning", "fine-tuned"}
-_STOP = set(STOP)
+           "natural language processing", "project page", "project website", "success rate", "success rates", "prior work",
+           "ground truth", "answer questions", "upper bounds", "main results", "f1 scores", "f1 score", "wide range",
+           "computational cost", "future work", "multi-agent", "long-horizon", "fine-tuning", "fine-tuned"}
+MONTHS = {"january", "february", "march", "april", "june", "july", "august", "september", "october", "november", "december"}
+_STOP = set(STOP) | MONTHS
 _ENGLISH = set(ENGLISH_STOP_WORDS)
 _WORD = re.compile(r"[a-z][a-z0-9\-]+")
 
@@ -119,7 +122,11 @@ def distinctive_terms(X, terms: np.ndarray, labels: np.ndarray, top: int = 40) -
         lift = np.log((share + 1e-6) / (df / n + 1e-6))
         score = np.where(inside >= min(3, mask.sum()), share * np.clip(lift, 0, None) * boost, 0)
         order = score.argsort()[::-1][:top]
-        out[c] = [str(terms[i]) for i in order if score[i] > 0]
+        picked = [i for i in order if score[i] > 0]
+        # "industrial anomaly" is only a fragment when nearly every use of it is
+        # "industrial anomaly detection".
+        out[c] = [str(terms[i]) for i in picked
+                  if not any(inside[j] >= 0.7 * inside[i] and f" {terms[i]} " in f" {terms[j]} " for j in picked if j != i)]
     return out
 
 
@@ -170,9 +177,11 @@ def pick_phrases(cands: Sequence[str], texts: Sequence[str], n: int) -> List[str
 def label_phrases(cands: Sequence[str], texts: Sequence[str], n: int = 5) -> List[str]:
     """Phrases for naming a group: multi-word ones first, they are far more specific."""
     cands = [c for c in cands if c not in GENERIC]
-    multi = [c for c in cands[:30] if " " in c or "-" in c]
-    single = [c for c in cands if " " not in c and "-" not in c]
+    multi = [c for c in cands[:30] if " " in c]
+    single = [c for c in cands if " " not in c]
     head = pick_phrases(multi, texts, 2)
+    if not head:  # hyphenated words ("feed-forward") are usually just adjectives
+        head = pick_phrases(multi + [c for c in single[:20] if "-" in c] + single[:10], texts, 2)
     rest = pick_phrases(list(head) + [c for c in list(cands) if c not in head and c.lower() not in {h.lower() for h in head}], texts, n)
     out = list(head)
     for r in rest:
