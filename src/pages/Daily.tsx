@@ -2,9 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Briefing, TopicPaper, listBriefings, loadBriefing, loadLatestBriefing, loadTopic, writtenByLLM } from '../lib/data';
 import { AllPapers } from '../components/AllPapers';
-import { DateNav } from '../components/DateNav';
+import { DatedHeader } from '../components/Calendar';
 import { PaperList, PaperRow, SectionHead } from '../components/PaperRow';
 import { Skeleton } from '../components/Skeleton';
+import { ago, longDate } from '../lib/dates';
 import { getHideRead, isRead, setHideRead } from '../lib/state';
 import { useStateVersion } from '../lib/useLocalState';
 
@@ -60,24 +61,24 @@ export default function Daily() {
 
   return (
     <div className="space-y-12">
-      <div className="space-y-6">
-        <DateNav
-          dates={dates.length ? dates : [briefing.date]}
-          selected={briefing.date}
-          onSelect={(d) => setParams(d === dates[0] ? {} : { date: d })}
-        />
-        <p className="text-[17px] leading-[1.65] text-stone-800 dark:text-stone-200 max-w-[68ch]">
-          {old ? briefing.executive_overview : `${briefing.headline}.`}
-        </p>
-        <label className="inline-flex items-center gap-2 text-[14px] text-stone-600 dark:text-stone-400 cursor-pointer select-none">
-          <input type="checkbox" checked={hideRead} onChange={(e) => setHideRead(e.target.checked)} className="accent-accent-500" />
-          Hide papers I have marked read
-        </label>
-      </div>
+      <DatedHeader
+        title={longDate(briefing.date)}
+        note={briefing.date === dates[0] ? `Latest briefing, ${ago(briefing.date)}` : undefined}
+        dates={dates}
+        selected={briefing.date}
+        onSelect={(d) => setParams(d === dates[0] ? {} : { date: d })}
+      >
+        {old ? briefing.executive_overview : `${briefing.headline}.`}
+      </DatedHeader>
 
       {briefing.top_picks.length > 0 && (
         <section>
-          <SectionHead title="Top picks" note="Closest to the interests this site follows, best match first." />
+          <SectionHead title="Top picks">
+            <label className="inline-flex shrink-0 items-center gap-2 text-[14px] text-stone-600 dark:text-stone-400 cursor-pointer select-none">
+              <input type="checkbox" checked={hideRead} onChange={(e) => setHideRead(e.target.checked)} className="accent-accent-500" />
+              Hide read
+            </label>
+          </SectionHead>
           <PaperList>
             {briefing.top_picks.filter((p) => show(p.arxiv_id)).map((p) => (
               <PaperRow
@@ -97,8 +98,8 @@ export default function Daily() {
 
       {policyToday.length > 0 && (
         <section>
-          <SectionHead title="AI policy" note={`${policyToday.length} paper${policyToday.length === 1 ? '' : 's'} on regulation, governance and the social effects of AI.`}>
-            <Link to="/topics/ai-policy" className={`${link} text-[14px] shrink-0`}>See all dates</Link>
+          <SectionHead title="AI policy">
+            <Link to="/topics/ai-policy" className={`${link} text-[14px] shrink-0`}>{policyToday.length > POLICY_SHOWN ? `All ${policyToday.length} and earlier` : 'Earlier papers'}</Link>
           </SectionHead>
           <PaperList>
             {policyToday.filter((p) => show(p.id)).slice(0, POLICY_SHOWN).map((p) => (
@@ -110,7 +111,6 @@ export default function Daily() {
                 nAuthors={p.n_authors}
                 categories={p.categories}
                 summary={p.summary}
-                notes={[(p.subtopics || []).join(', ')]}
                 date={p.date}
               />
             ))}
@@ -120,7 +120,7 @@ export default function Daily() {
 
       {briefing.themes.length > 0 && (
         <section>
-          <SectionHead title="What the day was about" note="Groups of related papers, largest and tightest first." />
+          <SectionHead title="What the day was about" />
           <div className="divide-y divide-stone-200 dark:divide-stone-800">
             {briefing.themes.map((t) => (
               <div key={t.name} className="py-5">
@@ -128,10 +128,10 @@ export default function Daily() {
                 {old ? (
                   <p className="mt-2 text-[15px] leading-[1.6] text-stone-700 dark:text-stone-300 max-w-[70ch]">{t.summary}</p>
                 ) : (
-                  <p className="mt-1 text-[13px] text-stone-600 dark:text-stone-400">{t.summary.split('. ')[0]}, including:</p>
+                  <p className="mt-1 text-[13px] text-stone-600 dark:text-stone-400">{t.summary.split('. ')[0]}</p>
                 )}
                 <ul className="mt-2 space-y-1.5">
-                  {t.paper_ids.slice(0, 4).map((id) => (
+                  {t.paper_ids.slice(0, 3).map((id) => (
                     <li key={id} className="text-[15px] leading-[1.45]">
                       <a href={`https://arxiv.org/abs/${id}`} target="_blank" rel="noopener noreferrer" className={link}>
                         {index[id]?.title || id}
@@ -147,7 +147,7 @@ export default function Daily() {
 
       {briefing.worth_noting.length > 0 && (
         <section>
-          <SectionHead title="Also worth a look" note="The next closest matches." />
+          <SectionHead title="Also worth a look" />
           <PaperList>
             {briefing.worth_noting.filter((w) => show(w.arxiv_id)).map((w) => (
               <PaperRow
@@ -156,7 +156,6 @@ export default function Daily() {
                 title={index[w.arxiv_id]?.title || w.arxiv_id}
                 authors={index[w.arxiv_id]?.authors}
                 categories={index[w.arxiv_id]?.categories}
-                summary={w.one_liner}
                 date={briefing.date}
               />
             ))}

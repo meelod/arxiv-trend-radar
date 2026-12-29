@@ -1,36 +1,19 @@
 import { useEffect, useMemo, useState } from 'react';
 import { NavLink, useParams, useSearchParams } from 'react-router-dom';
 import { TopicFile, TopicMeta, TopicPaper, listTopics, loadTopic } from '../lib/data';
+import { DatedHeader } from '../components/Calendar';
 import { PaperList, PaperRow, SectionHead } from '../components/PaperRow';
 import { Skeleton } from '../components/Skeleton';
-import { ago, longDate, mediumDate, monthOf, shortDay } from '../lib/dates';
+import { longDate, mediumDate, shortDay } from '../lib/dates';
 import { getHideRead, isRead, setHideRead } from '../lib/state';
 import { useStateVersion } from '../lib/useLocalState';
 
 const PAGE = 40;
-const RANGES = [
-  { key: '30', label: 'Last 30 days' },
-  { key: '90', label: 'Last 90 days' },
-  { key: 'all', label: 'All dates' },
-];
 const SORTS = [
   { key: 'new', label: 'Newest' },
   { key: 'match', label: 'Closest match' },
   { key: 'cited', label: 'Most cited' },
 ];
-
-const chip = (on: boolean) =>
-  `text-[13px] px-3 py-1.5 rounded-full border transition-colors ${
-    on
-      ? 'bg-accent-50 dark:bg-accent-500/10 text-accent-700 dark:text-accent-300 border-accent-200 dark:border-accent-500/30'
-      : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400 border-stone-200 dark:border-stone-700 hover:bg-stone-200 dark:hover:bg-stone-700'
-  }`;
-
-function daysBefore(date: string, days: number): string {
-  const d = new Date(date + 'T00:00:00Z');
-  d.setUTCDate(d.getUTCDate() - days);
-  return d.toISOString().slice(0, 10);
-}
 
 function People({ papers }: { papers: TopicPaper[] }) {
   const { authors, places } = useMemo(() => {
@@ -101,7 +84,7 @@ export default function Topics() {
   const hideRead = getHideRead();
 
   const area = params.get('area');
-  const range = params.get('range') ?? '90';
+  const day = params.get('day');
   const sort = params.get('sort') ?? 'new';
   const query = params.get('q') ?? '';
   const set = (key: string, value: string | null) => {
@@ -126,32 +109,32 @@ export default function Topics() {
     return () => { cancelled = true; };
   }, [slug]);
 
-  const inRange = useMemo(() => {
-    if (!topic) return [];
-    const month = range.length === 7;
-    const from = month || range === 'all' || !topic.to ? '' : daysBefore(topic.to, Number(range));
+  // Everything that matches the search, for every day: this is what the calendar shows.
+  const found = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return topic.papers.filter(
-      (p) => p.date > from && (!month || p.date.startsWith(range)) && (!q || `${p.title} ${p.summary} ${p.authors.join(' ')} ${(p.affiliations || []).join(' ')}`.toLowerCase().includes(q)),
+    return (topic?.papers || []).filter(
+      (p) => !q || `${p.title} ${p.summary} ${p.authors.join(' ')} ${(p.affiliations || []).join(' ')}`.toLowerCase().includes(q),
     );
-  }, [topic, range, query]);
+  }, [topic, query]);
 
   const areaCounts = useMemo(() => {
     const m = new Map<string, number>();
-    inRange.forEach((p) => (p.subtopics || []).forEach((s) => m.set(s, (m.get(s) || 0) + 1)));
+    found.forEach((p) => (p.subtopics || []).forEach((s) => m.set(s, (m.get(s) || 0) + 1)));
     return m;
-  }, [inRange]);
+  }, [found]);
+  const inArea = useMemo(() => found.filter((p) => !area || (p.subtopics || []).includes(area)), [found, area]);
+  const dates = useMemo(() => [...new Set(inArea.map((p) => p.date))], [inArea]);
 
   const papers = useMemo(() => {
-    const rows = inRange.filter((p) => !area || (p.subtopics || []).includes(area));
+    const rows = day ? inArea.filter((p) => p.date === day) : inArea;
     if (sort === 'match') return [...rows].sort((a, b) => b.score - a.score);
     if (sort === 'cited') return [...rows].sort((a, b) => (b.citations || 0) - (a.citations || 0) || b.date.localeCompare(a.date));
     return rows;
-  }, [inRange, area, sort]);
-  const months = useMemo(() => [...new Set((topic?.papers || []).map((p) => p.date.slice(0, 7)))].sort().reverse(), [topic]);
+  }, [inArea, day, sort]);
   const visible = hideRead ? papers.filter((p) => !isRead(p.id)) : papers;
 
   const page = visible.slice(0, shown);
+  const year = (topic?.to || '').slice(0, 4);
   const days: [string, TopicPaper[]][] = [];
   if (sort === 'new') {
     for (const p of page) {
@@ -182,75 +165,48 @@ export default function Topics() {
       {!error && !topic && <Skeleton variant="inline" />}
       {topic && (
         <>
-          <header className="space-y-3">
-            <h1 className="h-display text-[32px] sm:text-[44px]">{topic.name}</h1>
-            <p className="text-stone-600 dark:text-stone-400 text-[16px] leading-[1.6] max-w-[62ch]">
-              {topic.blurb}
-            </p>
-            {topic.to && <p className="text-[15px] text-stone-600 dark:text-stone-400">Updated through {mediumDate(topic.to)} ({ago(topic.to)})</p>}
-          </header>
+          <DatedHeader title={topic.name} note={topic.to ? `Updated ${longDate(topic.to)}` : undefined} dates={dates} selected={day} onSelect={(d) => set('day', d)}>
+            {topic.blurb}
+          </DatedHeader>
 
-          <div className="space-y-4">
-            <div className="flex flex-wrap items-center gap-2">
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => set('q', e.target.value)}
-                placeholder="Search title, summary, author or institution"
-                aria-label="Search papers"
-                className="select-clean h-10 w-full sm:w-auto sm:flex-1 sm:min-w-[220px]"
-              />
-              <select value={range} onChange={(e) => set('range', e.target.value)} className="select-clean h-10" aria-label="Date range">
-                {RANGES.map((r) => <option key={r.key} value={r.key}>{r.label}</option>)}
-                <optgroup label="One month">
-                  {months.map((m) => <option key={m} value={m}>{monthOf(`${m}-01`)}</option>)}
-                </optgroup>
-              </select>
-              <select value={sort} onChange={(e) => set('sort', e.target.value)} className="select-clean h-10" aria-label="Sort by">
-                {SORTS.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
-              </select>
-            </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => set('q', e.target.value)}
+              placeholder="Search papers, people or places"
+              aria-label="Search papers"
+              className="select-clean h-11 w-full sm:w-auto sm:flex-1 sm:min-w-[260px]"
+            />
             {topic.subtopics.length > 0 && (
-              <>
-              <select value={area ?? ''} onChange={(e) => set('area', e.target.value || null)} className="select-clean h-10 w-full sm:hidden" aria-label="Area">
-                <option value="">All areas ({inRange.length})</option>
+              <select value={area ?? ''} onChange={(e) => set('area', e.target.value || null)} className="select-clean h-11 flex-1 min-w-0 sm:flex-none sm:w-[210px]" aria-label="Area">
+                <option value="">All areas</option>
                 {topic.subtopics.map((s) => <option key={s.name} value={s.name}>{s.name} ({areaCounts.get(s.name) || 0})</option>)}
               </select>
-              <div className="hidden sm:flex flex-wrap gap-2">
-                <button type="button" aria-pressed={!area} onClick={() => set('area', null)} className={chip(!area)}>
-                  All areas <span className="tabular-nums opacity-70">{inRange.length}</span>
-                </button>
-                {topic.subtopics.map((s) => (
-                  <button
-                    key={s.name}
-                    type="button"
-                    aria-pressed={area === s.name}
-                    onClick={() => set('area', area === s.name ? null : s.name)}
-                    className={chip(area === s.name)}
-                  >
-                    {s.name} <span className="tabular-nums opacity-70">{areaCounts.get(s.name) || 0}</span>
-                  </button>
-                ))}
-              </div>
-              </>
             )}
+            <select value={sort} onChange={(e) => set('sort', e.target.value)} className="select-clean h-11" aria-label="Sort by">
+              {SORTS.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
+            </select>
           </div>
 
           <section>
             <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-[14px] text-stone-600 dark:text-stone-400">
-              <p>{visible.length.toLocaleString()} paper{visible.length === 1 ? '' : 's'}</p>
+              <p>
+                {visible.length.toLocaleString()} paper{visible.length === 1 ? '' : 's'}
+                {day && <> on {shortDay(day)}. <button type="button" onClick={() => set('day', null)} className="text-accent-500 dark:text-accent-300 hover:underline underline-offset-2">Show every day</button></>}
+              </p>
               <label className="inline-flex items-center gap-2 cursor-pointer select-none">
                 <input type="checkbox" checked={hideRead} onChange={(e) => setHideRead(e.target.checked)} className="accent-accent-500" />
-                Hide papers I have marked read
+                Hide read
               </label>
             </div>
             {visible.length === 0 ? (
-              <p className="py-10 text-stone-700 dark:text-stone-300">Nothing matches. Try all dates, or clear the search.</p>
+              <p className="py-10 text-stone-700 dark:text-stone-300">Nothing matches. Clear the search or pick another day.</p>
             ) : sort === 'new' ? (
-              days.map(([day, rows]) => (
-                <div key={day} className="mt-8">
+              days.map(([d, rows]) => (
+                <div key={d} className="mt-8">
                   <h2 className="sticky top-[50px] sm:top-[60px] z-10 bg-paper dark:bg-ink py-2.5 border-b border-stone-300 dark:border-stone-700 font-serif font-semibold text-[20px] text-stone-900 dark:text-stone-50">
-                    {day.slice(0, 4) === (topic.to || '').slice(0, 4) ? shortDay(day) : longDate(day)}
+                    {d.slice(0, 4) === year ? shortDay(d) : longDate(d)}
                   </h2>
                   <PaperList>{rows.map((p) => <Row key={p.id} p={p} showDate={false} />)}</PaperList>
                 </div>

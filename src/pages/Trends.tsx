@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { TrendsReport, humanizeClusterRefs, listTrends, loadLatestTrends, loadTrends, slugifyLabel, writtenByLLM } from '../lib/data';
-import { DateNav } from '../components/DateNav';
+import { DatedHeader } from '../components/Calendar';
 import { SectionHead } from '../components/PaperRow';
 import { Skeleton } from '../components/Skeleton';
 import { Sparkline } from '../components/Sparkline';
 import { growthText } from '../lib/growth';
-import { mediumDate } from '../lib/dates';
+import { ago, weekEnding } from '../lib/dates';
 
 const PAPERS_SHOWN = 3;
 const link = 'text-accent-500 dark:text-accent-300 hover:underline underline-offset-2';
@@ -56,22 +56,21 @@ export default function Trends() {
 
   return (
     <div className="space-y-12">
-      <div className="space-y-6">
-        <DateNav
-          week
-          dates={dates.length ? dates : [report.report_date]}
-          selected={report.report_date}
-          onSelect={(d) => setParams(d === dates[0] ? {} : { date: d })}
-        />
-        <p className="text-[17px] leading-[1.65] text-stone-800 dark:text-stone-200 max-w-[68ch]">
-          {old
-            ? humanizeClusterRefs(report.overview, report.clusters)
-            : `The topics gaining the most ground on arXiv, measured over ${report.paper_count.toLocaleString()} papers from the ${report.window_days} days to ${mediumDate(report.report_date)}.`}
-        </p>
-      </div>
+      <DatedHeader
+        week
+        title={weekEnding(report.report_date)}
+        note={report.report_date === dates[0] ? `Latest report, ${ago(report.report_date)}` : undefined}
+        dates={dates}
+        selected={report.report_date}
+        onSelect={(d) => setParams(d === dates[0] ? {} : { date: d })}
+      >
+        {old
+          ? humanizeClusterRefs(report.overview, report.clusters)
+          : `The topics gaining the most ground across ${report.paper_count.toLocaleString()} arXiv papers from the last ${report.window_days} days.`}
+      </DatedHeader>
 
       <section>
-        <SectionHead title={old ? 'Topics' : 'Topics on the rise'} note="Fastest growing first. The bars are papers per week over the last 12 weeks." />
+        <SectionHead title={old ? 'Topics' : 'Topics on the rise'} note="Bars show papers per week." />
         <ol className="divide-y divide-stone-200 dark:divide-stone-800">
           {topics.map((c) => {
             const days = (c.all_paper_ids || []).map((id) => report.paper_index[id]?.date).filter((d): d is string => !!d);
@@ -113,7 +112,7 @@ export default function Trends() {
         <section>
           <SectionHead
             title={old ? 'Patterns across topics' : 'New phrases'}
-            note={old ? undefined : 'Terms that suddenly appear in many more abstracts, across at least two topics.'}
+            note={old ? undefined : 'Terms suddenly appearing in many more papers.'}
           />
           <dl className="divide-y divide-stone-200 dark:divide-stone-800">
             {patterns.map((m) => (

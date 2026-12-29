@@ -23,6 +23,7 @@ export default function Info() {
       </header>
 
       <Section id="dates" title="Dates and updates">
+        <p>In each calendar, bold days have something to open. On Trends you pick a whole week.</p>
         <ul className="list-disc pl-5 space-y-2">
           <li><b>Daily and Topics</b> update Monday to Saturday, from 02:00 UTC. arXiv announces papers on weekdays, so expect up to five briefings a week and fewer around holidays.</li>
           <li><b>Trends</b> updates on Sundays, from 14:00 UTC. Each report is titled with the week it closes.</li>
@@ -92,7 +93,7 @@ export default function Info() {
       <Section id="saving" title="Bookmarks and read papers">
         <p>
           The star saves a paper to <Link to="/bookmarks" className={link}>Bookmarks</Link>. The check marks it as read,
-          and &ldquo;Hide papers I have marked read&rdquo; removes those from the lists on Daily and Topics. Both are stored in this browser
+          and &ldquo;Hide read&rdquo; removes those from the lists on Daily and Topics. Both are stored in this browser
           only, so they do not follow you to another device, and clearing site data erases them.
         </p>
       </Section>
