@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <div className="space-y-8 py-16 max-w-[60ch]">
       <div>
-        <p className="eyebrow">Error 404</p>
+        <p className="text-[15px] text-stone-600 dark:text-stone-400">Error 404</p>
         <h1 className="h-display text-[64px] sm:text-[80px] mt-3">
           Off the radar.
         </h1>

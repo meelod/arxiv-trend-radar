@@ -2,19 +2,20 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { ThemeToggle } from './ThemeToggle';
 import { listBriefings } from '../lib/data';
+import { mediumDate } from '../lib/dates';
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
   `relative py-1 transition-colors ${
     isActive
       ? 'text-stone-900 dark:text-stone-50 font-medium after:absolute after:left-0 after:right-0 after:-bottom-[1px] after:h-[2px] after:bg-accent-500'
-      : 'text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100'
+      : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100'
   }`;
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-20 border-b border-stone-200/70 dark:border-stone-800/70 bg-paper/80 dark:bg-ink/80 backdrop-blur-md">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-3">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-3">
           <Link to="/" className="group flex items-center gap-2 shrink-0">
             <span
               aria-hidden
@@ -38,7 +39,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </nav>
         </div>
       </header>
-      <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 py-8 sm:py-10">{children}</main>
+      <main className="flex-1 max-w-3xl mx-auto w-full px-4 sm:px-6 py-8 sm:py-10">{children}</main>
       <Footer />
     </div>
   );
@@ -56,7 +57,7 @@ function Footer() {
 
   return (
     <footer className="border-t border-stone-200/70 dark:border-stone-800/70 mt-16">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 text-[12px] text-stone-500 dark:text-stone-400 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-6 text-[13px] text-stone-600 dark:text-stone-400 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
           <a
             href="https://github.com/meelod/arxiv-trend-radar"
@@ -70,13 +71,13 @@ function Footer() {
             <>
               <span aria-hidden className="w-px h-3 bg-stone-300 dark:bg-stone-700" />
               <span>
-                Last brief <span className="font-mono text-stone-600 dark:text-stone-300">{latest}</span>
+                Last briefing {mediumDate(latest)}
               </span>
             </>
           )}
         </div>
-        <span className="text-stone-400 dark:text-stone-500">
-          Sorted by software &mdash; read the paper before relying on it.
+        <span className="text-stone-600 dark:text-stone-400">
+          Sorted by software. Read the paper before relying on it.
         </span>
       </div>
     </footer>

@@ -21,8 +21,8 @@ export function StarButton({
         e.stopPropagation();
         toggleBookmark(entry);
       }}
-      className={`shrink-0 inline-flex items-center justify-center rounded-md p-1 transition-colors ${
-        starred ? 'text-amber-500 hover:text-amber-600' : 'text-stone-300 dark:text-stone-600 hover:text-stone-500 dark:hover:text-stone-400'
+      className={`shrink-0 inline-flex items-center justify-center rounded-md p-1.5 transition-colors ${
+        starred ? 'text-amber-500 hover:text-amber-600' : 'text-stone-400 dark:text-stone-500 hover:text-stone-700 dark:hover:text-stone-300'
       } ${className}`}
       title={starred ? 'Remove bookmark' : 'Bookmark this paper'}
       aria-label={starred ? 'Remove bookmark' : 'Bookmark this paper'}

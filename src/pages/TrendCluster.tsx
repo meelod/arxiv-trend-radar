@@ -1,122 +1,159 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { TrendsReport, TrendCluster as TrendClusterType, loadTrends, slugifyLabel } from '../lib/data';
-import { ClusterCard } from '../components/ClusterCard';
+import { Link, useParams } from 'react-router-dom';
+import { TrendsReport, loadTrends, slugifyLabel } from '../lib/data';
+import { PaperList, PaperRow, SectionHead } from '../components/PaperRow';
 import { Skeleton } from '../components/Skeleton';
+import { Sparkline } from '../components/Sparkline';
+import { growthText } from '../lib/growth';
+import { addDays, mediumDate, weekEnding } from '../lib/dates';
+
+const link = 'text-accent-500 dark:text-accent-300 hover:underline underline-offset-2';
 
 export default function TrendCluster() {
-  const { date, slug } = useParams<{ date: string; slug: string }>();
-  const navigate = useNavigate();
+  const { date = '', slug = '' } = useParams();
   const [report, setReport] = useState<TrendsReport | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    if (!date) return;
+    let cancelled = false;
+    setReport(null);
+    setFailed(false);
     loadTrends(`${date}.json`)
-      .then(setReport)
-      .catch((e) => setError(`Failed to load report ${date}: ${e.message}`));
+      .then((r) => { if (!cancelled) setReport(r); })
+      .catch(() => { if (!cancelled) setFailed(true); });
+    return () => { cancelled = true; };
   }, [date]);
 
-  // Set the document title and meta description for the cluster
+  const c = report?.clusters.find((x) => slugifyLabel(x.label) === slug);
   useEffect(() => {
-    if (!report || !slug) return;
-    const cluster = findCluster(report, slug);
-    if (cluster) {
-      document.title = `${cluster.label} — arxiv-trend-radar`;
-      setMeta('description', cluster.one_line);
-      setMeta('og:title', cluster.label, true);
-      setMeta('og:description', cluster.one_line, true);
-      setMeta('twitter:title', cluster.label, true);
-      setMeta('twitter:description', cluster.one_line, true);
-    }
-    return () => {
-      document.title = 'arxiv-trend-radar';
-    };
-  }, [report, slug]);
+    if (!c) return;
+    document.title = `${c.label} · arxiv radar`;
+    return () => { document.title = 'arxiv radar'; };
+  }, [c]);
 
-  if (error) {
-    return <div className="card border-red-200 bg-red-50 text-red-800">{error}</div>;
-  }
-  if (!report) {
-    return <Skeleton variant="cluster" />;
-  }
-
-  const cluster = slug ? findCluster(report, slug) : null;
-  if (!cluster) {
+  if (!report && !failed) return <Skeleton variant="cluster" />;
+  if (!report || !c) {
     return (
-      <div className="card text-center text-stone-500 dark:text-stone-400 py-12">
-        <p className="font-semibold mb-2">Cluster not found.</p>
-        <p className="text-sm mb-4">No cluster matching "{slug}" in the {date} report.</p>
-        <button
-          onClick={() => navigate('/trends')}
-          className="text-accent-500 hover:underline text-sm"
-        >
-          Back to trends
-        </button>
+      <div className="card space-y-2 text-stone-700 dark:text-stone-300">
+        <p>{failed ? 'That report could not be loaded.' : 'That topic is not in this report.'}</p>
+        <Link to="/trends" className={link}>Go to the latest report</Link>
       </div>
     );
   }
 
-  const permalink = window.location.href;
-
-  async function copyLink() {
-    try {
-      await navigator.clipboard.writeText(permalink);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    } catch {
-      // Fallback: select the text
-    }
-  }
+  const index = report.paper_index;
+  const days = (c.all_paper_ids || []).map((id) => index[id]?.date).filter((d): d is string => !!d);
+  const rising = c.rising_terms || [];
+  const analysis: [string, string][] = c.existing_landscape
+    ? [
+        ['Who already works on this', c.existing_landscape],
+        ['What is missing', c.research_industry_gap],
+        ['Why now', c.why_now],
+        ['Risks', c.risks],
+      ]
+    : [];
+  const seminal = c.seminal_paper_id;
+  const cites = c.seminal_citations ?? 0;
 
   return (
-    <div className="space-y-6">
-      <div className="pb-4 border-b border-stone-200 dark:border-stone-700">
-        <div className="flex items-center gap-3 text-sm text-stone-500 dark:text-stone-400 mb-2">
-          <Link to="/trends" className="hover:underline">Trends</Link>
-          <span>›</span>
-          <span>{date}</span>
-        </div>
-        <div className="flex items-baseline justify-between flex-wrap gap-3">
-          <div>
-            <p className="text-xs uppercase tracking-wider text-stone-500 dark:text-stone-400 font-semibold">Trend cluster</p>
-            <h1 className="text-2xl font-semibold mt-1">{cluster.label}</h1>
-          </div>
-          <button
-            onClick={copyLink}
-            className="text-sm px-3 py-1.5 rounded-lg border border-stone-300 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors"
-            title="Copy permalink"
-          >
-            {copied ? '✓ Copied' : '🔗 Copy link'}
-          </button>
-        </div>
-      </div>
-
-      <ClusterCard cluster={cluster} paperIndex={report.paper_index} />
-
-      <div className="text-xs text-stone-500 dark:text-stone-400">
-        Part of the <Link to="/trends" className="text-accent-500 hover:underline">{date} weekly report</Link>.
-        {report.previous_report_date && (
-          <span> Previous: {report.previous_report_date}.</span>
+    <div className="space-y-12">
+      <header className="space-y-5">
+        <p className="text-[14px] text-stone-600 dark:text-stone-400">
+          <Link to={`/trends?date=${date}`} className={link}>← All topics, {weekEnding(date)}</Link>
+        </p>
+        <h1 className="h-display text-[32px] sm:text-[44px]">{c.label}</h1>
+        <p className="text-[17px] leading-[1.65] text-stone-800 dark:text-stone-200 max-w-[68ch]">
+          {growthText(c, report)}.{' '}
+          {c.existing_landscape ? c.one_line : `Common terms: ${c.keywords.join(', ')}.`}
+        </p>
+        {days.length > 0 && (
+          <figure className="space-y-2">
+            <Sparkline paperDates={days} endDate={date} width={360} height={72} className="max-w-full text-accent-500 dark:text-accent-300" />
+            <figcaption className="text-[13px] text-stone-600 dark:text-stone-400">
+              Papers per week, {mediumDate(addDays(date, -83))} to {mediumDate(date)}
+            </figcaption>
+          </figure>
         )}
-      </div>
+      </header>
+
+      {analysis.length > 0 && (
+        <section>
+          <SectionHead title="Analysis" note="Written by an AI model in this older report, partly from memory. Check any claim before you use it." />
+          <div className="py-5 space-y-5">
+            {analysis.map(([name, text]) => (
+              <div key={name}>
+                <h3 className="font-semibold text-[15px] text-stone-900 dark:text-stone-100">{name}</h3>
+                <p className="mt-1 text-[15px] leading-[1.65] text-stone-700 dark:text-stone-300 max-w-[70ch]">{text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section>
+        <SectionHead title={c.existing_landscape ? 'Representative papers' : 'Recent papers to start with'} note="The papers closest to the center of this topic." />
+        <PaperList>
+          {c.sample_paper_ids.map((id) => (
+            <PaperRow
+              key={id}
+              id={id}
+              title={index[id]?.title || id}
+              authors={index[id]?.authors}
+              categories={index[id]?.categories}
+              summary={c.lead_quote?.paper_id === id ? c.lead_quote.text : undefined}
+              notes={[index[id]?.date && mediumDate(index[id].date!)]}
+              date={index[id]?.date}
+            />
+          ))}
+        </PaperList>
+      </section>
+
+      {seminal && cites > 0 && (
+        <section>
+          <SectionHead title="Most cited paper" />
+          <PaperList>
+            <PaperRow
+              id={seminal}
+              title={index[seminal]?.title || seminal}
+              authors={index[seminal]?.authors}
+              categories={index[seminal]?.categories}
+              notes={[`${cites.toLocaleString()} citation${cites === 1 ? '' : 's'}`, index[seminal]?.date && mediumDate(index[seminal].date!)]}
+              date={index[seminal]?.date}
+            />
+          </PaperList>
+        </section>
+      )}
+
+      {rising.length > 0 && (
+        <section>
+          <SectionHead title="Phrases on the rise here" note="Papers in this topic that use the phrase." />
+          <table className="w-full max-w-[520px] mt-3 text-[15px] text-stone-800 dark:text-stone-200">
+            <thead>
+              <tr className="text-left text-[13px] text-stone-600 dark:text-stone-400">
+                <th className="font-normal py-2">Phrase</th>
+                <th className="font-normal py-2 text-right">Last 4 weeks</th>
+                <th className="font-normal py-2 pl-4 text-right">Typical 4 weeks before</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-200 dark:divide-stone-800">
+              {rising.map((t) => (
+                <tr key={t.term}>
+                  <td className="py-2">{t.term}</td>
+                  <td className="py-2 text-right tabular-nums">{t.recent}</td>
+                  <td className="py-2 pl-4 text-right tabular-nums">{Math.round(t.prior_4wk)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+
+      {c.maturity && (
+        <section>
+          <SectionHead title="How close to use" />
+          <p className="mt-4 text-[15px] leading-[1.65] text-stone-700 dark:text-stone-300 max-w-[70ch]">{c.maturity}</p>
+        </section>
+      )}
     </div>
   );
-}
-
-function findCluster(report: TrendsReport, slug: string): TrendClusterType | null {
-  return report.clusters.find((c) => slugifyLabel(c.label) === slug) || null;
-}
-
-function setMeta(name: string, content: string, isProperty = false) {
-  if (typeof document === 'undefined') return;
-  const attr = isProperty ? 'property' : 'name';
-  let el = document.querySelector(`meta[${attr}="${name}"]`) as HTMLMetaElement | null;
-  if (!el) {
-    el = document.createElement('meta');
-    el.setAttribute(attr, name);
-    document.head.appendChild(el);
-  }
-  el.content = content;
 }

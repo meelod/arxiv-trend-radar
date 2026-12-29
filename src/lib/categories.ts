@@ -94,8 +94,3 @@ export const CATEGORY_LABELS: Record<string, string> = {
 export function labelFor(code: string): string {
   return CATEGORY_LABELS[code] || code;
 }
-
-export function labelWithCode(code: string): string {
-  const label = CATEGORY_LABELS[code];
-  return label ? `${label} (${code})` : code;
-}

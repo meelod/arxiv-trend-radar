@@ -95,7 +95,8 @@ def http_get(url: str, params: Optional[dict] = None, timeout: int = 120) -> str
     for attempt in range(5):
         resp = requests.get(url, params=params, headers=headers, timeout=timeout)
         if resp.status_code == 200:
-            return resp.text
+            # arXiv sends UTF-8 without saying so, and requests would guess Latin-1.
+            return resp.content.decode("utf-8")
         if resp.status_code in (429, 503):
             wait = min(60, DELAY_SECONDS * (2 ** attempt))
             print(f"  HTTP {resp.status_code}, retry {attempt + 1}/5 after {wait:.0f}s", file=sys.stderr)

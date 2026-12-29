@@ -1,371 +1,170 @@
 import { useEffect, useState } from 'react';
-import { Briefing, listBriefings, loadBriefing, loadLatestBriefing } from '../lib/data';
-import { PaperBadge } from '../components/PaperBadge';
-import { StarButton } from '../components/StarButton';
-import { ReadButton } from '../components/ReadButton';
-import { Tooltip } from '../components/Tooltip';
-import { labelWithCode } from '../lib/categories';
-import { colorClassFor } from '../lib/categoryColors';
+import { Link, useSearchParams } from 'react-router-dom';
+import { Briefing, TopicPaper, listBriefings, loadBriefing, loadLatestBriefing, loadTopic, writtenByLLM } from '../lib/data';
+import { AllPapers } from '../components/AllPapers';
+import { DateNav } from '../components/DateNav';
+import { PaperList, PaperRow, SectionHead } from '../components/PaperRow';
+import { Skeleton } from '../components/Skeleton';
 import { getHideRead, isRead, setHideRead } from '../lib/state';
 import { useStateVersion } from '../lib/useLocalState';
-import { Skeleton } from '../components/Skeleton';
-import { AllPapers } from '../components/AllPapers';
 
-const SECTION_TIPS = {
-  top_picks:
-    "Papers that stand out most from the day's feed on at least one of the configured interests, measured by embedding similarity, with at most three per interest. Descriptions are sentences quoted from the abstract. Briefings up to July 24, 2026 were ranked and written by gpt-4o-mini.",
-  themes:
-    "The day's papers are clustered by meaning; these are the largest tight groups, named after their most distinctive phrases. Briefings up to July 24, 2026 had themes written by gpt-4o-mini.",
-  worth_noting:
-    'The next papers in the same ranking, after the top picks.',
-  all_papers:
-    'Every paper fetched for the date, unfiltered.',
-};
-
-function HelpIcon({ tip }: { tip: string }) {
-  return (
-    <Tooltip text={tip}>
-      <span
-        className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full border border-stone-300 dark:border-stone-600 text-[9px] font-semibold text-stone-500 dark:text-stone-400 hover:border-stone-500 hover:text-stone-700 dark:hover:border-stone-400 dark:hover:text-stone-200 cursor-help leading-none ml-2 translate-y-[-2px]"
-        aria-label="How this section is generated"
-      >
-        ?
-      </span>
-    </Tooltip>
-  );
-}
+const POLICY_SHOWN = 5;
+const link = 'text-accent-500 dark:text-accent-300 hover:underline underline-offset-2';
 
 export default function Daily() {
-  const [available, setAvailable] = useState<string[]>([]);
-  const [listLoaded, setListLoaded] = useState(false);
-  const [selected, setSelected] = useState<string | null>(null);
+  const [params, setParams] = useSearchParams();
+  const [dates, setDates] = useState<string[]>([]);
+  const [loaded, setLoaded] = useState(false);
   const [briefing, setBriefing] = useState<Briefing | null>(null);
+  const [policy, setPolicy] = useState<TopicPaper[]>([]);
   const [error, setError] = useState<string | null>(null);
-  useStateVersion(); // re-render on bookmark/read changes
+  useStateVersion(); // re-render when a paper is marked read
   const hideRead = getHideRead();
+  const wanted = params.get('date');
 
-  // Race the preloaded latest.json against the list+load path. Whichever
-  // resolves first paints the page; selecting another date later goes through
-  // loadBriefing as before.
   useEffect(() => {
-    let cancelled = false;
-    loadLatestBriefing()
-      .then((b) => {
-        if (cancelled || !b) return;
-        // Only use latest if user hasn't already picked a different date.
-        setBriefing((prev) => prev ?? b);
-      })
-      .catch(() => { /* fall through to list path */ });
-
     listBriefings()
-      .then((files) => {
-        if (cancelled) return;
-        setAvailable(files);
-        setListLoaded(true);
-        if (files.length > 0) setSelected((s) => s ?? files[0]);
-      })
-      .catch((e) => setError(`Could not load briefing list: ${e.message}`));
-    return () => { cancelled = true; };
+      .then((files) => setDates(files.map((f) => f.replace('.json', ''))))
+      .catch(() => setError('The list of briefings could not be loaded. Try refreshing.'))
+      .finally(() => setLoaded(true));
+    loadTopic('ai-policy').then((t) => setPolicy(t.papers)).catch(() => { /* the section is simply left out */ });
   }, []);
 
   useEffect(() => {
-    if (!selected) return;
-    // If we already have a briefing for the selected date (from latest.json), skip.
-    if (briefing && briefing.date === selected.replace('.json', '')) return;
-    // Keep the old briefing visible while loading the new one — avoids a
-    // skeleton flash on top of already-rendered content.
-    loadBriefing(selected)
-      .then(setBriefing)
-      .catch((e) => setError(`Failed to load ${selected}: ${e.message}`));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected]);
+    let cancelled = false;
+    (wanted ? loadBriefing(`${wanted}.json`) : loadLatestBriefing())
+      .then((b) => {
+        if (cancelled) return;
+        if (b) setBriefing(b);
+        setError(null);
+      })
+      .catch(() => { if (!cancelled) setError('That briefing could not be loaded.'); });
+    return () => { cancelled = true; };
+  }, [wanted]);
 
   if (error) {
     return (
-      <div className="card border-red-200 bg-red-50 text-red-800">{error}</div>
-    );
-  }
-
-  if (listLoaded && available.length === 0) {
-    return (
-      <div className="card text-center text-stone-500 dark:text-stone-400 py-12">
-        No briefings yet. The first one will appear after the daily workflow runs.
+      <div className="card space-y-2 text-stone-700 dark:text-stone-300">
+        <p>{error}</p>
+        {wanted && <Link to="/" className={link}>Go to the latest briefing</Link>}
       </div>
     );
   }
+  if (loaded && dates.length === 0) return <div className="card">No briefings yet. The first one appears after the daily job runs.</div>;
+  if (!briefing) return <Skeleton variant="daily" />;
 
-  if (!briefing) {
-    return <Skeleton variant="daily" />;
-  }
-
-  // Stats: how many unique categories represented and how many papers cross-list >=2 categories
-  const stats = (() => {
-    const papers = Object.values(briefing.paper_index);
-    const cats = new Set<string>();
-    let crossListed = 0;
-    for (const p of papers) {
-      (p.categories || []).forEach((c) => cats.add(c));
-      if ((p.categories || []).length >= 2) crossListed += 1;
-    }
-    return { uniqueCategories: cats.size, crossListed };
-  })();
+  const old = writtenByLLM(briefing.model);
+  const index = briefing.paper_index;
+  const show = (id: string) => !(hideRead && isRead(id));
+  const policyToday = policy.filter((p) => p.date === briefing.date).sort((a, b) => b.score - a.score);
 
   return (
-    <div className="space-y-10">
-      {/* Header */}
-      <header className="space-y-5">
-        <div className="flex items-center justify-between flex-wrap gap-3">
-          <span className="eyebrow">Daily Briefing · {selected?.replace('.json', '')}</span>
-          <select
-            value={selected ?? ''}
-            onChange={(e) => setSelected(e.target.value)}
-            className="select-clean"
-            aria-label="Select briefing date"
-          >
-            {available.map((f) => (
-              <option key={f} value={f}>
-                {f.replace('.json', '')}
-              </option>
-            ))}
-          </select>
-        </div>
-        <h1 className="h-display text-[34px] sm:text-[40px] max-w-[58ch]">
-          {briefing.headline}
-        </h1>
-      </header>
-
-      {/* Stats strip */}
-      <div className="grid grid-cols-2 sm:grid-cols-5 gap-y-5 gap-x-4 border-y border-stone-200/80 dark:border-stone-800/80 py-5">
-        <div className="stat">
-          <span className="stat-num">{briefing.paper_count}</span>
-          <span className="stat-label">Papers</span>
-        </div>
-        <div className="stat">
-          <span className="stat-num">{stats.uniqueCategories}</span>
-          <span className="stat-label">Categories</span>
-        </div>
-        <div className="stat">
-          <span className="stat-num">{stats.crossListed}</span>
-          <span className="stat-label">Cross-listed</span>
-        </div>
-        <div className="stat">
-          <span className="stat-num">{briefing.themes.length}</span>
-          <span className="stat-label">Themes</span>
-        </div>
-        <div className="stat">
-          <span className="stat-num">{briefing.top_picks.length}</span>
-          <span className="stat-label">Picks</span>
-        </div>
-      </div>
-
-      {/* Executive overview + filter */}
-      <div className="flex items-start justify-between gap-6 flex-wrap">
-        <p className="text-stone-700 dark:text-stone-300 leading-[1.7] text-[16px] max-w-[68ch] flex-1 min-w-[280px]">
-          {briefing.executive_overview}
+    <div className="space-y-12">
+      <div className="space-y-6">
+        <DateNav
+          dates={dates.length ? dates : [briefing.date]}
+          selected={briefing.date}
+          onSelect={(d) => setParams(d === dates[0] ? {} : { date: d })}
+        />
+        <p className="text-[17px] leading-[1.65] text-stone-800 dark:text-stone-200 max-w-[68ch]">
+          {old ? briefing.executive_overview : `${briefing.headline}.`}
         </p>
-        <label className="flex items-center gap-2 text-xs text-stone-500 dark:text-stone-400 cursor-pointer select-none mt-1 shrink-0">
-          <input
-            type="checkbox"
-            checked={hideRead}
-            onChange={(e) => setHideRead(e.target.checked)}
-            className="accent-accent-500"
-          />
-          Hide read
+        <label className="inline-flex items-center gap-2 text-[14px] text-stone-600 dark:text-stone-400 cursor-pointer select-none">
+          <input type="checkbox" checked={hideRead} onChange={(e) => setHideRead(e.target.checked)} className="accent-accent-500" />
+          Hide papers I have marked read
         </label>
       </div>
 
-      {/* Top picks */}
       {briefing.top_picks.length > 0 && (
         <section>
-          <div className="flex items-baseline justify-between mb-5">
-            <h2 className="h-section">Top picks for you<HelpIcon tip={SECTION_TIPS.top_picks} /></h2>
-            <span className="eyebrow">{briefing.top_picks.length} selected</span>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {briefing.top_picks
-              .filter((pick) => !(hideRead && isRead(pick.arxiv_id)))
-              .map((pick) => {
-              const meta = briefing.paper_index[pick.arxiv_id];
-              const primary = meta?.categories?.[0];
-              const colorCls = colorClassFor(primary);
-              const score = Math.max(0, Math.min(10, pick.relevance_score || 0));
-              const read = isRead(pick.arxiv_id);
-              return (
-                <div
-                  key={pick.arxiv_id}
-                  className={`card relative overflow-hidden border-l-[3px] ${colorCls} ${read ? 'opacity-55' : ''} transition-opacity hover:border-l-accent-500`}
-                >
-                  <div className="flex items-start gap-3">
-                    <a
-                      href={meta?.abs || `https://arxiv.org/abs/${pick.arxiv_id}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 min-w-0"
-                    >
-                      <div className="flex items-center justify-between gap-3 mb-2">
-                        <Tooltip text={`Relevance ${score}/10: how far this paper stands out from the rest of the day's papers on its closest interest.`}>
-                          <div className="flex items-center gap-2">
-                            <div className="flex items-end gap-[2px] h-3">
-                              {Array.from({ length: 10 }).map((_, i) => (
-                                <span
-                                  key={i}
-                                  className={`block w-[3px] rounded-[1px] ${
-                                    i < score ? 'bg-accent-500' : 'bg-stone-200 dark:bg-stone-700'
-                                  }`}
-                                  style={{ height: `${30 + (i + 1) * 7}%` }}
-                                />
-                              ))}
-                            </div>
-                            <span className="font-mono text-[10px] text-stone-500 dark:text-stone-400 tabular-nums">{score}/10</span>
-                          </div>
-                        </Tooltip>
-                        <div className="flex items-center gap-2">
-                          {typeof meta?.citation_count === 'number' && meta.citation_count > 0 && (
-                            <Tooltip text={`${meta.citation_count} citations${meta.influential_count ? ` (${meta.influential_count} influential)` : ''} per Semantic Scholar. Most arXiv papers picked up by the daily briefing are brand new and uncited; a non-zero count usually means this is a v2/v3 of an earlier paper or a late-flagged cross-list — either way, an existing-impact signal worth weighing alongside the relevance score.`}>
-                              <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-amber-100/80 dark:bg-amber-500/15 text-amber-800 dark:text-amber-300 text-[10px] font-mono tabular-nums">
-                                <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                  <path d="M12 2l2.39 7.36H22l-6.19 4.5L18.2 21 12 16.5 5.8 21l2.39-7.14L2 9.36h7.61z" />
-                                </svg>
-                                {meta.citation_count >= 1000 ? `${(meta.citation_count / 1000).toFixed(meta.citation_count >= 10000 ? 0 : 1)}k` : meta.citation_count}
-                              </span>
-                            </Tooltip>
-                          )}
-                          <span className="font-mono text-[10px] text-stone-400 dark:text-stone-500">{pick.arxiv_id}</span>
-                        </div>
-                      </div>
-                      <h3 className="font-serif font-semibold text-[18px] leading-[1.25] tracking-tight mb-2 text-stone-900 dark:text-stone-50 group-hover:text-accent-500">{pick.title}</h3>
-                      {pick.plain_english && (
-                        <p className="text-stone-700 dark:text-stone-200 text-[14px] leading-[1.55] mb-2">
-                          {pick.plain_english}
-                        </p>
-                      )}
-                      <p className="text-stone-600 dark:text-stone-400 text-[13px] leading-[1.55] italic">
-                        <span className="not-italic font-semibold text-stone-500 dark:text-stone-400 text-[10px] uppercase tracking-[0.12em] mr-1.5">Why for you</span>
-                        {pick.why_it_matters}
-                      </p>
-                      <div className="mt-3 flex flex-wrap items-center gap-1.5">
-                        {meta?.primary_affiliation && (
-                          <Tooltip text={`Primary affiliation per Semantic Scholar — most-common institution among the paper's authors. Coverage is partial; many papers don't have affiliation data in S2.`}>
-                            <span className="inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200/70 dark:border-stone-700/70">
-                              <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path d="M12 2L2 7v2h20V7L12 2zM4 11v8h2v-8H4zm14 0v8h2v-8h-2zm-4 0v8h2v-8h-2zm-6 0v8h2v-8H8zM2 21v2h20v-2H2z" />
-                              </svg>
-                              {meta.primary_affiliation}
-                            </span>
-                          </Tooltip>
-                        )}
-                        {meta?.categories?.slice(0, 3).map((c) => (
-                          <span key={c} className="pill" title={labelWithCode(c)}>{c}</span>
-                        ))}
-                      </div>
-                    </a>
-                    <div className="flex flex-col gap-1 shrink-0">
-                      <StarButton
-                        entry={{
-                          id: pick.arxiv_id,
-                          title: pick.title,
-                          authors: meta?.authors,
-                          abs: meta?.abs,
-                          categories: meta?.categories,
-                          paper_date: meta?.date,
-                          reason: pick.why_it_matters,
-                        }}
-                      />
-                      <ReadButton id={pick.arxiv_id} />
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <SectionHead title="Top picks" note="Closest to the interests this site follows, best match first." />
+          <PaperList>
+            {briefing.top_picks.filter((p) => show(p.arxiv_id)).map((p) => (
+              <PaperRow
+                key={p.arxiv_id}
+                id={p.arxiv_id}
+                title={p.title}
+                authors={index[p.arxiv_id]?.authors}
+                categories={index[p.arxiv_id]?.categories}
+                summary={p.plain_english || p.why_it_matters}
+                notes={[old && p.plain_english ? p.why_it_matters : null]}
+                date={briefing.date}
+              />
+            ))}
+          </PaperList>
         </section>
       )}
 
-      {/* Themes */}
+      {policyToday.length > 0 && (
+        <section>
+          <SectionHead title="AI policy" note={`${policyToday.length} paper${policyToday.length === 1 ? '' : 's'} on regulation, governance and the social effects of AI.`}>
+            <Link to="/topics/ai-policy" className={`${link} text-[14px] shrink-0`}>See all dates</Link>
+          </SectionHead>
+          <PaperList>
+            {policyToday.filter((p) => show(p.id)).slice(0, POLICY_SHOWN).map((p) => (
+              <PaperRow
+                key={p.id}
+                id={p.id}
+                title={p.title}
+                authors={p.authors}
+                nAuthors={p.n_authors}
+                categories={p.categories}
+                summary={p.summary}
+                notes={[(p.subtopics || []).join(', ')]}
+                date={p.date}
+              />
+            ))}
+          </PaperList>
+        </section>
+      )}
+
       {briefing.themes.length > 0 && (
         <section>
-          <div className="flex items-baseline justify-between mb-5">
-            <h2 className="h-section">Today's themes<HelpIcon tip={SECTION_TIPS.themes} /></h2>
-            <span className="eyebrow">{briefing.themes.length} groupings</span>
-          </div>
-          <div className="space-y-4">
-            {briefing.themes.map((theme, i) => (
-              <div key={i} className="card">
-                <div className="flex items-baseline gap-3 mb-2">
-                  <span className="font-serif text-[28px] leading-none text-accent-500/80 tabular-nums">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <h3 className="font-serif font-semibold text-[18px] leading-tight tracking-tight text-stone-900 dark:text-stone-50">
-                    {theme.name}
-                  </h3>
-                </div>
-                <p className="text-stone-600 dark:text-stone-300 text-[14px] leading-[1.65] mb-3 pl-[44px]">{theme.summary}</p>
-                <div className="flex flex-wrap gap-1.5 pl-[44px]">
-                  {theme.paper_ids.map((id) => (
-                    <PaperBadge key={id} id={id} meta={briefing.paper_index[id]} />
+          <SectionHead title="What the day was about" note="Groups of related papers, largest and tightest first." />
+          <div className="divide-y divide-stone-200 dark:divide-stone-800">
+            {briefing.themes.map((t) => (
+              <div key={t.name} className="py-5">
+                <h3 className="font-serif font-semibold text-[19px] leading-[1.3] text-stone-900 dark:text-stone-50">{t.name}</h3>
+                {old ? (
+                  <p className="mt-2 text-[15px] leading-[1.6] text-stone-700 dark:text-stone-300 max-w-[70ch]">{t.summary}</p>
+                ) : (
+                  <p className="mt-1 text-[13px] text-stone-600 dark:text-stone-400">{t.summary.split('. ')[0]}, including:</p>
+                )}
+                <ul className="mt-2 space-y-1.5">
+                  {t.paper_ids.slice(0, 4).map((id) => (
+                    <li key={id} className="text-[15px] leading-[1.45]">
+                      <a href={`https://arxiv.org/abs/${id}`} target="_blank" rel="noopener noreferrer" className={link}>
+                        {index[id]?.title || id}
+                      </a>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             ))}
           </div>
         </section>
       )}
 
-      {/* Worth noting */}
       {briefing.worth_noting.length > 0 && (
         <section>
-          <div className="flex items-baseline justify-between mb-5">
-            <h2 className="h-section">Worth noting<HelpIcon tip={SECTION_TIPS.worth_noting} /></h2>
-            <span className="eyebrow">{briefing.worth_noting.length} items</span>
-          </div>
-          <ul className="card divide-y divide-stone-200/60 dark:divide-stone-800/60 p-0 overflow-hidden">
-            {briefing.worth_noting
-              .filter((wn) => !(hideRead && isRead(wn.arxiv_id)))
-              .map((wn) => {
-              const meta = briefing.paper_index[wn.arxiv_id];
-              const read = isRead(wn.arxiv_id);
-              return (
-                <li
-                  key={wn.arxiv_id}
-                  className={`px-5 py-3.5 flex items-start gap-3 ${read ? 'opacity-55' : ''} hover:bg-stone-50/60 dark:hover:bg-stone-800/30 transition-colors`}
-                >
-                  <a
-                    href={meta?.abs || `https://arxiv.org/abs/${wn.arxiv_id}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 min-w-0"
-                  >
-                    <p className="text-[14px] text-stone-800 dark:text-stone-200 leading-snug">{wn.one_liner}</p>
-                    {meta?.title && (
-                      <p className="text-[11px] text-stone-500 dark:text-stone-400 mt-1 font-mono">
-                        {wn.arxiv_id} · <span className="font-sans">{meta.title.slice(0, 80)}{meta.title.length > 80 ? '…' : ''}</span>
-                      </p>
-                    )}
-                  </a>
-                  <div className="flex items-center gap-0.5 shrink-0">
-                    <StarButton
-                      size={16}
-                      entry={{
-                        id: wn.arxiv_id,
-                        title: meta?.title || wn.arxiv_id,
-                        authors: meta?.authors,
-                        abs: meta?.abs,
-                        categories: meta?.categories,
-                        paper_date: meta?.date,
-                        reason: wn.one_liner,
-                      }}
-                    />
-                    <ReadButton id={wn.arxiv_id} />
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+          <SectionHead title="Also worth a look" note="The next closest matches." />
+          <PaperList>
+            {briefing.worth_noting.filter((w) => show(w.arxiv_id)).map((w) => (
+              <PaperRow
+                key={w.arxiv_id}
+                id={w.arxiv_id}
+                title={index[w.arxiv_id]?.title || w.arxiv_id}
+                authors={index[w.arxiv_id]?.authors}
+                categories={index[w.arxiv_id]?.categories}
+                summary={w.one_liner}
+                date={briefing.date}
+              />
+            ))}
+          </PaperList>
         </section>
       )}
 
-      {/* All papers — raw daily feed */}
-      {briefing.date && <AllPapers date={briefing.date} />}
+      <AllPapers date={briefing.date} />
     </div>
   );
 }
