@@ -2,11 +2,11 @@
 // Strategy:
 //   - App shell (HTML/JS/CSS): network-first with cache fallback so updates
 //     ship immediately when online but the app still opens offline.
-//   - /data/*.json: stale-while-revalidate so previously-viewed briefings
-//     are readable offline; fresh data lands on next visit.
+//   - /data/*: network-first as well, so a new briefing shows on the first
+//     visit. Previously viewed ones stay readable offline.
 //   - Icons / images: cache-first.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL_CACHE = `shell-${VERSION}`;
 const DATA_CACHE = `data-${VERSION}`;
 const STATIC_CACHE = `static-${VERSION}`;
@@ -41,9 +41,9 @@ self.addEventListener('fetch', (event) => {
   // Vercel Analytics beacon — never cache, never intercept.
   if (url.pathname.startsWith('/_vercel/')) return;
 
-  // JSON data: stale-while-revalidate.
+  // Data: network-first.
   if (url.pathname.startsWith('/data/')) {
-    event.respondWith(staleWhileRevalidate(req, DATA_CACHE));
+    event.respondWith(networkFirst(req, DATA_CACHE));
     return;
   }
 
@@ -82,16 +82,4 @@ async function cacheFirst(req, cacheName) {
   const fresh = await fetch(req);
   if (fresh && fresh.status === 200) cache.put(req, fresh.clone());
   return fresh;
-}
-
-async function staleWhileRevalidate(req, cacheName) {
-  const cache = await caches.open(cacheName);
-  const cached = await cache.match(req);
-  const network = fetch(req)
-    .then((res) => {
-      if (res && res.status === 200) cache.put(req, res.clone());
-      return res;
-    })
-    .catch(() => null);
-  return cached || network || fetch(req);
 }

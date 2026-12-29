@@ -31,7 +31,6 @@ export default function TrendCluster() {
   useEffect(() => {
     if (!topic) return;
     document.title = `${topic.label} · arxiv radar`;
-    return () => { document.title = 'arxiv radar'; };
   }, [topic]);
 
   if (!report && !failed) return <Skeleton variant="cluster" />;

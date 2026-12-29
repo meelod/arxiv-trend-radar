@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ThemeToggle } from './ThemeToggle';
 import { listBriefings } from '../lib/data';
 import { mediumDate } from '../lib/dates';
@@ -11,7 +11,31 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
       : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100'
   }`;
 
+const SITE = 'https://radar.meelodwaheed.com';
+const TITLES: Record<string, string> = {
+  '/': 'arxiv radar: daily briefings of new arXiv papers',
+  '/trends': 'Research trends on arXiv · arxiv radar',
+  '/bookmarks': 'Bookmarks · arxiv radar',
+  '/info': 'How it works · arxiv radar',
+};
+
+/** Title and preferred address for search engines. Topic pages set their own title once loaded. */
+function usePageMeta() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    document.title = TITLES[pathname] ?? 'arxiv radar';
+    let el = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!el) {
+      el = document.createElement('link');
+      el.rel = 'canonical';
+      document.head.appendChild(el);
+    }
+    el.href = SITE + (pathname === '/topics' ? '/topics/ai-policy' : pathname);
+  }, [pathname]);
+}
+
 export function Layout({ children }: { children: React.ReactNode }) {
+  usePageMeta();
   return (
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-20 border-b border-stone-200/70 dark:border-stone-800/70 bg-paper/80 dark:bg-ink/80 backdrop-blur-md">

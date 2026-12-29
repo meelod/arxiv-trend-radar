@@ -109,6 +109,10 @@ export default function Topics() {
     return () => { cancelled = true; };
   }, [slug]);
 
+  useEffect(() => {
+    if (topic) document.title = `${topic.name} papers on arXiv · arxiv radar`;
+  }, [topic]);
+
   // Everything that matches the search, for every day: this is what the calendar shows.
   const found = useMemo(() => {
     const q = query.trim().toLowerCase();
