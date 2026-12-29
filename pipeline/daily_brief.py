@@ -65,14 +65,10 @@ def pick_diverse(order: List[int], best: np.ndarray, vecs: np.ndarray, n: int, t
     return out
 
 
-def why(paper: dict, interest: str, rank: int, n: int) -> str:
-    """Explain a pick. INTERESTS is a repository secret, so never quote it here."""
-    body = set(tx.analyze(tx.doc_text(paper)))
-    shared = [w for w in dict.fromkeys(tx.analyze(interest)) if " " not in w and len(w) > 2 and w in body][:4]
-    s = f"Ranks #{rank} of {n:,} papers that day against one of your interests."
-    if shared:
-        s += f" Terms in common: {', '.join(shared)}."
-    return s
+def why(rank: int, n: int) -> str:
+    """Explain a pick. INTERESTS is a repository secret and briefings are public,
+    so this must not include any words from it, even ones the paper also uses."""
+    return f"Ranks #{rank} of {n:,} papers that day against one of the configured interests."
 
 
 def build_themes(papers: List[dict], vecs: np.ndarray) -> List[dict]:
@@ -147,7 +143,7 @@ def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray]
             "arxiv_id": p["id"],
             "title": tx.clean(p["title"]),
             "plain_english": " ".join(x for x in (what, result) if x),
-            "why_it_matters": why(p, interests[best[i]], int(ranks[i, best[i]]), n),
+            "why_it_matters": why(int(ranks[i, best[i]]), n),
             "relevance_score": relevance(float(top_z[i])),
         })
     worth_noting = [
