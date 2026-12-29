@@ -9,7 +9,7 @@
   "subtopics": [
    {
     "name": "Regulation and law",
-    "count": 644
+    "count": 646
    },
    {
     "name": "Frontier AI safety governance",
@@ -85,8 +85,8 @@
   "slug": "retrieval",
   "name": "Retrieval and data",
   "blurb": "Vector search, RAG, databases and recommendation.",
-  "count": 597,
-  "from": "2026-06-16",
+  "count": 600,
+  "from": "2026-06-23",
   "to": "2026-12-24",
   "subtopics": []
  },

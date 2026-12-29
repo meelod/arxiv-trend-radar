@@ -66,7 +66,10 @@ class Corpus:
         seen = set()
         for path in sorted(glob.glob(os.path.join(papers_dir, "*.jsonl"))):
             ds = date_from_path(path)
-            if not (start <= date.fromisoformat(ds) <= end):
+            d = date.fromisoformat(ds)
+            if start - timedelta(days=45) <= d < start:  # so the first days do not count papers announced just before
+                seen.update(p["id"] for p in read_papers(path) if p.get("id") and is_new_paper(p["id"], ds))
+            if not (start <= d <= end):
                 continue
             day_vecs = load_vectors(os.path.join(vectors_dir, f"{ds}.npz"))
             for p in read_papers(path):

@@ -58,6 +58,12 @@ export default function Info() {
           law&rdquo; come from keywords.
         </p>
         <p>
+          <b>University</b> shows the people and papers from one place, such as MIT. Affiliations come from{' '}
+          <a href="https://openalex.org" target="_blank" rel="noopener noreferrer" className={link}>OpenAlex</a>, which reads them
+          off the papers automatically. Some papers have none, new ones can take weeks to appear, and a few matches are
+          wrong, so confirm a person&apos;s university before you contact them.
+        </p>
+        <p>
           Expect a few misfits and a few misses. This covers arXiv only, and most law reviews, think-tank reports and
           policy journals are not on it. The rules are in{' '}
           <a href={`${REPO}/blob/main/pipeline/topics.json`} target="_blank" rel="noopener noreferrer" className={link}>topics.json</a>.
@@ -111,7 +117,7 @@ export default function Info() {
         <p>
           Python scripts run on GitHub Actions. A small open-source model, <code>bge-small-en-v1.5</code>, turns each
           title and abstract into numbers that can be compared by meaning, and scikit-learn does the grouping. Citation
-          counts and institutions come from Semantic Scholar. The site is React on Vercel. Nothing uses a paid API.
+          counts come from Semantic Scholar and affiliations from OpenAlex. The site is React on Vercel. Nothing uses a paid API.
         </p>
         <p>
           <a href={REPO} target="_blank" rel="noopener noreferrer" className={link}>Source on GitHub</a>. It is public to

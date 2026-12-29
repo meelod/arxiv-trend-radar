@@ -18,6 +18,7 @@ import os
 import re
 import sys
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from typing import Dict, List
 
 import numpy as np
@@ -25,6 +26,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline import text as tx
 from pipeline.citations import fetch_citations
+from pipeline.institutions import fetch_people, fetch_places
 from pipeline.embed import VECTORS_DIR, date_from_path, embed_queries, load_vectors, read_papers
 
 CONFIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "topics.json")
@@ -36,6 +38,7 @@ WITHOUT_VOCAB = 0.14  # ... and when it does not
 WITH_TITLE = 0.03    # ... and when the vocabulary is in the title
 HOME_BONUS = 0.03    # for papers in one of the topic's home categories
 AWAY_PENALTY = 0.015 # for the rest, when a topic has home categories
+DAILY_LOOKUPS = 1000  # papers; 50 per request
 MAX_PAPERS = 600     # per topic, newest first, unless keep_all
 
 
@@ -87,9 +90,34 @@ def entry(p: dict, date: str, margin: float, topic: Topic) -> dict:
     what = tx.contribution(p.get("summary") or "", 320)
     e = {"id": p["id"], "date": date, "title": tx.clean(p["title"]), "authors": p.get("authors", [])[:12],
          "n_authors": len(p.get("authors", [])), "categories": p.get("categories", [])[:5], "summary": what, "score": round(margin, 3)}
+    if len(p.get("authors", [])) > 12:
+        e["last"] = p["authors"][-1]  # usually the group's lead
     if topic.subs:
         e["subtopics"] = topic.subtopics(p)
     return e
+
+
+def add_institutions(out_dir: str, entries: List[dict], everything: bool) -> None:
+    """Fill in entry["at"] = {institution ID: [authors there]}, and keep places.json, the names behind the IDs."""
+    path = os.path.join(out_dir, "places.json")
+    places: Dict[str, dict] = {}
+    if os.path.exists(path):
+        with open(path) as f:
+            places = json.load(f)
+    # OpenAlex can take weeks to add a paper, so recent ones are tried again each day.
+    since = (datetime.now(timezone.utc) - timedelta(days=60)).strftime("%Y-%m-%d")
+    todo = dict.fromkeys(e["id"] for e in sorted(entries, key=lambda e: e["date"], reverse=True)
+                         if "at" not in e and (everything or e["date"] >= since))
+    found = fetch_people(list(todo) if everything else list(todo)[:DAILY_LOOKUPS])
+    for e in entries:
+        e.pop("affiliations", None)  # an earlier, thinner source
+        if e["id"] in found:
+            e["at"] = found[e["id"]]
+    used = {i for e in entries for i in e.get("at", {})}
+    places.update(fetch_places(sorted(used - places.keys())))
+    with open(path, "w") as f:
+        json.dump({k: v for k, v in sorted(places.items()) if k in used}, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"institutions: {len(found)} new, known for {sum('at' in e for e in entries)} of {len(entries)} entries", file=sys.stderr)
 
 
 def main() -> None:
@@ -97,7 +125,8 @@ def main() -> None:
     ap.add_argument("--papers-dir", default="data/papers")
     ap.add_argument("--vectors-dir", default=VECTORS_DIR)
     ap.add_argument("--out-dir", default="data/topics")
-    ap.add_argument("--no-citations", action="store_true")
+    ap.add_argument("--no-citations", action="store_true", help="skip citation and institution lookups")
+    ap.add_argument("--all-institutions", action="store_true", help="look up every paper with no known institution, not just recent ones")
     args = ap.parse_args()
 
     os.makedirs(args.out_dir, exist_ok=True)
@@ -124,6 +153,7 @@ def main() -> None:
         sys.exit("no embedded papers on disk; run pipeline/embed.py first")
 
     index = []
+    chosen = []
     for t in topics:
         path = os.path.join(args.out_dir, f"{t.slug}.json")
         rows = found[t.slug]
@@ -133,7 +163,7 @@ def main() -> None:
                     if old["date"] < first_day:
                         rows.setdefault(old["id"], old)
                     elif old["id"] in rows:  # keep known citations if the lookup fails today
-                        rows[old["id"]].update({k: old[k] for k in ("citations", "affiliations") if k in old})
+                        rows[old["id"]].update({k: old[k] for k in ("citations", "at") if k in old})
         papers = sorted(rows.values(), key=lambda e: (e["date"], e["score"], e["id"]), reverse=True)
         if not t.cfg.get("keep_all"):
             papers = papers[:MAX_PAPERS]
@@ -142,11 +172,15 @@ def main() -> None:
                 for pid, rec in fetch_citations([e["id"] for e in papers]).items():
                     if rec.get("found") and pid in rows:
                         rows[pid]["citations"] = rec["citation_count"]
-                        affs = [a["aff"] for a in rec.get("authors") or [] if a.get("aff")]
-                        if affs:
-                            rows[pid]["affiliations"] = list(dict.fromkeys(affs))[:4]
             except Exception as ex:  # citation counts are a bonus, not a requirement
                 print(f"  citations: skipped ({ex})", file=sys.stderr)
+        chosen.append((t, papers))
+
+    if not args.no_citations:
+        add_institutions(args.out_dir, [e for _, papers in chosen for e in papers], args.all_institutions)
+
+    for t, papers in chosen:
+        path = os.path.join(args.out_dir, f"{t.slug}.json")
         subs = Counter(s for e in papers for s in e.get("subtopics", []))
         meta = {"slug": t.slug, "name": t.cfg["name"], "blurb": t.cfg["blurb"], "count": len(papers),
                 "from": papers[-1]["date"] if papers else None, "to": papers[0]["date"] if papers else None,

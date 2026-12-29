@@ -233,8 +233,12 @@ export interface TopicPaper {
   score: number;
   subtopics?: string[];
   citations?: number;
-  affiliations?: string[];
+  at?: Record<string, string[]>; // institution ID -> authors there, from OpenAlex
+  last?: string; // last author, when `authors` is cut short
 }
+
+/** Institutions behind the IDs in TopicPaper.at, with abbreviations such as MIT. */
+export type Places = Record<string, { name: string; short: string[] }>;
 
 export interface TopicFile extends TopicMeta {
   papers: TopicPaper[];
@@ -242,6 +246,10 @@ export interface TopicFile extends TopicMeta {
 
 export async function listTopics(): Promise<TopicMeta[]> {
   return fetchJson<TopicMeta[]>('/data/topics/index.json');
+}
+
+export async function loadPlaces(): Promise<Places> {
+  return fetchJson<Places>('/data/topics/places.json');
 }
 
 export async function loadTopic(slug: string): Promise<TopicFile> {

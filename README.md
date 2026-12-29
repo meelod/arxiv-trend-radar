@@ -11,7 +11,7 @@ It runs by itself on GitHub Actions, calls no paid APIs, and ships as a static s
 ## What it produces
 
 - **Daily briefing**: top picks ranked against the interests in [`interests.txt`](./interests.txt), the day's themes, and the full feed.
-- **Topics**: searchable reading lists for AI policy, AI safety, inference, agents, robotics, retrieval and markets. AI policy is split into sub-areas such as regulation, audits and standards, geopolitics, and jobs, and lists who is publishing.
+- **Topics**: searchable reading lists for AI policy, AI safety, inference, agents, robotics, retrieval and markets. AI policy is split into sub-areas such as regulation, audits and standards, geopolitics, and jobs. Type a university, such as MIT, to see its people and papers in any topic.
 - **Trends**: 60 topics, rebuilt every Sunday, ranked by how far their output exceeds what their earlier share of arXiv predicts. Pick a week, a month or three months; the comparison happens in the browser from daily counts stored in each report.
 
 ## How it works
@@ -39,7 +39,8 @@ No text on the site is written by a language model. Labels are phrases that occu
 ### Details worth knowing
 
 - **Revised papers.** OAI-PMH dates a record by its last change, so a naive backfill files a July paper revised in October under October. The fetcher uses the submission date for those.
-- **Citations.** Semantic Scholar's batch endpoint (cached on disk, 7-day TTL) adds citation counts and, where known, institutions. If it is down, the run carries on without them.
+- **Citations.** Semantic Scholar's batch endpoint (cached on disk, 7-day TTL) adds citation counts. If it is down, the run carries on without them.
+- **Universities.** OpenAlex says which institution each author belongs to (`pipeline/institutions.py`). It covers about 79% of the papers in the topics, and papers from the last 60 days with none are looked up again daily.
 - **Loud failures.** If papers are missing vectors, the briefing and trends steps fail instead of publishing a thin report.
 
 ### Before July 26, 2026
@@ -54,6 +55,7 @@ Briefings and reports up to that point used OpenAI embeddings and were written b
 | Embeddings | `bge-small-en-v1.5` via `fastembed` (ONNX, CPU) |
 | Clustering and phrases | scikit-learn, NumPy |
 | Citations | Semantic Scholar batch API |
+| Universities | OpenAlex API |
 | Storage | JSONL/JSON/NPZ on `main`, served as static assets |
 | Orchestration | GitHub Actions cron (daily / weekly / manual backfill) |
 | Frontend | React 18 + TypeScript + Vite + Tailwind, installable PWA |
