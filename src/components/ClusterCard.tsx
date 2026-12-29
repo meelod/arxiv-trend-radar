@@ -10,6 +10,12 @@ import { Tooltip } from './Tooltip';
 // ratio) vs. LLM synthesis (landscape, gap) vs. world-knowledge
 // retrieval (named companies).
 const SECTION_TIPS = {
+  momentum:
+    "Counted, not written by an LLM. The expected number is this group's share of all papers in the prior 8 weeks, applied to the last 4 weeks. Rising terms are phrases used more often than that baseline predicts.",
+  maturity:
+    'Share of abstracts that mention deployment, release code or data, or are benchmarks and surveys, next to the same share for all papers. A rough proxy for how close the work is to use.',
+  lead:
+    "Quoted from the abstract of the recent paper closest to the center of this group.",
   landscape:
     "LLM synthesis of the competitive picture given the named companies above. Built from the LLM's training-data knowledge, not a live web search. Treat as a starting point, not authoritative.",
   gap:
@@ -23,9 +29,17 @@ const SECTION_TIPS = {
   seminal:
     "Most-cited paper in this cluster per Semantic Scholar. Anchor work the rest of the cluster builds on or reacts to. Picked deterministically by max citation count — not LLM-selected.",
   representative:
-    "Papers closest to the cluster's centroid (cosine similarity in embedding space). These are the papers fed to the LLM as context for the per-cluster analysis above.",
+    "Papers closest to the center of the cluster. Reports from July 26, 2026 show only those from the last four weeks.",
   cluster_header:
-    "Clusters are computed locally — no LLM. Each paper's title+abstract is embedded with text-embedding-3-small (1536 dims), KMeans groups the last 90 days of papers into 20 clusters, and the top 10 by score (size × growth ratio) are surfaced. The label and analysis come from the LLM, but the grouping itself is deterministic from the embeddings.",
+    "Each paper's title and abstract is turned into an embedding, and KMeans groups the last 90 days of papers. Reports from July 26, 2026 use an open-source model, 60 groups, and names taken from each group's most distinctive phrases. Earlier reports used OpenAI embeddings, 20 groups, and labels written by an LLM.",
+};
+
+// Reports without LLM prose define status by share of arXiv, not raw size.
+const MEASURED_STATUS_TOOLTIPS: Record<string, string> = {
+  new: "NEW: most of these papers would have belonged to other groups last week",
+  growing: 'GROWING: share of arXiv up 20% or more, last 4 weeks vs. the prior 8',
+  stable: 'STABLE: share of arXiv within 20% of the prior 8 weeks',
+  shrinking: 'SHRINKING: share of arXiv down 20% or more, last 4 weeks vs. the prior 8',
 };
 
 const STATUS_TOOLTIPS: Record<string, string> = {
@@ -137,17 +151,17 @@ export function ClusterCard({
           </h3>
           {paperDates.length > 0 && (
             <Tooltip text="Weekly paper count over the last 12 weeks. Each bar = one week. Color matches status.">
-              <Sparkline paperDates={paperDates} className={sparkColor} />
+              <Sparkline paperDates={paperDates} className={sparkColor} endDate={reportDate} />
             </Tooltip>
           )}
         </div>
 
         <div className="flex items-center gap-1.5 flex-wrap">
-          <Tooltip text={STATUS_TOOLTIPS[status] || ''}>
+          <Tooltip text={(cluster.existing_landscape ? STATUS_TOOLTIPS : MEASURED_STATUS_TOOLTIPS)[status] || ''}>
             <span className={statusPill}>{statusText}</span>
           </Tooltip>
           <span className="pill font-mono tabular-nums">{cluster.size} papers</span>
-          <Tooltip text={`${cluster.growth_ratio < 0.8 ? 'Cooling' : cluster.growth_ratio > 1.2 ? 'Growing' : 'Roughly steady'}: papers/week recently is ${cluster.growth_ratio}× the prior 8-week baseline.`}>
+          <Tooltip text={`${cluster.growth_ratio < 0.8 ? 'Cooling' : cluster.growth_ratio > 1.2 ? 'Growing' : 'Roughly steady'}: recent output is ${cluster.growth_ratio}× the prior 8-week baseline.`}>
             <span className="pill font-mono tabular-nums">growth ×{cluster.growth_ratio}</span>
           </Tooltip>
           {cluster.confidence && (
@@ -190,27 +204,60 @@ export function ClusterCard({
 
       <hr className="border-stone-200/70 dark:border-stone-800/70" />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5">
-        <div>
-          <SectionLabel tip={SECTION_TIPS.landscape}>Existing landscape</SectionLabel>
-          <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.existing_landscape}</p>
-        </div>
-        <div>
-          <SectionLabel tip={SECTION_TIPS.gap}>Research–industry gap</SectionLabel>
-          <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.research_industry_gap}</p>
-        </div>
-      </div>
+      {cluster.existing_landscape ? (
+        <>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5">
+            <div>
+              <SectionLabel tip={SECTION_TIPS.landscape}>Existing landscape</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.existing_landscape}</p>
+            </div>
+            <div>
+              <SectionLabel tip={SECTION_TIPS.gap}>Research–industry gap</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.research_industry_gap}</p>
+            </div>
+          </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
-        <div>
-          <SectionLabel tip={SECTION_TIPS.why_now}>Why now</SectionLabel>
-          <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.why_now}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
+            <div>
+              <SectionLabel tip={SECTION_TIPS.why_now}>Why now</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.why_now}</p>
+            </div>
+            <div>
+              <SectionLabel tip={SECTION_TIPS.risks}>Risks</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.risks}</p>
+            </div>
+          </div>
+        </>
+      ) : (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5">
+          <div>
+            <SectionLabel tip={SECTION_TIPS.momentum}>What changed</SectionLabel>
+            <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.why_now}</p>
+          </div>
+          {cluster.maturity && (
+            <div>
+              <SectionLabel tip={SECTION_TIPS.maturity}>How close to use</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.maturity}</p>
+            </div>
+          )}
+          {cluster.lead_quote && (
+            <div className="md:col-span-2">
+              <SectionLabel tip={SECTION_TIPS.lead}>From a central recent paper</SectionLabel>
+              <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65] max-w-[80ch]">
+                &ldquo;{cluster.lead_quote.text}&rdquo;{' '}
+                <a
+                  href={`https://arxiv.org/abs/${cluster.lead_quote.paper_id}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent-500 hover:underline"
+                >
+                  {paperIndex[cluster.lead_quote.paper_id]?.title || cluster.lead_quote.paper_id}
+                </a>
+              </p>
+            </div>
+          )}
         </div>
-        <div>
-          <SectionLabel tip={SECTION_TIPS.risks}>Risks</SectionLabel>
-          <p className="text-[14px] text-stone-700 dark:text-stone-300 leading-[1.65]">{cluster.risks}</p>
-        </div>
-      </div>
+      )}
 
       {cluster.seminal_paper_id && (() => {
         const sid = cluster.seminal_paper_id;

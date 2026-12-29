@@ -1,109 +1,68 @@
 name: daily
 
 on:
-  # Mon-Sat at 02:00 UTC. Skips Sunday's cron run because that's the run
-  # that would process Saturday's submissions, and arXiv has 0 submissions on
-  # Saturdays (no Saturday announcement). Saving ~5 min of Actions runtime/week
-  # and avoiding empty briefing attempts.
+  # Mon-Sat at 02:00 UTC. Each run covers every day since the last one on disk,
+  # so a missed or failed run is filled in by the next.
   schedule:
     - cron: "0 2 * * 1-6"
   workflow_dispatch:
 
-# Only one run at a time. Cancel any in-flight run if a new one is triggered.
 concurrency:
-  group: daily
+  group: data
   cancel-in-progress: false
 
 jobs:
   run:
-    # Only the repo owner can trigger this. Belt-and-suspenders against any
-    # weird trigger source — schedule and workflow_dispatch are owner-only by
-    # default on public repos, but explicit guard is cheap.
     if: github.repository_owner == 'meelod'
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     permissions:
       contents: write
+    env:
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/models
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 1
+          # The old OpenAI embeddings are 2.4 GB and no longer used.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/data/embeddings/
 
-      - name: Compute date (yesterday UTC)
-        id: dates
-        run: echo "yesterday=$(date -u -d 'yesterday' +%F)" >> $GITHUB_OUTPUT
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
 
-      - name: Install deps
-        run: |
-          curl -LsSf https://astral.sh/uv/install.sh | sh
-          uv sync
+      - uses: actions/cache@v4
+        with:
+          path: .cache/models
+          key: bge-small-en-v1.5
+
+      - run: pip install -r requirements.txt
 
       - name: Fetch papers
         env:
           CATEGORIES: ${{ vars.CATEGORIES }}
-        run: |
-          source .venv/bin/activate
-          python pipeline/fetch.py --daily
+        run: python pipeline/fetch.py --daily
 
       - name: Embed papers
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          RAW_OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
-          YESTERDAY: ${{ steps.dates.outputs.yesterday }}
-        run: |
-          source .venv/bin/activate
-          if [ -n "$RAW_OPENAI_BASE_URL" ]; then
-            export OPENAI_BASE_URL="$RAW_OPENAI_BASE_URL"
-          else
-            unset OPENAI_BASE_URL
-          fi
-          F="data/papers/${YESTERDAY}.jsonl"
-          if [ -f "$F" ]; then python pipeline/embed.py --data "$F"; else echo "no papers file"; fi
+        run: python pipeline/embed.py
 
-      - name: Generate daily briefing
+      - name: Write briefings
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          RAW_OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
-          MODEL_NAME: ${{ vars.MODEL_NAME }}
-          LANGUAGE: ${{ vars.LANGUAGE }}
           INTERESTS: ${{ secrets.INTERESTS }}
-          YESTERDAY: ${{ steps.dates.outputs.yesterday }}
-        run: |
-          source .venv/bin/activate
-          if [ -n "$RAW_OPENAI_BASE_URL" ]; then
-            export OPENAI_BASE_URL="$RAW_OPENAI_BASE_URL"
-          else
-            unset OPENAI_BASE_URL
-          fi
-          F="data/papers/${YESTERDAY}.jsonl"
-          if [ -f "$F" ]; then python pipeline/daily_brief.py --data "$F"; else echo "no papers file"; fi
+        run: python pipeline/daily_brief.py
 
-      - name: Prune old embeddings (>120 days)
-        run: |
-          if [ -d data/embeddings ]; then
-            find data/embeddings -name "*.jsonl" -mtime +120 -delete 2>/dev/null || true
-          fi
+      - name: Update topics
+        run: python pipeline/topics.py
+
+      - name: Prune old vectors
+        run: python pipeline/prune.py
 
       - name: Commit and push
         env:
           GIT_EMAIL: ${{ vars.EMAIL }}
           GIT_NAME: ${{ vars.NAME }}
-          DAY: ${{ steps.dates.outputs.yesterday }}
-        run: |
-          git config user.email "$GIT_EMAIL"
-          git config user.name "$GIT_NAME"
-          git add data/
-          if git diff --staged --quiet; then
-            echo "no changes"
-          else
-            git commit -m "data: daily $DAY"
-            for i in 1 2 3; do
-              if git push origin main; then break; fi
-              git pull origin main --rebase --autostash || true
-              if [ $i -eq 3 ]; then exit 1; fi
-            done
-          fi
+        run: bash scripts/commit_data.sh "data: daily $(date -u -d yesterday +%F)"

@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "ai-policy",
+    "name": "AI policy",
+    "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
+    "keep_all": true,
+    "queries": [
+      "AI policy, regulation and governance of artificial intelligence",
+      "legal and regulatory compliance of AI systems under the EU AI Act",
+      "governance of frontier AI models and catastrophic risk",
+      "auditing, accountability and transparency requirements for AI",
+      "labor market and economic impact of artificial intelligence",
+      "AI geopolitics, export controls and national security",
+      "government and public sector use of AI, democracy and elections"
+    ],
+    "require": "\\b(?:AI|A\\.I\\.|artificial intelligence|machine learning|algorithm\\w*|LLMs?|language models?|chatbots?|generative|automated decision|facial recognition|deepfakes?|foundation models?|data cent(?:er|re)s?|autonomous (?:weapon|vehicle)s?)\\b",
+    "strong": "\\b(?:AI (?:policy|policies|governance|regulation|legislation|law|act|treaty|safety institutes?|sovereignty|incidents?|audits?|auditing|literacy policy)|(?:EU|European) (?:Union )?AI Act|AI Act|polic(?:y|ies) ?makers?|policymak\\w+|regulators?|regulatory|legislat\\w+|algorithmic (?:accountability|auditing|audits?|governance|discrimination)|GDPR|Digital Services Act|NIST AI|ISO/IEC 42001|executive order|export controls?|compute governance|civil rights|public policy|governance frameworks?|responsible scaling|safety cases?|national security|liability|copyright law|fair use|antitrust|human rights|public sector|labor markets?|labour markets?)\\b",
+    "subtopics": [
+      {"name": "Regulation and law", "pattern": "\\b(?:AI Act|regulat\\w+|legislat\\w+|statut\\w+|legal|law|laws|liability|complian\\w+|GDPR|Digital Services Act|court|antitrust|enforcement)\\b"},
+      {"name": "Frontier AI safety governance", "pattern": "\\b(?:frontier (?:AI|model|safety)\\w*|catastroph\\w+|existential|safety cases?|responsible scaling|safety institutes?|loss of control|superintelligen\\w+|AGI|dangerous capabilit\\w+|biosecurity|CBRN)\\b"},
+      {"name": "Audits, standards and accountability", "pattern": "\\b(?:audit\\w*|accountab\\w+|standards? (?:bod|setting|develop)\\w*|NIST|ISO/IEC|certif\\w+|assurance|impact assessments?|model cards?|transparency|disclosure|incident (?:report|databas)\\w*|oversight)\\b"},
+      {"name": "Geopolitics and security", "pattern": "\\b(?:geopolit\\w+|export controls?|national security|military|warfare|weapons?|China|Chinese government|sovereign\\w*|arms race|international (?:cooperation|governance|law|agreement)s?|treat(?:y|ies)|compute governance|defen[cs]e (?:department|sector|polic)\\w*)\\b"},
+      {"name": "Jobs and the economy", "pattern": "\\b(?:labou?r|employment|unemployment|jobs?|wages?|occupation\\w*|workforce|workers?|productivity|econom(?:y|ic|ics) (?:impact|growth|polic|inequal|effect)\\w*|inequality|gig)\\b"},
+      {"name": "Fairness and civil rights", "pattern": "\\b(?:discriminat(?:ion|ory)|civil rights|human rights|disparate|marginali[sz]ed|equity|equitable|protected (?:group|attribute|characteristic|class)\\w*|hiring|lending|policing|criminal justice|gender|racial|race|disabilit\\w+)\\b"},
+      {"name": "Privacy, data and copyright", "pattern": "\\b(?:privacy (?:law|polic|right|regulation)\\w*|data (?:protection|governance|sovereignty)|surveillance|copyright\\w*|intellectual property|fair use|consent|right to be forgotten|personal data)\\b"},
+      {"name": "Government and democracy", "pattern": "\\b(?:governments?|public (?:sector|service|administration|agenc|procurement|interest)\\w*|elections?|electoral|democra\\w+|voters?|political|parliament\\w*|congress\\w*|disinformation|misinformation|propaganda|civic|participatory)\\b"},
+      {"name": "Energy and environment", "pattern": "\\b(?:carbon|emissions?|energy (?:consumption|demand|use|footprint|polic)\\w*|water (?:use|usage|consumption|footprint)|environmental (?:impact|cost|footprint|sustainab)\\w*|data cent(?:er|re)s?|sustainab\\w+)\\b"}
+    ]
+  },
+  {
+    "slug": "ai-safety",
+    "name": "AI safety",
+    "blurb": "Alignment, jailbreaks, interpretability and oversight of capable models.",
+    "queries": ["AI alignment and safety of large language models", "jailbreak attacks and red teaming of language models", "mechanistic interpretability of neural networks", "scalable oversight, deception and reward hacking"],
+    "strong": "\\b(?:AI safety|alignment faking|misalign\\w+|jailbreak\\w*|red[- ]team\\w*|mechanistic interpretab\\w+|reward hacking|scalable oversight|deceptive|sandbagging|refusal|guardrails?|sparse autoencoders?|prompt injection)\\b"
+  },
+  {
+    "slug": "inference",
+    "name": "Inference and hardware",
+    "blurb": "Serving, KV caches, quantization, accelerators and the memory wall.",
+    "queries": ["low-latency LLM inference serving systems", "KV cache compression and management", "hardware accelerator for transformer inference", "quantization and mixture-of-experts routing for efficient inference"],
+    "strong": "\\b(?:KV[- ]cache\\w*|key-value cache|LLM (?:serving|inference)|speculative decoding|accelerators?|FPGAs?|ASICs?|processing-in-memory|quanti[sz]ation|inference (?:serving|engine|latency)|chiplets?)\\b"
+  },
+  {
+    "slug": "agents",
+    "name": "Agents",
+    "blurb": "Tool use, multi-agent systems, coding agents and agent evaluation.",
+    "queries": ["tool-using LLM agents", "multi-agent systems of language models", "coding agents for software engineering", "benchmark for evaluating autonomous agents"],
+    "strong": "\\b(?:LLM agents?|LLM-based agents?|agentic|multi-agent (?:LLM|system)s?|coding agents?|web agents?|GUI agents?|tool[- ](?:use|using|calling)|Model Context Protocol|MCP)\\b"
+  },
+  {
+    "slug": "robotics",
+    "name": "Robotics",
+    "blurb": "Manipulation, humanoids, vision-language-action models and sim-to-real.",
+    "queries": ["robot manipulation policy learning", "humanoid robot whole-body control", "vision-language-action models", "sim-to-real transfer for robots"],
+    "strong": "\\b(?:robot(?:s|ic|ics)? (?:manipulation|learning|polic\\w+|control)|humanoids?|vision-language-action|VLAs?|sim-to-real|sim2real|dexterous|teleoperat\\w+|quadruped\\w*|legged)\\b"
+  },
+  {
+    "slug": "retrieval",
+    "name": "Retrieval and data",
+    "blurb": "Vector search, RAG, databases and recommendation.",
+    "queries": ["approximate nearest neighbor search and vector databases", "retrieval-augmented generation", "query optimization in database systems"],
+    "strong": "\\b(?:vector (?:database|search)\\w*|nearest neighbou?r search|ANNS|retrieval-augmented|RAG|dense retriev\\w+|re-?rank\\w*|query optimi[sz]\\w+|text-to-SQL)\\b"
+  },
+  {
+    "slug": "markets",
+    "name": "Markets",
+    "blurb": "Trading, market microstructure and finance with machine learning.",
+    "queries": ["algorithmic trading and market microstructure", "limit order book modeling", "stock return prediction with machine learning"],
+    "strong": "\\b(?:order books?|market (?:making|makers?|microstructure|impact)|algorithmic trading|high-frequency trading|portfolio optimi[sz]ation|stock (?:price|return|market)s?|automated market maker|prediction markets?|limit orders?|execution algorithms?)\\b"
+  }
+]

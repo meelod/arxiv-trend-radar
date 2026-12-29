@@ -1,16 +1,19 @@
 import { useEffect, useState } from 'react';
-import { TrendsReport, MacroPattern, listTrends, loadTrends, loadLatestTrends, slugifyLabel, humanizeClusterRefs } from '../lib/data';
+import { TrendsReport, MacroPattern, listTrends, loadTrends, loadLatestTrends, slugifyLabel, humanizeClusterRefs, writtenByLLM } from '../lib/data';
 import { ClusterCard } from '../components/ClusterCard';
 import { Skeleton } from '../components/Skeleton';
 import { ConstellationMap } from '../components/ConstellationMap';
 import { Tooltip } from '../components/Tooltip';
 import { TrendsMasthead } from '../components/TrendsMasthead';
 
+const RISING_TIP =
+  "Phrases used in far more papers over the last four weeks than the prior eight weeks predict, after adjusting for how many papers arXiv published. Only phrases that spread across at least two clusters are listed.";
+
 const MACRO_TIP =
   "Cross-cluster convergences identified by the LLM in a separate reasoning pass before per-cluster analysis. A pattern requires ≥2 clusters connected by a shared substrate, complementary capability, or competing approach to the same problem. The 'so what' line names the commercial implication. Empty when no genuine cross-cluster pattern exists this period — the LLM is instructed not to invent one.";
 
 const CLUSTERS_TIP =
-  "Clusters are computed locally — no LLM. Each paper's title+abstract is embedded with text-embedding-3-small (1536 dims), KMeans groups the last 90 days of papers into 20 clusters, and the top 10 by score (size × growth ratio) are surfaced. Sorted here by status (NEW → GROWING → STABLE → SHRINKING) then by score.";
+  "KMeans groups the last 90 days of papers by meaning. Reports from July 26, 2026 show the 12 groups whose recent output most exceeds what their earlier share of arXiv predicts. Earlier reports showed the top 10 of 20 groups by size × growth. Sorted by status, then by score.";
 
 function HelpIcon({ tip }: { tip: string }) {
   return (
@@ -266,8 +269,11 @@ export default function Trends() {
       {macroPatterns.length > 0 && (
         <section className="space-y-3">
           <div className="flex items-baseline justify-between">
-            <h2 className="h-section">Cross-cluster signals<HelpIcon tip={MACRO_TIP} /></h2>
-            <span className="eyebrow">cross-cluster</span>
+            {writtenByLLM(report.model) ? (
+              <h2 className="h-section">Cross-cluster signals<HelpIcon tip={MACRO_TIP} /></h2>
+            ) : (
+              <h2 className="h-section">Rising vocabulary<HelpIcon tip={RISING_TIP} /></h2>
+            )}
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {macroPatterns.map((mp: MacroPattern, i: number) => {

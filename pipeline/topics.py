@@ -1,0 +1,151 @@
+"""Sort papers into the reading topics defined in pipeline/topics.json.
+
+A paper joins a topic when its embedding is close to the topic's descriptions
+and its text uses the topic's vocabulary, or when either signal is very strong.
+Both signals are fixed rules, so a paper's topics never change between runs.
+
+    python pipeline/topics.py      update data/topics/ from papers on disk
+
+Writes data/topics/{slug}.json and data/topics/index.json. Entries older than
+the vectors kept on disk are carried over from the previous file.
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+from collections import Counter
+from typing import Dict, List
+
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from pipeline import text as tx
+from pipeline.citations import fetch_citations
+from pipeline.embed import VECTORS_DIR, date_from_path, embed_queries, load_vectors, read_papers
+
+CONFIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "topics.json")
+# What an unrelated abstract looks like. Similarity is measured against this.
+BACKGROUND = ["computer science research paper", "a new machine learning method", "experimental results on benchmark datasets",
+              "software system implementation", "image recognition with neural networks", "signal processing algorithm"]
+WITH_VOCAB = 0.065   # margin over background needed when the vocabulary matches
+WITHOUT_VOCAB = 0.14  # ... and when it does not
+WITH_TITLE = 0.03    # ... and when the vocabulary is in the title
+MAX_PAPERS = 600     # per topic, newest first, unless keep_all
+
+
+class Topic:
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        self.slug = cfg["slug"]
+        self.strong = re.compile(cfg["strong"], re.I)
+        self.require = re.compile(cfg["require"], re.I) if cfg.get("require") else None
+        self.subs = [(s["name"], re.compile(s["pattern"], re.I)) for s in cfg.get("subtopics", [])]
+        self.q = embed_queries(cfg["queries"])
+
+    def matches(self, papers: List[dict], vecs: np.ndarray, base: np.ndarray) -> List[tuple[int, float]]:
+        margin = (vecs @ self.q.T).max(axis=1) - base
+        out = []
+        for i in np.flatnonzero(margin > WITH_TITLE):
+            p = papers[i]
+            title, body = p.get("title") or "", p.get("summary") or ""
+            if self.require and not self.require.search(f"{title} {body}"):
+                continue
+            hits = len({m.lower() for m in self.strong.findall(body)})
+            need = WITH_TITLE if self.strong.search(title) else WITH_VOCAB if hits else WITHOUT_VOCAB
+            if hits >= 3:
+                need = min(need, WITH_TITLE)
+            if margin[i] >= need:
+                out.append((int(i), float(margin[i])))
+        return out
+
+    def subtopics(self, p: dict) -> List[str]:
+        """Sub-areas by weighted keyword hits; the title counts three times."""
+        title, body = p.get("title") or "", p.get("summary") or ""
+        scores = [(3 * len(r.findall(title)) + len(r.findall(body)), name) for name, r in self.subs]
+        best = max((s for s, _ in scores), default=0)
+        if best == 0:
+            return []
+        keep = sorted((x for x in scores if x[0] >= max(2, 0.5 * best) or x[0] == best), key=lambda x: -x[0])
+        return [name for _, name in keep[:3]]
+
+
+def entry(p: dict, date: str, margin: float, topic: Topic) -> dict:
+    what = tx.contribution(p.get("summary") or "", 320)
+    e = {"id": p["id"], "date": date, "title": tx.clean(p["title"]), "authors": p.get("authors", [])[:12],
+         "n_authors": len(p.get("authors", [])), "categories": p.get("categories", [])[:5], "summary": what, "score": round(margin, 3)}
+    if topic.subs:
+        e["subtopics"] = topic.subtopics(p)
+    return e
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--papers-dir", default="data/papers")
+    ap.add_argument("--vectors-dir", default=VECTORS_DIR)
+    ap.add_argument("--out-dir", default="data/topics")
+    ap.add_argument("--no-citations", action="store_true")
+    args = ap.parse_args()
+
+    os.makedirs(args.out_dir, exist_ok=True)
+    with open(CONFIG) as f:
+        topics = [Topic(c) for c in json.load(f)]
+    bg = embed_queries(BACKGROUND)
+    found: Dict[str, Dict[str, dict]] = {t.slug: {} for t in topics}
+    days = 0
+    first_day = None
+    for path in sorted(glob.glob(os.path.join(args.papers_dir, "*.jsonl"))):
+        date = date_from_path(path)
+        vectors = load_vectors(os.path.join(args.vectors_dir, f"{date}.npz"))
+        papers = [p for p in read_papers(path) if p.get("id") in vectors and p.get("title")]
+        if not papers:
+            continue
+        days += 1
+        first_day = first_day or date
+        vecs = np.stack([vectors[p["id"]] for p in papers])
+        base = (vecs @ bg.T).max(axis=1)
+        for t in topics:
+            for i, margin in t.matches(papers, vecs, base):
+                found[t.slug].setdefault(papers[i]["id"], entry(papers[i], date, margin, t))
+    if not days:
+        sys.exit("no embedded papers on disk; run pipeline/embed.py first")
+
+    index = []
+    for t in topics:
+        path = os.path.join(args.out_dir, f"{t.slug}.json")
+        rows = found[t.slug]
+        if os.path.exists(path):
+            with open(path) as f:
+                for old in json.load(f)["papers"]:
+                    if old["date"] < first_day:
+                        rows.setdefault(old["id"], old)
+        papers = sorted(rows.values(), key=lambda e: (e["date"], e["score"], e["id"]), reverse=True)
+        if not t.cfg.get("keep_all"):
+            papers = papers[:MAX_PAPERS]
+        if t.cfg.get("keep_all") and not args.no_citations:
+            try:
+                for pid, rec in fetch_citations([e["id"] for e in papers]).items():
+                    if rec.get("found") and pid in rows:
+                        rows[pid]["citations"] = rec["citation_count"]
+                        affs = [a["aff"] for a in rec.get("authors") or [] if a.get("aff")]
+                        if affs:
+                            rows[pid]["affiliations"] = list(dict.fromkeys(affs))[:4]
+            except Exception as ex:  # citation counts are a bonus, not a requirement
+                print(f"  citations: skipped ({ex})", file=sys.stderr)
+        subs = Counter(s for e in papers for s in e.get("subtopics", []))
+        meta = {"slug": t.slug, "name": t.cfg["name"], "blurb": t.cfg["blurb"], "count": len(papers),
+                "from": papers[-1]["date"] if papers else None, "to": papers[0]["date"] if papers else None,
+                "subtopics": [{"name": n, "count": subs[n]} for n, _ in t.subs if subs[n]]}
+        with open(path, "w") as f:
+            json.dump({**meta, "papers": papers}, f, ensure_ascii=False, separators=(",", ":"))
+        index.append(meta)
+        print(f"{t.slug}: {len(papers)} papers", file=sys.stderr)
+    with open(os.path.join(args.out_dir, "index.json"), "w") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()

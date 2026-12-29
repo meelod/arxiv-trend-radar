@@ -9,16 +9,20 @@ export function Sparkline({
   width = 64,
   height = 18,
   className = '',
+  endDate,
 }: {
   paperDates: string[]; // YYYY-MM-DD
   weeks?: number;
   width?: number;
   height?: number;
   className?: string;
+  endDate?: string; // last day of the final bar; defaults to today
 }) {
   const now = new Date();
   // Anchor to the most recent UTC midnight
-  const anchor = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const anchor = endDate
+    ? Date.parse(endDate + 'T00:00:00Z')
+    : Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
   const weekMs = 7 * 24 * 60 * 60 * 1000;
 
   const bins = new Array(weeks).fill(0);

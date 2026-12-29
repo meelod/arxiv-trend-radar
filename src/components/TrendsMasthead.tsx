@@ -104,7 +104,7 @@ export function TrendsMasthead({
             {report.previous_report_date && (
               <Row label="vs." value={report.previous_report_date} mono />
             )}
-            <Row label="Model" value={report.model || '—'} mono />
+            <Row label="Method" value={report.model || '—'} mono />
           </dl>
         </aside>
       </div>

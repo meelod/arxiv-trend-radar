@@ -44,3 +44,6 @@ CLAUDE.md
 # Local assistant/runtime files
 AGENTS.md
 uv.lock
+
+# Embedding model cache (GitHub Actions)
+.cache/

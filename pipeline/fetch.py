@@ -1,37 +1,38 @@
 """arXiv ingestion via OAI-PMH (daily, backfill) and Atom API (specific ids).
 
 Modes:
-    --daily                       fetch yesterday's announced papers
-    --from YYYY-MM-DD --until YYYY-MM-DD   fetch range (inclusive of from, exclusive of until)
+    --daily                       every day since the newest file, through yesterday
+    --from YYYY-MM-DD --until YYYY-MM-DD   fill missing days in [from, until)
     --ids 2604.12345,2604.67890   fetch specific arxiv ids via Atom API
 
-Output: appends to data/papers/{date}.jsonl, where {date} is the start of the
-fetched window. Resume-friendly: if the file already exists, IDs already present
-are skipped. The script is idempotent — running twice over the same range produces
-the same output.
+Output: data/papers/{date}.jsonl, one file per arXiv announcement day (UTC),
+holding only papers first announced that day. Days that already have a file are
+left alone, so re-running a range only fills what is missing.
 
-Usage from a cron context:
-    python pipeline/fetch.py --daily
-
-OAI-PMH endpoint: http://export.arxiv.org/oai2
+OAI-PMH endpoint: https://oaipmh.arxiv.org/oai
 Atom API endpoint: http://export.arxiv.org/api/query
 """
 from __future__ import annotations
 
 import argparse
+import bisect
 import json
 import os
 import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from typing import Iterable, Optional
 from urllib.parse import urlencode
 
+import dotenv
 import requests
 
-OAI_BASE = "http://export.arxiv.org/oai2"
+if os.path.exists(".env"):
+    dotenv.load_dotenv()
+
+OAI_BASE = "https://oaipmh.arxiv.org/oai"
 ATOM_BASE = "http://export.arxiv.org/api/query"
 
 # arXiv namespaces
@@ -42,15 +43,20 @@ NS = {
 }
 
 DELAY_SECONDS = 3.0  # arXiv recommends ~1 req/3s, conservative
+FRESH_DAYS = 5          # datestamp this close to the expected day = first announcement
+NEIGHBOURS = 60         # papers either side used to place an ID in time
+MAX_CATCH_UP_DAYS = 120 # how far back --daily will go to fill missed days
+LOOKBACK_DAYS = 60      # days on disk used as reference for placing IDs
 USER_AGENT = "arxiv-trend-radar/0.1 (https://github.com/meelod/arxiv-trend-radar)"
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out-dir", default="data/papers", help="output directory")
-    p.add_argument("--daily", action="store_true", help="fetch yesterday's papers")
+    p.add_argument("--daily", action="store_true", help="fetch every missing day through yesterday")
     p.add_argument("--from", dest="from_date", help="start date YYYY-MM-DD (inclusive)")
     p.add_argument("--until", dest="until_date", help="end date YYYY-MM-DD (exclusive)")
+    p.add_argument("--fill-existing", action="store_true", help="also append missing papers to days already on disk")
     p.add_argument("--ids", help="comma-separated arxiv ids (uses Atom API)")
     p.add_argument("--categories", help="comma-separated categories; defaults to CATEGORIES env var")
     return p.parse_args()
@@ -83,7 +89,7 @@ def load_done_ids(out_path: str) -> set[str]:
     return done
 
 
-def http_get(url: str, params: Optional[dict] = None, timeout: int = 30) -> str:
+def http_get(url: str, params: Optional[dict] = None, timeout: int = 120) -> str:
     """GET with retry on 503/429."""
     headers = {"User-Agent": USER_AGENT}
     for attempt in range(5):
@@ -168,8 +174,8 @@ def fetch_oai_window(
     category: str,
     from_date: str,
     until_date: str,
-) -> Iterable[dict]:
-    """Yield paper dicts from OAI-PMH for one category over [from_date, until_date)."""
+) -> Iterable[tuple[dict, date]]:
+    """Yield (paper, datestamp) for one category over [from_date, until_date], both inclusive."""
     set_spec = oai_set_for_category(category)
     params = {
         "verb": "ListRecords",
@@ -186,8 +192,7 @@ def fetch_oai_window(
         try:
             root = ET.fromstring(xml_text)
         except ET.ParseError as e:
-            print(f"  XML parse error: {e}", file=sys.stderr)
-            return
+            raise RuntimeError(f"unreadable OAI response for {category} page {page}: {e}") from e
 
         # Check for OAI errors
         err = root.find("oai:error", NS)
@@ -195,8 +200,7 @@ def fetch_oai_window(
             code = err.get("code", "?")
             if code == "noRecordsMatch":
                 return  # empty window for this category, normal
-            print(f"  OAI error [{code}]: {err.text}", file=sys.stderr)
-            return
+            raise RuntimeError(f"OAI error [{code}] for {category}: {err.text}")
 
         list_records = root.find("oai:ListRecords", NS)
         if list_records is None:
@@ -204,8 +208,9 @@ def fetch_oai_window(
 
         for record in list_records.findall("oai:record", NS):
             paper = parse_oai_record(record)
-            if paper:
-                yield paper
+            stamp = record.findtext("oai:header/oai:datestamp", "", NS)[:10]
+            if paper and stamp:
+                yield paper, date.fromisoformat(stamp)
 
         token_el = list_records.find("oai:resumptionToken", NS)
         if token_el is None or not (token_el.text or "").strip():
@@ -277,6 +282,144 @@ def fetch_atom_ids(ids: list[str]) -> Iterable[dict]:
 
 
 # ---------------------------------------------------------------------------
+# Harvest: one pass over the window, split into one file per announcement day
+# ---------------------------------------------------------------------------
+
+def existing_days(out_dir: str) -> list[date]:
+    """Days that already have a non-empty papers file, oldest first."""
+    days = []
+    for name in os.listdir(out_dir):
+        m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.jsonl", name)
+        if m and os.path.getsize(os.path.join(out_dir, name)) > 0:
+            days.append(date.fromisoformat(m.group(1)))
+    return sorted(days)
+
+
+def catch_up_start(out_dir: str, end: date) -> date:
+    days = [d for d in existing_days(out_dir) if d < end]
+    if not days:
+        return end - timedelta(days=1)
+    return max(days[-1] + timedelta(days=1), end - timedelta(days=MAX_CATCH_UP_DAYS))
+
+
+def id_key(arxiv_id: str) -> Optional[int]:
+    """2608.01234 -> 260801234. IDs are issued in submission order."""
+    m = re.fullmatch(r"(\d{4})\.(\d{4,5})", arxiv_id)
+    return int(m.group(1)) * 100000 + int(m.group(2)) if m else None
+
+
+def id_month(key: int) -> tuple[date, date]:
+    """(first day of the ID's month, last day a paper from it is plausibly new)."""
+    yy, mm = divmod(key // 100000, 100)
+    mm = min(max(mm, 1), 12)
+    return date(2000 + yy, mm, 1), date(2000 + yy + mm // 12, mm % 12 + 1, 1) + timedelta(days=10)
+
+
+class AnnouncementCalendar:
+    """Works out when a paper first appeared from where its ID falls.
+
+    Neither date in an OAI-PMH record can be used for this: the datestamp is
+    the last change of any kind, and `created` is the date of the latest
+    version, not the first. IDs never change and are handed out in order, so a
+    paper was announced when its neighbours by ID were. Revisions only move a
+    neighbour's date later, hence the low percentile.
+    """
+
+    def __init__(self, dated_ids: Iterable[tuple[str, date]]):
+        rows = []
+        for i, d in dated_ids:
+            k = id_key(i)
+            if k is None:
+                continue
+            first, last = id_month(k)
+            if first <= d <= last:  # anything later is a revision and says nothing
+                rows.append((k, d.toordinal()))
+        rows.sort()
+        self.keys = [k for k, _ in rows]
+        self.days = [d for _, d in rows]
+
+    def expected(self, arxiv_id: str) -> Optional[date]:
+        k = id_key(arxiv_id)
+        if k is None:
+            return None
+        i = bisect.bisect_left(self.keys, k)
+        near = [self.days[j] for j in range(max(0, i - NEIGHBOURS), min(len(self.keys), i + NEIGHBOURS))
+                if self.keys[j] // 100000 == k // 100000 and abs(self.keys[j] - k) < 3000]
+        if len(near) < 8:
+            return None
+        near.sort()
+        return date.fromordinal(near[len(near) // 5])
+
+    def day(self, arxiv_id: str, datestamp: date) -> Optional[date]:
+        """Announcement day, or None when this is a revision of an older paper."""
+        k = id_key(arxiv_id)
+        if k is None:
+            return None  # pre-2007 ID
+        expected = self.expected(arxiv_id)
+        if expected is None:  # no neighbours to go by, so trust the month in the ID
+            return datestamp if datestamp <= id_month(k)[1] else None
+        # Moderation can hold a paper for days, so a slightly late datestamp is real.
+        return datestamp if 0 <= (datestamp - expected).days <= FRESH_DAYS else expected
+
+
+def assign_days(records: Iterable[tuple[dict, date]], on_disk: dict[str, date], start: date, end: date,
+                skip_days: set[date]) -> dict[date, dict[str, dict]]:
+    """Group new papers by announcement day, dropping revisions and known papers."""
+    records = list(records)
+    calendar = AnnouncementCalendar(
+        list(on_disk.items()) + [(p["id"], stamp) for p, stamp in records if p["id"] not in on_disk])
+    by_day: dict[date, dict[str, dict]] = {}
+    for paper, stamp in records:
+        if paper["id"] in on_disk:
+            continue
+        day = calendar.day(paper["id"], stamp)
+        if day is not None and start <= day < end and day not in skip_days:
+            by_day.setdefault(day, {})[paper["id"]] = paper
+    return by_day
+
+
+def harvest(categories: list[str], start: date, end: date, out_dir: str, fill_existing: bool = False) -> None:
+    """Write data/papers/{day}.jsonl for each day in [start, end) not on disk yet.
+
+    With fill_existing, papers missing from days already on disk are appended
+    too. Use it after adding a category.
+
+    Records are requested through today, not just through `end`: a paper that was
+    announced in the window but revised since carries a later datestamp.
+    """
+    have = existing_days(out_dir)
+    skip_days = set() if fill_existing else set(have)
+    on_disk: dict[str, date] = {}
+    for d in have:
+        if d >= start - timedelta(days=LOOKBACK_DAYS):
+            for pid in load_done_ids(os.path.join(out_dir, f"{d.isoformat()}.jsonl")):
+                on_disk.setdefault(pid, d)
+
+    today = datetime.now(timezone.utc).date()
+    records: dict[str, tuple[dict, date]] = {}
+    for cat in categories:
+        # OAI-PMH `until` is INCLUSIVE.
+        for paper, stamp in fetch_oai_window(cat, start.isoformat(), today.isoformat()):
+            records.setdefault(paper["id"], (paper, stamp))
+        time.sleep(DELAY_SECONDS)
+
+    by_day = assign_days(records.values(), on_disk, start, end, skip_days)
+    for day in sorted(by_day):
+        out_path = os.path.join(out_dir, f"{day.isoformat()}.jsonl")
+        tmp = out_path + ".tmp"
+        with open(tmp, "w") as f:
+            if os.path.exists(out_path):
+                with open(out_path) as old:
+                    f.write(old.read())
+            for paper in by_day[day].values():
+                f.write(json.dumps(paper) + "\n")
+        os.replace(tmp, out_path)
+        print(f"{day.isoformat()}: {len(by_day[day])} papers", file=sys.stderr)
+    total = sum(len(v) for v in by_day.values())
+    print(f"Done. Wrote {total} papers across {len(by_day)} day(s).", file=sys.stderr)
+
+
+# ---------------------------------------------------------------------------
 # main
 # ---------------------------------------------------------------------------
 
@@ -303,11 +446,18 @@ def main() -> None:
         print(f"Wrote {new} new records to {out_path}", file=sys.stderr)
         return
 
-    # Determine date window
+    cats_arg = args.categories or os.environ.get("CATEGORIES", "")
+    if not cats_arg.strip():
+        print("ERROR: CATEGORIES env var or --categories arg required", file=sys.stderr)
+        sys.exit(1)
+    categories = [c.strip() for c in cats_arg.split(",") if c.strip()]
+
+    # Determine date window [start, end)
     if args.daily:
-        # Yesterday in UTC (arXiv announces ~00:00 UTC; safe to fetch yesterday at 02:00 UTC)
+        # Everything since the newest day on disk, through yesterday UTC. A run
+        # that was skipped or failed is therefore picked up by the next one.
         end = datetime.now(timezone.utc).date()
-        start = end - timedelta(days=1)
+        start = catch_up_start(args.out_dir, end)
     elif args.from_date and args.until_date:
         start = datetime.strptime(args.from_date, "%Y-%m-%d").date()
         end = datetime.strptime(args.until_date, "%Y-%m-%d").date()
@@ -316,37 +466,10 @@ def main() -> None:
         sys.exit(2)
 
     if start >= end:
-        print(f"ERROR: from ({start}) must be before until ({end})", file=sys.stderr)
-        sys.exit(2)
+        print(f"nothing to fetch: {start} is not before {end}", file=sys.stderr)
+        return
 
-    cats_arg = args.categories or os.environ.get("CATEGORIES", "")
-    if not cats_arg.strip():
-        print("ERROR: CATEGORIES env var or --categories arg required", file=sys.stderr)
-        sys.exit(1)
-    categories = [c.strip() for c in cats_arg.split(",") if c.strip()]
-
-    # File granularity: one JSONL per UTC day. We split the window into days.
-    total_new = 0
-    cur = start
-    while cur < end:
-        next_day = cur + timedelta(days=1)
-        out_path = os.path.join(args.out_dir, f"{cur.isoformat()}.jsonl")
-        done = load_done_ids(out_path)
-        before = len(done)
-        with open(out_path, "a") as f:
-            for cat in categories:
-                for paper in fetch_oai_window(cat, cur.isoformat(), next_day.isoformat()):
-                    if paper["id"] in done:
-                        continue
-                    done.add(paper["id"])
-                    f.write(json.dumps(paper) + "\n")
-                    f.flush()
-        added = len(done) - before
-        total_new += added
-        print(f"{cur.isoformat()}: +{added} new ({len(done)} total in file)", file=sys.stderr)
-        cur = next_day
-
-    print(f"Done. Wrote {total_new} new papers across {(end - start).days} day(s).", file=sys.stderr)
+    harvest(categories, start, end, args.out_dir, args.fill_existing)
 
 
 if __name__ == "__main__":

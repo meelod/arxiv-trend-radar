@@ -5,6 +5,7 @@ import { Skeleton } from './components/Skeleton';
 
 const Daily = lazy(() => import('./pages/Daily'));
 const Trends = lazy(() => import('./pages/Trends'));
+const Topics = lazy(() => import('./pages/Topics'));
 const Bookmarks = lazy(() => import('./pages/Bookmarks'));
 const Info = lazy(() => import('./pages/Info'));
 const TrendCluster = lazy(() => import('./pages/TrendCluster'));
@@ -33,6 +34,19 @@ export default function App() {
           </Layout>
         }
       />
+      {['/topics', '/topics/:slug'].map((path) => (
+        <Route
+          key={path}
+          path={path}
+          element={
+            <Layout>
+              <Suspense fallback={<Skeleton variant="inline" />}>
+                <Topics />
+              </Suspense>
+            </Layout>
+          }
+        />
+      ))}
       <Route
         path="/bookmarks"
         element={

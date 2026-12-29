@@ -1,0 +1,5 @@
+fastembed==0.10.0
+numpy==2.6.0
+python-dotenv>=1.0
+requests==2.34.2
+scikit-learn==1.10.0

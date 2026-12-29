@@ -78,6 +78,11 @@ export interface TrendCluster {
   size: number;
   growth_ratio: number;
   score: number;
+  // Reports written without an LLM (July 26, 2026 onward) carry measured
+  // signals in place of the landscape / gap / risks prose.
+  maturity?: string;
+  lead_quote?: { paper_id: string; text: string } | null;
+  rising_terms?: { term: string; recent: number; prior_4wk: number; ratio: number }[];
   keywords: string[];
   sample_paper_ids: string[];
   all_paper_ids: string[];
@@ -183,6 +188,47 @@ export async function loadBriefing(file: string): Promise<Briefing> {
 
 export async function loadLatestBriefing(): Promise<Briefing | null> {
   return fetchJsonIfExists<Briefing>('/data/briefings/latest.json');
+}
+
+export interface TopicMeta {
+  slug: string;
+  name: string;
+  blurb: string;
+  count: number;
+  from: string | null;
+  to: string | null;
+  subtopics: { name: string; count: number }[];
+}
+
+export interface TopicPaper {
+  id: string;
+  date: string;
+  title: string;
+  authors: string[];
+  n_authors: number;
+  categories: string[];
+  summary: string;
+  score: number;
+  subtopics?: string[];
+  citations?: number;
+  affiliations?: string[];
+}
+
+export interface TopicFile extends TopicMeta {
+  papers: TopicPaper[];
+}
+
+export async function listTopics(): Promise<TopicMeta[]> {
+  return fetchJson<TopicMeta[]>('/data/topics/index.json');
+}
+
+export async function loadTopic(slug: string): Promise<TopicFile> {
+  return fetchJson<TopicFile>(`/data/topics/${encodeURIComponent(slug)}.json`);
+}
+
+/** Briefings and reports up to July 24, 2026 were written by an OpenAI model. */
+export function writtenByLLM(model: string | undefined): boolean {
+  return !model || model.startsWith('gpt');
 }
 
 export async function listTrends(): Promise<string[]> {

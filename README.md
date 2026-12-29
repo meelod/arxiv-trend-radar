@@ -4,76 +4,71 @@
 
 Live: [arxiv-trend-radar.vercel.app](https://arxiv-trend-radar.vercel.app)
 
-A research-intelligence pipeline that ingests the daily arXiv firehose across 14 CS/AI categories, produces a personalized morning briefing, and — once a week — clusters the last 90 days of papers to surface **where research is converging faster than industry has built the tooling to match**.
+A pipeline that ingests the daily arXiv firehose across 15 categories, ranks it against a set of interests, keeps running reading lists by topic (AI policy first), and once a week clusters the last 90 days of papers to show **which research directions are gaining ground**.
 
-It runs fully autonomously on GitHub Actions, costs ~$3/month in API calls, and ships as a static site with no backend.
+It runs by itself on GitHub Actions, calls no paid APIs, and ships as a static site with no backend.
 
-## The thesis
+## What it produces
 
-The weekly report is modeled on the [Etched](https://www.etched.com/) insight: research had consolidated on the transformer architecture while inference hardware stayed general-purpose GPUs — a mismatch large enough to fund a company. This tool is a radar for analogous mismatches. It tracks what the research corpus is *converging* on, tags each research cluster against the existing commercial/OSS landscape, and flags the gaps where the shipping tools haven't caught up yet.
-
-Two outputs, two cadences:
-
-- **Daily briefing** — an executive overview, 3–5 thematic groupings, and 5–10 ranked "top picks" with a per-paper *why-it-matters* personalized to a configured interest profile.
-- **Weekly trend report** — ~20 research clusters tagged NEW / GROWING / STABLE / SHRINKING versus the prior week, each with a landscape read, an explicit research-industry gap, a why-now, and a confidence level. Plus cross-cluster "macro patterns" (e.g. multiple inference clusters all hitting the same memory-bandwidth ceiling).
+- **Daily briefing**: top picks ranked against a configured interest profile, the day's themes, and the full feed.
+- **Topics**: searchable reading lists for AI policy, AI safety, inference, agents, robotics, retrieval and markets. AI policy is split into sub-areas such as regulation, audits and standards, geopolitics, and jobs, and lists who is publishing.
+- **Weekly trends**: 60 research groups ranked by how far their recent output exceeds what their earlier share of arXiv predicts, plus the vocabulary that is rising fastest.
 
 ## How it works
 
-### Daily pipeline — a two-stage retrieval funnel
+No text on the site is written by a language model. Labels are phrases that occur in the papers, descriptions are sentences quoted from abstracts, and everything else is a count. The same input always gives the same output.
 
-The design principle throughout is **make a few large LLM calls, never thousands of small ones.** There are deliberately no per-paper summaries: an abstract is already the author's summary, so re-summarizing 1,500 of them daily would be pure cost with no added signal. Synthesis happens once, at the briefing level.
+### Daily
 
-1. **Ingest** (`pipeline/fetch.py`) — pulls the previous day's papers via arXiv's OAI-PMH bulk-metadata channel (the officially-blessed path; resumption tokens handle pagination, and the fetch is resume-safe across runner deaths). No LLM, no cost.
+1. **Fetch** (`pipeline/fetch.py`): arXiv's OAI-PMH bulk-metadata channel. Papers are filed under the day they were first announced. A run covers every day since the newest one on disk, so a failed run is filled in by the next.
+2. **Embed** (`pipeline/embed.py`): title + abstract through `bge-small-en-v1.5` (384 dimensions, MIT licence) on CPU, stored as int8. A normal day takes a minute or two on a free runner.
+3. **Brief** (`pipeline/daily_brief.py`): each line of the interest profile is embedded separately. A paper's score is how many standard deviations it sits above the day's average on its closest interest. Themes come from clustering the day's papers.
+4. **Topics** (`pipeline/topics.py`): a paper joins a topic when its embedding is close to the topic's descriptions and its text uses the topic's vocabulary, or when either signal is very strong. The rules are in `pipeline/topics.json`; edit that file to add or tune a topic.
 
-2. **Embed** (`pipeline/embed.py`) — each paper's title + abstract → a 1536-dim vector via `text-embedding-3-small`, batched 100/call, rounded to 4 decimals on disk (~3× smaller files). Resume-safe by ID. ~5¢/month.
+### Weekly
 
-3. **Filter → rank → write** (`pipeline/daily_brief.py`) — a two-stage funnel:
-   - **Stage 1 (cheap, at scale):** embed the interest profile into the same space, rank all papers by cosine similarity, keep the top ~400 — plus 20 random *wildcards* so the briefing preserves serendipity beyond the personalized signal. This is what keeps the expensive call under the token-per-minute ceiling.
-   - **Stage 2 (expensive, with judgment):** a single structured-output call (`gpt-4o-mini`, Pydantic schema via LangChain function-calling) reads the shortlist, re-ranks, and writes the briefing. Embeddings answer *"which 400 are worth reading?"*; the LLM answers *"which of those are the best, and why does it matter to this reader?"*
+`pipeline/trends.py` reuses the vectors on disk:
 
-### Weekly pipeline — clustering with week-over-week continuity
+- **KMeans (k=60)** over the 90-day corpus, started from last week's centers so that a group keeps its identity from week to week.
+- **Names** from the phrases most over-represented in each group (`pipeline/text.py`).
+- **Growth** as a share of arXiv: the last 4 weeks against the prior 8. Shares cancel out holidays and conference deadlines.
+- **Ranking by surge**: the excess over the expected count, in standard deviations. A large group needs a real shift to rank, and a tiny one cannot win on noise.
+- **Rising vocabulary**: phrases used far more than the prior 8 weeks predict, in at least two groups.
 
-`pipeline/trends.py` reuses the embeddings already on disk (no re-embedding):
+### Details worth knowing
 
-- **KMeans (fixed k=20)** over the 90-day corpus. Fixed *k* is a deliberate choice over HDBSCAN's better cluster quality: a stable cluster count is what makes week-over-week delta-tracking tractable.
-- **Growth ratio** per cluster = papers in the last 4 weeks vs. the prior 8; top clusters ranked by `size × growth`. TF-IDF surfaces per-cluster keywords.
-- **Centroid matching across runs** — each report persists its cluster centroids. The next run matches current clusters to the previous week's via cosine similarity + greedy bipartite assignment (threshold 0.85), then tags each NEW / GROWING / STABLE / SHRINKING with a delta percentage. Dropped clusters are carried forward too. This is the machinery that turns a weekly snapshot into an actual *trend*.
-- **One gap-analysis call** (`gpt-5.4`) takes the tagged clusters and returns the landscape / gap / why-now / risk / confidence per cluster, plus cross-cluster macro patterns.
+- **Revised papers.** OAI-PMH dates a record by its last change, so a naive backfill files a July paper revised in October under October. The fetcher uses the submission date for those.
+- **Citations.** Semantic Scholar's batch endpoint (cached on disk, 7-day TTL) adds citation counts and, where known, institutions. If it is down, the run carries on without them.
+- **Loud failures.** If papers are missing vectors, the briefing and trends steps fail instead of publishing a thin report.
 
-### Engineering details worth calling out
+### Before July 26, 2026
 
-- **Hallucinated-ID repair.** Structured-output models occasionally emit a correct paper title with a transposed digit in the arXiv ID — so the link points at a *different* paper. Every ID the LLM returns is validated against the input set; mismatches are recovered by fuzzy-matching the title (`difflib` at a 0.85 cutoff) and patching the ID, dropping only what can't be recovered. The input paper's title is always treated as ground truth. (`validate_briefing_ids`)
-- **Citation enrichment as a signal, not a graph.** Semantic Scholar's batch endpoint (cached on disk, 7-day TTL, anonymous rate-limited) annotates the ~25 referenced papers with citation counts — used to badge a "seminal" paper per cluster, compute citation *density* (mature vs. nascent field), and aggregate author affiliations into an "active researchers" view. (`pipeline/citations.py`)
-- **Payload discipline.** The shipped JSON keeps full metadata only for papers actually rendered; the long tail is trimmed to date + authors, roughly halving payload size at a 90-day window.
-- **Defensive env handling.** An empty `OPENAI_BASE_URL` (from an unset secret) silently breaks the OpenAI SDK — cleared explicitly in every entry point. Date handling is pinned to UTC end-to-end to avoid the missed-day bugs that plague cron + midnight-boundary crawlers.
+Briefings and reports up to that point used OpenAI embeddings and were written by `gpt-4o-mini` and `gpt-5.4`, including a research-industry gap analysis per cluster. They are kept as they were. The new trends series starts fresh because the two methods are not comparable.
 
 ## Stack
 
 | Layer | Choice |
 |---|---|
-| Ingestion | Python, arXiv OAI-PMH + Atom API (`requests`, stdlib XML) |
-| Embeddings | OpenAI `text-embedding-3-small` (1536-dim) |
-| Synthesis | `gpt-4o-mini` (daily) / `gpt-5.4` (weekly), LangChain structured output + Pydantic schemas |
-| Clustering | scikit-learn KMeans + TF-IDF |
+| Ingestion | Python, arXiv OAI-PMH (`requests`, stdlib XML) |
+| Embeddings | `bge-small-en-v1.5` via `fastembed` (ONNX, CPU) |
+| Clustering and phrases | scikit-learn, NumPy |
 | Citations | Semantic Scholar batch API |
-| Storage | JSONL/JSON on `main` — grep-able, diff-able, served as static assets |
+| Storage | JSONL/JSON/NPZ on `main`, served as static assets |
 | Orchestration | GitHub Actions cron (daily / weekly / manual backfill) |
 | Frontend | React 18 + TypeScript + Vite + Tailwind, installable PWA |
 | Hosting | Vercel (static, auto-deploy on push) |
 
-No database, no backend server. The pipeline commits data files to `main`; Vercel serves them and the React app reads them same-origin.
+## Run it locally
 
-## Cost
-
-~$2.75/month, dominated by the two LLM synthesis calls — embeddings and clustering are effectively free:
-
-| | Model | ~$/mo |
-|---|---|---|
-| Daily briefing | `gpt-4o-mini` | 1.50 |
-| Weekly trends | `gpt-5.4` | 1.20 |
-| Embeddings | `text-embedding-3-small` | 0.05 |
-
-The two-stage funnel is the cost lever: filtering 1,500 papers down to 400 with embeddings before the expensive call is what keeps the briefing at pennies/day instead of dollars.
+```bash
+pip install -r requirements.txt
+cp .env.example .env        # edit INTERESTS and CATEGORIES
+python pipeline/fetch.py --daily
+python pipeline/embed.py
+python pipeline/daily_brief.py
+python pipeline/topics.py
+python pipeline/trends.py --catch-up
+```
 
 ## PWA (Install + Offline)
 

@@ -32,6 +32,7 @@ export default function Info() {
           <li><a href="#daily" className="text-accent-500 hover:underline">Daily briefing</a></li>
           <li><a href="#picks" className="text-accent-500 hover:underline">Top picks ranking</a></li>
           <li><a href="#themes" className="text-accent-500 hover:underline">Themes vs. picks</a></li>
+          <li><a href="#topics" className="text-accent-500 hover:underline">Topics</a></li>
           <li><a href="#trends" className="text-accent-500 hover:underline">Weekly trends</a></li>
           <li><a href="#growth" className="text-accent-500 hover:underline">Growth ratio (×N)</a></li>
           <li><a href="#status" className="text-accent-500 hover:underline">NEW / GROWING / STABLE / SHRINKING</a></li>
@@ -47,127 +48,127 @@ export default function Info() {
 
       <Section id="daily" title="What's on the Daily page">
         <p>
-          Each morning a pipeline ingests the last 24 hours of arXiv submissions across 14 categories
+          Each morning a pipeline ingests the last 24 hours of arXiv submissions across 15 categories
           (machine learning, NLP, computer vision, robotics, security, hardware architecture, distributed
           computing, databases, software engineering, information retrieval, neural & evolutionary computing,
-          multi-agent systems, signal processing, and quantitative trading), then synthesizes them into
-          one briefing.
+          multi-agent systems, computers and society, signal processing, and quantitative trading), then sorts
+          them into one briefing.
         </p>
         <p>
           The briefing has four parts:
         </p>
         <ul className="list-disc pl-5 space-y-1">
-          <li><b>Headline + executive overview</b> — a one-line summary and 3-5 sentence shape-of-the-day.</li>
-          <li><b>Top picks</b> — 5-10 papers ranked specifically for your interests, with a "why it matters" snippet.</li>
-          <li><b>Themes</b> — 3-5 thematic groupings of the day's papers with a short narrative each.</li>
-          <li><b>Worth noting</b> — up to 8 additional one-line mentions of papers that didn't make top picks but are still interesting.</li>
+          <li><b>Headline and overview</b>: what the day&apos;s papers concentrate on, in counts.</li>
+          <li><b>Top picks</b>: up to 8 papers ranked against the configured interests.</li>
+          <li><b>Themes</b>: up to 5 groups of related papers.</li>
+          <li><b>Worth noting</b>: up to 8 more papers from the same ranking.</li>
         </ul>
       </Section>
 
       <Section id="picks" title="How top picks are ranked">
-        <Q q="Two-stage pipeline.">
+        <Q q="Nothing is written or judged by an LLM.">
           <p>
-            <b>Stage 1 — embedding pre-filter.</b> All ~1000-1500 daily papers are ranked by{' '}
-            <b>cosine similarity</b> between each paper's embedding and an embedding of the configured
-            interests (a multi-line list specifying which research areas matter). The top 380 most-similar
-            papers plus 20 random "wildcards" (for serendipity) — 400 total — are passed to the next stage.
+            Each paper&apos;s title and abstract is turned into an embedding by a small open-source model
+            (<code>bge-small-en-v1.5</code>). So is each line of the configured interests. A paper&apos;s score is how
+            far it stands out from the rest of the day&apos;s papers on its closest interest, with at most three picks
+            per interest and near-duplicates skipped.
           </p>
           <p className="mt-3">
-            <b>Stage 2 — LLM ranking.</b> A single call to <code>gpt-4o-mini</code> reads those 400 abstracts,
-            re-ranks by relevance to the same interests, and returns 5-10 picks with a <code>relevance_score</code>{' '}
-            from 1-10 plus a personalized "why it matters" sentence.
+            The description under each pick is quoted from the abstract: the sentence where the authors say what they
+            did, plus a result if they report one.
           </p>
         </Q>
         <Q q="The relevance bars (1-10).">
           <p>
-            The bar visualizes the LLM's relevance score. The prompt explicitly instructs:
+            <b>10</b> means about four standard deviations above that day&apos;s average for the interest, <b>8</b> about
+            three. The score is relative to the day, so a quiet day can still have a 9.
           </p>
-          <ul className="list-disc pl-5 space-y-1">
-            <li><b>10</b> — directly addresses a core stated interest</li>
-            <li><b>8</b> — adjacent and clearly relevant</li>
-            <li><b>6+</b> — useful tangent</li>
-            <li><b>Below 6</b> — should not appear here</li>
-          </ul>
         </Q>
+        <p className="text-stone-500 dark:text-stone-400 text-sm italic">
+          Briefings up to July 24, 2026 were ranked and written by <code>gpt-4o-mini</code>.
+        </p>
       </Section>
 
       <Section id="themes" title="Themes vs. top picks vs. worth noting">
         <p>
-          <b>Themes</b> describe the day at a topic level — "today, three sub-areas dominated." Each theme
-          can include any number of papers. Themes answer "what's happening today?"
+          <b>Themes</b> describe the day: its papers are clustered by meaning, and the largest tight groups are named
+          after their most distinctive phrases.
         </p>
         <p>
-          <b>Top picks</b> are personal — "of all today's papers, which 5-10 should you specifically read?"
-          These are filtered against your stated interests.
+          <b>Top picks</b> are personal: the papers closest to the configured interests.
         </p>
         <p>
-          <b>Worth noting</b> is a residual category — papers that don't make the top picks but are still
-          interesting enough to mention in one sentence.
+          <b>Worth noting</b> is the next set of papers in the same ranking.
         </p>
       </Section>
 
-      <Section id="trends" title="Weekly trends &amp; gap analysis">
+      <Section id="topics" title="Topics">
         <p>
-          Once a week (Sundays), a separate workflow takes the last 90 days of papers and runs:
+          <Link to="/topics/ai-policy" className="text-accent-500 hover:underline">Topics</Link>{' '}
+          keeps a running reading list per subject, with AI policy first. A paper joins a topic when its abstract is
+          close in meaning to the topic&apos;s description and uses its vocabulary, or when either signal is very strong.
+          Sub-areas such as &ldquo;Regulation and law&rdquo; come from keywords, and a paper can have up to three.
+        </p>
+        <p>
+          The rules live in{' '}
+          <a
+            href="https://github.com/meelod/arxiv-trend-radar/blob/main/pipeline/topics.json"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent-500 hover:underline"
+          >
+            pipeline/topics.json
+          </a>
+          . This covers arXiv only: most law reviews, think-tank reports and policy journals are not on it.
+        </p>
+      </Section>
+
+      <Section id="trends" title="Weekly trends">
+        <p>
+          Every Sunday a separate job takes the last 90 days of papers and runs:
         </p>
         <ol className="list-decimal pl-5 space-y-1">
-          <li>KMeans clustering on the embeddings (k=20).</li>
-          <li>TF-IDF keywords per cluster.</li>
-          <li>Growth ratio: papers in the last 4 weeks divided by papers in the prior 8 weeks.</li>
-          <li>Cluster matching against last week's report via cosine similarity on cluster centroids.</li>
-          <li>One LLM call to <code>gpt-5.4-mini</code> writes a gap analysis for the top 10 clusters.</li>
+          <li>KMeans clustering on the embeddings into 60 groups, starting from last week&apos;s groups so topics keep their identity.</li>
+          <li>Names from the phrases most over-represented in each group.</li>
+          <li>Growth: each group&apos;s share of arXiv in the last 4 weeks against the prior 8.</li>
+          <li>Ranking by surge, meaning how far recent output exceeds what the earlier share predicts. The top 12 are shown.</li>
+          <li>Rising vocabulary: phrases used far more often than before, across at least two groups.</li>
         </ol>
         <p>
-          The output is a list of clusters, each with a label, an existing-landscape summary, a
-          research-industry gap analysis, a startup thesis, a "why now" signal, risks, and a confidence tag.
+          Each group also shows how many of its abstracts mention deployment or release code, next to the figure for
+          all papers. That is a rough stand-in for how close the work is to use.
+        </p>
+        <p className="text-stone-500 dark:text-stone-400 text-sm italic">
+          Reports up to July 19, 2026 used 20 groups and a written gap analysis by <code>gpt-5.4</code>. The two kinds of
+          report are not comparable, so the July 26 report starts a new series.
         </p>
       </Section>
 
       <Section id="growth" title="Growth ratio (the &lsquo;growth ×N&rsquo; pill)">
         <p>
-          A simple ratio: <b>papers per week recently vs. papers per week earlier in the window</b>.
-          Computed as <code>(papers in last 4 weeks + 1) / ((papers in prior 8 weeks) / 2 + 1)</code>.
-          The <code>/2</code> normalizes for the different window lengths; the <code>+1</code>s
-          prevent divide-by-zero on small clusters.
+          <b>Recent output against what the group&apos;s earlier share of arXiv predicts.</b> If a group had 2% of all
+          papers in the prior 8 weeks and arXiv published 16,000 in the last 4, the expected number is 320. At 480
+          papers, growth is ×1.5.
         </p>
-        <table className="text-sm w-full">
-          <thead>
-            <tr className="text-left border-b border-stone-200 dark:border-stone-700">
-              <th className="py-1 pr-4 font-semibold">Value</th>
-              <th className="py-1 font-semibold">Meaning</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-stone-100 dark:divide-stone-800">
-            <tr><td className="py-1 pr-4 font-mono">×1.0</td><td className="py-1">Constant — same rate as before</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×1.2-1.5</td><td className="py-1">Modestly growing (+20-50% papers/week)</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×1.5-2.0</td><td className="py-1">Clearly growing (+50-100%)</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×2.0-3.0</td><td className="py-1">Hot — paper rate has doubled or more</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×3.0+</td><td className="py-1">Explosive, or genuinely new cluster</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×0.5-0.8</td><td className="py-1">Cooling (-20-50%)</td></tr>
-            <tr><td className="py-1 pr-4 font-mono">×&lt;0.5</td><td className="py-1">Strong decline</td></tr>
-          </tbody>
-        </table>
+        <p>
+          Using shares instead of raw counts means a holiday week or a conference deadline does not make every group
+          look like it is shrinking or booming.
+        </p>
         <p className="text-stone-500 dark:text-stone-400 text-sm italic">
-          The status tag (NEW / GROWING / etc.) is a discrete summary of the same signal; the
-          number gives the magnitude. Both are derived from the cluster's paper dates.
+          Reports up to July 19, 2026 used raw counts: (last 4 weeks + 1) / (prior 8 weeks / 2 + 1).
         </p>
       </Section>
 
       <Section id="status" title="Status tags: NEW / GROWING / STABLE / SHRINKING">
-        <p>
-          When this week's report is generated, each cluster's centroid is compared against last week's
-          cluster centroids via cosine similarity (threshold 0.85, greedy bipartite matching).
-        </p>
         <ul className="list-disc pl-5 space-y-1">
-          <li><b>NEW</b> — no analogue in last week's report. Either the topic is genuinely new, or last week's clustering grouped these papers differently.</li>
-          <li><b>GROWING</b> — matched to a previous cluster, but the paper count is up <b>{">"}20%</b>.</li>
-          <li><b>STABLE</b> — matched, paper count within ±20%.</li>
-          <li><b>SHRINKING</b> — matched, paper count down <b>{">"}20%</b>.</li>
-          <li><b>DROPPED</b> — appeared last week, no clear analogue this week (shown in the "What changed" panel).</li>
+          <li><b>NEW</b>: most of the group&apos;s papers would have belonged to other groups last week.</li>
+          <li><b>GROWING</b>: growth of ×1.2 or more.</li>
+          <li><b>STABLE</b>: between ×0.8 and ×1.2.</li>
+          <li><b>SHRINKING</b>: ×0.8 or less.</li>
+          <li><b>DROPPED</b>: shown last week, outside the top 12 this week.</li>
         </ul>
-        <p>
-          On the very first weekly report, every cluster is tagged NEW because there's no previous report
-          to compare against. Status becomes meaningful from week two onward.
+        <p className="text-stone-500 dark:text-stone-400 text-sm italic">
+          In reports up to July 19, 2026, status compared a cluster&apos;s total size with the week before.
         </p>
       </Section>
 
@@ -204,45 +205,11 @@ export default function Info() {
         </ul>
       </Section>
 
-      <Section id="confidence" title="Confidence tag (LOW / MEDIUM / HIGH)">
+      <Section id="confidence" title="Confidence tag (older reports)">
         <p>
-          Each cluster's gap analysis ends with a confidence tag from the LLM. This is the model's{' '}
-          <b>self-assessment of the gap analysis</b> — not its certainty that the cluster exists, and
-          not its conviction about the research. The prompt explicitly instructs:{' '}
-          <em>"HIGH only if the gap is real, the thesis is non-obvious, AND it&apos;s commercially plausible.
-          Most should be medium or low."</em>
-        </p>
-        <table className="text-sm w-full">
-          <thead>
-            <tr className="text-left border-b border-stone-200 dark:border-stone-700">
-              <th className="py-1 pr-4 font-semibold">Level</th>
-              <th className="py-1 pr-4 font-semibold">What the LLM means</th>
-              <th className="py-1 font-semibold">Action</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-stone-100 dark:divide-stone-800">
-            <tr>
-              <td className="py-2 pr-4 font-bold text-green-700 dark:text-green-400">HIGH</td>
-              <td className="py-2 pr-4">Gap appears real, thesis not obviously executed, commercially viable</td>
-              <td className="py-2">Investigate seriously, validate against current data</td>
-            </tr>
-            <tr>
-              <td className="py-2 pr-4 font-bold text-amber-700 dark:text-amber-400">MEDIUM</td>
-              <td className="py-2 pr-4">Plausible but uncertain — could be real, could be served already</td>
-              <td className="py-2">Most clusters land here. Skim, judge yourself.</td>
-            </tr>
-            <tr>
-              <td className="py-2 pr-4 font-bold text-red-700 dark:text-red-400">LOW</td>
-              <td className="py-2 pr-4">Gap may not be real, or already served, or thesis feels weak</td>
-              <td className="py-2">Skip the deep dive on this one</td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="text-stone-500 dark:text-stone-400 text-sm italic">
-          Caveat: the LLM has a training cutoff and can miss recently-funded startups, cite pivoted
-          companies, or underrate fast-moving small ones. Even HIGH should be treated as directional
-          until validated against current data. (Adding live web-search-based competitor validation
-          is on the roadmap.)
+          Reports up to July 19, 2026 carry a LOW, MEDIUM or HIGH tag. It was the LLM&apos;s own rating of the gap
+          analysis it had just written, so treat it as directional at best. Newer reports have no gap analysis and no
+          confidence tag.
         </p>
       </Section>
 
@@ -269,22 +236,21 @@ export default function Info() {
 
       <Section id="cadence" title="Update cadence">
         <ul className="list-disc pl-5 space-y-1">
-          <li><b>Daily briefing:</b> Mon-Sat at 02:00 UTC (Sunday's run is skipped because it would only see Saturday submissions, and arXiv has no Saturday announcements).</li>
+          <li><b>Daily briefing and topics:</b> Monday to Saturday at 02:00 UTC. arXiv announces new papers Monday to Friday, so there are five briefings a week.</li>
           <li><b>Weekly trends:</b> Sundays at 14:00 UTC.</li>
         </ul>
         <p>
-          Both can also be triggered manually from the Actions tab on GitHub.
+          Each run also fills in anything an earlier run missed.
         </p>
       </Section>
 
       <Section id="stack" title="Stack &amp; cost">
         <p>
-          Python pipeline running in GitHub Actions, OpenAI for embeddings (<code>text-embedding-3-small</code>)
-          and synthesis (<code>gpt-4o-mini</code> daily, <code>gpt-5.4-mini</code> weekly), scikit-learn
-          for clustering, React + TypeScript + Vite + Tailwind on Vercel.
+          Python on GitHub Actions, <code>bge-small-en-v1.5</code> embeddings on CPU, scikit-learn for clustering,
+          citation counts from Semantic Scholar, and React + TypeScript + Vite + Tailwind on Vercel. No paid APIs.
         </p>
         <p>
-          Steady-state cost: about $2/month. Source:{' '}
+          Source:{' '}
           <a
             href="https://github.com/meelod/arxiv-trend-radar"
             target="_blank"

@@ -4,16 +4,16 @@ import { labelWithCode } from '../lib/categories';
 import { Tooltip } from './Tooltip';
 
 const ALL_PAPERS_TIP =
-  "The full arXiv feed for this date — every paper fetched before any LLM filtering. Lazy-loaded on expand from data/papers/{date}.jsonl. Useful for spotting something the briefing missed, scanning the long tail, or browsing by primary arXiv category. No LLM mediation, no ranking.";
+  "Every paper fetched for this date, unfiltered. Search by title or author, or narrow by primary arXiv category.";
 
 /**
  * Lazy-loads the raw `data/papers/{date}.jsonl` for the selected briefing
  * date and renders every paper fetched that day, with text + category
- * filtering. Surfaces the long tail the LLM filtered out — no LLM mediation.
+ * filtering. Surfaces the long tail the briefing leaves out.
  *
  * The pipeline filters ~1500 daily papers down to ~25 referenced in the
  * briefing JSON. This component lets the user browse the other ~1475 if
- * they want to spot something the LLM missed or simply scan the full feed.
+ * they want to spot something the briefing missed or simply scan the full feed.
  */
 export function AllPapers({ date }: { date: string }) {
   const [open, setOpen] = useState(false);
@@ -91,7 +91,7 @@ export function AllPapers({ date }: { date: string }) {
 
       {!open && (
         <p className="text-[13px] text-stone-500 dark:text-stone-400 leading-relaxed max-w-[68ch]">
-          The full arXiv feed for this date — every paper fetched before any LLM filtering.
+          The full arXiv feed for this date — every paper fetched, unfiltered.
           Useful for spotting something the briefing missed, or scanning the long tail
           of what was published.
         </p>

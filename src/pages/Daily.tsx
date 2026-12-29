@@ -13,13 +13,13 @@ import { AllPapers } from '../components/AllPapers';
 
 const SECTION_TIPS = {
   top_picks:
-    "5-10 papers ranked highest by an LLM (gpt-4o-mini) reading the day's papers against your INTERESTS. Two-stage: an embedding pre-filter trims ~1500 daily papers down to 400 most-similar to your interests + 20 random wildcards, then the LLM re-ranks and writes a 'why for you' explanation per pick.",
+    "Papers that stand out most from the day's feed on at least one of the configured interests, measured by embedding similarity, with at most three per interest. Descriptions are sentences quoted from the abstract. Briefings up to July 24, 2026 were ranked and written by gpt-4o-mini.",
   themes:
-    "3-5 thematic groupings the LLM identifies in today's papers. Each theme weaves several papers into a 1-paragraph synthesis. Themes describe the day at a topic level — different from top picks, which are personalized for you.",
+    "The day's papers are clustered by meaning; these are the largest tight groups, named after their most distinctive phrases. Briefings up to July 24, 2026 had themes written by gpt-4o-mini.",
   worth_noting:
-    "Up to 8 additional papers the LLM thinks are worth a glance but didn't make the personalized top picks. One sentence each. Filtered for noise — fewer is fine when the day is quiet.",
+    'The next papers in the same ranking, after the top picks.',
   all_papers:
-    "The full arXiv feed for the date — every paper fetched before any LLM filtering. Use to spot something the briefing missed, scan the long tail, or browse by category. No LLM mediation.",
+    'Every paper fetched for the date, unfiltered.',
 };
 
 function HelpIcon({ tip }: { tip: string }) {
@@ -203,7 +203,7 @@ export default function Daily() {
                       className="flex-1 min-w-0"
                     >
                       <div className="flex items-center justify-between gap-3 mb-2">
-                        <Tooltip text={`Relevance ${score}/10. The LLM rated how strongly this paper aligns with your stated interests. 10 = directly addresses a core interest, 8 = adjacent and clearly relevant, 6+ = useful tangent.`}>
+                        <Tooltip text={`Relevance ${score}/10: how far this paper stands out from the rest of the day's papers on its closest interest.`}>
                           <div className="flex items-center gap-2">
                             <div className="flex items-end gap-[2px] h-3">
                               {Array.from({ length: 10 }).map((_, i) => (
@@ -221,7 +221,7 @@ export default function Daily() {
                         </Tooltip>
                         <div className="flex items-center gap-2">
                           {typeof meta?.citation_count === 'number' && meta.citation_count > 0 && (
-                            <Tooltip text={`${meta.citation_count} citations${meta.influential_count ? ` (${meta.influential_count} influential)` : ''} per Semantic Scholar. Most arXiv papers picked up by the daily briefing are brand new and uncited; a non-zero count usually means this is a v2/v3 of an earlier paper or a late-flagged cross-list — either way, an existing-impact signal worth weighing alongside the LLM's relevance score.`}>
+                            <Tooltip text={`${meta.citation_count} citations${meta.influential_count ? ` (${meta.influential_count} influential)` : ''} per Semantic Scholar. Most arXiv papers picked up by the daily briefing are brand new and uncited; a non-zero count usually means this is a v2/v3 of an earlier paper or a late-flagged cross-list — either way, an existing-impact signal worth weighing alongside the relevance score.`}>
                               <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-amber-100/80 dark:bg-amber-500/15 text-amber-800 dark:text-amber-300 text-[10px] font-mono tabular-nums">
                                 <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                   <path d="M12 2l2.39 7.36H22l-6.19 4.5L18.2 21 12 16.5 5.8 21l2.39-7.14L2 9.36h7.61z" />
@@ -364,7 +364,7 @@ export default function Daily() {
         </section>
       )}
 
-      {/* All papers — raw daily feed, no LLM filtering */}
+      {/* All papers — raw daily feed */}
       {briefing.date && <AllPapers date={briefing.date} />}
     </div>
   );
