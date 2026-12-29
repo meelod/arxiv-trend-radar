@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "0 14 * * 0"
   workflow_dispatch:
+    inputs:
+      report_date:
+        description: "Rewrite the report for this Sunday (YYYY-MM-DD). Empty: write any that are missing."
+        required: false
 
 concurrency:
   group: data
@@ -44,7 +48,14 @@ jobs:
         run: python pipeline/embed.py
 
       - name: Write trends report
-        run: python pipeline/trends.py --catch-up
+        env:
+          REPORT_DATE: ${{ github.event.inputs.report_date }}
+        run: |
+          if [ -n "$REPORT_DATE" ]; then
+            python pipeline/trends.py --report-date "$REPORT_DATE"
+          else
+            python pipeline/trends.py --catch-up
+          fi
 
       - name: Commit and push
         env:

@@ -28,11 +28,13 @@ export function Calendar({
   selected,
   onSelect,
   week = false,
+  range,
 }: {
   dates: string[]; // YYYY-MM-DD, any order
   selected: string | null;
   onSelect: (date: string) => void;
   week?: boolean;
+  range?: { from: string; to: string }; // tinted weeks leading up to the selected one
 }) {
   const open = useMemo(() => new Set(dates), [dates]);
   const sorted = useMemo(() => [...dates].sort(), [dates]);
@@ -47,6 +49,8 @@ export function Calendar({
   const picked = 'bg-accent-500 text-white font-semibold';
   const can = 'text-stone-900 dark:text-stone-50 font-medium hover:bg-stone-200/70 dark:hover:bg-stone-800';
   const cannot = 'text-stone-400 dark:text-stone-600';
+  const tint = 'bg-accent-100 dark:bg-accent-500/25 text-stone-900 dark:text-stone-50 font-medium';
+  const inRange = (d: string) => !!range && d >= range.from && d <= range.to;
 
   return (
     <div className="w-full max-w-[280px]">
@@ -70,7 +74,7 @@ export function Calendar({
               aria-label={`Week of ${weekEnding(end)}`}
               aria-current={on ? 'date' : undefined}
               onClick={() => onSelect(end)}
-              className={`grid grid-cols-7 w-full rounded-full ${on ? picked : open.has(end) ? can : cannot}`}
+              className={`grid grid-cols-7 w-full rounded-full ${on ? picked : inRange(end) ? tint : open.has(end) ? can : cannot}`}
             >
               {row.map((d) => <span key={d} className={`${day} ${d.slice(0, 7) === month ? '' : 'opacity-45'}`}>{Number(d.slice(8))}</span>)}
             </button>

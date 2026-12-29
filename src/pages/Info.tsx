@@ -28,6 +28,7 @@ export default function Info() {
           <li><b>Daily and Topics</b> update Monday to Saturday, from 02:00 UTC. arXiv announces papers on weekdays, so expect up to five briefings a week and fewer around holidays.</li>
           <li><b>Trends</b> updates on Sundays, from 14:00 UTC. Each report is titled with the week it closes.</li>
           <li>A paper&apos;s date is the day arXiv announced it. For papers from July 27 to December 25, 2026, it was worked out afterward from the paper&apos;s arXiv number and can be a few days early.</li>
+          <li>Before July 27, 2026, the daily files also include older papers that were revised that day. Trends leaves those out.</li>
           <li>If a run fails, the next one fills in the missing days.</li>
         </ul>
       </Section>
@@ -65,17 +66,24 @@ export default function Info() {
 
       <Section id="trends" title="Trends">
         <p>
-          Every week, the last 90 days of papers are sorted into 60 topics by meaning. The report shows the 12 whose
-          recent output most exceeds what you would expect, fastest growing first.
+          Every Sunday, the last 90 days of papers are sorted into 60 topics by meaning, and each topic&apos;s papers are
+          counted for every day of the past six months. You choose the period, and the page compares it with the time
+          just before:
+        </p>
+        <ul className="list-disc pl-5 space-y-2">
+          <li><b>Week</b>: against the four weeks before.</li>
+          <li><b>Month</b>: the last four weeks against the eight before.</li>
+          <li><b>3 months</b>: against the three months before.</li>
+        </ul>
+        <p>
+          <b>&ldquo;41% more than its usual share of arXiv&rdquo;</b> means this. If a topic had 2% of all papers earlier and arXiv
+          published 16,000 in your period, you would expect 320 papers. 451 is 41% more. Comparing shares means a holiday
+          week does not make every topic look like it is shrinking.
         </p>
         <p>
-          <b>&ldquo;41% more papers than its usual share of arXiv&rdquo;</b> compares the last four weeks with the eight
-          weeks before. If a topic had 2% of all papers earlier and arXiv published 16,000 in the last four weeks, you
-          would expect 320. Comparing shares means a holiday week does not make every topic look like it is shrinking.
-        </p>
-        <p>
-          <b>New phrases</b> are terms used far more often than before, in at least two topics. Open a topic to see more
-          papers, its own rising phrases, and how many of its papers mention real-world use or release code.
+          The list shows up to 12 topics that grew most clearly, fastest first. A single week is noisy, so a small topic
+          can jump by chance. Trust a trend more when it also shows up over a month. The topics themselves are the same
+          whichever period you pick; only the counts, order and papers change.
         </p>
       </Section>
 

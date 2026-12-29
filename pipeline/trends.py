@@ -1,8 +1,9 @@
 """Weekly trend report from embeddings, counts and the abstracts themselves.
 
-No LLM. The last 90 days of papers are clustered, each cluster is named after
-its most distinctive phrases, and clusters are ranked by how far their recent
-output exceeds what their earlier share of arXiv would predict.
+No LLM. The last 90 days of papers are clustered into topics, each named after
+its most distinctive phrases. The report stores how many papers every topic had
+on each of the last 183 days, and the site compares whichever period the reader
+picks (a week, a month, three months, any dates) with the time before it.
 
     python pipeline/trends.py                          today's report
     python pipeline/trends.py --report-date 2026-09-06
@@ -16,6 +17,7 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import multiprocessing
 import os
 import re
 import shutil
@@ -26,25 +28,32 @@ from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 from sklearn.cluster import KMeans
+from threadpoolctl import threadpool_limits
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline import text as tx
-from pipeline.citations import enrich_paper_index
 from pipeline.embed import RETENTION_DAYS, VECTORS_DIR, date_from_path, load_vectors, read_papers
+from pipeline.fetch import id_key, id_month
 
 MODEL_NAME = "bge-small-en-v1.5 (no LLM)"
 WINDOW_DAYS = 90
 RECENT_DAYS = 28
 PRIOR_DAYS = 84
+COUNT_DAYS = 183  # three months, and the three before them to compare with
 N_CLUSTERS = 60
-N_SHOWN = 12
-MIN_OVERLAP = 0.5
+MIN_SIZE = 30
 KEEP_STATES = 4
 
 
 # ---------------------------------------------------------------------------
 # Loading
 # ---------------------------------------------------------------------------
+
+def is_new_paper(pid: str, day: str) -> bool:
+    """False for older papers that were only revised that day, which files before July 27, 2026 include."""
+    key = id_key(pid)
+    return key is not None and date.fromisoformat(day) <= id_month(key)[1]
+
 
 class Corpus:
     """Papers and vectors, read once and sliced per report date."""
@@ -62,7 +71,7 @@ class Corpus:
             day_vecs = load_vectors(os.path.join(vectors_dir, f"{ds}.npz"))
             for p in read_papers(path):
                 pid = p.get("id")
-                if not pid or pid in seen:
+                if not pid or pid in seen or not is_new_paper(pid, ds):
                     continue
                 self.total[ds] += 1
                 if pid not in day_vecs:
@@ -75,9 +84,10 @@ class Corpus:
         self.vecs = np.stack(vecs) if vecs else np.zeros((0, 384), dtype=np.float32)
         self.days = np.array([date.fromisoformat(p["_date"]).toordinal() for p in self.papers])
 
-    def window(self, end: date) -> np.ndarray:
+    def window(self, end: date, days: int) -> np.ndarray:
+        """Papers from the `days` days up to and including `end`."""
         e = end.toordinal()
-        return np.flatnonzero((self.days <= e) & (self.days >= e - WINDOW_DAYS))
+        return np.flatnonzero((self.days <= e) & (self.days > e - days))
 
 
 # ---------------------------------------------------------------------------
@@ -89,54 +99,36 @@ def load_state(state_dir: str, before: date) -> Optional[dict]:
     if not dated:
         return None
     with np.load(dated[-1], allow_pickle=False) as z:
-        return {"date": date_from_path(dated[-1]), "mean": z["mean"], "centers": z["centers"],
-                "labels": z["labels"].tolist(), "shown": z["shown"].tolist(), "sizes": z["sizes"].tolist()}
+        return {"date": date_from_path(dated[-1]), "centers": z["centers"]}
 
 
-def save_state(state_dir: str, ds: str, **arrays) -> None:
+def save_state(state_dir: str, ds: str, centers: np.ndarray) -> None:
     os.makedirs(state_dir, exist_ok=True)
-    np.savez_compressed(os.path.join(state_dir, f"{ds}.npz"), **arrays)
+    np.savez_compressed(os.path.join(state_dir, f"{ds}.npz"), centers=centers)
     for old in sorted(glob.glob(os.path.join(state_dir, "*.npz")))[:-KEEP_STATES]:
         os.remove(old)
 
 
-def cluster(vecs: np.ndarray, state: Optional[dict]) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-    """Return (labels, centers, mean, is_new).
+def unit(x: np.ndarray) -> np.ndarray:
+    return x / (np.linalg.norm(x, axis=1, keepdims=True) + 1e-9)
 
-    Starting KMeans from last week's centers keeps cluster N the same topic
-    from week to week. A cluster counts as new when most of its papers would
-    have belonged to other clusters under last week's centers.
-    """
+
+def cluster(vecs: np.ndarray, state: Optional[dict]) -> Tuple[np.ndarray, np.ndarray]:
+    """Return (centers, mean). Starting from last week's centers keeps topic N
+    the same topic from week to week."""
     mean = vecs.mean(axis=0)
-    x = vecs - mean
-    x /= np.linalg.norm(x, axis=1, keepdims=True) + 1e-9
+    x = unit(vecs - mean)
     k = min(N_CLUSTERS, max(2, len(x) // 20))
     if state is not None and len(state["centers"]) == k:
         km = KMeans(n_clusters=k, init=state["centers"], n_init=1, max_iter=100).fit(x)
-        before = (x @ (state["centers"] / (np.linalg.norm(state["centers"], axis=1, keepdims=True) + 1e-9)).T).argmax(axis=1)
-        is_new = np.array([np.mean(before[km.labels_ == c] == c) < MIN_OVERLAP if (km.labels_ == c).any() else False
-                           for c in range(k)])
     else:
         km = KMeans(n_clusters=k, random_state=42, n_init=4).fit(x)
-        is_new = np.zeros(k, dtype=bool)
-    return km.labels_, km.cluster_centers_.astype(np.float32), mean, is_new
+    return km.cluster_centers_.astype(np.float32), mean
 
 
-def growth(recent: int, prior: int, recent_all: int, prior_all: int) -> Tuple[float, float]:
-    """(ratio, surge) of a group's recent share of arXiv against its earlier share.
-
-    Shares, not raw counts, so holidays and conference deadlines cancel out.
-    surge is the excess over expectation in standard deviations.
-    """
-    expected = prior * recent_all / max(prior_all, 1)
-    ratio = (recent + 1) / (expected + 1)
-    return ratio, (recent - expected) / np.sqrt(expected + 1)
-
-
-def status_for(ratio: float, new: bool) -> str:
-    if new:
-        return "new"
-    return "growing" if ratio >= 1.2 else "shrinking" if ratio <= 0.8 else "stable"
+def assign(x: np.ndarray, centers: np.ndarray) -> np.ndarray:
+    """Nearest center for each row, the same rule KMeans uses."""
+    return (x @ centers.T - 0.5 * (centers ** 2).sum(axis=1)).argmax(axis=1)
 
 
 # ---------------------------------------------------------------------------
@@ -192,99 +184,94 @@ def rising_terms(X, terms, mask: np.ndarray, recent: np.ndarray, prior: np.ndarr
 # Report
 # ---------------------------------------------------------------------------
 
-def build_report(corpus: Corpus, end: date, state: Optional[dict], citations: bool) -> Tuple[dict, dict]:
-    ds = end.isoformat()
-    sel = corpus.window(end)
-    papers = [corpus.papers[i] for i in sel]
-    vecs, days = corpus.vecs[sel], corpus.days[sel]
+def pick_papers(near: np.ndarray, days: np.ndarray, end: int) -> List[int]:
+    """The most central papers of every week, more of them for recent weeks, so any period has some to show."""
+    left = Counter()
+    out = []
+    for i in near:
+        week = (end - int(days[i])) // 7
+        cap = 5 if week < 4 else 3 if week < 13 else 1
+        if left[week] < cap:
+            left[week] += 1
+            out.append(int(i))
+    return out
+
+
+def build_report(corpus: Corpus, end: date, centers: np.ndarray, mean: np.ndarray, previous: Optional[str]) -> dict:
     e = end.toordinal()
+    sel = corpus.window(end, COUNT_DAYS)
+    first = max(e - COUNT_DAYS + 1, int(corpus.days[sel].min()))
+    all_days = corpus.days[sel]
+    all_x = unit(corpus.vecs[sel] - mean)
+    all_labels = assign(all_x, centers)
+    n_days = e - first + 1
+
+    # Names and phrases come from the 90 days the topics were built from.
+    win = all_days > e - WINDOW_DAYS
+    papers = [corpus.papers[i] for i in sel[win]]
+    days, labels = all_days[win], all_labels[win]
     recent = days > e - RECENT_DAYS
     prior = (days > e - PRIOR_DAYS) & ~recent
-
-    labels, centers, mean, is_new = cluster(vecs, state)
     texts = [tx.doc_text(p) for p in papers]
-    vec = tx.make_vectorizer(len(papers))
-    X = vec.fit_transform(texts)
+    X = (vec := tx.make_vectorizer(len(papers))).fit_transform(texts)
     terms = vec.get_feature_names_out()
     cands = tx.distinctive_terms(X, terms, labels)
-    x = vecs - mean
-    x /= np.linalg.norm(x, axis=1, keepdims=True) + 1e-9
-
-    r_all, p_all = int(recent.sum()), int(prior.sum())
     corpus_shares = shares(papers)
+
     names: List[str] = []
     phrases_by: Dict[int, List[str]] = {}
-    rows = []
     for c in range(len(centers)):
-        mask = labels == c
-        idx = np.flatnonzero(mask)
-        sample = [texts[i] for i in idx[:: max(1, len(idx) // 400)]]
-        phrases = tx.label_phrases(cands.get(c, []), sample, 6)
-        phrases_by[c] = phrases
-        names.append(tx.make_label(phrases))
-        r, p = int((mask & recent).sum()), int((mask & prior).sum())
-        ratio, surge = growth(r, p, r_all, p_all)
-        rows.append({"c": c, "idx": idx, "recent": r, "prior": p, "ratio": ratio, "surge": surge})
-
-    # Two clusters can end up with the same leading phrases; keep names unique.
+        idx = np.flatnonzero(labels == c)
+        phrases_by[c] = tx.label_phrases(cands.get(c, []), [texts[i] for i in idx[:: max(1, len(idx) // 400)]], 6)
+        names.append(tx.make_label(phrases_by[c]))
+    # Two topics can end up with the same leading phrases; keep names unique.
     count = Counter(names)
     for c, nm in enumerate(names):
         if count[nm] > 1 and len(phrases_by[c]) > 2:
             names[c] = f"{nm} ({phrases_by[c][2]})"
 
-    shown = sorted((r for r in rows if len(r["idx"]) >= 30), key=lambda r: -r["surge"])[:N_SHOWN]
-    clusters = []
-    for r in shown:
-        c, idx = r["c"], r["idx"]
-        near = idx[(x[idx] @ centers[c]).argsort()[::-1]]
-        # Lead with recent papers: the report is about what is happening now.
-        rep = [i for i in near[: max(40, len(near) // 5)] if recent[i]][:8] or list(near[:8])
-        members = [papers[i] for i in idx]
-        cats = Counter((p.get("categories") or ["?"])[0] for p in members).most_common(3)
-        rising = rising_terms(X, terms, labels == c, recent, prior, [texts[i] for i in idx if recent[i]])
-        lead = papers[rep[0]]
-        quote = tx.contribution(lead.get("summary") or "", 260)
-        ratio = round(r["ratio"], 2)
-        expected = r["prior"] * r_all / max(p_all, 1)
-        why = (f"{r['recent']:,} papers in the last four weeks. Its earlier share of arXiv predicts about {expected:,.0f}, "
-               f"so output is {'up' if ratio >= 1 else 'down'} {abs(ratio - 1) * 100:.0f}%.")
-        if rising:
-            why += " Rising inside this group: " + ", ".join(f"{t['term']} (×{t['ratio']})" for t in rising) + "."
-        clusters.append({
-            "cluster_id": c,
+    topics, index = [], {}
+    for c in range(len(centers)):
+        idx = np.flatnonzero(labels == c)
+        if len(idx) < MIN_SIZE:
+            continue
+        everyone = np.flatnonzero(all_labels == c)
+        near = everyone[(all_x[everyone] @ centers[c]).argsort()[::-1]]
+        chosen = pick_papers(near, all_days, e)
+        for i in chosen:
+            p = corpus.papers[sel[i]]
+            index[p["id"]] = _entry(p)
+        topics.append({
+            "id": c,
             "label": names[c],
-            "one_line": f"{len(idx):,} papers on {tx.join_and(phrases_by[c][:4])}, mostly in {tx.join_and([a for a, _ in cats])}.",
-            "existing_landscape": "", "research_industry_gap": "", "risks": "", "confidence": "",
-            "why_now": why,
-            "maturity": maturity_text(shares(members), corpus_shares),
-            "lead_quote": {"paper_id": lead["id"], "text": quote} if quote else None,
-            "rising_terms": rising,
-            "size": int(len(idx)),
-            "growth_ratio": ratio,
-            "score": round(float(r["surge"]), 2),
             "keywords": phrases_by[c],
-            "sample_paper_ids": [papers[i]["id"] for i in rep],
-            "all_paper_ids": [p["id"] for p in members],
-            "status": status_for(r["ratio"], bool(is_new[c])),
-            "delta_pct": round((r["ratio"] - 1) * 100, 1),
-            "matched_prev_label": state["labels"][c] if state and not is_new[c] and c < len(state["labels"]) else None,
-            "centroid": [round(float(v), 4) for v in centers[c]],
+            "counts": np.bincount(all_days[everyone] - first, minlength=n_days).tolist(),
+            "papers": [corpus.papers[sel[i]]["id"] for i in chosen],
+            "rising_terms": rising_terms(X, terms, labels == c, recent, prior, [texts[i] for i in idx if recent[i]]),
+            "maturity": maturity_text(shares([papers[i] for i in idx]), corpus_shares),
         })
 
-    shown_ids = {r["c"] for r in shown}
-    dropped = []
-    if state:
-        for c in state["shown"]:
-            if c not in shown_ids:
-                dropped.append({"label": state["labels"][c], "size": int(state["sizes"][c]), "one_line": None})
+    return {
+        "report_date": end.isoformat(),
+        "previous_report_date": previous,
+        "first_day": date.fromordinal(first).isoformat(),
+        "window_days": WINDOW_DAYS,
+        "paper_count": len(papers),
+        "model": MODEL_NAME,
+        "totals": np.bincount(all_days - first, minlength=n_days).tolist(),
+        "topics": topics,
+        "phrases": new_phrases(X, terms, texts, labels, names, recent, prior),
+        "paper_index": index,
+    }
 
-    # Vocabulary rising across the whole corpus, tied to the clusters it shows up in.
-    patterns = []
+
+def new_phrases(X, terms, texts: List[str], labels: np.ndarray, names: List[str], recent: np.ndarray, prior: np.ndarray, n: int = 6) -> List[dict]:
+    """Phrases rising across the whole of arXiv, in at least two topics."""
+    out: List[dict] = []
     covered: List[np.ndarray] = []
-    everything = np.ones(len(papers), dtype=bool)
-    recent_texts = [texts[i] for i in np.flatnonzero(recent)]
     col = {str(t): j for j, t in enumerate(terms)}
-    for t in rising_terms(X, terms, everything, recent, prior, recent_texts, 14):
+    recent_texts = [texts[i] for i in np.flatnonzero(recent)]
+    for t in rising_terms(X, terms, np.ones(len(texts), dtype=bool), recent, prior, recent_texts, 14):
         j = col.get(t["term"], col.get(t["term"].lower()))
         if j is None:
             continue
@@ -296,76 +283,17 @@ def build_report(corpus: Corpus, end: date, state: Optional[dict], citations: bo
         if len(spread) < 2:
             continue
         covered.append(users)
-        patterns.append({
-            "name": tx.sentence_case(t["term"]),
-            "summary": (f"“{t['term']}” appears in {t['recent']} papers from the last four weeks, against about {t['prior_4wk']:g} per four weeks before "
-                        f"(×{t['ratio']} after adjusting for volume). It shows up mainly in {tx.join_and([names[c] for c in spread[:3]])}."),
-            "cluster_ids": [c for c in spread if c in shown_ids],
-        })
-        if len(patterns) == 6:
+        out.append({"term": tx.sentence_case(t["term"]), "recent": t["recent"], "prior_4wk": t["prior_4wk"],
+                    "topics": [names[c] for c in spread[:3]]})
+        if len(out) == n:
             break
-
-    fading = [names[r["c"]] for r in sorted(rows, key=lambda r: r["surge"])[:3]]
-    overview = (f"{len(papers):,} papers from the last {WINDOW_DAYS} days fall into {len(centers)} topics. "
-                f"Relative to arXiv as a whole, the strongest gains this month are in {tx.join_and([c['label'] for c in clusters[:3]])}. "
-                f"The largest losses of share are in {tx.join_and(fading)}.")
-    if patterns:
-        overview += f" Fastest-rising vocabulary: {tx.join_and([p['name'] for p in patterns[:4]])}."
-
-    # Only what the page reads: full metadata for sample papers, date + authors for the rest.
-    samples = {i for c in clusters for i in c["sample_paper_ids"]}
-    member_ids = {i for c in clusters for i in c["all_paper_ids"]}
-    by_id = {p["id"]: p for p in papers if p["id"] in member_ids}
-    index = {pid: _entry(p, pid in samples) for pid, p in by_id.items()}
-    if citations:
-        try:
-            enrich_paper_index(index)
-        except Exception as ex:  # citation counts are a bonus, not a requirement
-            print(f"  citations: skipped ({ex})", file=sys.stderr)
-    for c in clusters:
-        add_citation_stats(c, index, by_id)
-    for meta in index.values():
-        meta.pop("s2_authors", None)
-
-    report = {
-        "report_date": ds,
-        "previous_report_date": state["date"] if state else None,
-        "window_days": WINDOW_DAYS,
-        "paper_count": len(papers),
-        "cluster_count": len(centers),
-        "language": "English",
-        "model": MODEL_NAME,
-        "overview": overview,
-        "macro_patterns": patterns,
-        "clusters": clusters,
-        "dropped_clusters": dropped,
-        "paper_index": index,
-    }
-    new_state = {"date": ds, "mean": mean, "centers": centers, "labels": names, "shown": sorted(shown_ids),
-                 "sizes": [int(len(r["idx"])) for r in rows]}
-    return report, new_state
+    return out
 
 
-def _entry(p: dict, full: bool) -> dict:
-    if full:
-        return {"title": tx.clean(p.get("title") or ""), "authors": p.get("authors", []),
-                "abs": p.get("abs") or f"https://arxiv.org/abs/{p['id']}", "date": p["_date"], "categories": p.get("categories", [])}
+def _entry(p: dict) -> dict:
     authors = p.get("authors", [])
-    return {"authors": authors if len(authors) < 3 else [authors[0], authors[-1]], "date": p["_date"]}  # page uses first and last only
-
-
-def add_citation_stats(c: dict, index: Dict[str, dict], by_id: Dict[str, dict]) -> None:
-    scored = [(index[i]["citation_count"], index[i].get("influential_count") or 0, i)
-              for i in c["all_paper_ids"] if index.get(i, {}).get("citation_count") is not None]
-    if not scored:
-        return
-    top, inf, pid = max(scored)
-    if top > 0:
-        c["seminal_paper_id"], c["seminal_citations"], c["seminal_influential"] = pid, top, inf
-        index[pid] = {**index[pid], **_entry(by_id[pid], True)}
-    c["citation_avg"] = round(sum(s[0] for s in scored) / len(scored), 1)
-    c["citation_max"] = top
-    c["citation_coverage"] = round(len(scored) / max(len(c["all_paper_ids"]), 1), 2)
+    return {"title": tx.clean(p.get("title") or ""), "authors": authors[:3], "n_authors": len(authors),
+            "date": p["_date"], "categories": p.get("categories", [])[:1]}
 
 
 def refresh_lists(out_dir: str) -> None:
@@ -374,6 +302,21 @@ def refresh_lists(out_dir: str) -> None:
         f.writelines(n + "\n" for n in dated)
     if dated:
         shutil.copyfile(os.path.join(out_dir, dated[-1]), os.path.join(out_dir, "latest.json"))
+
+
+def run_jobs(fn, jobs: list, n: int):
+    if n <= 1 or len(jobs) < 2:
+        yield from map(fn, jobs)
+        return
+    # Forked workers share the loaded papers instead of each getting a copy.
+    global _job
+    _job = lambda i: fn(jobs[i])
+    with multiprocessing.get_context("fork").Pool(n, initializer=threadpool_limits, initargs=(1,)) as pool:
+        yield from pool.imap(_call, range(len(jobs)))
+
+
+def _call(i: int) -> str:
+    return _job(i)
 
 
 def missed_sundays(out_dir: str, since: date, today: date) -> List[date]:
@@ -393,13 +336,12 @@ def main() -> None:
     p.add_argument("--report-date", help="YYYY-MM-DD; defaults to today UTC")
     p.add_argument("--catch-up", action="store_true", help="write every missed Sunday report, oldest first")
     p.add_argument("--since", help="with --catch-up, how far back to look (YYYY-MM-DD)")
-    p.add_argument("--no-citations", action="store_true")
+    p.add_argument("--jobs", type=int, default=1, help="reports to write at once when catching up")
     args = p.parse_args()
 
     today = datetime.now(timezone.utc).date()
     if args.catch_up:
-        # Older reports cannot be rebuilt: their vectors have been pruned.
-        since = date.fromisoformat(args.since) if args.since else today - timedelta(days=RETENTION_DAYS - WINDOW_DAYS)
+        since = date.fromisoformat(args.since) if args.since else today - timedelta(days=30)
         ends = missed_sundays(args.out_dir, since, today)
     else:
         ends = [date.fromisoformat(args.report_date) if args.report_date else today]
@@ -407,13 +349,16 @@ def main() -> None:
         print("no missed reports", file=sys.stderr)
         return
 
-    corpus = Corpus(args.papers_dir, args.vectors_dir, ends[0] - timedelta(days=WINDOW_DAYS), ends[-1])
+    corpus = Corpus(args.papers_dir, args.vectors_dir, ends[0] - timedelta(days=COUNT_DAYS), ends[-1])
     state_dir = os.path.join(args.out_dir, "state")
     os.makedirs(args.out_dir, exist_ok=True)
-    wrote = 0
+
+    # Topics carry over from one week to the next, so find them in order. Writing the reports can then run in parallel.
+    todo = []
+    state = load_state(state_dir, ends[0])
     for end in ends:
         ds = end.isoformat()
-        window = [(end - timedelta(days=i)).isoformat() for i in range(WINDOW_DAYS + 1)]
+        window = [(end - timedelta(days=i)).isoformat() for i in range(WINDOW_DAYS)]
         total, missing = sum(corpus.total[d] for d in window), sum(corpus.missing[d] for d in window)
         if total < 500:
             print(f"{ds}: only {total} papers in the window, skipped", file=sys.stderr)
@@ -421,15 +366,22 @@ def main() -> None:
         if missing > 0.05 * total:
             print(f"{ds}: ERROR {missing} of {total} papers have no vector; run pipeline/embed.py first", file=sys.stderr)
             sys.exit(1)
-        report, state = build_report(corpus, end, load_state(state_dir, end), not args.no_citations)
-        with open(os.path.join(args.out_dir, f"{ds}.json"), "w") as f:
+        centers, mean = cluster(corpus.vecs[corpus.window(end, WINDOW_DAYS)], state)
+        todo.append((end, centers, mean, state["date"] if state else None))
+        state = {"date": ds, "centers": centers}
+        save_state(state_dir, ds, centers)
+
+    def write(job) -> str:
+        end, centers, mean, previous = job
+        report = build_report(corpus, end, centers, mean, previous)
+        with open(os.path.join(args.out_dir, f"{end.isoformat()}.json"), "w") as f:
             json.dump(report, f, ensure_ascii=False, separators=(",", ":"))
-        save_state(state_dir, ds, mean=state["mean"], centers=state["centers"], labels=np.asarray(state["labels"]),
-                   shown=np.asarray(state["shown"]), sizes=np.asarray(state["sizes"]))
-        wrote += 1
-        print(f"{ds}: {report['paper_count']} papers; top: {', '.join(c['label'] for c in report['clusters'][:3])}", file=sys.stderr, flush=True)
+        return f"{end.isoformat()}: {report['paper_count']} papers, {len(report['topics'])} topics"
+
+    for line in run_jobs(write, todo, args.jobs):
+        print(line, file=sys.stderr, flush=True)
     refresh_lists(args.out_dir)
-    if not wrote:
+    if not todo:
         sys.exit("no report written")
 
 

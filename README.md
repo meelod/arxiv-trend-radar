@@ -12,7 +12,7 @@ It runs by itself on GitHub Actions, calls no paid APIs, and ships as a static s
 
 - **Daily briefing**: top picks ranked against the interests in [`interests.txt`](./interests.txt), the day's themes, and the full feed.
 - **Topics**: searchable reading lists for AI policy, AI safety, inference, agents, robotics, retrieval and markets. AI policy is split into sub-areas such as regulation, audits and standards, geopolitics, and jobs, and lists who is publishing.
-- **Weekly trends**: 60 research groups ranked by how far their recent output exceeds what their earlier share of arXiv predicts, plus the vocabulary that is rising fastest.
+- **Trends**: 60 topics, rebuilt every Sunday, ranked by how far their output exceeds what their earlier share of arXiv predicts. Pick a week, a month or three months; the comparison happens in the browser from daily counts stored in each report.
 
 ## How it works
 
@@ -31,7 +31,8 @@ No text on the site is written by a language model. Labels are phrases that occu
 
 - **KMeans (k=60)** over the 90-day corpus, started from last week's centers so that a group keeps its identity from week to week.
 - **Names** from the phrases most over-represented in each group (`pipeline/text.py`).
-- **Growth** as a share of arXiv: the last 4 weeks against the prior 8. Shares cancel out holidays and conference deadlines.
+- **Daily counts** for every topic over the last 183 days. Older papers are assigned to the nearest topic center.
+- **Growth** as a share of arXiv: a week against the 4 before, 4 weeks against the 8 before, and 13 weeks against the 13 before (`src/lib/periods.ts`). Shares cancel out holidays and conference deadlines.
 - **Ranking by surge**: the excess over the expected count, in standard deviations. A large group needs a real shift to rank, and a tiny one cannot win on noise.
 - **Rising vocabulary**: phrases used far more than the prior 8 weeks predict, in at least two groups.
 

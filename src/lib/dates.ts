@@ -17,14 +17,17 @@ export function addDays(d: string, n: number): string {
   return x.toISOString().slice(0, 10);
 }
 
-/** The seven days ending on `end`: "December 21 – 27, 2026" */
-export function weekEnding(end: string): string {
-  const start = addDays(end, -6);
-  const a = fmt(start, { month: 'long', day: 'numeric' });
-  if (start.slice(0, 4) !== end.slice(0, 4)) return `${a}, ${start.slice(0, 4)} – ${fmt(end, { month: 'long', day: 'numeric' })}, ${end.slice(0, 4)}`;
-  const b = start.slice(0, 7) === end.slice(0, 7) ? String(Number(end.slice(8))) : fmt(end, { month: 'long', day: 'numeric' });
-  return `${a} – ${b}, ${end.slice(0, 4)}`;
+/** "December 21 – 27, 2026", "November 30 – December 27, 2026" */
+export function rangeText(from: string, to: string): string {
+  if (from === to) return longDate(to);
+  const a = fmt(from, { month: 'long', day: 'numeric' });
+  const b = fmt(to, { month: 'long', day: 'numeric' });
+  if (from.slice(0, 4) !== to.slice(0, 4)) return `${a}, ${from.slice(0, 4)} – ${b}, ${to.slice(0, 4)}`;
+  return `${a} – ${from.slice(0, 7) === to.slice(0, 7) ? Number(to.slice(8)) : b}, ${to.slice(0, 4)}`;
 }
+
+/** The seven days ending on `end`. */
+export const weekEnding = (end: string) => rangeText(addDays(end, -6), end);
 
 /** "today", "yesterday", "3 days ago", "5 weeks ago" */
 export function ago(d: string): string {

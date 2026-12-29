@@ -27,7 +27,7 @@ import numpy as np
 
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"  # 384 dims, MIT licence, 64 MB
 VECTORS_DIR = "data/vectors"
-RETENTION_DAYS = 120  # trends need 90; the rest is slack for late reports
+RETENTION_DAYS = 220  # trends count back 183 days; the rest is slack for late reports
 CHUNK = 64
 
 _model = None

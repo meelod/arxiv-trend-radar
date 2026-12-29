@@ -58,6 +58,32 @@ export interface TrendsReport {
   paper_index: Record<string, PaperMeta>;
 }
 
+/** Weekly reports from July 26, 2026: every topic with its papers per day. */
+export interface MeasuredReport {
+  report_date: string;
+  first_day: string; // the day counts[0] and totals[0] stand for
+  window_days: number;
+  paper_count: number;
+  model: string;
+  totals: number[];
+  topics: MeasuredTopic[];
+  phrases: { term: string; recent: number; prior_4wk: number; topics: string[] }[];
+  paper_index: Record<string, { title: string; authors: string[]; n_authors: number; date: string; categories: string[] }>;
+}
+
+export interface MeasuredTopic {
+  id: number;
+  label: string;
+  keywords: string[];
+  counts: number[];
+  papers: string[]; // most central first
+  rising_terms: { term: string; recent: number; prior_4wk: number; ratio: number }[];
+  maturity: string;
+}
+
+export type AnyReport = TrendsReport | MeasuredReport;
+export const isMeasured = (r: AnyReport): r is MeasuredReport => 'topics' in r;
+
 export interface Company {
   name: string;
   what_they_do: string;
@@ -79,11 +105,6 @@ export interface TrendCluster {
   size: number;
   growth_ratio: number;
   score: number;
-  // Reports written without an LLM (July 26, 2026 onward) carry measured
-  // signals in place of the landscape / gap / risks prose.
-  maturity?: string;
-  lead_quote?: { paper_id: string; text: string } | null;
-  rising_terms?: { term: string; recent: number; prior_4wk: number; ratio: number }[];
   keywords: string[];
   sample_paper_ids: string[];
   all_paper_ids: string[];
@@ -244,20 +265,20 @@ export async function listTrends(): Promise<string[]> {
 // Trend reports are immutable once produced (the file at /data/trends/{date}.json
 // never changes), so cache them in-memory to avoid re-downloading the ~20MB
 // payload when the user clicks between dates.
-const trendsCache = new Map<string, TrendsReport>();
+const trendsCache = new Map<string, AnyReport>();
 
-export async function loadTrends(file: string): Promise<TrendsReport> {
+export async function loadTrends(file: string): Promise<AnyReport> {
   const cached = trendsCache.get(file);
   if (cached) return cached;
   const r = await fetch(`/data/trends/${file}`);
   if (!r.ok) throw new Error(`/data/trends/${file} → ${r.status}`);
-  const report = (await r.json()) as TrendsReport;
+  const report = (await r.json()) as AnyReport;
   trendsCache.set(file, report);
   return report;
 }
 
-export async function loadLatestTrends(): Promise<TrendsReport | null> {
-  return fetchJsonIfExists<TrendsReport>('/data/trends/latest.json');
+export async function loadLatestTrends(): Promise<AnyReport | null> {
+  return fetchJsonIfExists<AnyReport>('/data/trends/latest.json');
 }
 
 // Raw arXiv papers as fetched by the daily pipeline — every paper for the
