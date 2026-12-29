@@ -1,0 +1,869 @@
+{
+  "date": "2026-11-23",
+  "paper_count": 546,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "546 new papers, with concentrated work on robotic manipulation and latent space",
+  "executive_overview": "546 papers were announced across 42 primary categories, led by cs.CV (136), cs.LG (98) and cs.RO (67). The other concentrated groups today are segmentation models and remote sensing and egocentric video and robot learning. The closest match to the listed interests is “On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act”. 10 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and latent space",
+      "summary": "52 papers. Distinctive terms: robotic manipulation, latent space, planning, success, predicting. Closest to the center of the group: LoCo-WAM: Test-Time Training as Long Context for World-Action Models (2611.26853): “We introduce LoCo-WAM, which learns from the outcomes of its actions through test-time training while keeping the same short history length.” Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models (2611.27344): “We introduce MoReWorld, a unified motion-region-guided framework that uses a shared motion region, the part of the environment that moves in response to the robot's actions, to focus dynamics learning and video generation on interaction-relevant regions.”",
+      "paper_ids": [
+        "2611.26853",
+        "2611.27344",
+        "2611.25105",
+        "2611.26969",
+        "2611.26706",
+        "2611.24938"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Segmentation models and remote sensing",
+      "summary": "30 papers. Distinctive terms: segmentation models, remote sensing, elevation, camera, sensor. Closest to the center of the group: Instant-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Compact Geometry and a… (2611.27633): “This paper presents Instant-LIVO, a tightly coupled, high-speed, real-time LIVO system.” Points, Not Pixels: Keypoints, Masks and Oblique Geometry for Floating-Roof Tank Fill… (2611.27624): “We introduce SynTank-25k, with 24,987 physically based renders and exact roof, shadow and camera geometry.”",
+      "paper_ids": [
+        "2611.27633",
+        "2611.27624",
+        "2611.27379",
+        "2611.27383",
+        "2611.27017",
+        "2611.27241"
+      ],
+      "size": 30
+    },
+    {
+      "name": "Egocentric video and robot learning",
+      "summary": "27 papers. Distinctive terms: egocentric video, robot learning, contact, tactile, manipulation. Closest to the center of the group: TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos (2611.26764): “We introduce TacHOI, a training-free framework that integrates tactile contact with monocular vision for joint hand-object reconstruction and tracking, without requiring object templates or depth sensors.” Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design (2611.27967): “We present Task2Hand, a Skill: a specification package that turns a functional manipulation brief into a parameterized hand model and routes every candidate through cost-ordered contact, dynamics, and learning gates.”",
+      "paper_ids": [
+        "2611.26764",
+        "2611.27967",
+        "2611.26916",
+        "2611.26992",
+        "2611.27011",
+        "2611.27101"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Foundation models and medical imaging",
+      "summary": "34 papers. Distinctive terms: foundation models, medical imaging, reconstruction, segmentation, encoder. Closest to the center of the group: SRED: Sparse Regional Evidence Distillation Across Magnifications in Whole-Slide Imaging (2611.22189): “To address those issues, we introduce Sparse Regional Evidence Distillation (SRED), which transfers regional event occurrences that encode reachable high-level interactions between details without slide-level labels.” DGC-Net: A Depth-Geometric Conditioning Network for Projection-Supervised OCTA… (2611.27854): “We propose DGC-Net, a Depth-Geometric Conditioning Network that recasts 3D-to-2D OCTA segmentation as depth-geometrically conditioned prediction, where projected features are decoded with compact descriptors of axial vascular evidence.”",
+      "paper_ids": [
+        "2611.22189",
+        "2611.27854",
+        "2611.27881",
+        "2611.26734",
+        "2611.27050",
+        "2611.27541"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Attack success and retrieval-augmented generation",
+      "summary": "41 papers. Distinctive terms: attack success, retrieval-augmented generation, defense, privacy, personal. Closest to the center of the group: Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and… (2611.27410): “We study an attacker who quietly edits existing passages by swapping words for synonyms (PWWS, TextFooler) in a cybersecurity RAG system built from MITRE ATT&CK and CAPEC.” Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based Construction… (2611.27460): “This thesis reports a pre-registered experiment on one fully instrumented LightRAG system built on the UK Approved Documents.”",
+      "paper_ids": [
+        "2611.27410",
+        "2611.27460",
+        "2611.27174",
+        "2611.25086",
+        "2611.27426",
+        "2611.27270"
+      ],
+      "size": 41
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.27462",
+      "title": "On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act",
+      "plain_english": "This paper introduces a toolkit that fosters the development of legal-by-design AI-assisted recruitment systems by translating the core legal obligations of the AI Act's conformity assessment---specifically Articles 9--15 and Annex IV---into techno-normative requirements and corresponding guiding questions.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 546 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.26649",
+      "title": "VerifiQuant: Governance-by-Execution for Financial LLM Workflows",
+      "plain_english": "We argue that the central deployment problem is governability: a system must determine when a question supports a numeric answer and when it should instead clarify, intercept, or refuse.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 546 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.27533",
+      "title": "Standard-Anchored Delegation in Teachers' Use of Generative AI",
+      "plain_english": "We propose that teacher-facing AI tools ask for the relevant standard before generating and show each output beside it, and that schools account for the time that checking takes.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 546 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.27542",
+      "title": "When Visually Rich Documents Meet Multi-Vector Retrieval for Region-level Retrieval-Augmented Generation",
+      "plain_english": "To address these challenges, we propose MV-VisRAG, a region-level Vision-RAG framework that uses semantically complete regions for both document representation and visual augmentation.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 546 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.26747",
+      "title": "SkillPrivus: Uncovering PRIVacy of USe Harms in Agentic Skills",
+      "plain_english": "We study these potential privacy-of-use harms through SkillPrivus, a static audit framework that analyzes skills before installation without executing them. Applied to 726 real skills from public marketplaces, 563 of which handle personal data, SkillPrivus flags at least one potential violation in 307 of these skills (54.5%), and its judgments agree with three blind human annotators on 83.2% of resolvable moves.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 546 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.27094",
+      "title": "Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation",
+      "plain_english": "We propose a staged architecture in which an LLM-free controlled workflow (P1) is both the fallback and the control arm for individually authorized agent tasks (P2), and an attribution protocol that credits an agent only for faults P1 does not already report.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 546 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.27910",
+      "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+      "plain_english": "We propose interpretable embeddings built from decision columns: each column stores a decision model's calibrated answer to a natural-language question, with outcomes yes, no, or not stated. For search, inferring the attributes of a suitable result outperforms encoding only the literal request, and combining question-space and dense scores improves retrieval, though not at our prespecified confidence threshold.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 546 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.25302",
+      "title": "Whose Safety? Addressing Anti-Blackness in the Age of AI Safety",
+      "plain_english": "We argue that safety cannot be achieved while anti-Blackness is left unaddressed. Across all 254 identified as race-focused papers, only 3 describe racial harm in safety terms, and 55% appear at three ethics venues that publish 2.5% of the corpus.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 546 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.27645",
+      "one_liner": "In this work, we propose LS-MBPO, a lightweight residual MBRL framework that leverages latent world models to improve upon pretrained VLAs."
+    },
+    {
+      "arxiv_id": "2611.27260",
+      "one_liner": "We argue that promising such perfection is an ethical failure of precision, and that invoking it to abdicate responsibility is a moral failure."
+    },
+    {
+      "arxiv_id": "2611.27233",
+      "one_liner": "To address this problem, we propose LongCat Recall Sparse Attention (LRSA), which combines fine-grained representatives with paged retrieval in an incrementally maintained index."
+    },
+    {
+      "arxiv_id": "2611.26919",
+      "one_liner": "We present ERA (Embed, Route, Adapt), a system for cold-start cross-model latent retrieval."
+    },
+    {
+      "arxiv_id": "2611.27141",
+      "one_liner": "To address this size-based imbalance, we propose Dynamic Memory-enhanced Pattern Relevance Prediction (DMPRP), which transfers structural patterns from head graphs to tail graphs."
+    },
+    {
+      "arxiv_id": "2611.26663",
+      "one_liner": "We crossed AI partnership (one versus two) with behavioral formation (calibrated to average human behavior versus customized by the participant) in a brainstorming experiment (N=168) with human-human dyads as reference."
+    },
+    {
+      "arxiv_id": "2611.27618",
+      "one_liner": "In this paper we propose agent states as intermediate variables through which post-training can be measured and predicted."
+    },
+    {
+      "arxiv_id": "2611.27797",
+      "one_liner": "We present EvoTER, an experience-driven framework that enables embodied agents to self-evolve tool-use skills without updating model parameters."
+    }
+  ],
+  "paper_index": {
+    "2611.26649": {
+      "title": "VerifiQuant: Governance-by-Execution for Financial LLM Workflows",
+      "authors": [
+        "Yu-Chi Ko",
+        "Mi-Yen Yeh",
+        "Shou-De Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26649",
+      "categories": [
+        "q-fin.CP",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.26853": {
+      "title": "LoCo-WAM: Test-Time Training as Long Context for World-Action Models",
+      "authors": [
+        "Sheng Cheng",
+        "Deqian Kong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26853",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.26919": {
+      "title": "ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval",
+      "authors": [
+        "Venkata Chivukula",
+        "Zifeng Wang",
+        "Jinsung Yoon"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26919",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.27101": {
+      "title": "EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open Surgery Training",
+      "authors": [
+        "Ankit Pal",
+        "Guillaume Kugener",
+        "Sofia Volpi",
+        "Joshua Schwartz",
+        "Alex Idarraga",
+        "Pranav Rajpurkar",
+        "Gabriel A. Brat"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27101",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2611.27618": {
+      "title": "Potential emergence in LLM agents: a statistical physics perspective",
+      "authors": [
+        "Zhuo-Yang Song",
+        "Hua Xing Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27618",
+      "categories": [
+        "cs.LG",
+        "cond-mat.stat-mech",
+        "cs.AI",
+        "cs.CL",
+        "nlin.AO"
+      ]
+    },
+    "2611.27645": {
+      "title": "Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models",
+      "authors": [
+        "Nan Tang",
+        "Han-Tao Zhang",
+        "Jing-Cheng Pang",
+        "Hao-Nan Wang",
+        "Hao-Xiang Ren",
+        "Yi-Fei Sheng",
+        "Jun-Yin Ye",
+        "Tian Xu",
+        "Fan-Ming Luo",
+        "Hao-Xin Lin",
+        "Yang Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27645",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.26663": {
+      "title": "Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams",
+      "authors": [
+        "Rong-Ching Chang",
+        "Hao-Chuan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26663",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.26747": {
+      "title": "SkillPrivus: Uncovering PRIVacy of USe Harms in Agentic Skills",
+      "authors": [
+        "Mariana Fernandez-Espinosa",
+        "Ivoline Ngong",
+        "Keerthiram Murugesan",
+        "Karthikeyan Natesan Ramamurthy"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26747",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.25086": {
+      "title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
+      "authors": [
+        "William Fleshman",
+        "Joseph Lucas"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25086",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.27094": {
+      "title": "Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation",
+      "authors": [
+        "M. Ahmadi Achachlouei"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27094",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.27462": {
+      "title": "On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act",
+      "authors": [
+        "Clara Punzi",
+        "Stefano Tramacere",
+        "Andrea Fedele",
+        "Sezer Kutluk",
+        "Roberto Pellungrini",
+        "Gizem Gezici",
+        "Paolo Baracco",
+        "Laura Castello",
+        "Eleonora Cusin",
+        "Eduardo Costa",
+        "Amedeo Giacovelli",
+        "Mario D'Almo",
+        "Fosca Giannotti",
+        "Dino Pedreschi",
+        "Marzio Di Vece"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27462",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.22189": {
+      "title": "SRED: Sparse Regional Evidence Distillation Across Magnifications in Whole-Slide Imaging",
+      "authors": [
+        "Zhiyuan Yang",
+        "Jiahao Cheng",
+        "Vincent Quoc-Huy Trinh",
+        "Mahdi S. Hosseini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.22189",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.25105": {
+      "title": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation",
+      "authors": [
+        "Xianzhe Fan",
+        "Chi-Pin Huang",
+        "Fu-En Yang",
+        "Jing Wang",
+        "Yecheng Wu",
+        "Yu-Cheng Chou",
+        "Johan Bjorck",
+        "Linxi \"Jim\" Fan",
+        "Jan Kautz",
+        "Yu-Chiang Frank Wang",
+        "Zhiding Yu",
+        "Hengshuang Zhao",
+        "Zhiqi Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25105",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.26734": {
+      "title": "INCISE: Training-Free In-Context Segmentation of Surgical Videos",
+      "authors": [
+        "Yifan Xu",
+        "Bofang Zheng",
+        "Guangyu Meng",
+        "Nishchal Sapkota",
+        "Xianshi Ma",
+        "Xu Cao",
+        "Tianjiao Yu",
+        "Danny Z Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26734",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.26764": {
+      "title": "TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos",
+      "authors": [
+        "Jackson Codd",
+        "Haoyu Li",
+        "Xianyi Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26764",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.26992": {
+      "title": "Geo-Force: A Theory of Force Sensing from Object Geometry",
+      "authors": [
+        "Abdullah Ayad"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26992",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.27017": {
+      "title": "Real-Time On-Drone Hyperspectral Anomaly Detection for Wilderness Search and Rescue",
+      "authors": [
+        "Jacqueline Liu",
+        "Gyabaah Kyere",
+        "Chengyan Liu",
+        "Kenneth Chiu",
+        "Lynn Marie",
+        "Church",
+        "Sean Gleason",
+        "Jayson Boubin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27017",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27050": {
+      "title": "Towards Text-Mask Consistency in Medical Image Segmentation",
+      "authors": [
+        "Jie Gui",
+        "Hang Tu",
+        "Wen Sha",
+        "Xiuquan Du"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27050",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27241": {
+      "title": "WINSO: A Large-Size Very-High-Resolution Remote Sensing Dataset for Wind Turbine Detection and Solar Panel Segmentation",
+      "authors": [
+        "Di Wang",
+        "Ke Li",
+        "Zhaokun Li",
+        "Weiping Ni",
+        "Junzheng Wu",
+        "Yahu Liu",
+        "Quan Wang",
+        "Xinbo Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27241",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27344": {
+      "title": "Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models",
+      "authors": [
+        "Yongkang He",
+        "Xiaofen Xing",
+        "Xiangmin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27344",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.27383": {
+      "title": "PanoUAV-Track: Full-Spherical UAV Visual Tracking in the Wild",
+      "authors": [
+        "Bingyu Li",
+        "Lichang Yang",
+        "Zhiyuan Zhao",
+        "Junyu Gao",
+        "Xuelong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27383",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.27541": {
+      "title": "From Tokens to Pixels: Training-Free Guided Upsampling of Frozen CARL Features for Hyperspectral Imaging",
+      "authors": [
+        "Dominik Fromme",
+        "Ellen Markowski",
+        "Tim Streckert",
+        "Jörg Thiem"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27541",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2611.27542": {
+      "title": "When Visually Rich Documents Meet Multi-Vector Retrieval for Region-level Retrieval-Augmented Generation",
+      "authors": [
+        "Xu Yuan",
+        "Liangbo Ning",
+        "Yujuan Ding",
+        "Qing Li",
+        "Wenqi Fan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27542",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27854": {
+      "title": "DGC-Net: A Depth-Geometric Conditioning Network for Projection-Supervised OCTA Segmentation",
+      "authors": [
+        "Lucas Santiago",
+        "Bisheng Wang",
+        "Jaime S. Cardoso",
+        "Tomás Ribeiro"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27854",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27881": {
+      "title": "Interpretable Tissue Architecture Complements Pathology Foundation Models",
+      "authors": [
+        "Zeeshan Shahid",
+        "Hammam M. AlGhamdi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27881",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.24938": {
+      "title": "Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models",
+      "authors": [
+        "Yupeng Zheng",
+        "Chaoyue Li",
+        "Linbo Wang",
+        "Xiang Li",
+        "Yuhang Zheng",
+        "Xiaotong Su",
+        "Songen Gu",
+        "Yichen Zhang",
+        "Zebin Xing",
+        "Shuai Tian",
+        "Jingxiang Guo",
+        "Jing Li",
+        "Zhiyong Zhao",
+        "Zhongpu Xia",
+        "Qichao Zhang",
+        "Haoran Li",
+        "Shuicheng Yan",
+        "Dongbin Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24938",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26706": {
+      "title": "Latent Space Planning with Sequential Monte Carlo",
+      "authors": [
+        "Hrishikesh Viswanath",
+        "Anindita Ghosh",
+        "Uttaran Bhattacharya",
+        "Aniket Bera"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26706",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26916": {
+      "title": "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning",
+      "authors": [
+        "Kheri Hughes",
+        "Qasim Ali",
+        "Nikash Bhardwaj",
+        "Owen Akhibi",
+        "Niresh Dravin",
+        "Vivek Sharma",
+        "Sam Cho",
+        "Ethan Lee",
+        "Paul Luo",
+        "Sunny Yu",
+        "Jonathan Victor",
+        "Amanda Young",
+        "Michael Cho",
+        "Ademi Adeniji",
+        "Vincent Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26916",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26969": {
+      "title": "RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics",
+      "authors": [
+        "Zhiyuan Li",
+        "Rui Heng Yang",
+        "Xuan Zhao",
+        "Amir Rasouli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26969",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.27011": {
+      "title": "FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models",
+      "authors": [
+        "Shuai Peng",
+        "Yongkai Liao",
+        "Yuxin Cheng",
+        "Haoyuan Wang",
+        "Jian Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27011",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.27379": {
+      "title": "A Lightweight Method for Validating Simulated LiDAR Configurations Based on Point Density over Distance",
+      "authors": [
+        "Benedikt Degenstein",
+        "Michael Spengler",
+        "Julian Stähler",
+        "Carsten Markgraf"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27379",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.27633": {
+      "title": "Instant-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Compact Geometry and a Bounded Single-Reference-Frame Map",
+      "authors": [
+        "Xinrui Wang",
+        "Ziwei Lan",
+        "Wenbin He",
+        "Mingjing Yang",
+        "Yihan Zhang",
+        "Yilin Liu",
+        "Peiji Chen",
+        "Wenxin Li",
+        "Shuyi Jiang",
+        "Yubin Lan",
+        "Weiguang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27633",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.27797": {
+      "title": "EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection",
+      "authors": [
+        "Yingting Zhou",
+        "Yuyin Zhou",
+        "Yongliang Wang",
+        "Haoran Li",
+        "Dongbin Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27797",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.27967": {
+      "title": "Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design",
+      "authors": [
+        "Haoyang Wang",
+        "Weibo Gao",
+        "Zhengxiong Li",
+        "Lingfeng Tao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27967",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.27174": {
+      "title": "\"More Than You Expect!\": Leakage-Abuse Attacks on Encrypted Vector Search",
+      "authors": [
+        "Yang Zhang",
+        "Ruiqi He",
+        "Xiaoqian Sun",
+        "Siyi Lv",
+        "Zheli Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27174",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.27270": {
+      "title": "Suspected Until Inspected: Neuro-Symbolic Detection of Broken Access Control in Server-Side Web Applications",
+      "authors": [
+        "Chengyao Yang",
+        "Zifeng Kang",
+        "Dongqi Han",
+        "Shihong Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27270",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.27410": {
+      "title": "Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative Entropy and Runtime Verification",
+      "authors": [
+        "Ali Yousefi",
+        "Nikos Komninos",
+        "Hafizul Asad"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27410",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.27426": {
+      "title": "Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs",
+      "authors": [
+        "Feng Huang",
+        "Qiang Huang",
+        "Yue Gao",
+        "Mei Zhang",
+        "Bin Liu",
+        "Lihua Ju",
+        "Xinhao Wei",
+        "Yongfeng Huang",
+        "Yu Qing",
+        "Yunqi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27426",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.27460": {
+      "title": "Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based Construction Regulation Knowledge",
+      "authors": [
+        "Yingyan He"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27460",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.25302": {
+      "title": "Whose Safety? Addressing Anti-Blackness in the Age of AI Safety",
+      "authors": [
+        "Mírian Silva",
+        "Serena Oduro"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25302",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.27260": {
+      "title": "No Perfect Guardrail & No Perfect Guard: On the Decidability of Output Policies for Large Language Models",
+      "authors": [
+        "Ahmed Amer",
+        "Loren Kinczel",
+        "Darrell D. E. Long"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27260",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LO"
+      ]
+    },
+    "2611.27533": {
+      "title": "Standard-Anchored Delegation in Teachers' Use of Generative AI",
+      "authors": [
+        "Muhammad Saleh Farooq",
+        "Muhammad Ahmad Khan",
+        "Muhammad Jon Raza"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27533",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.27624": {
+      "title": "Points, Not Pixels: Keypoints, Masks and Oblique Geometry for Floating-Roof Tank Fill Estimation from Overhead Imagery",
+      "authors": [
+        "Mohd Shahid Kaleem",
+        "Mohd Hozaifa Khan",
+        "Maaz Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27624",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.27910": {
+      "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+      "authors": [
+        "Aadharsh Kannan",
+        "Robert Bruckner",
+        "Philip A. Bernstein"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27910",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2611.27233": {
+      "title": "LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference",
+      "authors": [
+        "Hao Zhang",
+        "Bin Xiao",
+        "Kefeng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27233",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.27141": {
+      "title": "Dynamic Memory-enhanced Pattern Relevance Prediction for Long-tailed Graph Classification",
+      "authors": [
+        "Jiawei Chen",
+        "Wenjun Wang",
+        "Huaming Wu",
+        "Wei Yu",
+        "Jun Wang",
+        "Qiyao Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27141",
+      "categories": [
+        "cs.LG"
+      ]
+    }
+  }
+}

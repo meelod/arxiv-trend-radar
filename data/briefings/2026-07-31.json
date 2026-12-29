@@ -1,0 +1,896 @@
+{
+  "date": "2026-07-31",
+  "paper_count": 529,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "529 new papers, with concentrated work on coding agents and software engineering",
+  "executive_overview": "529 papers were announced across 46 primary categories, led by cs.LG (114), cs.CV (107) and cs.CL (65). The other concentrated groups today are medical image and chest X-ray and imitation learning and video generation. The closest match to the listed interests is “Scaling, Lock-In, and Proxy Compliance: A Political Economy of Responsible AI”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "46 papers. Distinctive terms: coding agents, software engineering, workflows, execution, effort. Closest to the center of the group: AgentS4D: Benchmarking Runtime Risks across the Execution Lifecycle of LLM-Based… (2607.27294): “We introduce AgentS4D, a sandboxed benchmark for lifecycle-wide runtime safety evaluation.” An Empirical Study of Coordination Mode as the First-Class Citizen in From-Scratch… (2607.27877): “We introduce multi-agent from-scratch evaluation benchmark, MSEval, evaluating multi-agent coding on real-world tasks.”",
+      "paper_ids": [
+        "2607.27294",
+        "2607.27877",
+        "2607.27677",
+        "2607.22917",
+        "2607.27429",
+        "2607.28037"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Medical image and chest X-ray",
+      "summary": "40 papers. Distinctive terms: medical image, chest X-ray, clinical, disease, classification. Closest to the center of the group: MedXplore: Towards Reliable and Unbiased Generalized Category Discovery in Medical Imaging (2607.27620): “To address this issue, we propose MedXplore, a unified framework for reliable and unbiased medical GCD, optimizing from both perceptual and decision levels.” CXR-Retrieve: Compositional Text-to-Image Retrieval in Chest Radiography (2607.27779): “This creates an objective mismatch: a model may retrieve images related to words in the query while failing to satisfy the full clinical constraint, especially for conjunctions and negations such as \"atelectasis and no pneumonia.\" We introduce CXR-Retrieve, a…”",
+      "paper_ids": [
+        "2607.27620",
+        "2607.27779",
+        "2607.27856",
+        "2607.28538",
+        "2607.28687",
+        "2607.27806"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Imitation learning and video generation",
+      "summary": "28 papers. Distinctive terms: imitation learning, video generation, manipulation, motion, object. Closest to the center of the group: EgoGenesis: Egocentric World-Action Modeling with Online Anchored Projective Memory and… (2607.28243): “We present \\method, an egocentric world-action simulator that synthesizes controllable, high-quality manipulation videos to expand scarce real-world training data. \\method{} builds on a pretrained video generation prior and introduces two geometry-aware…” LeapBot-WA: World-Anchor Action Models via Predictive Latent Alignments (2607.23969): “In this paper, we propose LeapBot-WA, which establishes a novel Predictive-Latent paradigm for WAMs by operationalizing the Joint-Embedding Predictive Architecture (JEPA) as a World-Anchor.”",
+      "paper_ids": [
+        "2607.28243",
+        "2607.23969",
+        "2607.27549",
+        "2607.28625",
+        "2607.28391",
+        "2607.28596"
+      ],
+      "size": 28
+    },
+    {
+      "name": "Gaussian Splatting and mesh reconstruction",
+      "summary": "44 papers. Distinctive terms: Gaussian Splatting, mesh reconstruction, geometric, geometry, rendering. Closest to the center of the group: Convolutional Neural Shading for High-Quality 3D Reconstruction from Multi-View Images (2607.28132): “We propose a convolutional neural shading (CNS), a novel pipeline to reconstruct high-quality 3D shapes from multi-view images.” Articulated Object Reconstruction from Rest-State Observation (2607.27749): “We introduce a rest-state formulation that reconstructs articulated objects from a single closed configuration, an inherently ill-posed setting where geometry, semantics, and motion priors compensate for the absence of motion cues.”",
+      "paper_ids": [
+        "2607.28132",
+        "2607.27749",
+        "2607.28320",
+        "2607.28675",
+        "2607.28164",
+        "2607.28032"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Reinforcement learning and mathematical reasoning",
+      "summary": "34 papers. Distinctive terms: reinforcement learning, mathematical reasoning, verifiable rewards, RL, policy optimization. Closest to the center of the group: Kalman Meets Curriculum: Efficient Dynamic Prompt Selection for Adaptive RL Finetuning (2607.27610): “To address these issues, we propose a Kalman-Guided Prompt Selection method (KGPS), which reformulates prompt selection as a dynamic state estimation problem rather than static difficulty prediction.” Contrastive Reinforced Policy Optimization via Privileged Self-Distillation (2607.28026): “To tackle these challenges, we introduce Contrastive Reinforced Policy Optimization (CRPO), which reformulates agentic OPSD from a contrastive learning perspective.”",
+      "paper_ids": [
+        "2607.27610",
+        "2607.28026",
+        "2607.27787",
+        "2607.28076",
+        "2607.28582",
+        "2607.27973"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.28023",
+      "title": "Scaling, Lock-In, and Proxy Compliance: A Political Economy of Responsible AI",
+      "plain_english": "We develop a sequential political-economy model in which an AI vendor chooses auditability and substantive mitigation, a deployer monitors after adoption while facing switching costs, and enforcement depends on verifiable evidence.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 529 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.28410",
+      "title": "Can Large Language Models Execute Parent Orders?",
+      "plain_english": "To overcome these limitations, we present the first systematic study of large language models (LLMs) for parent-order execution. Experiments on Shenzhen Stock Exchange Level-1 data show that PACE outperforms TWAP, Almgren-Chriss, and learning-based baselines, exceeding the strongest baseline by 0.65 bps.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 529 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.28041",
+      "title": "When AI Does the Work, What Is Learning For? Post-Instrumental Learning and the Risk of Capacity Dissolution",
+      "plain_english": "This article develops a different answer.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 529 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.28617",
+      "title": "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+      "plain_english": "In this paper, we introduce Artificial Intelligence System Prompt Assurance (AISPA), a user-centric framework for systematically auditing system prompts in AI systems. Fourth, despite this progress, problematic instructions remain pervasive: roughly 40% of products contain at least one instruction that works against user interests, and protective and problematic instructions frequently coexist within the same prompt.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 529 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.27942",
+      "title": "Scaling LLM-Driven Multi-Agent Systems: Design Principles and Architectural Scalability Analysis",
+      "plain_english": "We first distill four design principles for scalable MAS architectures from a structured analysis of prior work: simplicity, elastic feedback, sequential workflows with optional loops, and summary-based communication.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 529 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.27623",
+      "title": "An Exploration Graph with Continuous Refinement for Efficient Multimedia Retrieval",
+      "plain_english": "This paper presents a \"continuous refining Exploration Graph\" (crEG), a novel approach for rapidly constructing a compact exploration graph with state-of-the-art search performance.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 529 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.28127",
+      "title": "FinSMART: Financial Sentiment Analysis for Algorithmic Trading through Market-Aligned Reinforcement Learning",
+      "plain_english": "To address this limitation, we introduce FinSMART, the first market-aligned reinforcement learning framework for financial sentiment analysis, which directly optimizes sentiment signals using realized market outcomes. Experimental results demonstrate that FinSMART significantly outperforms existing state-of-the-art methods in profitability, risk-adjusted performance, and sentiment signal quality, improving cumulative trading returns by 220% over the strongest baseline.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 529 papers that day for Markets.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2607.24787",
+      "title": "SpecPrefetch: Parameter-Efficient Expert Prefetching for Sparse MoE Foundation Models",
+      "plain_english": "To address this bottleneck, we propose SpecPrefetch, a parameter-efficient prefetching framework for offloaded MoE inference. On a Snapdragon 8 Elite device, SpecPrefetch further improves decoding throughput by up to \\(20%\\) over a compute-optimized offloading runtime, demonstrating practical benefits for storage-constrained MoE deployment.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 529 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.27677",
+      "one_liner": "This paper introduces the ProofAgent Index (PAI), a governance readiness index for AI agents."
+    },
+    {
+      "arxiv_id": "2607.27881",
+      "one_liner": "We present RoboBRIDGE, a modular framework that provides an orchestration layer over five coordinated modules, namely Monitor, Perceptor, Planner, Controller, and Robot Interface, to compose robust robotic agents from off-the-shelf…"
+    },
+    {
+      "arxiv_id": "2607.28397",
+      "one_liner": "In this work, we introduce a GLM-based retriever and investigate the comparative strengths of GLM-based, GNN-based, and traditional vector-search-based retrievers in single- and multi-hop RAG settings, and with a particular focus on…"
+    },
+    {
+      "arxiv_id": "2607.27959",
+      "one_liner": "Therefore, in this work, we propose an automated fine-grained multimodal quintuple dataset construction pipeline and a novel two-stage fine-grained multimodal fine-tuning strategy."
+    },
+    {
+      "arxiv_id": "2607.27782",
+      "one_liner": "Building on this insight, we introduce RedFlow, an offline post-training method for flow-matching VLA policies."
+    },
+    {
+      "arxiv_id": "2607.27310",
+      "one_liner": "Objectives: This study introduces TrustChain-Review, a framework that combines verifiable evidence, strategic incentives, and risk-sensitive governance to support more trustworthy code review."
+    },
+    {
+      "arxiv_id": "2607.28150",
+      "one_liner": "In this paper, we propose to mitigate the network bottleneck by selectively transferring essential KV cache entries across the two stages."
+    },
+    {
+      "arxiv_id": "2607.27547",
+      "one_liner": "This paper argues that the existing frameworks for AI literacy, which are dominated by technical competency and responsible-use principles, are insufficient because they enforce a \"consumer\" orientation toward AI rather than fostering…"
+    }
+  ],
+  "paper_index": {
+    "2607.22917": {
+      "title": "Agent Team Work Zone: An Automated, Persistent Workspace for Long-Lived Claude Code Agent Teams",
+      "authors": [
+        "Shouren Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22917",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2607.24787": {
+      "title": "SpecPrefetch: Parameter-Efficient Expert Prefetching for Sparse MoE Foundation Models",
+      "authors": [
+        "Jinwei Kong",
+        "Runqi Meng",
+        "Fanyi Wang",
+        "Wentao Qiu",
+        "Haotian Hu",
+        "Yongjian Zhou",
+        "Zhenhua Ge"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24787",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.27549": {
+      "title": "Cross-Embodiment Transfer via Behavior-Aligned Representations",
+      "authors": [
+        "Ajay Sridhar",
+        "Jensen Gao",
+        "Jonathan Yang",
+        "Jean Mercat",
+        "Suneel Belkhale",
+        "Dorsa Sadigh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27549",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2607.27610": {
+      "title": "Kalman Meets Curriculum: Efficient Dynamic Prompt Selection for Adaptive RL Finetuning",
+      "authors": [
+        "Haodong Zhu",
+        "Yangyang Ren",
+        "Yanjing Li",
+        "Sheng Xu",
+        "Haiguang Liu",
+        "Linlin Yang",
+        "Baochang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27610",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.27787": {
+      "title": "LoRA Scaffolded Policy Optimization (LSPO): A Sampling-Time Low-Rank Scaffold for Recovering Reinforcement-Learning Gradient on Zero-Reward Cliff Prompts",
+      "authors": [
+        "Ken Ding"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27787",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2607.27973": {
+      "title": "TAPO: Transition-Aware Policy Optimization for LLM Agents",
+      "authors": [
+        "Cong Li",
+        "Peixi Peng",
+        "Yisen Zhao",
+        "Xinyu Hu",
+        "Shudong Liu",
+        "Zhan Su",
+        "Zhuojian Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27973",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2607.28037": {
+      "title": "ClawTrack: Towards Trace-Level Evaluation and Improvement of Real-World Autonomous Agents",
+      "authors": [
+        "Xingjian Wu",
+        "Xuhang Zhu",
+        "Xingchen Liu",
+        "Junlin Liu",
+        "Jianing Wang",
+        "Linsen Guo",
+        "Xiaoyu Li",
+        "Xuezhi Cao",
+        "Xunliang Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28037",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.28127": {
+      "title": "FinSMART: Financial Sentiment Analysis for Algorithmic Trading through Market-Aligned Reinforcement Learning",
+      "authors": [
+        "Giorgos Iacovides",
+        "Wuyang Zhou",
+        "Danilo Mandic"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28127",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "q-fin.ST",
+        "q-fin.TR"
+      ]
+    },
+    "2607.28538": {
+      "title": "ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs",
+      "authors": [
+        "Ruman Wang",
+        "Hangting Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28538",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2607.28582": {
+      "title": "β-OPSD: Deriving with Policy Optimization, Training with Self-Distillation",
+      "authors": [
+        "Jiawei Xu",
+        "Minghui Liu",
+        "Juzheng Zhang",
+        "Tom Goldstein",
+        "Furong Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28582",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.28410": {
+      "title": "Can Large Language Models Execute Parent Orders?",
+      "authors": [
+        "Zane Shen",
+        "Xinli Xu",
+        "Guangyi Zhang",
+        "Jialong Chen",
+        "Jinsong Zhou",
+        "Cong Chen",
+        "Guibao Shen",
+        "Dongyu Yan",
+        "Luozhou Wang",
+        "Zhen Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28410",
+      "categories": [
+        "cs.CE",
+        "cs.CL",
+        "q-fin.TR"
+      ]
+    },
+    "2607.27620": {
+      "title": "MedXplore: Towards Reliable and Unbiased Generalized Category Discovery in Medical Imaging",
+      "authors": [
+        "Jianwei He",
+        "Kailin Lyu",
+        "Junhao Dong",
+        "Long Xiao",
+        "Wenjie Hou",
+        "Jingze Lu",
+        "Di Wu",
+        "Lin Shu",
+        "Jie Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27620",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.27749": {
+      "title": "Articulated Object Reconstruction from Rest-State Observation",
+      "authors": [
+        "Daeun Lee",
+        "Jaeah Lee",
+        "Woosung Kim",
+        "Haebeom Jung",
+        "Jaesik Park"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27749",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2607.27779": {
+      "title": "CXR-Retrieve: Compositional Text-to-Image Retrieval in Chest Radiography",
+      "authors": [
+        "Tomer Erez",
+        "Moshe Kimhi",
+        "Chaim Baskin",
+        "Ehud Rivlin"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27779",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.27806": {
+      "title": "LoMeVQA: A Comprehensive Benchmark for Longitudinal Medical VQA",
+      "authors": [
+        "Zhilin Wu",
+        "Zhangkai Ni",
+        "Chengmei Yang",
+        "Longzhen Yang",
+        "Yihang Liu",
+        "Ying Wen",
+        "Lianghua He"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27806",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.27959": {
+      "title": "FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval",
+      "authors": [
+        "Bohan Hou",
+        "Haoqiang Lin",
+        "Xuemeng Song",
+        "Haokun Wen",
+        "Meng Liu",
+        "Yupeng Hu",
+        "Xiangyu Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27959",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ]
+    },
+    "2607.28032": {
+      "title": "Split and Drive: Dual-Axis Disentanglement for Real-Time Gaussian Head Avatars",
+      "authors": [
+        "MD Wahiduzzaman Khan",
+        "Mingshan Jia",
+        "Xiaolin Zhang",
+        "En Yu",
+        "Kaska Musial-Gabrys"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28032",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28132": {
+      "title": "Convolutional Neural Shading for High-Quality 3D Reconstruction from Multi-View Images",
+      "authors": [
+        "Juheon Hwang",
+        "Taewan Kim",
+        "Heeseok Oh",
+        "Jiwoo Kang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28132",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28164": {
+      "title": "S-Avatar: Diffusion-Guided Gaussian Head Avatars from a Single Image",
+      "authors": [
+        "Hail Song",
+        "Seokhwan Yang",
+        "Jiwon Yang",
+        "Woojin Cho",
+        "Woontack Woo"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28164",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2607.28243": {
+      "title": "EgoGenesis: Egocentric World-Action Modeling with Online Anchored Projective Memory and Action-3D RoPE",
+      "authors": [
+        "Zexuan Yan",
+        "Yuzhou Wu",
+        "Yue Ma",
+        "Zonghang He",
+        "Kaibo Yin",
+        "Xiaobing Tu",
+        "Yinggui Wang",
+        "Jinkui Ren",
+        "Xiantao Zhang",
+        "Shijian Wang",
+        "Jinghong Liu",
+        "Linfeng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28243",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2607.28320": {
+      "title": "AdaAnchor4D: Anchor-Conditioned Spatiotemporal Feature Aggregation for Monocular UAV 4D Reconstruction",
+      "authors": [
+        "Peiyi Xu",
+        "Junpeng Zhang",
+        "Guanbin Li",
+        "Ronghua Shang",
+        "Mingtao Feng",
+        "Le Dong",
+        "Weisheng Dong",
+        "Guangming Shi",
+        "Jie Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28320",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28625": {
+      "title": "ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine",
+      "authors": [
+        "Yukang Cao",
+        "Haozhe Xie",
+        "Beichen Wen",
+        "Runmao Yao",
+        "Yinghao Liu",
+        "Yue Huang",
+        "Zhichao Liao",
+        "Yunxiang Wang",
+        "Haiheng Liu",
+        "Xingshun Tian",
+        "Dawei Su",
+        "Long Zhuo",
+        "Dacheng Tao",
+        "Xiaogang Wang",
+        "Liang Pan",
+        "Ziwei Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28625",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28150": {
+      "title": "SmartGen: Seamless Disaggregated LLM Inference with Selective KV Cache Transfer",
+      "authors": [
+        "Xuchuan Luo",
+        "Jiacheng Shen",
+        "Xin Wang",
+        "Yangfan Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28150",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2607.23969": {
+      "title": "LeapBot-WA: World-Anchor Action Models via Predictive Latent Alignments",
+      "authors": [
+        "Pei Liu",
+        "Nan Zheng",
+        "Lang Zhang",
+        "Daojie Peng",
+        "Yanan Zhang",
+        "Feilong Kong",
+        "Mingyue Feng",
+        "Jiachao Liu",
+        "Yaonong Wang",
+        "Qifeng Chen",
+        "Jun Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23969",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.27881": {
+      "title": "RoboBRIDGE: A Modular Framework for Bridging Policies to Robust Real-World Robotic Agents",
+      "authors": [
+        "Sihyung Yoon",
+        "Minjong Yoo",
+        "Sanghyun Ahn",
+        "Seojeong Choi",
+        "Honguk Woo"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27881",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2607.28596": {
+      "title": "FA-RDP: A Frequency-Adaptive Reactive Diffusion Policy for Contact-Rich Manipulation",
+      "authors": [
+        "Lifeng Zhuo",
+        "Wendi Chen",
+        "Han Xue",
+        "Shirun Tang",
+        "Jun Lv",
+        "Cewu Lu",
+        "Chuan Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28596",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.27294": {
+      "title": "AgentS4D: Benchmarking Runtime Risks across the Execution Lifecycle of LLM-Based Workspace Agents",
+      "authors": [
+        "Jiajun Zhou",
+        "Zhaoxuan Ke",
+        "Jihang Ye",
+        "Xuanze Chen",
+        "Shanqing Yu",
+        "Qi Xuan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27294",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.27310": {
+      "title": "TrustChain-Review: A Risk-Adaptive Blockchain and Game-Theoretic Framework for Trustworthy AI-Assisted Code Review",
+      "authors": [
+        "Mohammad Naserameri"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27310",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.27623": {
+      "title": "An Exploration Graph with Continuous Refinement for Efficient Multimedia Retrieval",
+      "authors": [
+        "Nico Hezel",
+        "Kai Uwe Barthel",
+        "Konstantin Schall",
+        "Klaus Jung"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27623",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.27429": {
+      "title": "Auditing Emergent LLM-Agent Collaboration through Cooperation-Obligation Coupling",
+      "authors": [
+        "Zuyuan Zhang",
+        "Hanqing Yang",
+        "Carlee Joe-Wong",
+        "Tian Lan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27429",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2607.27677": {
+      "title": "Stop Shipping AI Agents on Faith: Capability Is Not Production Readiness",
+      "authors": [
+        "Fouad Bousetouane"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27677",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2607.27942": {
+      "title": "Scaling LLM-Driven Multi-Agent Systems: Design Principles and Architectural Scalability Analysis",
+      "authors": [
+        "Linus Sander",
+        "Fengjunjie Pan",
+        "Vahid Zolfaghari",
+        "Andre Schamschurko",
+        "Nenad Petrovic",
+        "Alois Knoll"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27942",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2607.27877": {
+      "title": "An Empirical Study of Coordination Mode as the First-Class Citizen in From-Scratch Multi-Agent Coding",
+      "authors": [
+        "Yanyu Ren",
+        "Yunfeng Bai",
+        "Xizheng Wang",
+        "Li Chen",
+        "Dan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27877",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2607.28023": {
+      "title": "Scaling, Lock-In, and Proxy Compliance: A Political Economy of Responsible AI",
+      "authors": [
+        "Florian A. D. Burnat",
+        "Brittany I. Davidson"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28023",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.GT",
+        "econ.TH"
+      ]
+    },
+    "2607.27547": {
+      "title": "AI Literacy: An Exercise in Power-Knowledge",
+      "authors": [
+        "Brady D. Lund",
+        "Zoë Abbie Teel"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27547",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2607.28617": {
+      "title": "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+      "authors": [
+        "Xiangning Lin",
+        "Shenzhe Zhu",
+        "Shu Yang",
+        "Zhenyu Zhang",
+        "Haoqian Zhang",
+        "Yipeng Zhao",
+        "Chengxuan Qian",
+        "Tianwei Wang",
+        "Ziheng Zhang",
+        "Zhenlong Yuan",
+        "Dingcheng Wang",
+        "Juncheng Wu",
+        "Yuan Si",
+        "Jiaxin Liu",
+        "Baolong Bi",
+        "Robert Mahari",
+        "Tobin South",
+        "Dazza Greenwood",
+        "Zexue He",
+        "Rishi Bommasani",
+        "Sophia Kazinnik",
+        "Andreas Haupt",
+        "Samuele Marro",
+        "Erik Brynjolfsson",
+        "Alex Pentland",
+        "Jiaxin Pei"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28617",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.28675": {
+      "title": "Meshy T2: Fast Native Mesh Generation with Flow Matching",
+      "authors": [
+        "Jiale Xu",
+        "Rendong Liang",
+        "Yuhao Long",
+        "Siyuan Shen",
+        "Zangyueyang Xian",
+        "Xiaofei Wu",
+        "Zeyi Xu",
+        "Yuanming Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28675",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ]
+    },
+    "2607.28687": {
+      "title": "Technological Advances in Detecting and Managing Cognitive Impairment in Older Adults: Trends, Challenges, and Future Directions",
+      "authors": [
+        "Mohammad Asif",
+        "Azizuddin Khan",
+        "Mohd Azam",
+        "Anurag Rajkumar Bombarde"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28687",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.ET"
+      ]
+    },
+    "2607.28391": {
+      "title": "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction",
+      "authors": [
+        "Lei Jin",
+        "Yiding Ma",
+        "Xin Zhang",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28391",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.27782": {
+      "title": "RedFlow: Redirect Failure into Action-level Corrections for Flow-matching VLA Policy",
+      "authors": [
+        "Zhengyang Yan",
+        "Junhao Li",
+        "Fangqi Zhu",
+        "Zijun Wang",
+        "Quanxin Shou",
+        "Yikun Miao",
+        "Xiaoyi Pang",
+        "Zicong Hong",
+        "Song Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27782",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2607.28397": {
+      "title": "GLM-RAG: Graph Language Models for Graph-Based Retrieval-Augmented Generation",
+      "authors": [
+        "Maya Arseven",
+        "Anette Frank",
+        "Beni Egressy",
+        "Johann Higl",
+        "Moritz Plenz"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28397",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2607.28041": {
+      "title": "When AI Does the Work, What Is Learning For? Post-Instrumental Learning and the Risk of Capacity Dissolution",
+      "authors": [
+        "Kai Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28041",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.27856": {
+      "title": "Benchmarking Large-Model Methods for Few-Shot Lesion Segmentation",
+      "authors": [
+        "Jinghong Liu",
+        "Yuchuan Deng",
+        "Fanping Liu",
+        "Meng Huang",
+        "Xirong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27856",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28026": {
+      "title": "Contrastive Reinforced Policy Optimization via Privileged Self-Distillation",
+      "authors": [
+        "Xingjian Wu",
+        "Junlin Liu",
+        "Xingchen Liu",
+        "Xuhang Zhu",
+        "Jianing Wang",
+        "Linsen Guo",
+        "Xiaoyu Li",
+        "Xuezhi Cao",
+        "Xunliang Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28026",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.28076": {
+      "title": "Group-Reflective Self-Distillation for Agentic Reinforcement Learning",
+      "authors": [
+        "Binbin Zheng",
+        "Zijun Xie",
+        "Guanqun Zhao",
+        "Enlei Gong",
+        "Xing Ma",
+        "Xiaoliang Fu",
+        "Zeyu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28076",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    }
+  }
+}

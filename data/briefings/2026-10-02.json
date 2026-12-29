@@ -1,0 +1,903 @@
+{
+  "date": "2026-10-02",
+  "paper_count": 1002,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,002 new papers, with concentrated work on robotic manipulation and motion generation",
+  "executive_overview": "1,002 papers were announced across 47 primary categories, led by cs.LG (266), cs.CV (179) and cs.CL (112). The other concentrated groups today are coding agents and execution feedback and reinforcement learning and policy optimization. The closest match to the listed interests is “Architecture Without an Architect? Global Governance of Artificial Intelligence in a Divided World”. 17 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and motion generation",
+      "summary": "56 papers. Distinctive terms: robotic manipulation, motion generation, success, geometry, physical. Closest to the center of the group: SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation (2610.02120): “We introduce SkeleWAM, a compact WAM that represents a manipulation scene as a sparse 3D skeleton composed of robot joints, object centers, and interaction points.” FRAM: Trajectory-Guided Visual Feature Selection for Compact Language-Conditioned Robot… (2609.30965): “In this work, we propose the Future Representation Action Model (FRAM), a small policy that explicitly links the future end-effector trajectory to the current visual input.”",
+      "paper_ids": [
+        "2610.02120",
+        "2609.30965",
+        "2610.01742",
+        "2610.00438",
+        "2610.01744",
+        "2610.00904"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Coding agents and execution feedback",
+      "summary": "56 papers. Distinctive terms: coding agents, execution feedback, harness, failures, skills. Closest to the center of the group: Safety in Self-Evolving Agents: A Survey (2610.00093): “We introduce SAVER, a transition-centered framework in which Substrate locates reusable influence, Adaptation captures how it changes, Violation identifies compromised safety attributes, Exposure marks where failures become observable, and Response assesses…” Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills (2610.01833): “We present a continuous evaluation framework combining outcome-level and process-level checks, applied to Revenue and Productivity variants of a Business Value Determination skill in an enterprise Value Aware Resiliency system.”",
+      "paper_ids": [
+        "2610.00093",
+        "2610.01833",
+        "2609.38143",
+        "2610.01073",
+        "2610.00972",
+        "2610.00980"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Reinforcement learning and policy optimization",
+      "summary": "47 papers. Distinctive terms: reinforcement learning, policy optimization, RL, behaviors, reward. Closest to the center of the group: T2SPO: Trajectory-to-Step Policy Optimization for Agentic Reinforcement Learning (2610.00388): “We introduce Trajectory-to-Step Policy Optimization (T2SPO), a method that uses past interaction trajectories to provide step-level feedback for policy learning.” Towards Optimal Policy Improvement (2610.01566): “We study policy improvement from first principles, defining optimal policy improvement as producing the best policy attainable in a single update under specified constraints.”",
+      "paper_ids": [
+        "2610.00388",
+        "2610.01566",
+        "2610.02198",
+        "2609.36812",
+        "2610.01413",
+        "2610.01260"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Clinical reasoning and answer correctness",
+      "summary": "45 papers. Distinctive terms: clinical reasoning, answer correctness, questions, auditing, corpus. Closest to the center of the group: A rubric landscape for evaluating clinical reasoning in large language models: what… (2610.01938): “We examine six dimensions: problem representation, temporal synthesis, differential and management reasoning, counterfactual reasoning, calibrated uncertainty, and reasoning faithfulness.” Can LLMs Reason Over Long Horizons? An Empirical Evaluation of Context Strategies for… (2610.00562): “We compare five context strategies (Full, Recent, Episodic, Semantic, and Hybrid) on MedLoCoMo across four open-weight LLMs, examining answer correctness, robustness to query-evidence distance, and abstention on questions with unsupported premises.”",
+      "paper_ids": [
+        "2610.01938",
+        "2610.00562",
+        "2610.00070",
+        "2610.00609",
+        "2610.01234",
+        "2610.00296"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Diffusion language models and speech recognition",
+      "summary": "56 papers. Distinctive terms: diffusion language models, speech recognition, downstream, multilingual, SLMs. Closest to the center of the group: Yo-ByT5: High-Fidelity Yorùbá Diacritic Restoration and Its Robustness to Quantization (2610.01634): “In this paper, we introduce Yo-ByT5, a byte-level Automatic Diacritic Restoration (ADR) model fine-tuned from ByT5-small.” Assessing the Impact of Language Disparity on Multilingual Linguistic Ability in Large… (2610.00540): “We evaluate base and post-trained models from six families on MultiBLiMP, a syntactic minimal-pair benchmark covering 101 languages, using four evaluation methods.”",
+      "paper_ids": [
+        "2610.01634",
+        "2610.00540",
+        "2610.01428",
+        "2610.01450",
+        "2610.00673",
+        "2610.01241"
+      ],
+      "size": 56
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.01716",
+      "title": "Architecture Without an Architect? Global Governance of Artificial Intelligence in a Divided World",
+      "plain_english": "The technology develops rapidly, crosses borders easily, and is shaped by actors whose resources and capabilities may rival those of states.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,002 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.01950",
+      "title": "MoE-CORE: Coordinated Expert Offloading and Residency for Memory-Constrained MoE Inference",
+      "plain_english": "We present MoE-CORE, a system that coordinates expert offloading and residency for memory-constrained MoE inference. Under an 84-GB NPU-memory cap, the best measured DeepSeek GSM8K configuration achieves a TPOT of 21.5 ms with approximate expert substitution and multi-token prediction (MTP) at depth 2.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,002 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.01345",
+      "title": "ARCCS: An Automated Regulatory Compliance Checking System",
+      "plain_english": "We present ARCCS, an end-to-end, automated, agentic, and regulation-agnostic Legal NLP system for compliance checking. Second, on an EU public-procurement benchmark comprising more than 1,200 individual rule checks, the system attains 98.8% accuracy in violation detection.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,002 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.01364",
+      "title": "LLM-Driven Multi-Agent Control for Skill-Based Smart Manufacturing",
+      "plain_english": "We propose a solution in which each factory module is paired with a dedicated LLM-based agent and an MCP tool server that exposes the module's skills via OPC UA method calls, with agents coordinating over MQTT and grounded by real-time updates of the factory state. The monolithic and peer-to-peer architectures both achieve the highest mean solve rate (93%), while the orchestrator uniquely resolves a silent conveyor-belt fault in all ten runs by autonomously rerouting plates around the blocked segment.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,002 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.01897",
+      "title": "Shared Models, Selective Trading, and Order Flow",
+      "plain_english": "We study whether the diversity of language models installed in a trading population carries over to the orders that reach the market. Within an event, the change reallocates on average 21% of active decisions across families in the main sample and 14% in the replication.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,002 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.01767",
+      "title": "A Matryoshka Hierarchical RAG for Efficient Multi-Hop Question Answering",
+      "plain_english": "To reduce it while maintaining retrieval quality, we present MatRAG, a hierarchical framework that combines RAG systems with Matryoshka Representation Learning (MRL). MatRAG outperforms its strongest competitors in terms of retrieval quality; furthermore, it reduces indexing costs by avoiding KG construction and LLM-based summarization, and lowers query-time costs through dimension-aware similarity.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,002 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.01231",
+      "title": "Judgement in the Age of Jev: From Evaluation Scarcity to Evaluation Abundance",
+      "plain_english": "This perspective examines a further possibility: that machine evaluation itself becomes inexpensive enough to be deployed routinely and at scale.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,002 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.00173",
+      "title": "Price Discovery at the Boundary of Contractual Decidability: Terminal-Value Gaps, Trading Availability, and Venue Finality on Kalshi",
+      "plain_english": "Its upstream lifecycle and decidability clocks are specified in Papers 7.1 and 7.3.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,002 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.01064",
+      "one_liner": "We introduce JOINGR, a join-aware table retrieval method that treats the database join graph as the retrieval space."
+    },
+    {
+      "arxiv_id": "2610.00317",
+      "one_liner": "We introduce DriftOPD, a teacher-free, rollout-free framework for sequence-level on-policy distillation of continuous VLA action experts."
+    },
+    {
+      "arxiv_id": "2610.00183",
+      "one_liner": "Polymarket distinguishes oracle adjudication, adapter consumption, Conditional Tokens payout recording, technical redeemability, and optional holder redemption."
+    },
+    {
+      "arxiv_id": "2610.00913",
+      "one_liner": "To address this limitation, we introduce eRLT, which constructs an effective state representation by routing task-specific action-relevant information across both tokens and layers of the frozen VLA."
+    },
+    {
+      "arxiv_id": "2610.01027",
+      "one_liner": "In this paper, we present LawCompass, an evidence-grounded legal assistant that navigates the transition from standard Legal QA to multi-agent deep research."
+    },
+    {
+      "arxiv_id": "2610.00905",
+      "one_liner": "To address this gap,we conducted an empirical study to understand the issues that practitioners encounter when developing and using open-source LLM-based MAS, the possible causes of these issues, and potential solutions."
+    },
+    {
+      "arxiv_id": "2610.01265",
+      "one_liner": "In this paper, we identify and exploit Cross-Asymmetry--a structural alignment between the algorithmic workload skew of MoE routing and the physical disparity of heterogeneous hardware."
+    },
+    {
+      "arxiv_id": "2610.01646",
+      "one_liner": "To address this gap, we introduce the data composition problem: organizing a fragmented, heterogeneous lake into meaningful relations, agnostic of any particular analytical task so that the resulting organization can serve as a common…"
+    }
+  ],
+  "paper_index": {
+    "2610.00070": {
+      "title": "Measuring Human-Like Bias in LLMs? A Critique of Human-Derived Bias Constructs in LLM Evaluation",
+      "authors": [
+        "Antonela Tommasel",
+        "Markus Schedl"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00070",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.00093": {
+      "title": "Safety in Self-Evolving Agents: A Survey",
+      "authors": [
+        "Jiahao Chen",
+        "Zhou Feng",
+        "Oubo Ma",
+        "Yichen Yan",
+        "Ruixiao Lin",
+        "Hangtao Zhang",
+        "Linkang Du",
+        "Hengyu An",
+        "Yong Yang",
+        "Jun Liu",
+        "Junhao Li",
+        "Naen Xu",
+        "Chunyi Zhou",
+        "Yuan Su",
+        "Zehao Jin",
+        "Qianli Ma",
+        "Leyi Qi",
+        "Yiming Wang",
+        "Zhe Ma",
+        "Yuwen Pu",
+        "Mengyao Du",
+        "Yuanyi Song",
+        "Enhao Huang",
+        "Zhihui Fu",
+        "Jun Wang",
+        "Jinfeng Li",
+        "Yuefeng Chen",
+        "Hui Xue",
+        "Yiming Li",
+        "Tianyu Du",
+        "Shouling Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00093",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2610.00173": {
+      "title": "Price Discovery at the Boundary of Contractual Decidability: Terminal-Value Gaps, Trading Availability, and Venue Finality on Kalshi",
+      "authors": [
+        "Maksym Nechepurenko"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00173",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2610.00183": {
+      "title": "Two Models of Event Finality: Functional Alignment, Contestability, and Empirical Comparability on Polymarket and Kalshi",
+      "authors": [
+        "Maksym Nechepurenko"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00183",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2609.36812": {
+      "title": "Diffusion Policy Improvement with Proposal-Conditioned Refinement Flows",
+      "authors": [
+        "Junhyun Ha",
+        "Juho Lee",
+        "Byoungwoo Park"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36812",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2609.38143": {
+      "title": "Learning Meta-Skills for Agent Harness Design in Test-Time AI4AI",
+      "authors": [
+        "Cheng Qian",
+        "Kunlun Zhu",
+        "Beibin Li",
+        "Zhenhailong Wang",
+        "Heng Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38143",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.00388": {
+      "title": "T2SPO: Trajectory-to-Step Policy Optimization for Agentic Reinforcement Learning",
+      "authors": [
+        "Bo-Wen Zhang",
+        "Junwei He",
+        "Maoqi Liu",
+        "Feiran Li",
+        "Song-Lin Lv",
+        "Wentao Ma",
+        "Rongyi Lin",
+        "Shuhan Zhong",
+        "Lan-Zhe Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00388",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2610.00562": {
+      "title": "Can LLMs Reason Over Long Horizons? An Empirical Evaluation of Context Strategies for Longitudinal Clinical Reasoning",
+      "authors": [
+        "Taye Akinrele",
+        "Noorbakhsh Amiri Golilarz",
+        "Subash Neupane",
+        "Sudip Mittal",
+        "Shahram Rahimi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00562",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.01260": {
+      "title": "PROMO: Preference-conditioned Multi-Objective Reinforcement Learning for Quadrupedal Robots",
+      "authors": [
+        "Amr Mousa",
+        "Rifny Rachman",
+        "Neil Karavis",
+        "Michele Caprio",
+        "Richard Allmendinger"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01260",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.HC",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.01413": {
+      "title": "Optimal Transport Meets Reinforcement Learning: A Survey",
+      "authors": [
+        "Yujie Zhu",
+        "Charles A. Hepburn",
+        "Matthew Thorpe",
+        "Giovanni Montana"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01413",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.01428": {
+      "title": "Generalization Is Stability, Not Accuracy: Multi-Axis Evaluation of LLMs",
+      "authors": [
+        "Nagham Omar",
+        "Mahmoud Jabarin",
+        "Maya Rozenshtein",
+        "Rom Himelstein",
+        "Avi Mendelson",
+        "Amit LeVi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01428",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.01566": {
+      "title": "Towards Optimal Policy Improvement",
+      "authors": [
+        "Yaniv Oren",
+        "Viliam Vadocz",
+        "Wiktor Zabka",
+        "Thomas Evers",
+        "Jan Robine",
+        "Wendelin Böhmer",
+        "Matthijs T. J. Spaan",
+        "Martha White",
+        "Hendrik Baier",
+        "Fenghui Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01566",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.00296": {
+      "title": "Certainty Is Not Just Correctness: Rethinking Token-Level Certainty in LLM Reasoning",
+      "authors": [
+        "Yunfan Zhou",
+        "Ye Zhu",
+        "Zhihai Wang",
+        "Jianguo Yao",
+        "Haibing Guan",
+        "Xijun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00296",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.00540": {
+      "title": "Assessing the Impact of Language Disparity on Multilingual Linguistic Ability in Large Language Models",
+      "authors": [
+        "Zhanyu Chen",
+        "Jaap Jumelet"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00540",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.00609": {
+      "title": "Legal Research Bench: Measuring End-to-End Reliability in Long-Horizon Legal Research Agents",
+      "authors": [
+        "Katrina Drozdov",
+        "Oliver Chen",
+        "Langston Nashold",
+        "Rayan Krishnan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00609",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2610.01027": {
+      "title": "LawCompass: Navigating from Legal QA to Multi-Agent Deep Research with Grounded Evidence",
+      "authors": [
+        "Xiaoxia Cheng",
+        "Linnan Wang",
+        "Jiahao Ma",
+        "Zhichuan Ye",
+        "Xuemei Zhou",
+        "Chuanyu Tong",
+        "Bo Jiang",
+        "Qing Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01027",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.01064": {
+      "title": "JoinGR: Learning to Traverse Join Graphs for Table Retrieval",
+      "authors": [
+        "Sandipan De",
+        "Abhijit Chakraborty",
+        "Sambaran Bandyopadhyay",
+        "Vivek Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01064",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2610.01234": {
+      "title": "ASCRIBE: Atomic and Significance-Based Reasoning for Thai Clinical SOAP Note Generation",
+      "authors": [
+        "Tarm Kalavantavanich",
+        "Teerawut Ponarchar",
+        "Pattaramanee Arsomngern",
+        "Jenta Wonglertsakul",
+        "Watcharakorn Chuthong",
+        "Chiraphat Boonnag",
+        "Knot Pipatsrisawat",
+        "Titipat Achakulvisut"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01234",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.01241": {
+      "title": "Evaluating the Robustness of Japanese LLMs to IME-Related and Typographical Errors",
+      "authors": [
+        "Ryota Mibayashi",
+        "Hiroaki Ohshima"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01241",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.01345": {
+      "title": "ARCCS: An Automated Regulatory Compliance Checking System",
+      "authors": [
+        "Giorgos Filandrianos",
+        "José Menezes",
+        "Chrysoula Zerva",
+        "Alessandro Gianola"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01345",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.01450": {
+      "title": "Code-Switching Spoken Language Identification as Multi-Label Set Prediction",
+      "authors": [
+        "Shunsuke Mitsumori",
+        "Matthew Wiesner",
+        "Shigeo Morishima",
+        "Shinji Watanabe"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01450",
+      "categories": [
+        "eess.AS",
+        "cs.CL"
+      ]
+    },
+    "2610.01767": {
+      "title": "A Matryoshka Hierarchical RAG for Efficient Multi-Hop Question Answering",
+      "authors": [
+        "Gianluca Bonifazi",
+        "Christopher Buratti",
+        "Michele Marchetti",
+        "Federica Parlapiano",
+        "Giulia Quaglieri",
+        "Davide Traini",
+        "Domenico Ursino",
+        "Luca Virgili"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01767",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2610.01742": {
+      "title": "World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories",
+      "authors": [
+        "Jiahui Lei",
+        "Qianqian Wang",
+        "Trevor Darrell",
+        "Angjoo Kanazawa"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01742",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2610.01744": {
+      "title": "3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability",
+      "authors": [
+        "Wonguen Cho",
+        "Junhoo Lee",
+        "Nojun Kwak"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01744",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.01265": {
+      "title": "RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference",
+      "authors": [
+        "Wenxun Wang",
+        "Likai Ma",
+        "Zongle Huang",
+        "Chen Tang",
+        "Yongpan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01265",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.01950": {
+      "title": "MoE-CORE: Coordinated Expert Offloading and Residency for Memory-Constrained MoE Inference",
+      "authors": [
+        "Ke Yang",
+        "Yongji Gao",
+        "Xushi Li",
+        "Kui Luo",
+        "Sicheng Zhang",
+        "Tianming Zhou",
+        "Keyi Liu",
+        "Shufang Lu",
+        "Aoxuan Chen",
+        "Jie Meng",
+        "Jingchun Gao",
+        "Dan Li",
+        "Xinkai You",
+        "Dan Li",
+        "Zhixiang Xia",
+        "Yan Shi",
+        "Yang Liu",
+        "Yanjia Zeng",
+        "Liangjun Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01950",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.01646": {
+      "title": "DIADA: Automatic Data Composition in Data Lakes",
+      "authors": [
+        "Marc Maynou",
+        "Albert Martin",
+        "Sergi Nadal",
+        "Anna Queralt",
+        "Oscar Romero"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01646",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.30965": {
+      "title": "FRAM: Trajectory-Guided Visual Feature Selection for Compact Language-Conditioned Robot Manipulation",
+      "authors": [
+        "Hiroshi Ito",
+        "Hyogo Hiruma",
+        "Yoshiki Kanai",
+        "Takahiro Yoshida",
+        "Akira Kanazawa",
+        "Hiroyuki Yamada"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30965",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.00438": {
+      "title": "Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining",
+      "authors": [
+        "Chongyang Xu",
+        "Zhao Wu",
+        "Jin Chen",
+        "Yiming Jiang",
+        "Jinhui Ye",
+        "Yuming Jiang",
+        "Shifeng Zhang",
+        "Ziliang Feng",
+        "Mu Xu",
+        "Yilun Chen",
+        "Li Lu",
+        "Steven C. H. Hoi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00438",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.02120": {
+      "title": "SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation",
+      "authors": [
+        "Juyi Sheng",
+        "Hua Wang",
+        "Mengyuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.02120",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.01073": {
+      "title": "Safety Must Survive Self-Improvement: Why Failures Persist and How Agents Recover",
+      "authors": [
+        "Yunbei Zhang",
+        "Janet Wang",
+        "Saiyue Lyu",
+        "Yingqiang Ge",
+        "Kaiqu Liang",
+        "Zijian Jin",
+        "Chandan K Reddy",
+        "Jihun Hamm"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01073",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2610.00905": {
+      "title": "Understanding Issues, Causes and Solutions in Open-Source LLM-based Multi-Agent Systems",
+      "authors": [
+        "Asad Ur Rehman",
+        "Syed Mohammad Kashif",
+        "Ruiyin Li",
+        "Peng Liang",
+        "Zengyang Li",
+        "Arif Ali Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00905",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.01833": {
+      "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills",
+      "authors": [
+        "Ngoc Phuoc An Vo",
+        "Aarya Doshi",
+        "Vadim Sheinin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01833",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2610.00972": {
+      "title": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "authors": [
+        "Caiqi Zhang",
+        "Rujun Han",
+        "Zifeng Wang",
+        "Zoey CuiZhu",
+        "Nigel Collier",
+        "Tomas Pfister",
+        "Chen-Yu Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00972",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.00980": {
+      "title": "Can AI Scientists Coordinate at Runtime?",
+      "authors": [
+        "Zijian Liu",
+        "Yangzhixin Luo",
+        "Junyu Lu",
+        "Yi Li",
+        "Yu Chen",
+        "David Xu",
+        "William F. Shen",
+        "Xinchi Qiu",
+        "Xisen Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00980",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2610.01364": {
+      "title": "LLM-Driven Multi-Agent Control for Skill-Based Smart Manufacturing",
+      "authors": [
+        "Kay Köhle",
+        "Darko Anicic",
+        "Thomas A. Runkler",
+        "René Graf"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01364",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.01231": {
+      "title": "Judgement in the Age of Jev: From Evaluation Scarcity to Evaluation Abundance",
+      "authors": [
+        "Richard Hill"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01231",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2610.01716": {
+      "title": "Architecture Without an Architect? Global Governance of Artificial Intelligence in a Divided World",
+      "authors": [
+        "Simon Chesterman"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01716",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2610.00913": {
+      "title": "eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing",
+      "authors": [
+        "Dehao Huang",
+        "Jianbang Liu",
+        "Jianpan Gao",
+        "Chao Tang",
+        "Zilang Cen",
+        "Zedong Dan",
+        "Jiaheng Wang",
+        "Tingguang Li",
+        "Yue Wang",
+        "Hong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00913",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.02198": {
+      "title": "FERPO: Forward Entropy-Regularized Policy Optimization",
+      "authors": [
+        "Sebastian Sanokowski",
+        "Alireza Sarmadi",
+        "Majid Khadiv"
+      ],
+      "abs": "https://arxiv.org/abs/2610.02198",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.RO",
+        "stat.ML"
+      ]
+    },
+    "2610.01938": {
+      "title": "A rubric landscape for evaluating clinical reasoning in large language models: what exists, what is missing, and what needs to be combined",
+      "authors": [
+        "Zhangshu Joshua Jiang",
+        "Zina Ibrahim",
+        "James T. Teo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01938",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.01897": {
+      "title": "Shared Models, Selective Trading, and Order Flow",
+      "authors": [
+        "Victoria Ruojie Li",
+        "Arka Prava Bandyopadhyay"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01897",
+      "categories": [
+        "econ.GN",
+        "q-fin.EC",
+        "q-fin.TR"
+      ]
+    },
+    "2610.00317": {
+      "title": "DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies",
+      "authors": [
+        "Youngjun Jun",
+        "Kyumin Choi",
+        "Youngmin Kim",
+        "Seonghyun Jin",
+        "Sunwoo Park",
+        "Jangho Park",
+        "Jong Chul Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00317",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.01634": {
+      "title": "Yo-ByT5: High-Fidelity Yorùbá Diacritic Restoration and Its Robustness to Quantization",
+      "authors": [
+        "Ahmad Samuel Gali",
+        "Shamsuddeen Hassan Muhammad"
+      ],
+      "abs": "https://arxiv.org/abs/2610.01634",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.00673": {
+      "title": "Closing the Loop: Practical Training Recipes for Looped Language Models",
+      "authors": [
+        "Andrei Marchenko",
+        "Viacheslav Bezrukov",
+        "Oleg Kashurin",
+        "Inessa Fedorova",
+        "Dmitry Bocharov",
+        "Yuliana Shakhvalieva",
+        "Maria Tikhonova",
+        "Valerii Ternovskii"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00673",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.00904": {
+      "title": "Screw Attention: Rigid-Body Algebra Inside a Transformer",
+      "authors": [
+        "Aly Magassouba"
+      ],
+      "abs": "https://arxiv.org/abs/2610.00904",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    }
+  }
+}

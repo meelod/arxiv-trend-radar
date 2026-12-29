@@ -1,0 +1,776 @@
+{
+  "date": "2026-07-28",
+  "paper_count": 820,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "820 new papers, with concentrated work on in-context learning and Indian Languages",
+  "executive_overview": "820 papers were announced across 56 primary categories, led by cs.CV (173), cs.LG (162) and cs.CL (71). The other concentrated groups today are AI systems and prompt injection and visual tokens and vision-language models. The closest match to the listed interests is “Regulating for AI Legitimacy”. 30 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "In-context learning and Indian Languages",
+      "summary": "58 papers. Distinctive terms: in-context learning, Indian Languages, multilingual, corpus, multi-turn dialogues. Closest to the center of the group: IndicTalk: A Large-Scale Persona-Based Multilingual Conversational Corpus for Indic… (2607.23242): “We present IndicTalk, one of the largest multilingual Indic code-mixed conversational corpora, comprising over 13,28,604 event-grounded multi-turn conversations across 18 language varieties covering 9 Indic languages.” Extracting Algorithms in Pre-trained LLMs: A Case on Hidden Markov Models (2607.22646): “First, we empirically compare LLM behavior against a suite of candidate algorithms and narrow the space to three classes -- though no single class explains LLM behavior across all HMM settings and sequence lengths.”",
+      "paper_ids": [
+        "2607.23242",
+        "2607.22646",
+        "2607.24276",
+        "2607.22766",
+        "2607.23915",
+        "2607.23976"
+      ],
+      "size": 58
+    },
+    {
+      "name": "AI systems and prompt injection",
+      "summary": "39 papers. Distinctive terms: AI systems, prompt injection, autonomous, safety, authority. Closest to the center of the group: Separating Capability from Permission: A Governance Framework for Agentic AI Autonomy… (2607.23438): “This paper introduces a governance framework that explicitly separates Allowed Autonomy Levels (AAL), which define the degree of autonomy an AI agent is authorized to exercise given risk, oversight, and accountability considerations, from Autonomous…” Accountable yet Anonymous AI Agents - Split-Knowledge Binding in National Agent-Identity… (2607.23207): “Following design science research, we formulate three design principles.”",
+      "paper_ids": [
+        "2607.23438",
+        "2607.23207",
+        "2607.23586",
+        "2607.23147",
+        "2607.23532",
+        "2607.24625"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Visual tokens and vision-language models",
+      "summary": "49 papers. Distinctive terms: visual tokens, vision-language models, inference, multimodal, training-free. Closest to the center of the group: Omni-Prune: Query-Aware Unified Token Pruning for Efficient Omnimodal Large Language… (2607.23445): “To bridge this gap, we present Omni-Prune, a training-free, query-aware audio-visual token pruning framework that jointly removes redundancy from both modalities while keeping task-relevant cross-modal evidence.” MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and… (2607.24424): “We introduce \\method, a Multi-scale Adaptive Vision Encoder. \\method uses position-dependent gates to fuse shallow, intermediate, and deep features from a vision Transformer, preserving global semantics while enhancing edges, text, and local structure.”",
+      "paper_ids": [
+        "2607.23445",
+        "2607.24424",
+        "2607.23046",
+        "2607.23271",
+        "2607.23193",
+        "2607.23052"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Signal-to-noise ratio and channel estimation",
+      "summary": "29 papers. Distinctive terms: signal-to-noise ratio, channel estimation, wireless, communication, integrated sensing. Closest to the center of the group: Beam-Domain Channel Estimation for mmWave MIMO using Sub-6 GHz Out-of-Band Information (2607.24227): “In this paper, we propose a novel beam-domain channel estimation method for mmWave MIMO that leverages sub-6 GHz beam-domain information to improve estimation accuracy.” Beam Training for RIS-Aided ISAC Systems (2607.24003): “In this paper, we investigate a beam training framework for RIS-aided ISAC systems where beam alignment for a communication user equipment (UE) is conducted while simultaneously detecting a single target through its echo signal.”",
+      "paper_ids": [
+        "2607.24227",
+        "2607.24003",
+        "2607.24303",
+        "2607.23249",
+        "2607.23819",
+        "2607.24374"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Manual effort and LLM Agents",
+      "summary": "40 papers. Distinctive terms: manual effort, LLM Agents, generated, specification, prompting. Closest to the center of the group: Poster: Rethinking Security in LLM Code Generation through Real-World Risk Scenarios (2607.23088): “In this paper, we adopt a developer-centric perspective and identify three representative risk scenarios that commonly lead to security vulnerabilities in LLM-generated code: Ambiguous Requirements, Under-Specified Operational Context, and…” Evaluating and Mitigating the Misguidance Effect of Buggy Code in LLM-Generated Unit Tests (2607.22883): “This paper presents a new metric to quantitatively measure the \"misguidance effect,\" a phenomenon where buggy code steers LLMs toward generating tests that validate its erroneous behavior rather than expose it.”",
+      "paper_ids": [
+        "2607.23088",
+        "2607.22883",
+        "2607.23710",
+        "2607.23999",
+        "2607.24392",
+        "2607.22880"
+      ],
+      "size": 40
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.24391",
+      "title": "Regulating for AI Legitimacy",
+      "plain_english": "This Article argues that legitimacy is an autonomous regulatory objective, distinct from alignment and not secured by it.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 820 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.22792",
+      "title": "Reducing Instruction-Fetch Energy in RISC-V for Embedded AI Processing via Dynamic and Static Loop Caching",
+      "plain_english": "This paper presents two loop cache architectures integrated into the datapath of a RISC-V processor: a dynamic loop cache that automatically detects and caches short backward-branch loops at runtime, and a static loop cache that functions as a software-managed hot-code instruction buffer, allowing preloading of arbitrary instruction… The area overhead of both designs remains below 0.2% of the full SoC area.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 820 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.23311",
+      "title": "Emergent Behaviour in Financial Markets",
+      "plain_english": "We identify and structure the sources of complexity to tackle in order to provide computational support for the analysis of emergent phenomena.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 820 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.23888",
+      "title": "Visible to the Court: How AI Is (and Isn't) Litigated in U.S. Federal Court Opinions",
+      "plain_english": "We address this gap through a systematic review of 559 U.S. federal court opinions in which AI plays a role in the parties' contentions, taxonomizing (1) common topics of dispute, (2) the AI technologies implicated, and (3) the parties involved, including common plaintiff and defendant types. A comparison of this taxonomy to the AI Incident Database revealed substantial gaps in coverage, definitions, and prevalence between documented and litigated harms, suggesting courts capture only part of the AI risk landscape.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 820 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.23884",
+      "title": "A Comparative Study of MCP and A2A for Inter-Agent Coordination in LLM-Based Systems",
+      "plain_english": "This paper presents an implementation-grounded comparison of the Model Context Protocol (MCP) and the Agent2Agent (A2A) protocol, from a multi-agent systems engineering perspective, using an inter-agent coordination scenario involving LLM-based agents.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 820 papers that day for Agents.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.22922",
+      "title": "iFVS: Towards Instance-Optimized Filtered Vector Search",
+      "plain_english": "Motivated by the success of instance-optimized database system components, we introduce iFVS, an Instance-Optimized Filtered Vector Search technique.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 820 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.23336",
+      "title": "Constitutional governance for societies of AI agents in the built environment: a research agenda",
+      "plain_english": "AI systems that advise, control and coordinate are being deployed across retrofit, building operation and mobility faster than their collective behaviour is studied.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 820 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.23473",
+      "title": "PRISM: Polynomial Representations for Interaction-Structured Motor Control",
+      "plain_english": "We introduce PRISM (Polynomial Representations for Interaction Structured Motor Control), a physics-motivated yet data-driven representation that learns multiplicative interactions by recursively adding scaled bilinear features, without enumerating all polynomial terms. PRISM also exhibits sensorless compliance-like behavior, increases failure-recovery success from 40.9% to 52.3% without explicit admittance control, improves real-robot manipulation, and learns features that better predict physical quantities.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 820 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.23207",
+      "one_liner": "Following design science research, we formulate three design principles."
+    },
+    {
+      "arxiv_id": "2607.23784",
+      "one_liner": "In this work, we propose ARCHITECT, a framework that treats robot policy acquisition as an interactive program synthesis task."
+    },
+    {
+      "arxiv_id": "2607.23782",
+      "one_liner": "We present N_0-VTLA, a vision-tactile-language-action (VTLA) foundation model capable of (1) fine-grained contact-rich manipulation with tactile perception and tactile-feedback control, and (2) offline policy improvement from stored…"
+    },
+    {
+      "arxiv_id": "2607.22885",
+      "one_liner": "A major component of Cyber/information security governance is the development, adoption, and implementation of a comprehensive information and/or cyber security policy document."
+    },
+    {
+      "arxiv_id": "2607.23332",
+      "one_liner": "We introduce a paired benchmark that tests whether LLM agents exhibit conscious allocation behavior under a fixed budget in two contexts: an abstract text-based formulation and a code-construction task."
+    },
+    {
+      "arxiv_id": "2607.23438",
+      "one_liner": "This paper introduces a governance framework that explicitly separates Allowed Autonomy Levels (AAL), which define the degree of autonomy an AI agent is authorized to exercise given risk, oversight, and accountability considerations, from…"
+    },
+    {
+      "arxiv_id": "2607.24434",
+      "one_liner": "We propose DraftExpert, an expansion-aware self-speculative decoding framework for expert-offloaded MoE inference."
+    },
+    {
+      "arxiv_id": "2607.23099",
+      "one_liner": "We introduce a distribution-aware framework for modeling and benchmarking MoE inference."
+    }
+  ],
+  "paper_index": {
+    "2607.22646": {
+      "title": "Extracting Algorithms in Pre-trained LLMs: A Case on Hidden Markov Models",
+      "authors": [
+        "Yijia Dai",
+        "Zhaolin Gao",
+        "Yahya Sattar",
+        "Jennifer J. Sun",
+        "Sarah Dean"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22646",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.22880": {
+      "title": "Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study)",
+      "authors": [
+        "Junda Zhao",
+        "Shurui Zhou",
+        "Eldan Cohen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22880",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.22883": {
+      "title": "Evaluating and Mitigating the Misguidance Effect of Buggy Code in LLM-Generated Unit Tests",
+      "authors": [
+        "Junda Zhao",
+        "Shurui Zhou",
+        "Eldan Cohen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22883",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.23052": {
+      "title": "Similarity Is Not Logic: Factored Inference for Dual-Encoder Vision-Language Models",
+      "authors": [
+        "Sultan Alshehri",
+        "Zhantao Yang",
+        "Han Zhang",
+        "Marios Savvides"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23052",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2607.23242": {
+      "title": "IndicTalk: A Large-Scale Persona-Based Multilingual Conversational Corpus for Indic Languages",
+      "authors": [
+        "Sahil Deepak Gawande",
+        "Mayank Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23242",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2607.23710": {
+      "title": "The Illusion of Secure LLM Code: Closing the Security Gap via Iterative Reprompting",
+      "authors": [
+        "Ishpuneet Singh",
+        "Shreyas Mahajan",
+        "Gurjot Singh",
+        "Maninder Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23710",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.HC",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2607.24276": {
+      "title": "The Tokenizer Tax: Quantifying and Explaining the Cross-Lingual Cost of Subword Tokenization for Indian Languages",
+      "authors": [
+        "Priyansh Srivastava"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24276",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.24392": {
+      "title": "When LLM Defenses Backfire: Characterizing Safety, Performance, and Cost Trade-offs",
+      "authors": [
+        "Tong Zhang",
+        "Zexin Li",
+        "Simin Chen",
+        "Yun Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24392",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2607.24434": {
+      "title": "DraftExpert: Expansion-Aware Self-Speculative Decoding for End-Device MoE Inference",
+      "authors": [
+        "Dengke Han"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24434",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2607.23445": {
+      "title": "Omni-Prune: Query-Aware Unified Token Pruning for Efficient Omnimodal Large Language Models",
+      "authors": [
+        "Yiming Zhong",
+        "Chang Nie",
+        "Caifeng Shan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23445",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2607.23915": {
+      "title": "Understanding Tone-Dependent Inference Cost in Large Language Models",
+      "authors": [
+        "Akhil Kumar",
+        "Om Dobariya"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23915",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2607.23046": {
+      "title": "Structured Redundancy Modeling for Efficient Visual Token Pruning in High-Resolution MLLMs",
+      "authors": [
+        "Jouwon Song",
+        "Woohyeong Kim",
+        "Kyeongbo Kong"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23046",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.23271": {
+      "title": "What CLIP Knows but Cannot Say: Recovering Negation from Frozen Intermediate Features",
+      "authors": [
+        "Chen-Yi Lu",
+        "Yueh-Shao Chen",
+        "Somali Chaterji"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23271",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2607.24424": {
+      "title": "MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning",
+      "authors": [
+        "Shaofei Lei"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24424",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.22792": {
+      "title": "Reducing Instruction-Fetch Energy in RISC-V for Embedded AI Processing via Dynamic and Static Loop Caching",
+      "authors": [
+        "Wiebren Wijnstra",
+        "Sameed Sohail",
+        "Berend-Jan van der Zwaag",
+        "Sabih Gerez",
+        "Amirreza Yousefzadeh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22792",
+      "categories": [
+        "cs.AR",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2607.22922": {
+      "title": "iFVS: Towards Instance-Optimized Filtered Vector Search",
+      "authors": [
+        "Abdullah Al-Mamun",
+        "Yeasir Rayhan",
+        "Walid G. Aref"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22922",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2607.23782": {
+      "title": "N_0-VTLA: Scaling Vision-Tactile-Language-Action Model with Latent Tactile Tokens",
+      "authors": [
+        "NeoteAI Team",
+        "Fudan TEAI Team"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23782",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.23784": {
+      "title": "A Few Words Go a Long Way: Language Guided Robot Policy Synthesis",
+      "authors": [
+        "Daphne Chen",
+        "Archit Ritesh Jain",
+        "Eric Goossen",
+        "Emma Romig",
+        "Michael Murray",
+        "Nick Walker",
+        "Maya Cakmak"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23784",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2607.22885": {
+      "title": "ReCon: A Resource-Constrained Benchmark for LLM-Based Cybersecurity Compliance Across Ingestion and Retrieval Pipelines",
+      "authors": [
+        "Rohit Negi",
+        "Rishik Jain",
+        "Soumyo V Chakarborty",
+        "Amit Negi",
+        "Sandeep K Shukla"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22885",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.23088": {
+      "title": "Poster: Rethinking Security in LLM Code Generation through Real-World Risk Scenarios",
+      "authors": [
+        "Lixun Ma",
+        "Ruolong Ma",
+        "Bei Wang",
+        "Feng Wei",
+        "Zhenguang Liu",
+        "Lorenzo Cavallaro",
+        "Wentao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23088",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2607.23311": {
+      "title": "Emergent Behaviour in Financial Markets",
+      "authors": [
+        "Omar Inverso",
+        "Emilio Tuosto",
+        "Dragisa Zunic"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23311",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2607.23438": {
+      "title": "Separating Capability from Permission: A Governance Framework for Agentic AI Autonomy Levels",
+      "authors": [
+        "Haining Zheng",
+        "Qian Dong",
+        "Rodolfo K. Depena",
+        "Jonathan D. Bhatia",
+        "Feng Xiao",
+        "Peng Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23438",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ]
+    },
+    "2607.23884": {
+      "title": "A Comparative Study of MCP and A2A for Inter-Agent Coordination in LLM-Based Systems",
+      "authors": [
+        "Ionut Predoaia",
+        "Tuong Manh Vu",
+        "Konstantinos Barmpis",
+        "Dimitris Kolovos",
+        "Antonio García-Domínguez"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23884",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2607.23888": {
+      "title": "Visible to the Court: How AI Is (and Isn't) Litigated in U.S. Federal Court Opinions",
+      "authors": [
+        "Julie Yu",
+        "Rock Yuren Pang",
+        "Jevan Hutson",
+        "Katharina Reinecke"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23888",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2607.24391": {
+      "title": "Regulating for AI Legitimacy",
+      "authors": [
+        "Gilad Abiri"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24391",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.23249": {
+      "title": "Exploiting Movable Antennas for Multi-Target Wireless Sensing System in Multipath Environments",
+      "authors": [
+        "Xiang Chen",
+        "Ming-Min Zhao",
+        "Lebin Chen",
+        "Jie Xu",
+        "Min-Jian Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23249",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2607.24003": {
+      "title": "Beam Training for RIS-Aided ISAC Systems",
+      "authors": [
+        "Jinho Yang",
+        "Hyeongtaek Lee",
+        "Junil Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24003",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2607.24303": {
+      "title": "High-Altitude Platform Station-Aided Terahertz Satellite Communication Systems with Hardware Impairments",
+      "authors": [
+        "Evla Safahan Ahrazoglu",
+        "Eylem Erdogan",
+        "Ibrahim Altunbas"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24303",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.24374": {
+      "title": "Stacked Intelligent Metasurfaces Assisted UAV Communications",
+      "authors": [
+        "Chandan Kumar Sheemar",
+        "Giovanni Iacovelli",
+        "Sourabh Solanki",
+        "Wali Ullah Khan",
+        "Symeon Chatzinotas"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24374",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.23332": {
+      "title": "AllocBench: Measuring Online Tool Allocation Capability in LLM Agents",
+      "authors": [
+        "Daniel Wang",
+        "Andrew Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23332",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.23193": {
+      "title": "OmniScope: Modality-Decoupled Token Compression for Omnimodal Large Language Models",
+      "authors": [
+        "Jinsen Su",
+        "Yongdong Luo",
+        "Yuexiao Ma",
+        "Yibo Hu",
+        "Meiguang Jin",
+        "Xiawu Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23193",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.23819": {
+      "title": "On the Unilateral Approximation Condition with Linear Arrays in Near-Field NLoS Propagation",
+      "authors": [
+        "Aniol Martí",
+        "Luca Sanguinetti",
+        "Xavier Gràcia"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23819",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2607.23999": {
+      "title": "ContainmentBench: Trace-Based Evaluation of Post-Exposure Containment in Tool-Using LLM Agents",
+      "authors": [
+        "Wenhao Lan",
+        "Shan Li",
+        "Meiqi Wu",
+        "Xinhua Lai",
+        "Junbin Yang",
+        "Haihua Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23999",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.23099": {
+      "title": "Decoding the Skew: Distribution-Aware MoE Inference with Adaptive Kernel Dispatch",
+      "authors": [
+        "En-Ming Huang",
+        "An-Cheng Chang",
+        "Bai-Cheng Jeng",
+        "Shih-Hao Hung",
+        "H. T. Kung"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23099",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2607.23147": {
+      "title": "False Prophets: On the Security of World Models in Agentic Systems",
+      "authors": [
+        "Erik Imgrund",
+        "Anna Wimbauer",
+        "Klim Kireev",
+        "Konrad Rieck"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23147",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2607.22766": {
+      "title": "First-Order In-Context Shapley: Scalable Data Auditing for LLM Alignment and Evaluation",
+      "authors": [
+        "Yunting Song",
+        "Matthew Watson",
+        "Moustafa Farid Alzantot",
+        "Peter Grabowski",
+        "Jun Qin"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22766",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2607.23976": {
+      "title": "This Is a Good Paper, Right? How Tag Questions Affect Sycophancy Across 106 Language Models",
+      "authors": [
+        "Tapan Parikh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23976",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2607.23532": {
+      "title": "Mission-Level Runtime Assurance for LLM-Assisted ISR Swarms over a Verification-Aware Fabric",
+      "authors": [
+        "Nikolaos Kekatos",
+        "Michael Ioannou",
+        "Panagiotis Katsaros",
+        "Alexios Lekidis",
+        "Theodoros Nestoridis",
+        "Tom Nianios",
+        "Dimitrios Nikou"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23532",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LO",
+        "cs.RO"
+      ]
+    },
+    "2607.23473": {
+      "title": "PRISM: Polynomial Representations for Interaction-Structured Motor Control",
+      "authors": [
+        "Seung Hyun Lee",
+        "Stella X. Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23473",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.24227": {
+      "title": "Beam-Domain Channel Estimation for mmWave MIMO using Sub-6 GHz Out-of-Band Information",
+      "authors": [
+        "Faruk Pasic",
+        "Mariam Mussbah",
+        "Stefan Schwarz",
+        "Markus Rupp"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24227",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.23586": {
+      "title": "Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents",
+      "authors": [
+        "Zhaoxi Zhang",
+        "Xiaomei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23586",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2607.23336": {
+      "title": "Constitutional governance for societies of AI agents in the built environment: a research agenda",
+      "authors": [
+        "Ali Ghoroghi"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23336",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.24625": {
+      "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+      "authors": [
+        "Arseny Kravchenko",
+        "Vadim Liventsev",
+        "Innokentii Konstantinov",
+        "Ildar Iskhakov",
+        "Matvey Kukuy"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24625",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2607.23207": {
+      "title": "Accountable yet Anonymous AI Agents - Split-Knowledge Binding in National Agent-Identity Layer in China",
+      "authors": [
+        "Yifan He",
+        "Zhiguang Shan",
+        "Le Luo",
+        "Wei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.23207",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    }
+  }
+}

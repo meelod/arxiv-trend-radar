@@ -1,0 +1,835 @@
+{
+  "date": "2026-10-07",
+  "paper_count": 846,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "846 new papers, with concentrated work on humanoid robots and visual observations",
+  "executive_overview": "846 papers were announced across 45 primary categories, led by cs.LG (201), cs.CV (131) and cs.RO (115). The other concentrated groups today are predictive control and obstacle avoidance and coding agents and software engineering. The closest match to the listed interests is “Stepped MoE: Segment-Level Routing with Configurable Inference Complexity”. 25 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Humanoid robots and visual observations",
+      "summary": "43 papers. Distinctive terms: humanoid robots, visual observations, manipulation, interaction, demonstrations. Closest to the center of the group: ExoBridge: Learning a Bare Hand to Hand-Worn Exoskeleton Mapping through Human Limb… (2610.07692): “We present ExoBridge, a framework that leverages human limb coupling to learn a bridging function from bare hand video to the motion and tactile state of a sensorized exoskeleton.” VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation (2610.08220): “We present the Visual-Odometry-Conditioned Mobile Manipulation Interface (VOMMI), a portable demonstration collection and learning framework that connects portable RGB demonstrations to vision-language-action (VLA) post-training through offline trajectory…”",
+      "paper_ids": [
+        "2610.07692",
+        "2610.08220",
+        "2610.07891",
+        "2610.07621",
+        "2610.08120",
+        "2610.08381"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Predictive control and obstacle avoidance",
+      "summary": "47 papers. Distinctive terms: predictive control, obstacle avoidance, dynamics model, autonomous, barrier. Closest to the center of the group: Robust Nonprehensile Object Transport with Quadruped Robots (2610.07245): “In this paper, we present a robust nonprehensile object transportation framework for quadruped robots.” NMPP: Nonlinear Model Predictive Planning for Agile UAV Flight in Cluttered Environments (2610.08695): “We propose a Nonlinear Model Predictive Planning (NMPP) that imposes perceived obstacles as hard geometric constraints and hands a full-state reference to an obstacle-blind SE(3) controller.”",
+      "paper_ids": [
+        "2610.07245",
+        "2610.08695",
+        "2610.08332",
+        "2610.07896",
+        "2610.08110",
+        "2610.08637"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "41 papers. Distinctive terms: coding agents, software engineering, operational, harm, evidence. Closest to the center of the group: ParanoiaEval: Benchmarking Unnecessary Defensive Work in Agentic Coding (2610.08662): “To bridge this gap, we introduce ParanoiaEval, the first benchmark for unified evaluation of risk-treatment capabilities in coding agents.” POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents (2610.08082): “We propose POLAR, a guardrail framework for small tool-calling agents that assesses reversibility through a structured two-layer ontology.”",
+      "paper_ids": [
+        "2610.08662",
+        "2610.08082",
+        "2610.07753",
+        "2610.07089",
+        "2610.07639",
+        "2610.08651"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Gaussian Splatting and dB PSNR",
+      "summary": "34 papers. Distinctive terms: Gaussian Splatting, dB PSNR, scenes, camera, reconstruction. Closest to the center of the group: Image-Space Refraction Correction for Underwater 3D Reconstruction: Warping Flat-Port… (2610.07788): “To remove the dominant refractive distortion before reconstruction, we introduce a physics-based refraction correction in image space.” DensiTok: Making Feed-Forward 3D Gaussian Splatting See More Views Than It Is Given (2610.07958): “We present DensiTok, a plug-in module for pretrained feed-forward 3DGS models that densifies their internal geometry tokens directly, making a frozen backbone behave as though it had observed many more views than it was given.”",
+      "paper_ids": [
+        "2610.07788",
+        "2610.07958",
+        "2610.05576",
+        "2610.04007",
+        "2610.08188",
+        "2610.07941"
+      ],
+      "size": 34
+    },
+    {
+      "name": "LLM agents and token consumption",
+      "summary": "37 papers. Distinctive terms: LLM agents, token consumption, feedback, success, interactive. Closest to the center of the group: Principles that Guide, Actions that Inform: Agent Evolution via Knowledge Abstraction (2610.06964): “To address this challenge, we propose SAGA (\\underline{S}elf-evolving \\underline{A}gents through Experience-\\underline{G}rounded \\underline{A}bstraction), a framework for experience-grounded knowledge abstraction and utilization in LLM agents.” DAEDALUS: Bootstrapping Agent Memory from Self-Generated Tasks (2610.08048): “We present DAEDALUS, a method for bootstrapping reusable agent memory from self-generated practice without existing tasks or oracle verifiers.”",
+      "paper_ids": [
+        "2610.06964",
+        "2610.08048",
+        "2610.08155",
+        "2610.07118",
+        "2610.07792",
+        "2610.07625"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.07348",
+      "title": "Stepped MoE: Segment-Level Routing with Configurable Inference Complexity",
+      "plain_english": "In this paper, we introduce a unified framework that combines elastic structures with sparsely gated architectures to create models that adapt simultaneously to both deployment constraints and task requirements. Through experiments we demonstrate that we can create a model that allows the flexibility to use 1,2,3,4 billion parameters while being more accurate than their dense counter-parts (2-5% on knowledge-intensive benchmarks) and at par with their static versions while delivering similar latency…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 846 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.07866",
+      "title": "The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework GRC Self-Assessment",
+      "plain_english": "We call this the amplifier effect: a platform-design property (coarse-grained attestation and un-gated propagation) rather than a failing of individual users.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 846 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.07219",
+      "title": "Cascadia: Resident 975B MoE Inference on Eleven AI PCs",
+      "plain_english": "We present Cascadia's resident execution of Inkling, a 975B-total/41B-active-parameter model, on eleven Intel Core Ultra X7 358H AI PCs, each with 64 GB of memory, Arc B390 integrated graphics and gigabit Ethernet.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 846 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.08554",
+      "title": "Systemization of Knowledge (SoK): Human-Centered AI Safety for Youth",
+      "plain_english": "We systematically reviewed 100 empirical HCI studies involving children and youth interacting with or exposed to AI across schools, homes, care settings, and public services.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 846 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.07205",
+      "title": "Responsible Institutional Analytics: Interpreting Bias with AI Support",
+      "plain_english": "To support more responsible interpretation of IA, we introduce FACTRIA, a framework that organizes potential biasing factors across four areas: the analytics pipeline, institutional context, course-level characteristics, and demographics.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 846 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.08067",
+      "title": "Frontstage Mediation Work: Invisible Work Bridging Gaps Between AI Decisions and User Expectations",
+      "plain_english": "We propose Frontstage Mediation Work as a preliminary analytic lens for examining the often invisible labor through which frontline workers anticipate and manage such misalignments between algorithmic decisions and user expectations.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 846 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.07094",
+      "title": "Evaluating Inference Compute for Generative AI: A Framework for Enterprise Workloads",
+      "plain_english": "Using a roofline analysis and a closed-form episode-latency model, we show why this regime favours accelerators that keep weights in on-die SRAM (Cerebras WSE-3/3T, Groq/NVIDIA LPU) or compiler-managed tiered memory (SambaNova SN40L/SN50), and why three vendor ecosystems converged in 2026 on disaggregated prefill/decode serving. We show that per-step reliability compounds exponentially in trajectory length-a 2% per-step failure rate erases a 2x decode advantage for a 20-step agent-so determinism and tail latency are first-order performance variables.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #3 of 846 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.06947",
+      "title": "FactorBench: A Portfolio-Aware Benchmark for Automated Factor Mining",
+      "plain_english": "We introduce FactorBench, a portfolio-aware benchmark comparing roughly five thousand mined factors from nine automated mining methods across five equity markets.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 846 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.08155",
+      "one_liner": "In this paper, we investigate whether coordination can be decoupled from expensive reasoning without compromising collaborative performance."
+    },
+    {
+      "arxiv_id": "2610.07622",
+      "one_liner": "In this work, we introduce DBRAG, a retrieval-augmented generation framework tailored for multi-table question answering."
+    },
+    {
+      "arxiv_id": "2610.06926",
+      "one_liner": "We introduce a framework for dynamically composing multiple VLA policies during execution: StepWise Action Policy Routing (SWAP)."
+    },
+    {
+      "arxiv_id": "2610.08688",
+      "one_liner": "This work presents a framework for accelerating transformer-based language models (LMs) on resource-constrained IoT devices."
+    },
+    {
+      "arxiv_id": "2610.08651",
+      "one_liner": "We report a case study of a production healthcare platform built through coding agents and governed by an operator without formal software-engineering training."
+    },
+    {
+      "arxiv_id": "2610.08082",
+      "one_liner": "We propose POLAR, a guardrail framework for small tool-calling agents that assesses reversibility through a structured two-layer ontology."
+    },
+    {
+      "arxiv_id": "2610.07191",
+      "one_liner": "We observe that this limits its efficiency: it offers no insight into the design space or the reasons a design choice performs the way it does, and it leaves the reasoning abilities of LLMs largely unused."
+    },
+    {
+      "arxiv_id": "2610.07480",
+      "one_liner": "This article explores how document automation services rooted in expert system style and other symbolic approaches can usefully enhance and be enhanced by current generative AI approaches."
+    }
+  ],
+  "paper_index": {
+    "2610.06947": {
+      "title": "FactorBench: A Portfolio-Aware Benchmark for Automated Factor Mining",
+      "authors": [
+        "Zhuohan Wang",
+        "Carmine Ventre"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06947",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG"
+      ]
+    },
+    "2610.06964": {
+      "title": "Principles that Guide, Actions that Inform: Agent Evolution via Knowledge Abstraction",
+      "authors": [
+        "Bowen Ye",
+        "Yongchao Xu",
+        "Junkai Ma",
+        "Xiang Yin",
+        "Wenzhao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06964",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.07089": {
+      "title": "Towards a Unified Misuse Monitoring Benchmark",
+      "authors": [
+        "Aniruddh Pramod",
+        "James Oldfield",
+        "Adel Bibi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07089",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.07094": {
+      "title": "Evaluating Inference Compute for Generative AI: A Framework for Enterprise Workloads",
+      "authors": [
+        "Abbas Raza Ali",
+        "Muhammad Ajmal Siddiqui",
+        "Moona Zahid"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07094",
+      "categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2610.07118": {
+      "title": "AMBER: Training Long-Horizon Web Agents through Append-Only Memory",
+      "authors": [
+        "Chinmay Savadikar",
+        "Zhaoyu Zhang",
+        "Mingyu Zhao",
+        "Shuang Xie",
+        "Han Li",
+        "Tianfu Wu",
+        "Lingyun Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07118",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.07348": {
+      "title": "Stepped MoE: Segment-Level Routing with Configurable Inference Complexity",
+      "authors": [
+        "Arnav Kundu",
+        "Zhaoyang Xu",
+        "Bairu Hou",
+        "Chang Gao",
+        "Reed Li",
+        "Tao Lei"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07348",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.07625": {
+      "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research",
+      "authors": [
+        "Qizheng Zhang",
+        "Changxiu Ji",
+        "Isaac Sun",
+        "Yuetai Li",
+        "Shubhangi Upasani",
+        "Sherry Ruan",
+        "Boyuan Ma",
+        "Fenglu Hong",
+        "Vamsidhar Kamanuru",
+        "Yoonho Lee",
+        "Yuzhen Mao",
+        "Genghan Zhang",
+        "Rulin Shao",
+        "Qiuyang Mang",
+        "Andy Dimnaku",
+        "Changran Hu",
+        "Radha Poovendran",
+        "Kunle Olukotun"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07625",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.07792": {
+      "title": "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?",
+      "authors": [
+        "Haizhong Zheng",
+        "Yizhuo Di",
+        "Ranajoy Sadhukhan",
+        "Shuowei Jin",
+        "Beidi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07792",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2610.08048": {
+      "title": "DAEDALUS: Bootstrapping Agent Memory from Self-Generated Tasks",
+      "authors": [
+        "Antoine Edy",
+        "Max Conti",
+        "Victor Xing",
+        "Marc-Antoine Allard",
+        "Nawfal Benhamdane",
+        "Gautier Viaud"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08048",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.08554": {
+      "title": "Systemization of Knowledge (SoK): Human-Centered AI Safety for Youth",
+      "authors": [
+        "Pratyasha Saha",
+        "Yaman Yu",
+        "Yang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08554",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.07205": {
+      "title": "Responsible Institutional Analytics: Interpreting Bias with AI Support",
+      "authors": [
+        "Francielle Marques",
+        "Ariel Ortiz-Beltrán",
+        "Ishari Amarasinghe",
+        "Davinia Hernández-Leo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07205",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL",
+        "cs.SI"
+      ]
+    },
+    "2610.07480": {
+      "title": "In With the Old: Enhancing 'Classical' Document Automation with Generative AI",
+      "authors": [
+        "Marc Lauritsen",
+        "Hannes Westermann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07480",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.07753": {
+      "title": "From Evidence to Action: How Tool-Using Agents Fail",
+      "authors": [
+        "Hongzhan Lin",
+        "Shidong Cao",
+        "Ziyang Luo",
+        "Wenhao Chai",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07753",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.08082": {
+      "title": "POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents",
+      "authors": [
+        "Yunju Kang",
+        "Seonghyeon Cho",
+        "Irene Li",
+        "Yeo-Chan Yoon",
+        "Chanjun Park"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08082",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.04007": {
+      "title": "VolS-GS: Relightable Gaussian Splatting with Volumetric Subsurface Scattering",
+      "authors": [
+        "Junyeong Ahn",
+        "Jaegul Choo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04007",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.05576": {
+      "title": "SteadySplats: Resampling of Low-Variance Gaussians for High-Fidelity Stochastic Rendering",
+      "authors": [
+        "Felix Windisch",
+        "Thomas Köhler",
+        "Lukas Radl",
+        "Chris Wyman",
+        "Georgios Kopanas",
+        "Bernhard Kerbl",
+        "Markus Steinberger"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05576",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.07788": {
+      "title": "Image-Space Refraction Correction for Underwater 3D Reconstruction: Warping Flat-Port Views into Pinhole Perspective",
+      "authors": [
+        "Chelim Lim",
+        "Tobias Fischer",
+        "Emilio Olivastri",
+        "Beverley Gorry",
+        "Michael Milford",
+        "Alejandro Fontan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07788",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.07941": {
+      "title": "UltraDiff: Differentiable Ray Tracing in Ultrasound for Shape Optimization",
+      "authors": [
+        "Felix Duelmer",
+        "Magdalena Wysocki",
+        "Nassir Navab",
+        "Mohammad Farid Azampour"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07941",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ]
+    },
+    "2610.07958": {
+      "title": "DensiTok: Making Feed-Forward 3D Gaussian Splatting See More Views Than It Is Given",
+      "authors": [
+        "Minhyeok Lee",
+        "Jungho Lee",
+        "Minseok Kang",
+        "Heeseung Choi",
+        "Ig-Jae Kim",
+        "Sangyoun Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07958",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.08188": {
+      "title": "PIE-PS: Photometric Stereo from Physical Irradiance Event Streams",
+      "authors": [
+        "Xiangze Meng",
+        "Guangyu Li",
+        "Jing Li",
+        "Di Mei",
+        "Songchen Ma",
+        "Mingkun Xu",
+        "Rui Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08188",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.07191": {
+      "title": "Agentic Design Space Exploration for Joint Hardware Configuration Selection and Mapping of AI Inference Workloads on Heterogeneous Edge SoCs",
+      "authors": [
+        "Geetha Prasuna Yarramneni",
+        "Surya Selvam",
+        "Wilfried Haensch",
+        "Anand Raghunathan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07191",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2610.08688": {
+      "title": "A Framework for Accelerating Transformer Inference on RISC-V for Edge AI",
+      "authors": [
+        "Ajay Kumar M",
+        "Vishnu PS",
+        "Yike Li",
+        "Shreejith Shanker",
+        "Dimitrios S. Nikolopoulos",
+        "Bo Ji",
+        "Hans Vandierendonck",
+        "Deepu John"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08688",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2610.07219": {
+      "title": "Cascadia: Resident 975B MoE Inference on Eleven AI PCs",
+      "authors": [
+        "Tate Berenbaum",
+        "Matias Parij",
+        "Muthaiah Venkatachalam"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07219",
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2610.06926": {
+      "title": "SWAP: Stepwise Action Policy Routing for Vision-Language-Action Models",
+      "authors": [
+        "Mousumi Das",
+        "Aditeya Prajapati",
+        "Abrar Anwar",
+        "Jesse Thomason"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06926",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07245": {
+      "title": "Robust Nonprehensile Object Transport with Quadruped Robots",
+      "authors": [
+        "Ainoor Teimoorzadeh",
+        "Riccardo Pretto",
+        "Mario Selvaggio",
+        "Gokhan Alcan",
+        "Sami Haddadin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07245",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07621": {
+      "title": "TacZero: Training-Free Peg Insertion Using a General-Purpose Vision-Language Model with Tactile Feedback",
+      "authors": [
+        "Kazutoshi Tanaka"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07621",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07692": {
+      "title": "ExoBridge: Learning a Bare Hand to Hand-Worn Exoskeleton Mapping through Human Limb Coupling",
+      "authors": [
+        "Ruitong Tian",
+        "Xianyao Li",
+        "Noah B. Wilson",
+        "Fang Xu",
+        "Eric Jing Du"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07692",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07896": {
+      "title": "From Model to Prototype: Design and Motor-Flap Propulsion Control of a Twin-Wing Metamorphic UAV",
+      "authors": [
+        "Anja Bosak",
+        "Dorian Erić",
+        "Ana Milas",
+        "Stjepan Bogdan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07896",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.08110": {
+      "title": "Reactive Exploration of Unknown Environments for Redundant Robots using Virtual Model Control",
+      "authors": [
+        "Alessio Canzolino",
+        "Omar Faris",
+        "Alessandro De Blasi",
+        "Fulvio Forni"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08110",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.08332": {
+      "title": "SC3BF: Shifted Collision Cone Control Barrier Function for Dynamic Obstacle Avoidance",
+      "authors": [
+        "Amin Kashiri",
+        "Yasin Yazıcıoğlu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08332",
+      "categories": [
+        "cs.RO",
+        "cs.MA",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.08381": {
+      "title": "From Legs to Wheels: Embodiment-Aware Human Motion Retargeting for Mobile-Base Humanoids",
+      "authors": [
+        "Jiyeon Koo",
+        "Eunseom Pyo",
+        "Jeonghee Seo",
+        "Taehwa Kim",
+        "Andrew Jaeyong Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08381",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.08637": {
+      "title": "Feeling Through the Load: Compliant Quadruped Locomotion under Payload Interactions",
+      "authors": [
+        "Shaunak A. Mehta",
+        "Mayank Mishra",
+        "Prajit KrisshnaKumar",
+        "Sebastian Scherer",
+        "Koichiro Niinuma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08637",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.08695": {
+      "title": "NMPP: Nonlinear Model Predictive Planning for Agile UAV Flight in Cluttered Environments",
+      "authors": [
+        "Ondřej Procházka",
+        "Juraj Pauko",
+        "Robert Pěnička",
+        "Martin Saska"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08695",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07866": {
+      "title": "The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework GRC Self-Assessment",
+      "authors": [
+        "Nikolaos Kekatos",
+        "Michael Ioannou",
+        "Marina Korgiala-Karyda",
+        "Alexios Lekidis",
+        "Tom Nianios"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07866",
+      "categories": [
+        "cs.CR",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2610.08651": {
+      "title": "A Case Study in Assuring AI-Written Software",
+      "authors": [
+        "Lindsey Ferris",
+        "Sierra Bonilla"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08651",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.07622": {
+      "title": "DBRAG: Multi-Table Retrieval-Augmented Generation for Complex Database Queries",
+      "authors": [
+        "Prince Larbi Ampofo",
+        "Ryoji Kubo",
+        "Djellel Difallah"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07622",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.08155": {
+      "title": "Token-Efficient Multi-Agent Collaboration via System One-Guided Computational Division of Labor",
+      "authors": [
+        "Zihan Zhou",
+        "Xinzhe Hu",
+        "Hanxu Yang",
+        "Liangjian Wen",
+        "Zhao Kang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08155",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2610.08067": {
+      "title": "Frontstage Mediation Work: Invisible Work Bridging Gaps Between AI Decisions and User Expectations",
+      "authors": [
+        "Yongjae Sohn",
+        "Daehyun Kwak",
+        "Jiyeon Amy Seo",
+        "Hyungjun Cho",
+        "Seongah Youn",
+        "Youn-kyung Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08067",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2610.08120": {
+      "title": "iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction",
+      "authors": [
+        "Anujith Muraleedharan",
+        "Abdul Ahad Butt",
+        "Nolan Fey",
+        "Yash Prabhu",
+        "Anamika J H",
+        "Sandor Felber",
+        "Maurice Rahme",
+        "Ivan Laptev"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08120",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.07639": {
+      "title": "HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?",
+      "authors": [
+        "Zhengyang Zhu",
+        "Liming Huang",
+        "Runmin Ji",
+        "Mingxi Ye",
+        "Zihan Zhou",
+        "Hanyang Guo",
+        "Jingwen Wu",
+        "Yuhan Ye",
+        "Yuming Feng",
+        "Hong-Ning Dai",
+        "Zibin Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07639",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2610.08662": {
+      "title": "ParanoiaEval: Benchmarking Unnecessary Defensive Work in Agentic Coding",
+      "authors": [
+        "Hanjun Luo",
+        "Xiucheng Zhang",
+        "Zhuoning Xu",
+        "Zhimu Huang",
+        "Yingbin Jin",
+        "Xinfeng Li",
+        "Hanan Salam"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08662",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2610.08220": {
+      "title": "VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation",
+      "authors": [
+        "Yutian Zhang",
+        "Xingrui Xiong",
+        "Siyuan Ma",
+        "Donghao Wang",
+        "Yang Li",
+        "Jiawen Wen",
+        "Jiaqi Zhai",
+        "Liwen Yang",
+        "Ce Hao",
+        "Haozhen Chi",
+        "Yangkun Zhu",
+        "Yifan Zhu",
+        "Xiaowen Chu",
+        "Dong Wei",
+        "Qiaojun Yu",
+        "Dibo Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.08220",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.07891": {
+      "title": "Beyond Retargeting: Low-Latency and Robust Humanoid Whole-Body Teleoperation with Learned Atomic Motion Primitives",
+      "authors": [
+        "Xiayan Xu",
+        "Jiyu Yu",
+        "Xingzhou Chen",
+        "Siyi Qian",
+        "Zongyu Ma",
+        "Lilu Liu",
+        "Ling Shi",
+        "Haodong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.07891",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

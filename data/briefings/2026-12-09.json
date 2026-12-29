@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-09",
+  "paper_count": 792,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "792 new papers, with concentrated work on AI agents and LLM judge",
+  "executive_overview": "792 papers were announced across 52 primary categories, led by cs.CV (187), cs.LG (145) and cs.RO (96). The other concentrated groups today are action models and robotic manipulation and VLA Policies and Vision-Language-Action Models. The closest match to the listed interests is “Societal and organisational drivers in AI safety”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "AI agents and LLM judge",
+      "summary": "45 papers. Distinctive terms: AI agents, LLM judge, behavior, governance, evidence. Closest to the center of the group: Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA (2612.11837): “We introduce Formation-Oriented Reasoning for Multi-Agent Architectures (FORMA), an architectural assessment approach that distinguishes constraint checkability, evaluation, and collaboration formation.” Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline… (2612.11767): “We present the Agentic AI Test Checklist, an open (CC BY 4.0) catalogue of 110 test designs for agent actions, in seven classes (terminal state, dependency ordering, handover and authorisation, prompt injection from untrusted content, tool allowlists, state…”",
+      "paper_ids": [
+        "2612.11837",
+        "2612.11767",
+        "2612.12514",
+        "2612.11930",
+        "2612.07857",
+        "2612.11838"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Action models and robotic manipulation",
+      "summary": "26 papers. Distinctive terms: action models, robotic manipulation, WAMs, pretrained video, scene. Closest to the center of the group: RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World… (2612.12818): “In this regard, we propose RoboAct-WorldVLA, a framework that reinforces action generation with a latent action-understanding world model.” From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics (2612.09072): “Our diagnosis shows that removing future modeling barely affects in-domain performance but substantially degrades out-of-domain generalization.”",
+      "paper_ids": [
+        "2612.12818",
+        "2612.09072",
+        "2612.11791",
+        "2612.11841",
+        "2612.13170",
+        "2612.11911"
+      ],
+      "size": 26
+    },
+    {
+      "name": "VLA Policies and Vision-Language-Action Models",
+      "summary": "31 papers. Distinctive terms: VLA Policies, Vision-Language-Action Models, visual observations, instructions, camera frames. Closest to the center of the group: PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action… (2612.12919): “We introduce PreFlight, a training-free interface that couples an agent's tool-grounded spatial reasoning with frozen VLA action sampling.” Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask… (2612.12911): “We evaluate on three simulated benchmarks that pair LIBERO-90 with a fine-tuned pi0.5, LIBERO-Goal with SmolVLA, and CALVIN with X-VLA, with obstacles that block the default subtask and at least one alternative.”",
+      "paper_ids": [
+        "2612.12919",
+        "2612.12911",
+        "2612.12633",
+        "2612.13404",
+        "2612.13580",
+        "2612.13239"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Precise control and contact",
+      "summary": "27 papers. Distinctive terms: precise control, contact, simulation, manipulation, grasp. Closest to the center of the group: ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation (2612.12760): “In this work, we present ViTacDex, a visuo-tactile policy learning framework for general in-hand object reorientation.” Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body… (2612.12764): “We propose a motion-conditioned load-augmentation method that provides interaction forces for existing motion demonstrations without explicitly modeling manipulated objects.”",
+      "paper_ids": [
+        "2612.12760",
+        "2612.12764",
+        "2612.11989",
+        "2612.12116",
+        "2612.12561",
+        "2612.12431"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Computed tomography and electron microscopy",
+      "summary": "39 papers. Distinctive terms: computed tomography, electron microscopy, CT, geometric, imaging. Closest to the center of the group: Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network (2612.12914): “In this paper, we propose a unified continuous representation framework for CT reconstruction that systematically addresses both backprojection- and summation-induced discretization errors.” SDForcer: Cell-Local Surface-Distance Forcing for O-Voxel Shape Autoencoding (2612.12775): “We present SDForcer, which introduces corner query features into the O-Voxel decoder via a shared coordinate-conditioned operator on each active cell feature to predict the dual vertex and quad-splitting weight.”",
+      "paper_ids": [
+        "2612.12914",
+        "2612.12775",
+        "2612.12525",
+        "2612.13394",
+        "2612.13210",
+        "2612.12735"
+      ],
+      "size": 39
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.09242",
+      "title": "Societal and organisational drivers in AI safety",
+      "plain_english": "As AI capabilities advance towards artificial superintelligence (ASI), the risks may become considerably greater.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 792 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.11930",
+      "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+      "plain_english": "Drawing on common-law agency principles and research trajectory on AI capabilities and limitations, we develop a research agenda to connect fiduciary protection with the practical capacities of those directing and operating AI agents.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 792 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.12012",
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "plain_english": "Here, we report a Delphi study in which 63 experts across eight fields proposed threats, countermeasures, and opportunities; 47 rated the 105 statements and 44 re-rated those without consensus.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 792 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.11986",
+      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+      "plain_english": "Consequently, we introduce AI Construct Lexis, a versioned, interactive network that organizes definitions and over 5,800 relationships among 977 constructs, 830 behavioral indicators, and 1,694 measurement instruments, as claimed in over 8,000 published papers on large language models.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 792 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.11762",
+      "title": "Accelerating Streaming Data for AI with an Intelligent Memory Fabric",
+      "plain_english": "We present performance results from benchmark tests of an Intelligent Memory Fabric that sustains up to 2 orders of magnitude higher image ingestion rate than the conventional baseline, achieving over 200,000 frames per second.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 792 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.12439",
+      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+      "plain_english": "We present GuardMem, a risk-aware gated long-term memory system for IoT edge agents. Across 1.5B-3.8B quantized backbones, GuardMem outperforms lossy baselines on LongMemEval-S, improves semantic conflict accuracy by 20.7-27.6 percentage points over deterministic replacement, recalls 73.8% of active conflicts at 25% budget with 4.3% cold pass-through, and reduces Jetson AGX Orin…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 792 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.13673",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "plain_english": "We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #5 of 792 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.13296",
+      "title": "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
+      "plain_english": "We introduce ADAPT (Action-level Demonstration-Anchored Preference Tree), a framework that provides fine-grained action-level preference supervision without human intervention. Experiments on benchmarks demonstrate that ADAPT outperforms state-of-the-art post-training baselines, while real-world e-waste disassembly experiments further validate its effectiveness.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 792 papers that day for Robotics.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.12447",
+      "one_liner": "This paper proposes Oversight Budgeting, a process that treats the checking of AI output as clinical work with a fixed time budget."
+    },
+    {
+      "arxiv_id": "2612.10445",
+      "one_liner": "We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop."
+    },
+    {
+      "arxiv_id": "2612.11767",
+      "one_liner": "We present the Agentic AI Test Checklist, an open (CC BY 4.0) catalogue of 110 test designs for agent actions, in seven classes (terminal state, dependency ordering, handover and authorisation, prompt injection from untrusted content, tool…"
+    },
+    {
+      "arxiv_id": "2612.05667",
+      "one_liner": "We ran a controlled honeypot audit of six chatbot services: we published 24 synthetic researcher profiles, each under one of four consent-signal settings, probed them daily through provider APIs for 120 days, and compared the responses…"
+    },
+    {
+      "arxiv_id": "2612.13142",
+      "one_liner": "We introduce HAT-GPT-S, a foundation model for hierarchically structured sequences, demonstrated on payment transaction data: histories with inherent structure across multiple levels, yet typically modeled as flat sequences."
+    },
+    {
+      "arxiv_id": "2612.12551",
+      "one_liner": "To address this limitation, we propose SELAS (Self-Evolving Legal Agent System) that iteratively refine main agent skills by diagnosing failures against ground-truth feedback and distilling generalizable heuristics, enabling continuous…"
+    },
+    {
+      "arxiv_id": "2612.13402",
+      "one_liner": "Prior comparisons count calls or tokens, or price errors only for model and cascade choice, yet a deployment pays both for API calls and for fixing remaining errors."
+    },
+    {
+      "arxiv_id": "2612.12320",
+      "one_liner": "We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial."
+    }
+  ],
+  "paper_index": {
+    "2612.11762": {
+      "title": "Accelerating Streaming Data for AI with an Intelligent Memory Fabric",
+      "authors": [
+        "John Clunan",
+        "Jim Torelli",
+        "Luca Scomparin",
+        "Benjamin Mencer",
+        "Larry Reback",
+        "Ryan Coffee"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11762",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.PF"
+      ]
+    },
+    "2612.11767": {
+      "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+      "authors": [
+        "Srinivas Padmanabhuni"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11767",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2612.11791": {
+      "title": "RoT-WAM: Refinement of Transitions for World-Action Models",
+      "authors": [
+        "Chao Gao",
+        "Siqiao Xue",
+        "Haoyu Guo",
+        "Fan Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11791",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2612.07857": {
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07857",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.11838": {
+      "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+      "authors": [
+        "Ismail Hossain",
+        "Tanzim Ahad",
+        "Sai Puppala",
+        "Md. Jahangir Alam",
+        "Sajedul Talukder"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11838",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2612.11986": {
+      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+      "authors": [
+        "Olawale Salaudeen",
+        "Florian E. Dorner",
+        "Tom Sühr",
+        "Sang Truong",
+        "Haoran Zhang",
+        "Patrick G. Bissett",
+        "James Fox",
+        "Marzyeh Ghassemi",
+        "Tom Hartvigsen",
+        "Peter Hase",
+        "Augustin Kelava",
+        "Suhas Mahesh",
+        "Margaret Mitchell",
+        "Jamelle Watson-Daniels",
+        "Sanmi Koyejo",
+        "Angelina Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11986",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.13142": {
+      "title": "HAT-GPT-S: A Structurally-Aware Foundation Model for Hierarchical Transaction Sequences",
+      "authors": [
+        "Jacek Haneczok",
+        "Simone Vettorel",
+        "Katarzyna Baraniak",
+        "Szymon Hryniewski",
+        "Ilia Kotelnikov",
+        "Alvaro Paez Ramirez",
+        "Karol Pysiak",
+        "Chiranjeet Chetia"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13142",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.13394": {
+      "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+      "authors": [
+        "Manuel Haas",
+        "Thomas Grandits",
+        "Arsenii Dokuchaev",
+        "Thomas Beiert",
+        "Simone Pezzuto",
+        "Alexander Effland"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13394",
+      "categories": [
+        "math.NA",
+        "cs.LG",
+        "cs.NA"
+      ]
+    },
+    "2612.13673": {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13673",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.05667": {
+      "title": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+      "authors": [
+        "David Hartmann",
+        "Hadi Asghari",
+        "Bettina Berendt",
+        "Arman Noroozian"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05667",
+      "categories": [
+        "cs.CL",
+        "cs.CY",
+        "cs.IR"
+      ]
+    },
+    "2612.11930": {
+      "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+      "authors": [
+        "Inyoung Cheong",
+        "Wenyue Hua",
+        "Julie Zhang",
+        "Robert Mahari",
+        "Tobin South",
+        "Zexue He",
+        "Alex Pentland",
+        "Jiaxin Pei"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11930",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.ET",
+        "cs.HC"
+      ]
+    },
+    "2612.12439": {
+      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+      "authors": [
+        "Pengfeng Song",
+        "Yanan Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12439",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.12551": {
+      "title": "SELAS: Self-Evolving Legal Agent System",
+      "authors": [
+        "Mengbing Wang",
+        "Lei Lu",
+        "Qihao Qin",
+        "Xiaokun Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12551",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.13402": {
+      "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+      "authors": [
+        "Haoxuan Zhu",
+        "Guofeng He",
+        "Ruolin Peng",
+        "Ziyue Tang",
+        "Xuan Zhang",
+        "Yi Chang",
+        "Zhenkun Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13402",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.11911": {
+      "title": "Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models",
+      "authors": [
+        "Haoyu Zhao",
+        "Shanrui Xie",
+        "Xingyao Lin",
+        "Pin Tang",
+        "Xudong Wang",
+        "Guibin Zhang",
+        "Yeying Jin",
+        "Ziyi Ye",
+        "Shuicheng Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11911",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.12525": {
+      "title": "Cross-Geometry Supervised Projection Learning for CT in Generalized Radon Space",
+      "authors": [
+        "Hanze Liu",
+        "Hui Lin",
+        "Qi Xie",
+        "Deyu Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12525",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.12735": {
+      "title": "Generalized Radon Space: Unified Projection Representation Across CT Geometries",
+      "authors": [
+        "Hui Lin",
+        "Qi Xie",
+        "Hong Wang",
+        "Dong Zeng",
+        "Kai Ye",
+        "Jianhua Ma",
+        "Deyu Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12735",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.12775": {
+      "title": "SDForcer: Cell-Local Surface-Distance Forcing for O-Voxel Shape Autoencoding",
+      "authors": [
+        "Shengming Cao",
+        "Jiaming Zhang",
+        "Zhenkai Wang",
+        "Yuchi Ma",
+        "Xinglin Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12775",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.12914": {
+      "title": "Unified Continuous Filtered Backprojection by 2D Learnable Interpolation Network",
+      "authors": [
+        "Hui Lin",
+        "Dong Zeng",
+        "Zerui Mao",
+        "Qi Xie",
+        "Jianhua Ma",
+        "Deyu Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12914",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.13170": {
+      "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "authors": [
+        "Changhao Ju",
+        "Donghai Hong",
+        "Yangbo Bian",
+        "Yaodong Yang",
+        "Juntao Dai",
+        "Jiaming Ji",
+        "Boyuan Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13170",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.13210": {
+      "title": "UnMix-SEM: Uncalibrated Multi-Detector Intrinsics Extraction and Denoising in Single-View Scanning Electron Microscopy",
+      "authors": [
+        "Marek Konecny",
+        "Martin Cadik",
+        "Tomas Polasek"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13210",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.09072": {
+      "title": "From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics",
+      "authors": [
+        "Zican Hu",
+        "Jinmei Liu",
+        "Xuyang Hu",
+        "Xinyi Xie",
+        "Zhimin Gao",
+        "Linjie Li",
+        "Zhiqiang Tao",
+        "Zhenhong Sun",
+        "Hongbo Liu",
+        "Xiaozhe Li",
+        "Wei Liu",
+        "Weibo Gu",
+        "Xing Sun",
+        "Zhi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.09072",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.10445": {
+      "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+      "authors": [
+        "Liang Su",
+        "David Chen",
+        "Jason Li",
+        "Kevin Guo",
+        "Teresa Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2612.10445",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2612.11841": {
+      "title": "StateWAM: Persistent World State for World Action Models",
+      "authors": [
+        "Guiyu Zhao",
+        "Longteng Guo",
+        "Jun Fu",
+        "Bin Cao",
+        "Yanghong Mei",
+        "Junyou Zhu",
+        "Rui Zhao",
+        "Jing Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11841",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.11989": {
+      "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+      "authors": [
+        "Erxin Guo",
+        "Jiaxu Kang",
+        "Yucheng Huang",
+        "Jiangbo Pei",
+        "Feifan Wen",
+        "Senrong Chen",
+        "Maosheng Sun",
+        "Yujie Wei",
+        "Zerong Guan",
+        "Kaiyang Li",
+        "Xuhua Song",
+        "Wenxun Zheng",
+        "Shangchen Zhou",
+        "Guiping Cao",
+        "Weili Guan",
+        "Ruiheng Zhang",
+        "Xiu Su",
+        "Xiaoxiao Long",
+        "Qiang Zhang",
+        "Sicheng Zhao",
+        "Xiaobo Xia",
+        "Jufeng Yang",
+        "Bo Zhao",
+        "Tongliang Liu",
+        "Liang Lin",
+        "Cewu Lu",
+        "Yihong Gong",
+        "Tianmiao Wang",
+        "Shuo Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11989",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12116": {
+      "title": "WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations",
+      "authors": [
+        "Yannik Blei",
+        "Reihaneh Mirjalili",
+        "Seongjin Bien",
+        "Michael Krawez",
+        "Lukas Rosenberger Schmid",
+        "Wolfram Burgard"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12116",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12431": {
+      "title": "Fast and Intersection-free Simulation by Minimal-Coordinate Preconditioning for Articulated Manipulation",
+      "authors": [
+        "Chun Yuan",
+        "Yunuo Chen",
+        "Fanlian Zeng",
+        "Yumeng He",
+        "Yuqi Meng",
+        "Chenfanfu Jiang",
+        "Yin Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12431",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12561": {
+      "title": "HanToken: Compact Visuomotor Policies for Bimanual Dexterous Imitation",
+      "authors": [
+        "Yanan Zhou",
+        "Zhaoyan Qian",
+        "Zihao Li",
+        "Weiming Zhi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12561",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12633": {
+      "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+      "authors": [
+        "Huacong Xu",
+        "Guang Qi",
+        "Haobo Tan",
+        "Yunyi Ding",
+        "Lihong Wu",
+        "Shumeng Xia",
+        "Yuxuan Xi",
+        "Yitong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12633",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.12760": {
+      "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+      "authors": [
+        "Max Yang",
+        "Wenhao He",
+        "Chenghua Lu",
+        "Yijiong Lin",
+        "David A. W. Barton",
+        "Nathan F. Lepora"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12760",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12764": {
+      "title": "Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control",
+      "authors": [
+        "Dixuan Jiang",
+        "Weitao Zhang",
+        "Gangyang Li",
+        "Xueyang Feng",
+        "Yunsong Zhang",
+        "Yuanyuan Li",
+        "Yu Wang",
+        "Zhongyuan Wang",
+        "Shiwu Zhang",
+        "Wei Gao",
+        "Shaqi Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12764",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.12818": {
+      "title": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+      "authors": [
+        "Zhiyuan Zhang",
+        "Jiaming Liang",
+        "Yuxin He",
+        "Junyu Shi",
+        "Zhengjie Zhang",
+        "Yong Sun",
+        "Yiqin MA",
+        "Danqi Yan",
+        "Linzhu Yue",
+        "Qiang Nie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12818",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2612.12911": {
+      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "authors": [
+        "Junn Jeh Tee",
+        "Huqing Shen",
+        "Chun Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12911",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.12919": {
+      "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+      "authors": [
+        "Dongting Li",
+        "Zipeng Ye",
+        "Yuchen Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12919",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.13296": {
+      "title": "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
+      "authors": [
+        "Sibo Tian",
+        "Chang Liu",
+        "Minghui Zheng",
+        "Xiao Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13296",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.13404": {
+      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+      "authors": [
+        "Guoyang Xia",
+        "Kun Peng",
+        "Zeyu Liao",
+        "Chenbo Lü",
+        "Haofu Yu",
+        "Shuwen Zhang",
+        "Yueyan Li",
+        "Haibo Wang",
+        "Dapeng Li",
+        "Zundi Ke",
+        "Mengke Cui",
+        "Guanlin Li",
+        "Hongjin Ji",
+        "Luoyang Sun",
+        "Fengfa Li",
+        "Lei Ren",
+        "Xiaojie Wang",
+        "Caixia Yuan",
+        "Fangxiang Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13404",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.11837": {
+      "title": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "authors": [
+        "Muhammad Waseem",
+        "Anmol Wajid",
+        "Zheying Zhang",
+        "Kalle Kulonen",
+        "Mateen Abbasi",
+        "Viljami Järvinen",
+        "Tommi Mikkonen",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11837",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.12514": {
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "authors": [
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang",
+        "Sihang Jiang",
+        "Yanghua Xiao",
+        "Bo Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12514",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2612.09242": {
+      "title": "Societal and organisational drivers in AI safety",
+      "authors": [
+        "John H. R. May",
+        "Kelechi O. Uche",
+        "Neil Carhart"
+      ],
+      "abs": "https://arxiv.org/abs/2612.09242",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.12012": {
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "authors": [
+        "Jonas R. Kunst",
+        "Daniel T. Schroeder",
+        "Mohammed K. A. Abdulzahra",
+        "David Agranovich",
+        "Dolores Albarracin",
+        "Sacha Altay",
+        "Lisa P. Argyle",
+        "Andrea Baronchelli",
+        "Joshua Becker",
+        "Battista Biggio",
+        "Sarah Birch",
+        "William J. Brady",
+        "Nadia M. Brashier",
+        "Kathleen M. Carley",
+        "Stefano Cresci",
+        "Renee DiResta",
+        "Ullrich K. H. Ecker",
+        "James Evans",
+        "Lisa K. Fazio",
+        "Faisal Feroz",
+        "Emilio Ferrara",
+        "David Garcia",
+        "Sandra González-Bailón",
+        "Philipp Hacker",
+        "Manoel Horta Ribeiro",
+        "Stephan Lewandowsky",
+        "Siwei Lyu",
+        "Ferran Martinez i Coma",
+        "Filippo Menczer",
+        "Brent Mittelstadt",
+        "Mohsen Mosleh",
+        "Septiaji Eko Nugroho",
+        "Chinasa T. Okolo",
+        "Lukasz Olejnik",
+        "Jürgen Pfeffer",
+        "Clara Pretus",
+        "Walter Quattrociocchi",
+        "Steve Rathje",
+        "Jon Roozenbeek",
+        "'Gbenga Sesan",
+        "Peter Stone",
+        "Benjamin Strick",
+        "Heidi Tworek",
+        "Risto Uuk",
+        "Jay J. Van Bavel",
+        "Onur Varol",
+        "Luisa Verdoliva",
+        "Claire Wardle",
+        "Rory White",
+        "Jillian C. York",
+        "Savvas Zannettou",
+        "Anton Gollwitzer"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12012",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.12447": {
+      "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+      "authors": [
+        "Melvin Mokhtari"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12447",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.12320": {
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "authors": [
+        "Samuele Marro",
+        "Vittorio Rivabella",
+        "Marcello Politi",
+        "Samir Salman",
+        "Davide Crapis",
+        "Federico Bianchi",
+        "Philip Torr"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12320",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.13239": {
+      "title": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+      "authors": [
+        "Xiyu Zhu",
+        "Yunfan Lou",
+        "Boxian Yao",
+        "Weile Li",
+        "Zinuo Jin",
+        "Xuan Han",
+        "Zhibo Pang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13239",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.13580": {
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
+      "authors": [
+        "Lin Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13580",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

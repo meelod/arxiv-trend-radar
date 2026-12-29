@@ -1,0 +1,858 @@
+{
+  "date": "2026-11-05",
+  "paper_count": 611,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "611 new papers, with concentrated work on integrated sensing and demodulation reference",
+  "executive_overview": "611 papers were announced across 46 primary categories, led by cs.CV (131), cs.LG (110) and cs.CL (60). The other concentrated groups today are LLM Agents and AI governance and robot policies and action model. The closest match to the listed interests is “Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Integrated sensing and demodulation reference",
+      "summary": "30 papers. Distinctive terms: integrated sensing, demodulation reference, ISAC, communication, channel. Closest to the center of the group: SIM-Enabled Wave-Domain Processing in MIMO-OFDM Receivers: Architecture, Modeling, and… (2611.05999): “This paper develops a wave-domain linear receiver for wideband MIMO-OFDM, where the main high-dimensional linear processing conventionally performed after sampling is physically shifted to propagation through stacked intelligent metasurfaces (SIMs).” Ambiguity Elimination via Successive Estimation in ISAC Systems with Reference Signals (2611.06227): “This paper proposes a low-complexity successive estimation strategy that initially allows ghost targets but progressively eliminates them using historical ambiguity-free estimations.”",
+      "paper_ids": [
+        "2611.05999",
+        "2611.06227",
+        "2611.06236",
+        "2611.06235",
+        "2611.06853",
+        "2611.06805"
+      ],
+      "size": 30
+    },
+    {
+      "name": "LLM Agents and AI governance",
+      "summary": "49 papers. Distinctive terms: LLM Agents, AI governance, social, does, tests. Closest to the center of the group: ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from… (2611.06065): “We ask whether a preference revealed in one dialogue can shape an assistant's later answer when the task does not restate it.” Does Personality Persuade? Investigating Personality Trait Prompting and Persuasion in… (2611.06572): “We investigate these questions in two evaluations.”",
+      "paper_ids": [
+        "2611.06065",
+        "2611.06572",
+        "2611.05720",
+        "2611.05717",
+        "2611.05749",
+        "2611.05709"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Robot policies and action model",
+      "summary": "35 papers. Distinctive terms: robot policies, action model, manipulation, success, skills. Closest to the center of the group: Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied… (2611.06817): “We introduce Open-HumanWAM, the first fully open recipe for scaling egocentric pretraining to 50,000 hours, anchored by Open-HumanWAM-50K---a curated egocentric video corpus densely annotated with hand motion and natural language.” Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation (2611.05979): “We conduct extensive experiments on three manipulation tasks in simulation and the real world.”",
+      "paper_ids": [
+        "2611.06817",
+        "2611.05979",
+        "2610.41868",
+        "2611.06475",
+        "2611.05062",
+        "2611.06447"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Vulnerability detection and repositories",
+      "summary": "32 papers. Distinctive terms: vulnerability detection, repositories, repository, artifacts, projects. Closest to the center of the group: A.S.E 2.0: Understanding How Repository Context Impacts the Security of LLM-Generated Code (2611.06294): “Using CASE-Bench, we compare 13 context construction methods and six controls with six LLMs, edit single context elements, and analyze coding-agent trajectories.” EvoCodeAgent: Project-Level Code Generation via Architecture-Code Co-Evolution and… (2611.06328): “To address these challenges, we propose EvoCodeAgent, a state-centric framework for project-level code generation.”",
+      "paper_ids": [
+        "2611.06294",
+        "2611.06328",
+        "2611.06866",
+        "2611.05823",
+        "2611.06358",
+        "2611.05457"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Retrieval-augmented generation and open-weight models",
+      "summary": "38 papers. Distinctive terms: retrieval-augmented generation, open-weight models, facts, corpus, word. Closest to the center of the group: NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria (2611.06504): “We introduce NaijaFacts, a benchmark of factual and statistical questions about Nigeria, authored by native speakers and grounded in authoritative official statistics, with every question available in English, Nigerian Pidgin, Yorùbá, Igbo, and Hausa.” Same Origin, Different Verdicts: Text Production Conditions Confound Machine-Generated… (2611.05385): “The conditions under which a text is produced push it in the same direction in which a generative model is presumed to push it.”",
+      "paper_ids": [
+        "2611.06504",
+        "2611.05385",
+        "2611.06812",
+        "2611.06715",
+        "2611.06238",
+        "2611.05771"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.06607",
+      "title": "Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found",
+      "plain_english": "We describe Autonomous Quant Researcher, an open-source loop built on the opposite premise: the model proposes, and only trusted code decides.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 611 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.06655",
+      "title": "Beyond accuracy: what AI assurance needs to establish in public services",
+      "plain_english": "We compare eight GPT-4o configurations classifying 1,200 UK Prime Minister's Questions into 21 policy topics, against human-coded labels and across unchanged repeats. Under the implemented score-extraction procedure, the proportion flagged for human review ranges from 0.9% to 41.0%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 611 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.06709",
+      "title": "Beyond the principle-practice gap: Responsible AI as situated epistemic and ethical practice",
+      "plain_english": "We show that epistemic choices are intertwined with ethical judgements, and trace four interconnected moments---perception, judgement, situated action and socio-technical materialisation---through which concerns become intelligible, are weighed and acted upon, and are embedded in technical artefacts and governance arrangements. We show that ethical agency is exercised within and between competing constraints of profession, role, prior experience, and institutional settings.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 611 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.05549",
+      "title": "Whose Transparency is it Anyway? Understanding Generative AI Transparency Needs and Gaps Across Stakeholders",
+      "plain_english": "Drawing on interpretive flexibility within the Social Construction of Technology, this paper examines how different stakeholders understand and experience transparency in generative AI. Only 28% of end-users report that current transparency practices reflect their needs very well, compared to 53% of builders and 49% of policymakers.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 611 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.06057",
+      "title": "vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference",
+      "plain_english": "While host DRAM offers capacity to avoid static device storage for load balancing, we identify existing offloading works fundamentally fail in distributed inference due to two overlooked challenges: (1) coupled performance impacts of runtime Host-to-Device transfers due to load dynamism and shared PCIe topology; (2) system-level memory… Evaluated on DeepSeek-V3.1 within an 8-node H100 cluster, vExpert improves load balance ratio by up to 55% and achieves 1.2× end-to-end speedup.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 611 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.05596",
+      "title": "RAGCompass: Generalizable Retriever Routing via Reranking",
+      "plain_english": "Therefore, the key question is: given a query and retrieved passages from different retrievers, which one is most suited for that query? RAGCompass improves answer F1 by 28% relative to the best fixed retriever, and outperforms fusion baselines, three query-only routers, and a prompted 8B language model.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 611 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.06179",
+      "title": "Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads",
+      "plain_english": "We present Chiron, a cache system based on advisory switching control. It reduces job completion time by 14.3-41.2% over the best baseline on popular AI workloads.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 611 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.05857",
+      "title": "Thick Alignment: A Social Framework for Values and AI Systems",
+      "plain_english": "We argue that the dominant alignment techniques, which we call \"thin alignment,\" convert situated moral or value judgments into one or a few metrics via devices of commensuration such as preference labeling, reward modeling, and consumer ratings.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 611 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.06498",
+      "one_liner": "We study this text-vector integrity gap."
+    },
+    {
+      "arxiv_id": "2611.05574",
+      "one_liner": "In this paper, we explore the environmental, political, and socio-technical consequences of the semantic indeterminacy of discourse about \"AI\" in conjunction with the increasing moral panic encompassing these technologies."
+    },
+    {
+      "arxiv_id": "2611.05394",
+      "one_liner": "We turn the condition into three design requirements that existing trained-in primitives satisfy only in isolation, and we propose, as future work, a co-designed architecture and a protocol to test it."
+    },
+    {
+      "arxiv_id": "2611.06859",
+      "one_liner": "This work is an empirical benchmark study of how these two orthogonal, already-established techniques interact."
+    },
+    {
+      "arxiv_id": "2611.05571",
+      "one_liner": "This paper introduces ELA, an end-to-end framework for learning from video demonstrations via latent actions jointly optimized for policy learning and action decoding."
+    },
+    {
+      "arxiv_id": "2611.06513",
+      "one_liner": "We present HELIX, a vLLM-based software stack that discovers, compiles and dispatches workload-aware partitions across heterogeneous accelerators at the operator granularity."
+    },
+    {
+      "arxiv_id": "2611.06523",
+      "one_liner": "In this paper, we propose H^2MARL, a hierarchical heterogeneous multi-agent reinforcement learning framework with two key mechanisms."
+    },
+    {
+      "arxiv_id": "2611.06409",
+      "one_liner": "We study zero-shot coordination (ZSC), where independently developed agents must coordinate at test time."
+    }
+  ],
+  "paper_index": {
+    "2611.05385": {
+      "title": "Same Origin, Different Verdicts: Text Production Conditions Confound Machine-Generated Text Detection in Russian",
+      "authors": [
+        "Stanislav Kirichenko"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05385",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.05394": {
+      "title": "A Feasibility Condition for Confidence-Gated Tiered LLM Inference",
+      "authors": [
+        "Sumit P. Ahuja"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05394",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2611.05709": {
+      "title": "Agents, Think Only When it Helps",
+      "authors": [
+        "Min-Seon Kim",
+        "Seungdong Yoa",
+        "Sanghyu Yoon",
+        "Ye Seul Sim",
+        "Suhee Yoon",
+        "Dongmin Kim",
+        "Jung-Eun Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05709",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.05749": {
+      "title": "Pairing Expert Critique with LLM-Driven Refinement: An Iterative Approach for Curating Quality AI Evaluation Datasets",
+      "authors": [
+        "Honson Ling",
+        "Kidus Admassu",
+        "Stephanie Rosenthal"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05749",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.06179": {
+      "title": "Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads",
+      "authors": [
+        "Bohan Zhang",
+        "Renshu Ge",
+        "Tianze Wang",
+        "Chen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06179",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2611.06238": {
+      "title": "Zuse: A Decision Model for European Languages",
+      "authors": [
+        "Umair Mehmood Imam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06238",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.06409": {
+      "title": "Zero-Shot Coordination among LLM Agents",
+      "authors": [
+        "Adrian Hayler",
+        "Shashank Reddy Chirra",
+        "Andrei Lupu",
+        "Johannes Forkel",
+        "Bidipta Sarkar",
+        "Siheng Feng",
+        "Jakob Foerster"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06409",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.06498": {
+      "title": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
+      "authors": [
+        "Georgios Feretzakis",
+        "Alexandros Papaspyridis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06498",
+      "categories": [
+        "cs.CR",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2611.06859": {
+      "title": "Balancing hierarchical representation and quantization: A performance trade-off in text embeddings",
+      "authors": [
+        "Kai Ponel",
+        "Marco Polignano",
+        "Erasmo Purificato",
+        "Aylin Julia Temizkan",
+        "Marco Levantesi",
+        "Giovanni Semeraro",
+        "Ernesto William De Luca"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06859",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2611.05596": {
+      "title": "RAGCompass: Generalizable Retriever Routing via Reranking",
+      "authors": [
+        "Valentin Six",
+        "Mufei Li",
+        "Dongqi Fu",
+        "Yinglong Xia",
+        "Hong Li",
+        "Pan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05596",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2611.05720": {
+      "title": "Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis",
+      "authors": [
+        "Yanru Xiao",
+        "Yingwei Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05720",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.05771": {
+      "title": "How Well Can Large Language Models Impersonate Individual Authors? A Comparative Evaluation",
+      "authors": [
+        "Harshit Gupta",
+        "Shunichi Ishihara"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05771",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.06065": {
+      "title": "ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from Naturalistic Human-AI Interaction",
+      "authors": [
+        "Yiwen Yang",
+        "Guanming Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06065",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.06655": {
+      "title": "Beyond accuracy: what AI assurance needs to establish in public services",
+      "authors": [
+        "Louise Yorke"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06655",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2611.06715": {
+      "title": "Reasoning over Non-Parametric Memory in Multilingual LLMs: A Cognitive-Based Analysis of Relational Knowledge",
+      "authors": [
+        "Zohreh Abbasi Liasi",
+        "Batoul Hammoud",
+        "Anas Madkoor",
+        "Ehsaneddin Asgari"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06715",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.06812": {
+      "title": "SAUCE: Summary Analysis Using Conversation Entailment",
+      "authors": [
+        "Man-Ling Sung",
+        "Hemanth Kandula",
+        "Jeff Ma",
+        "William Hartmann",
+        "Matthew Snover"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06812",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2611.05062": {
+      "title": "FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video",
+      "authors": [
+        "Jeremy Collins",
+        "Namra Patel",
+        "Ayush Agarwal",
+        "Shitij Govil",
+        "Animesh Garg"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05062",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.06057": {
+      "title": "vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference",
+      "authors": [
+        "Wenxun Wang",
+        "Xiuhong Li",
+        "Yida Wang",
+        "Chen Tang",
+        "Zongle Huang",
+        "Ke Hong",
+        "Yu Wang",
+        "Yongpan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06057",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.41868": {
+      "title": "META-Robot: Self-Cognition and Capability Scaling in Agentic Robots",
+      "authors": [
+        "Xuanzhi Feng",
+        "Zeyu Liu",
+        "Weiheng Gao",
+        "Xinchen Li",
+        "Jiankun Tang",
+        "Fangqi Zhu",
+        "Quanxin Shou",
+        "Hao Chen",
+        "Zhengyang Yan",
+        "Hualei Zhang",
+        "Junhao Li",
+        "Zhiyao Wu",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41868",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05571": {
+      "title": "ELA: End-to-End Latent Action Policy Learning from Video Demonstrations",
+      "authors": [
+        "Cheng-Chun Hsu",
+        "Peter Stone"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05571",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05979": {
+      "title": "Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation",
+      "authors": [
+        "Zhengdong Hong",
+        "Guofeng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05979",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.06475": {
+      "title": "Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation",
+      "authors": [
+        "Sihang Chen",
+        "Chen Ye",
+        "Wei Chen",
+        "Xiaohan Lei",
+        "Zhipeng Tang",
+        "Sha Zhang",
+        "Yuan Zhang",
+        "Zixuan Chen",
+        "Jiajun Deng",
+        "Houqiang Li",
+        "Yanyong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06475",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.06523": {
+      "title": "H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control",
+      "authors": [
+        "Xuemin Hu",
+        "Kaixin Li",
+        "Qingqing Xia",
+        "Yuxin Wang",
+        "Wei Xie",
+        "Bo Tang",
+        "Long Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06523",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05823": {
+      "title": "A Hybrid Approach for Automated Security Pattern Recovery",
+      "authors": [
+        "Anh Minh Nguyen",
+        "Tuan Dat Tran",
+        "Alzubair Hassan",
+        "Liliana Pasquale"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05823",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.06294": {
+      "title": "A.S.E 2.0: Understanding How Repository Context Impacts the Security of LLM-Generated Code",
+      "authors": [
+        "Jiongchi Yu",
+        "Keke Lian",
+        "Junqing Wang",
+        "Zhikang Fan",
+        "Zhaoxuan Li",
+        "Yongheng Huang",
+        "Ziming Zhao",
+        "Dong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06294",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.05457": {
+      "title": "Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg",
+      "authors": [
+        "Mario Corchero",
+        "David Williams",
+        "Laszlo Kiss Kollar",
+        "Haowen Liu",
+        "Shivam Bairoliya",
+        "Gala Malbasic",
+        "Serkan Kirbas",
+        "Federica Sarro"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05457",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.06328": {
+      "title": "EvoCodeAgent: Project-Level Code Generation via Architecture-Code Co-Evolution and Experience-Guided Repair",
+      "authors": [
+        "Qianhui Zhao",
+        "Li Zhang",
+        "Fang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06328",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.06513": {
+      "title": "HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning",
+      "authors": [
+        "Victoria Clerico",
+        "William Simon",
+        "Corey Liam Lammie",
+        "Orhun Görkem",
+        "Athanasios Vasilopoulos",
+        "Hsinyu Tsai",
+        "Jeronimo Castrillon",
+        "Abu Sebastian",
+        "Hadjer Benmeziane"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06513",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.06866": {
+      "title": "GH-AWTrace: A Large-Scale Dataset of GitHub Agentic Workflow Execution Logs",
+      "authors": [
+        "Jasem Khelifi",
+        "Hao Li",
+        "Ali Ouni",
+        "Mohammed Sayagh",
+        "Mohamed Aymen Saied"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06866",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.05717": {
+      "title": "Same Method, Different Task: What the Bitter Lesson Does Not License in Social Simulation",
+      "authors": [
+        "Justin Downes",
+        "Robby Milletich",
+        "Newel Hirst"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05717",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2611.05549": {
+      "title": "Whose Transparency is it Anyway? Understanding Generative AI Transparency Needs and Gaps Across Stakeholders",
+      "authors": [
+        "Genevieve Smith",
+        "Sahiba Chopra",
+        "Natalia Luka",
+        "Min Kyung Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05549",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.05574": {
+      "title": "What Do We Mean When We Say 'F*ck AI'?: Moral Panic, Semantic Indeterminacy, and the Reification of Techno-Capitalism",
+      "authors": [
+        "Sasha Luccioni",
+        "Travis LaCroix"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05574",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.05857": {
+      "title": "Thick Alignment: A Social Framework for Values and AI Systems",
+      "authors": [
+        "Alondra Nelson",
+        "Sola Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05857",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.06572": {
+      "title": "Does Personality Persuade? Investigating Personality Trait Prompting and Persuasion in Large Language Models",
+      "authors": [
+        "Ruben Boone",
+        "Gilles Eerlings",
+        "Sebe Vanbrabant",
+        "Davy Vanacken",
+        "Kris Luyten"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06572",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.06709": {
+      "title": "Beyond the principle-practice gap: Responsible AI as situated epistemic and ethical practice",
+      "authors": [
+        "Thao Do Ngoc",
+        "Emma Carmel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06709",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.05999": {
+      "title": "SIM-Enabled Wave-Domain Processing in MIMO-OFDM Receivers: Architecture, Modeling, and Validation",
+      "authors": [
+        "Zheao Li",
+        "Jiancheng An",
+        "Chau Yuen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05999",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06227": {
+      "title": "Ambiguity Elimination via Successive Estimation in ISAC Systems with Reference Signals",
+      "authors": [
+        "Ali Al Khansa",
+        "Sami Mekki",
+        "Giyyarpuram Madhusudan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06227",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06235": {
+      "title": "One ISAC Array, Two Worst Cases: Hardware Impairments in Beamforming and AoA Estimation",
+      "authors": [
+        "Xuan Chen",
+        "Luc Le Magoarou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06235",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06236": {
+      "title": "Ghost Target Elimination in 5G Reference Signals ISAC via Multi-static Multilateration",
+      "authors": [
+        "Ali Al Khansa",
+        "Sami Mekki"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06236",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06805": {
+      "title": "Improper Signaling for Clutter-Limited Angle Estimation in ISAC",
+      "authors": [
+        "Victor Augusto Del Monego",
+        "Poliana Basso",
+        "Murilo Capponi",
+        "Bruno S. Chang",
+        "Yahia Medjahdi",
+        "Giuseppe Thadeu Freitas de Abreu",
+        "Didier Le Ruyet"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06805",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06853": {
+      "title": "Joint Association and Beamforming Design for Cooperative ISAC Systems",
+      "authors": [
+        "Abhishek Rajasekaran",
+        "Mehdi Karbalayghareh",
+        "Xiaoyan Ma",
+        "David J. Love",
+        "Christopher G. Brinton"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06853",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.06607": {
+      "title": "Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06607",
+      "categories": [
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2611.06817": {
+      "title": "Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models",
+      "authors": [
+        "Juncheng Ma",
+        "Jiaxin Li",
+        "Jiankai Tu",
+        "Bo Liang",
+        "Guodong Lv",
+        "Yufan Deng",
+        "Junzhe Tang",
+        "Liangzhu Yang",
+        "Chen Bian",
+        "Shukai Gong",
+        "Ye Huang",
+        "Yintianrun Zhang",
+        "Zicong Cao",
+        "Baohao Zhu",
+        "Jianxin Bi",
+        "Tengfei Yan",
+        "Yinyuan Zhang",
+        "Kewei Zhang",
+        "Xinglong Chen",
+        "Kaiqi Chen",
+        "Duomin Wang",
+        "Xiaotian Tang",
+        "Liang Tan",
+        "Li Li",
+        "Yuan Xu",
+        "Haosen Yang",
+        "Yuqi Wang",
+        "Jingfei Xia",
+        "Songyan Huang",
+        "Zhiyang Dou",
+        "Zhen Dong",
+        "Enze Xie",
+        "Wojciech Matusik",
+        "Tat-Seng Chua",
+        "Daquan Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06817",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.06447": {
+      "title": "A^3-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation",
+      "authors": [
+        "Shengzhe Zhang",
+        "Qi Zhang",
+        "Dazhong Shen",
+        "Chao Wang",
+        "Shaopeng Zhai",
+        "Hui Xiong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06447",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.06504": {
+      "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria",
+      "authors": [
+        "Zainab Afolabi",
+        "Nikita Kozodoi",
+        "Jack Butler",
+        "Babs Khalidson",
+        "Sabastine Dekaa Francis",
+        "Christiana I. Ezeilo",
+        "Olosunde Akinlolu Adeseye"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06504",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.06358": {
+      "title": "Keeping Fuzzers on Duty: Repairing Fuzzing Build Breakages in Continuous Open-Source Fuzzing",
+      "authors": [
+        "Zhuang Zhao",
+        "Jiongchi Yu",
+        "Yao Zhang",
+        "Dongge Liu",
+        "Qiang Hu",
+        "Xiaohong Li",
+        "Yang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06358",
+      "categories": [
+        "cs.SE"
+      ]
+    }
+  }
+}

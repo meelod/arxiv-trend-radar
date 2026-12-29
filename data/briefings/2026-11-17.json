@@ -1,0 +1,879 @@
+{
+  "date": "2026-11-17",
+  "paper_count": 1226,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,226 new papers, with concentrated work on LLM judges and clinical information",
+  "executive_overview": "1,226 papers were announced across 64 primary categories, led by cs.CV (271), cs.LG (250) and cs.CL (153). The other concentrated groups today are video generation and diffusion transformers and policy learning and robot learning. The closest match to the listed interests is “Architecting the Corporate AI Infrastructure: The Evolving Roles of AI Governance Committees and Chief Ethics Officers”. 30 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM judges and clinical information",
+      "summary": "56 papers. Distinctive terms: LLM judges, clinical information, medical, medication, patients. Closest to the center of the group: The Judge Is Not Impartial: Self-Preference in Medical LLM Evaluation (2611.18616): “We evaluated eight models, two from OpenAI, Anthropic, Google, and Qwen, on 620 real point of care questions from clinicians (Real-POCQi).” ROUNDS: Source-Framed Diagnostic Revision after Multi-Turn Clinical Evidence (2611.19636): “We introduce ROUNDS, a framework that evaluates these abilities after a fixed sequence of clinical evidence delivered over multiple turns.”",
+      "paper_ids": [
+        "2611.18616",
+        "2611.19636",
+        "2611.19343",
+        "2611.19525",
+        "2611.19166",
+        "2611.20129"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Video generation and diffusion transformers",
+      "summary": "75 papers. Distinctive terms: video generation, diffusion transformers, editing, content, appearance. Closest to the center of the group: Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance… (2611.15146): “The need is sharpest for generated video, which has no HDR master at all and is graded alongside live-action and visual-effects material finished in HDR.” PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity… (2611.20307): “To this end, we propose PoCoAttn, a training-free sparse attention framework that separates input-stable from input-dependent attention and resolves the former offline and the latter online.”",
+      "paper_ids": [
+        "2611.15146",
+        "2611.20307",
+        "2611.19475",
+        "2611.19440",
+        "2611.18791",
+        "2611.20704"
+      ],
+      "size": 75
+    },
+    {
+      "name": "Policy learning and robot learning",
+      "summary": "49 papers. Distinctive terms: policy learning, robot learning, manipulation, demonstrations, motion. Closest to the center of the group: Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot… (2611.19196): “Wearable rigs and handheld grippers can encumber the demonstrator, whereas smart glasses offer lightweight, factory-calibrated capture yet miss lower-body motion, out-of-view hands, and the robot's view.” ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation (2611.19153): “We show that fixed gains impose a trade-off between motion and force tracking, as contact and swing place conflicting demands on joint stiffness and damping.”",
+      "paper_ids": [
+        "2611.19196",
+        "2611.19153",
+        "2611.20557",
+        "2611.20481",
+        "2611.19998",
+        "2611.20719"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Speech recognition and word error",
+      "summary": "59 papers. Distinctive terms: speech recognition, word error, voice, English, languages. Closest to the center of the group: OmniTag-LLM: Multilingual Multitask Speech Tagging (2611.18589): “We introduce OmniTag-Bench, a five-language benchmark (en/de/es/fr/it) and training recipe for joint understanding: one audio clip in, one JSON object out (transcript, emotion, gender, LID, token-level NER).” Grounding Language Models in Speech Does Not Fix \"AI Flavor\": Calibrated LLM Judges… (2611.19840): “We therefore build a calibrated LLM-judge protocol: the judge passes catch trials on known-answer pairs (16/16; pilots 22/24 and 24/24, versus 0.75 for the human rater), then annotates with two independent judges under A/B swap, disagreement counted as a tie.”",
+      "paper_ids": [
+        "2611.18589",
+        "2611.19840",
+        "2611.20349",
+        "2611.21291",
+        "2611.18586",
+        "2611.19832"
+      ],
+      "size": 59
+    },
+    {
+      "name": "Agent Memory and residual stream",
+      "summary": "63 papers. Distinctive terms: Agent Memory, residual stream, facts, answer, ask. Closest to the center of the group: Internal Verdicts Track Evidence: A Template-Controlled Neutrosophic Reading of Epistemic… (2611.18602): “We argue that the independence of the neutrosophic components is what keeps the common-mode channel observable, making both the measurement and its self-correction possible, and we distill the two-battery design into a reusable protocol for auditing language…” Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction… (2611.19767): “We measure a training-free governance layer placed outside the model: it reads the requests with rules, checks the answer mechanically, repairs it when a request is not kept, and hands back the original answer when the repair fails.”",
+      "paper_ids": [
+        "2611.18602",
+        "2611.19767",
+        "2611.20441",
+        "2611.20644",
+        "2611.18583",
+        "2611.21235"
+      ],
+      "size": 63
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.19670",
+      "title": "Architecting the Corporate AI Infrastructure: The Evolving Roles of AI Governance Committees and Chief Ethics Officers",
+      "plain_english": "This paper addresses that gap by proposing a structured corporate AI governance architecture (CAIGA) centred on two mutually reinforcing pillars.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,226 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.20119",
+      "title": "CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs",
+      "plain_english": "To address this, we identify three key observations for on-device MoE inference: (a) cache hit rates are fundamentally bounded even under Belady's optimal policy; (b) these bounds are insufficient for low-latency on-device inference; and (c) prior cache-aware routing based on binary cache presence can induce routing instability. On the Qwen3-30B-A3B model, CECAR achieves 12.5 tokens/s on a consumer-grade GPU with only 16 GB of VRAM, where non-resident experts are fetched from SSD, delivering a 4.5x speedup over conventional MoE inference and exceeding the decode speed of baselines that keep the entire model fully resident…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,226 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.20758",
+      "title": "UniGraph: A Unified Graph-based Index for Dynamic Hybrid Dense-Sparse Vector Retrieval",
+      "plain_english": "Therefore, we propose a Unified Hybrid Graph (UniGraph), which merges neighbor sets computed at multiple hybrid weights into a single bounded-degree graph index, enabling hybrid vector retrieval with different query-specific weights without index reconstruction. In the mixed-weight setting, UniGraph delivers 27.6%~52.3% higher QPS than the fastest baseline on each dataset at Recall@100 greater than or equal to 0.95.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,226 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.20132",
+      "title": "CapCover Filter: Semantic Approximate Membership Queries over Embeddings",
+      "plain_english": "We study Semantic Approximate Membership Queries (SAMQs), which allow queries to be rejected when no indexed vector meets the requested similarity threshold, while guaranteeing no false negatives. When placed before a FAISS flat index, it improves query throughput by up to 382% and by approximately 116% on average across the five datasets, while returning the same range-search result.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 1,226 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.18613",
+      "title": "Shared Perception, Individual Decisions: A Controllable and Scalable Financial Market Simulation",
+      "plain_english": "We propose SUM, a Semantic-Utility Model that separates cohort-level semantic perception from agent-level utility-based decision-making.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,226 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.21497",
+      "title": "The CYBER-BRIDGE project: An AI-Powered Platform for Cross-Border Cybersecurity, Compliance and Forensics in the EU",
+      "plain_english": "This paper introduces the project's scope, requirements, pilots, architecture and toolkits; quantitative KPIs follow in later deliverables.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,226 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.19077",
+      "title": "HorizANN: Elastically Scaling Vector Search with Ghost Edges",
+      "plain_english": "In this work, we present HorizANN, a distributed graph-based ANNS system that scales horizontally without requiring full index reconstruction. To achieve this, we introduce ghost edges, a mechanism for preserving cross-partition connectivity as partition boundaries change during repartitioning.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 1,226 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.19111",
+      "title": "Conditional Endorsement: Simulating How Adults with Different Skills Evaluate Canada's National AI Strategy",
+      "plain_english": "We ask how adults with diverse skills might rate these policies on support, effectiveness, and personal benefit, how their skills and circumstances shape these evaluations, and what implementation conditions they raise.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,226 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.19311",
+      "one_liner": "We introduce a soft macro-control method that announces a public reference path day by day without touching individual decisions, orders, or matching, and a two-regime evaluation framework that measures both stages from macro observations…"
+    },
+    {
+      "arxiv_id": "2611.20583",
+      "one_liner": "This study evaluated a machine-verifiable, state-machine-governed transition procedure implemented in ZTGuard using 36 matched scripted scenarios and deterministic vendor-connector simulations."
+    },
+    {
+      "arxiv_id": "2611.21376",
+      "one_liner": "We discuss implications for building personalized AI agents, digital twins, social simulations, and for using crowdsourced bias audits."
+    },
+    {
+      "arxiv_id": "2611.19530",
+      "one_liner": "In this paper, we present rta-bench-1, a backtest over three US markets (a rally, a bear market and a crash)."
+    },
+    {
+      "arxiv_id": "2611.18930",
+      "one_liner": "We present findings from five interviews with AI safety benchmark developers in academia and industry."
+    },
+    {
+      "arxiv_id": "2611.20979",
+      "one_liner": "We present Adaptive-Elbow Graph Traversal (AEGT, ElbowHop for short), a property-graph table retriever that addresses both: an adaptive elbow cutoff replaces the fixed budget with a per-question one under a single aggressiveness parameter…"
+    },
+    {
+      "arxiv_id": "2611.18934",
+      "one_liner": "We audit the evidence behind those numbers."
+    },
+    {
+      "arxiv_id": "2611.18176",
+      "one_liner": "We introduce ESI (Embodied Self-Improvement), an automated flywheel that uses environmental interaction to align reasoning and action."
+    }
+  ],
+  "paper_index": {
+    "2611.18583": {
+      "title": "\"I Am Not a Kiddo!\": Quantifying Epistemic Infantilization in Large Language Models via Multi-Metric Bias Analysis",
+      "authors": [
+        "Aditya Upadhyay",
+        "Arpan Verma",
+        "Chandan Sah",
+        "Dev Utkarsh",
+        "Harshit Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18583",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.18586": {
+      "title": "Human vs Machine Translation Detection: A Cross-Model, Cross-Domain, and Low-Resource Analysis",
+      "authors": [
+        "Yabsera Yemanberhan",
+        "Prasenjit Mitra",
+        "Roald Eiselen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18586",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.18589": {
+      "title": "OmniTag-LLM: Multilingual Multitask Speech Tagging",
+      "authors": [
+        "Aref Farhadipour",
+        "Francesco Verdini",
+        "Antonis Asonitis",
+        "Pierre-Edouard Honnet",
+        "Marzieh Razavi",
+        "Vijeta Avijeet",
+        "Juan Pablo Zuluaga Gomez"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18589",
+      "categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ]
+    },
+    "2611.18602": {
+      "title": "Internal Verdicts Track Evidence: A Template-Controlled Neutrosophic Reading of Epistemic States in Large Language Models via the Jacobian Lens",
+      "authors": [
+        "Maikel Yelandi Leyva-Vazquez",
+        "Alexis Matheu Perez",
+        "Florentin Smarandache"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18602",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.18616": {
+      "title": "The Judge Is Not Impartial: Self-Preference in Medical LLM Evaluation",
+      "authors": [
+        "Zara Ansari",
+        "Shlok Natarajan",
+        "Vincent Yip",
+        "Cally Lin",
+        "Avi Udash",
+        "Mia Garvey",
+        "Aaron Fanous",
+        "Roxana Daneshjou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18616",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.19153": {
+      "title": "ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation",
+      "authors": [
+        "Matthias Jammot",
+        "Pembe Gizem Özdil"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19153",
+      "categories": [
+        "cs.RO",
+        "cs.GR",
+        "cs.LG"
+      ]
+    },
+    "2611.19311": {
+      "title": "Macro Control and Capability Evaluation of Black-Box World Models: A Two-Regime Framework for LLM-Agent Markets",
+      "authors": [
+        "Zhiyang Niu",
+        "Chuanjie Li",
+        "Huayuan Shen",
+        "Mengmeng Zhao",
+        "Jiajia Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19311",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2611.19832": {
+      "title": "ProTTS: End-to-End Prominence-aware Natural and Controllable Text-to-Speech via Automatic Word Stress Discovery",
+      "authors": [
+        "Sai Harshitha Aluru",
+        "Chiranjeevi Yarra"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19832",
+      "categories": [
+        "eess.AS",
+        "cs.LG"
+      ]
+    },
+    "2611.20119": {
+      "title": "CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs",
+      "authors": [
+        "Byeongju Kim",
+        "Hoonki Lee",
+        "Byungjun Kim",
+        "Inyul Ra",
+        "Yongjin Kim",
+        "Yongseong Lee",
+        "Sangyeob Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20119",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.20129": {
+      "title": "Can decision models extract clinical data from cancer pathology reports? An evaluation of accuracy, calibration, and failure modes",
+      "authors": [
+        "Indranil Mallick",
+        "Paromita Roy"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20129",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.20307": {
+      "title": "PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation",
+      "authors": [
+        "Jianwen Wu",
+        "Meiling Wang",
+        "Junkang Zhou",
+        "Yipeng Shen",
+        "Haoran You"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20307",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.20557": {
+      "title": "AsymEEF: Bimanual Manipulation with Asymmetric End Effectors",
+      "authors": [
+        "Xiaokang Sun",
+        "Ningyue Wang",
+        "Kunqi Xu",
+        "Guangqi Jiang",
+        "Jianglong Ye",
+        "Yong Wu",
+        "Xueyan Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20557",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.20644": {
+      "title": "Instrumenting Failure: Scoring Language Model Agents at Every Decision Node in Imperfect-Information Games",
+      "authors": [
+        "Michael Kingston",
+        "Sonit Singh",
+        "Alan Blair"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20644",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.19343": {
+      "title": "OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries",
+      "authors": [
+        "Bridget Lin",
+        "Ryan Welch",
+        "Bobak Seddighzadeh",
+        "Fran Riley",
+        "Kaitlyn Stoehr",
+        "Margarita I. Pipinos",
+        "Dimitri Speron",
+        "Emma V. Sage",
+        "Sneha Jain",
+        "Nigam H. Shah",
+        "Emily Alsentzer"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19343",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.19525": {
+      "title": "Objectify, Don't Delete: Complaint-Derived Evaluation of Ambient Clinical Notes",
+      "authors": [
+        "Nikita Gupta",
+        "Narayanan Unny Edakunni",
+        "Vikram Okaly",
+        "Suranjana Datta",
+        "Navya Penubadi",
+        "Karl Eric Swanson",
+        "Siddharth Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19525",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.19636": {
+      "title": "ROUNDS: Source-Framed Diagnostic Revision after Multi-Turn Clinical Evidence",
+      "authors": [
+        "Jinrui Fang",
+        "Runhan Chen",
+        "Yining Wu",
+        "Jiawei Xu",
+        "Xu Yang",
+        "Jian Yu",
+        "Wenqi Shi",
+        "Ying Ding",
+        "Yuji Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19636",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.19767": {
+      "title": "Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction Following -- Benefits, Costs, Failures, and the Calibration of the Measuring Instrument Itself",
+      "authors": [
+        "Joe Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19767",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.20441": {
+      "title": "Abstention Direction in Large Language Models: Mechanistic Interpretability of Abstention Across Query Ambiguity, Knowledge Limits, and Safety Alignment",
+      "authors": [
+        "Koki Itai",
+        "Jun Hirako",
+        "Hiroaki Yamagiwa"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20441",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.21235": {
+      "title": "Language-model agents' beliefs can be manipulated via truthful evidence in open channel",
+      "authors": [
+        "Jinwei Hu",
+        "Qisong He",
+        "Xinmiao Huang",
+        "Youcheng Sun",
+        "Yi Dong",
+        "Xiaowei Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.21235",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA",
+        "cs.SI"
+      ]
+    },
+    "2611.21291": {
+      "title": "Benchmarking Large Language Models for Linguistic Annotation",
+      "authors": [
+        "Ondřej Tichý",
+        "Anna Marklová",
+        "Barbora Bulantová",
+        "Magdalena Titlbachová",
+        "Jiří Milička"
+      ],
+      "abs": "https://arxiv.org/abs/2611.21291",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.21376": {
+      "title": "A Crowd-Audited Atlas of Implicit Bias in LLM-Powered Agents",
+      "authors": [
+        "Jason Alexander",
+        "Yuxuan Li",
+        "Michael Licamele",
+        "Wesley Hanwen Deng",
+        "Sauvik Das"
+      ],
+      "abs": "https://arxiv.org/abs/2611.21376",
+      "categories": [
+        "cs.CY",
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.15146": {
+      "title": "Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision",
+      "authors": [
+        "Hanwool Sul",
+        "Chang-Hoon Jeong",
+        "Kisung Shin",
+        "Bomseok Park",
+        "Donghoon Cha",
+        "Hansl von Kwon",
+        "DoHyung Ku",
+        "Byoung-Tak Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15146",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.18791": {
+      "title": "From Retouched Images to Paired Videos: A Synthetic Benchmark for Face Video Retouching",
+      "authors": [
+        "Peiyuan Zeng",
+        "Fengchuang Xing",
+        "Shiming Wu",
+        "Hongwei Yue",
+        "Chao Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18791",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.19440": {
+      "title": "Few-Shot Visual Concept Extraction for Steering Diffusion Transformers",
+      "authors": [
+        "Nabyl Quignon",
+        "Antitza Dantcheva"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19440",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.19475": {
+      "title": "StyleJudge: A Human-Validated, In-Context-Learning Vision-Language Evaluator for Artistic Style Transfer",
+      "authors": [
+        "Lokesh",
+        "Pramukto Mandal",
+        "Somanshu Juneja",
+        "Jashnoor Singh",
+        "Amit Kumar",
+        "Pranav Adlinge",
+        "Richa Thakur",
+        "Kunal Swami",
+        "Aditya Nigam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19475",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.20704": {
+      "title": "QASK-Edit: Adaptive Sparse Attention Across Queries and Key Sources for Efficient Video Editing",
+      "authors": [
+        "Hengrui Liu",
+        "Wenbo Xu",
+        "Ziqi Sheng",
+        "Wei lu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20704",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.19077": {
+      "title": "HorizANN: Elastically Scaling Vector Search with Ghost Edges",
+      "authors": [
+        "Talika Gupta",
+        "Yunqi Li",
+        "Aditya Kunte",
+        "Claire Lin",
+        "Supawit Chockchowwat",
+        "Daniel Waddington",
+        "Hubertus Franke",
+        "Yongjoo Park"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19077",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.20132": {
+      "title": "CapCover Filter: Semantic Approximate Membership Queries over Embeddings",
+      "authors": [
+        "Dvir David Biton",
+        "Shay Hahiashvili",
+        "Nadav Keren",
+        "Gil Einziger",
+        "Roy Friedman"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20132",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ]
+    },
+    "2611.20758": {
+      "title": "UniGraph: A Unified Graph-based Index for Dynamic Hybrid Dense-Sparse Vector Retrieval",
+      "authors": [
+        "Keyu Chen",
+        "Xiaoyao Zhong",
+        "Jiabao Jin",
+        "Peng Cheng",
+        "Wangze Ni",
+        "Jingkuan Song",
+        "Heng Tao Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20758",
+      "categories": [
+        "cs.IR",
+        "cs.DB"
+      ]
+    },
+    "2611.20979": {
+      "title": "Adaptive-Elbow Graph Traversal for Schema Retrieval in Text-to-SQL",
+      "authors": [
+        "Fabio Picariello",
+        "Salvatore Cipolla",
+        "Susanna Bonura",
+        "Vito Morreale"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20979",
+      "categories": [
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2611.18176": {
+      "title": "ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents",
+      "authors": [
+        "Yundi Cai",
+        "Zihan Wang",
+        "Chenxi Han",
+        "Yi Cheng",
+        "Houde Liu",
+        "Zilei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18176",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.19998": {
+      "title": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams",
+      "authors": [
+        "Yimin Han",
+        "Jiahui Zhang",
+        "Wanyue Li",
+        "Zeren Luo",
+        "Yeke Chen",
+        "Liu Zhao",
+        "Peizhuo Li",
+        "Xiaoyu Ji",
+        "Shihao Dong",
+        "Xuechao Chen",
+        "Zhangguo Yu",
+        "Annan Tang",
+        "Peng Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19998",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.20719": {
+      "title": "ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers",
+      "authors": [
+        "Haixiang Wu",
+        "Zhihao Guan",
+        "Yang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20719",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.20583": {
+      "title": "State-Machine Governance of Adaptive Enforcement: Evidence from a Paired-Scenario Evaluation",
+      "authors": [
+        "Ifeanyi Williams Agbedo",
+        "Yanzhen Qu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20583",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.21497": {
+      "title": "The CYBER-BRIDGE project: An AI-Powered Platform for Cross-Border Cybersecurity, Compliance and Forensics in the EU",
+      "authors": [
+        "Nikolaos Kekatos",
+        "Georgios Koutidis",
+        "Charalampos Bratsas",
+        "Stefan Bucur",
+        "Alexandra-Mihaela Chirlejan",
+        "Mihaela Curcă",
+        "Angelos Fountoulakis",
+        "Michael Ioannou",
+        "Paul Lacatus",
+        "Alexios Lekidis",
+        "Emilios Charalambous",
+        "Avgi Michael",
+        "Tom Nianios",
+        "Simona Purcaru",
+        "Antonis Voulgaridis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.21497",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.18930": {
+      "title": "Between Rigor and Reality: How AI Safety Benchmark Developers Understand Benchmark Use and Maintenance",
+      "authors": [
+        "Megan Li",
+        "Ningjing Tang",
+        "Christopher Stewart",
+        "Hoda Heidari",
+        "Hong Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18930",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC",
+        "cs.SE"
+      ]
+    },
+    "2611.19166": {
+      "title": "LABEL: Literature Asymmetry between Efficacy and Limits in Drug Knowledge and Language Models",
+      "authors": [
+        "S M Rayeed",
+        "Charles V. Stewart",
+        "Yao Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19166",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2611.19530": {
+      "title": "LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark",
+      "authors": [
+        "Jackson Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19530",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.19111": {
+      "title": "Conditional Endorsement: Simulating How Adults with Different Skills Evaluate Canada's National AI Strategy",
+      "authors": [
+        "Dipto Das",
+        "Felix Leduc",
+        "Shion Guha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19111",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.19670": {
+      "title": "Architecting the Corporate AI Infrastructure: The Evolving Roles of AI Governance Committees and Chief Ethics Officers",
+      "authors": [
+        "David Hason Rudd",
+        "Dennis Singh",
+        "Cesar Sanin",
+        "Bryn James"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19670",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.18934": {
+      "title": "Short Windows, Unmodelled Costs, Unknown Cutoffs: A Pre-Registered Evidence Audit of 91 LLM Trading Papers",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18934",
+      "categories": [
+        "q-fin.CP",
+        "q-fin.GN",
+        "q-fin.TR"
+      ]
+    },
+    "2611.19840": {
+      "title": "Grounding Language Models in Speech Does Not Fix \"AI Flavor\": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix",
+      "authors": [
+        "Dongwu Qian"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19840",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.18613": {
+      "title": "Shared Perception, Individual Decisions: A Controllable and Scalable Financial Market Simulation",
+      "authors": [
+        "Dejun Cao",
+        "Boyang Wang",
+        "Jiayuan Wei",
+        "Tingxi Zhang",
+        "Chengyuan Zhang",
+        "Ruixuan Yan",
+        "Yishen Chen",
+        "Fan Bu",
+        "Honghai Yu",
+        "Jiale Han"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18613",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.19196": {
+      "title": "Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations",
+      "authors": [
+        "Chen Liu",
+        "Nikolaus Correll",
+        "Guangxin Yang",
+        "Junhan Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.19196",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.20349": {
+      "title": "Words Speak Louder? Exploring the Language Shortcut of LLM-Driven Incomplete Multimodal Learning",
+      "authors": [
+        "Qiangchang Wang",
+        "Chong Xiao",
+        "Xiaokun Bai",
+        "Rundong He",
+        "Zhuang Qi",
+        "Xusheng Liang",
+        "Zhibin Wu",
+        "Wenhao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20349",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ]
+    },
+    "2611.20481": {
+      "title": "Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models",
+      "authors": [
+        "Yiyuan Ge",
+        "Changxing Ding",
+        "Ziyu Hao",
+        "Zijie Zheng",
+        "Xiangmin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.20481",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

@@ -1,0 +1,836 @@
+{
+  "date": "2026-09-10",
+  "paper_count": 467,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "467 new papers, with concentrated work on integrated sensing and Fisher information",
+  "executive_overview": "467 papers were announced across 44 primary categories, led by cs.CV (81), cs.LG (74) and cs.CL (60). The other concentrated groups today are automatic speech recognition and low-resource languages and robotic manipulation and reinforcement learning. The closest match to the listed interests is “Artificial Intelligence Literacy and Sustainable Development: An Ethical Governance and Development Goals Framework”. 8 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Integrated sensing and Fisher information",
+      "summary": "33 papers. Distinctive terms: integrated sensing, Fisher information, Numerical, wireless, Monte Carlo simulations. Closest to the center of the group: Map-Free Single-Anchor Position Localization Using Multipath Uncertainty at Upper Mid-Band (2609.08370): “This paper presents an uncertainty-aware map-free single-anchor localization framework using 16.95~GHz indoor directional channel measurements collected at NYU WIRELESS in Brooklyn, New York.” Shaping Delay-Doppler Ambiguity in Practical OFDM-ISAC (2609.10300): “We therefore propose ROI-oriented deep block-unitary precoded OFDM (DBU-OFDM), which combines resource-specific trainable unitary transformations with dedicated sensing subcarriers to suppress ROI sidelobes while preserving the prescribed resource support.”",
+      "paper_ids": [
+        "2609.08370",
+        "2609.10300",
+        "2609.09844",
+        "2609.10241",
+        "2609.09784",
+        "2609.09727"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Automatic speech recognition and low-resource languages",
+      "summary": "34 papers. Distinctive terms: automatic speech recognition, low-resource languages, multilingual, spoken, ASR. Closest to the center of the group: BuzzASR: A Swarm of 100+ Monolingual Speech Recognition Models (2609.09554): “We introduce BuzzASR, a collection of language-specialized fine-tuned Whisper models adapted for automatic speech recognition (ASR) in 102 languages.” SEA-SpeechBench: A Large-Scale Multitask Benchmark for Speech Understanding Across… (2609.09672): “We introduce SEA-SpeechBench, to the best of our knowledge, the first large-scale multitask benchmark that evaluates speech understanding in 11 SEA languages through 97,194 samples across 99 evaluation sets and 597 hours of curated audio data.”",
+      "paper_ids": [
+        "2609.09554",
+        "2609.09672",
+        "2609.10022",
+        "2609.07549",
+        "2609.09964",
+        "2609.09974"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Robotic manipulation and reinforcement learning",
+      "summary": "29 papers. Distinctive terms: robotic manipulation, reinforcement learning, dynamics, VLA, motion. Closest to the center of the group: DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot… (2609.10506): “We introduce DUET-DINO, a simultaneous cross-view latent world model that jointly learns action-conditioned side- and wrist-view dynamics through cross-view conditioning, enabling efficient full action space latent planning.” GTA-2: A Multi-VLM Framework for Synthesizing Robot Manipulation Skills via Grounded Task… (2609.09808): “We introduce Grounded Task Axes v2 (GTA-2), a modular multi-VLM framework that constructs executable, task-bespoke manipulation skills from reusable object-centric task-axis components.”",
+      "paper_ids": [
+        "2609.10506",
+        "2609.09808",
+        "2609.09492",
+        "2609.08511",
+        "2609.10243",
+        "2609.09941"
+      ],
+      "size": 29
+    },
+    {
+      "name": "LLM Inference and implement",
+      "summary": "44 papers. Distinctive terms: LLM Inference, implement, GPU, path, formal. Closest to the center of the group: CertiFlash: A Formal Verification Framework for Flash Translation Layers in Computational… (2609.10347): “We show that a faulty FTL can corrupt the device state at five surfaces inside the SSD, and demonstrate them on a DaisyPlus OpenSSD.” Understanding the Security Boundary of Obfuscation-based On-Device LLM Protection (2609.10117): “To this end, we formalize a set of obfuscation primitives, defined as dual-tuples of linear computations satisfying specific algebraic properties.”",
+      "paper_ids": [
+        "2609.10347",
+        "2609.10117",
+        "2609.10264",
+        "2609.10537",
+        "2609.09983",
+        "2609.10057"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Gaussian Splatting and diffusion models",
+      "summary": "28 papers. Distinctive terms: Gaussian Splatting, diffusion models, reconstruction, priors, scene. Closest to the center of the group: RouteBridge: Reliability-Routed Bidirectional Distillation Between Neural Radiance Fields… (2609.09606): “We present RouteBridge, a bidirectional framework that selects the teaching direction for each ray.” View-Structured Conformal Prediction for 3D Gaussian Splatting (2609.10307): “We treat novel-view synthesis as structured regression and ask that, with probability at least 1-α, RGB prediction boxes cover at least a 1-β fraction of pixels in a new view.”",
+      "paper_ids": [
+        "2609.09606",
+        "2609.10307",
+        "2609.10531",
+        "2609.09394",
+        "2609.09884",
+        "2609.10363"
+      ],
+      "size": 28
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.10489",
+      "title": "Artificial Intelligence Literacy and Sustainable Development: An Ethical Governance and Development Goals Framework",
+      "plain_english": "This study positions AI literacy as a governance capacity that complements and strengthens all 17 SDGs. A survey of 300 participants from diverse professional backgrounds within a national context which reveals strong technical awareness but limited ethical and governance readiness, highlighting critical gaps in public capacity to manage artificial intelligence responsibly.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 467 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.10105",
+      "title": "Beyond Training: A Feasibility Taxonomy for Inference-Time AI Governance",
+      "plain_english": "This paper asks which mechanisms are available once the regulatory object shifts from the training run to the inference call.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 467 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.09867",
+      "title": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+      "plain_english": "We study this gap for legal replacements at a fixed bitrate, separating isolated pricing error, composition error, and changes in evaluation data. Exhaustive Qwen3-0.6B lattices reveal context-dependent effects: six of eight moves in the stratified lattice have statistically resolved ARC-KL sign reversals, excluding an exact monotone additive representation.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 467 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.09941",
+      "title": "HaWMPO: Hallucination-Aware World Model-based Policy Optimization for Generalist Robot Policy",
+      "plain_english": "To address this issue, we propose Hallucination-aware World Model-based Pol- icy Optimization (HaWMPO), a closed-loop reinforcement learning pipeline for VLA policy post-training with world models. On the LIBERO benchmark, HaWMPO achieves the best average success rate, with gains of 15.0% over the base model and 2.8% over the strongest baseline; real-world experiments on a G1 robot further validate its effectiveness, raising the average success rate on two manipulation tasks from 67.5% to…",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 467 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.09533",
+      "title": "Scalable Oversight for AI in Mental Health: Lessons from 350,000 AI Coaching Conversations between Therapy Sessions",
+      "plain_english": "Drawing on our experience deploying an AI coaching tool across 350,000+ conversations between therapy sessions, we describe how we arrived at a three-layer human-on-the-loop oversight framework combining preventive design, real-time monitoring, and continuous clinician evaluation. We show how specific findings from clinical review drove iterative improvements, and offer practical recommendations for mental health professionals evaluating AI systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 467 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.10239",
+      "title": "LiteRAG: Cost-Efficient Graph-Based Retrieval-Augmented Generation",
+      "plain_english": "We present LiteRAG, a graph-based retrieval method that replaces expensive retrieval-time LLM control with query-conditioned algorithmic exploration and reasoning-chain context construction. On UltraDomain, it matches LinearRAG on overall quality while using about 14× fewer tokens.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 467 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.10126",
+      "title": "SAGE: Semantic-Aware Geographic Error Recovery for AI Data Movement",
+      "plain_english": "We present SAGE, a semantic-aware geographic error-recovery architecture that decouples whether a detected fault merits replay from where replay restarts. Within the qualified operating envelope, CRC32 decoder trials yield a simultaneous 95% per-original Class-H silent-delivery upper bound of 3.18×10^{-7}.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 467 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2609.09687",
+      "title": "Chance, Persistent Advantage, and the Generative-AI Era in Open-Source Package Careers",
+      "plain_english": "First, we find that the timing of a career's biggest hit is close to a lottery over their works, as in science and the arts, with a small, replicable lean toward early career that grows as careers get longer. The stable factor's weight grew by about as much as it grew for an earlier cohort that simply aged, and subtracting the effect of aging from the effect of generative AI puts the shift at +0.03 (95% CI [-0.22, +0.23]), indistinguishable from zero.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 467 papers that day for AI and society.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.09496",
+      "one_liner": "The role of law in facilitating and constituting (rather than merely responding to) these processes is gaining increasing traction across scholarly accounts."
+    },
+    {
+      "arxiv_id": "2609.09233",
+      "one_liner": "We investigate an alternative approach in which skill packages are instead invoked as subagents."
+    },
+    {
+      "arxiv_id": "2609.10021",
+      "one_liner": "To address these challenges, we introduce RoboDrop, a data-curation framework that audits supervision using local gradient compatibility measured along the training trajectory as a proxy for its effect on post-training performance."
+    },
+    {
+      "arxiv_id": "2609.10494",
+      "one_liner": "We call the protocol IB2 and release its algorithms, classification tables, request contract, and manifest schemas."
+    },
+    {
+      "arxiv_id": "2609.09492",
+      "one_liner": "To address such tasks we introduce the Actuator Dynamics Curriculum, a procedure that initializes joint stiffness at a high value and anneals it toward the system-identified value as completed episode lengths grow."
+    },
+    {
+      "arxiv_id": "2609.09808",
+      "one_liner": "We introduce Grounded Task Axes v2 (GTA-2), a modular multi-VLM framework that constructs executable, task-bespoke manipulation skills from reusable object-centric task-axis components."
+    },
+    {
+      "arxiv_id": "2609.10036",
+      "one_liner": "We propose an architectural fix."
+    },
+    {
+      "arxiv_id": "2609.10515",
+      "one_liner": "In this paper, we propose PASCAL, a shared-cache model for shared cyclic scans."
+    }
+  ],
+  "paper_index": {
+    "2609.09233": {
+      "title": "Subagents vs Agent Skills: Executing Reusable Knowledge for Long-Horizon Agentic Tasks",
+      "authors": [
+        "Wasu Top Piriyakulkij",
+        "Rachel Lawrence",
+        "Alicia Curth",
+        "Sushrut Karmalkar",
+        "Niranjani Prasad"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09233",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.10022": {
+      "title": "Deterministic Prompting for Speaker-Stable Low-Resource Greek TTS",
+      "authors": [
+        "Georgios Syllas",
+        "Efthymios Georgiou",
+        "Kosmas Kritsis",
+        "Alexandros Potamianos"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10022",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.10036": {
+      "title": "Belief-State Engine: Augmenting LLMs for Principled Planning Under Partial Observability",
+      "authors": [
+        "Arnab Chattopadhayay",
+        "Debdipta Halder"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10036",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2609.10307": {
+      "title": "View-Structured Conformal Prediction for 3D Gaussian Splatting",
+      "authors": [
+        "Junzheng Chu",
+        "Bin Pan",
+        "Zhenwei Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10307",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2609.10494": {
+      "title": "IBIB: A Protocol for Measuring Enterprise AI Systems by Serving Route, Not Model Identifier",
+      "authors": [
+        "Blake Stenstrom",
+        "Charangan Vasantharajan",
+        "Brian Sathianathan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10494",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.07549": {
+      "title": "Qwen-Audio-3.0-ASR Technical Report",
+      "authors": [
+        "Chuanmeng Bian",
+        "Daren Chen",
+        "Peixin Chen",
+        "Zhigao Chen",
+        "Zhiyun Fan",
+        "Zhifu Gao",
+        "Bo Gong",
+        "Qing Gu",
+        "Jiajun He",
+        "Yawei Hu",
+        "Yunjie Ji",
+        "Jingbei Li",
+        "Xiangang Li",
+        "Xu Li",
+        "Zengxi Li",
+        "Zheng Li",
+        "Chengdong Liang",
+        "Baiji Liu",
+        "Ying Liu",
+        "Bin Ma",
+        "Yiping Peng",
+        "Yuezhang Peng",
+        "Zhendong Peng",
+        "Yu Pu",
+        "Yang Shi",
+        "Xin Shu",
+        "Jian Tang",
+        "Biao Tian",
+        "Peiyao Wang",
+        "Tianzi Wang",
+        "Wen Wang",
+        "Wupeng Wang",
+        "Cheng Wen",
+        "Yuzhong Wu",
+        "Zijian Xia",
+        "Yunchong Xiao",
+        "Nan Yang",
+        "Jianwei Yu",
+        "Jixing Yu",
+        "Binbin Zhang",
+        "Lei Zhang",
+        "Sitong Zhao",
+        "Guangdong Zhou",
+        "Yuan Zhou",
+        "Jianheng Zhuo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07549",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.09672": {
+      "title": "SEA-SpeechBench: A Large-Scale Multitask Benchmark for Speech Understanding Across Southeast Asia",
+      "authors": [
+        "Jingyi Liao",
+        "Wenyu Zhang",
+        "Zhuohan Liu",
+        "Yingxu He",
+        "Geyu Lin",
+        "Xunlong Zou",
+        "Shuo Sun",
+        "Syed Ali Redha Alsagoff",
+        "Ai Ti Aw"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09672",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.09964": {
+      "title": "5-Dialects-BN: Unmasking the Impact of Transliteration on Bangla Dialectal LLMs",
+      "authors": [
+        "Md Mahir Jawad",
+        "Galib Mahmud Jim",
+        "Rafid Ahmed",
+        "Mir Sazzat Hossain",
+        "Md Fahim",
+        "Md Farhad Alam Bhuiyan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09964",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.09974": {
+      "title": "Towards Stress-Aware Sentence-Level Filipino G2P With Weakly-Supervised ByT5 Fine-Tuning",
+      "authors": [
+        "Lorenz Bernard Marqueses",
+        "Paulo Grane Gabriel Silva",
+        "Chastine Cabatay",
+        "Ericson Adler Tan",
+        "Ann Franchesca Laguna"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09974",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.10239": {
+      "title": "LiteRAG: Cost-Efficient Graph-Based Retrieval-Augmented Generation",
+      "authors": [
+        "Daniel Alejandro Coll Tejeda",
+        "Pedro García López",
+        "Daniel Barcelona-Pons"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10239",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.09394": {
+      "title": "OmniPoint: Universal Monocular Metric Pointcloud from Any Camera",
+      "authors": [
+        "Botao Ye",
+        "Marc Pollefeys",
+        "Ming-Hsuan Yang",
+        "Abhijit Kundu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09394",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.09606": {
+      "title": "RouteBridge: Reliability-Routed Bidirectional Distillation Between Neural Radiance Fields and 3D Gaussian Splatting",
+      "authors": [
+        "YuanHang Wang",
+        "Xin Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09606",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.09884": {
+      "title": "Albedo Estimation via Latent Bridge Matching",
+      "authors": [
+        "Carme Corbi",
+        "David Serrano-Lozano",
+        "Javier Vazquez-Corral",
+        "Maria Vanrell"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09884",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.10363": {
+      "title": "SceneHI: High-Resolution 3D-Consistent Scene Texturing with Controllable Illumination",
+      "authors": [
+        "Athanasios Tragakis",
+        "Marco Aversa",
+        "Daniela Ivanova",
+        "Chaitanya Kaul",
+        "Roderick Murray-Smith",
+        "Daniele Faccio",
+        "Paul Henderson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10363",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2609.10489": {
+      "title": "Artificial Intelligence Literacy and Sustainable Development: An Ethical Governance and Development Goals Framework",
+      "authors": [
+        "Md. Masudul Islam",
+        "Mirza Niaz Morshed",
+        "Md. Shafiqul Islam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10489",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.10531": {
+      "title": "Guiding Image-to-3D Generation with Test-Time Partial Observations",
+      "authors": [
+        "Jerred Chen",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10531",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.10057": {
+      "title": "AutoTrans: AI-Assisted Automatic Translation of Security Assertions for RISC-V Processors",
+      "authors": [
+        "Sharjeel Imtiaz",
+        "Uljana Reinsalu",
+        "Tara Ghasempouri"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10057",
+      "categories": [
+        "cs.CR",
+        "cs.AR"
+      ]
+    },
+    "2609.10126": {
+      "title": "SAGE: Semantic-Aware Geographic Error Recovery for AI Data Movement",
+      "authors": [
+        "Patrick S. Y. Hung",
+        "Zitong Wang",
+        "Zekai Zhang",
+        "Yu Hin Chan",
+        "Shengzhe Lyu",
+        "Ray C. C. Cheung"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10126",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.10347": {
+      "title": "CertiFlash: A Formal Verification Framework for Flash Translation Layers in Computational Solid State Drives",
+      "authors": [
+        "Harshita Gupta",
+        "Mayank Kabra",
+        "Rakesh Nadig",
+        "Nika Mansouri Ghiasi",
+        "Sahand Divsalar",
+        "F. Nisa Bostanci",
+        "Ataberk Olgun",
+        "Konstantinos Kanellopoulos",
+        "Jisung Park",
+        "Haiyu Mao",
+        "Abdullah Giray Yaglikci",
+        "Mohammad Sadrosadati",
+        "Onur Mutlu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10347",
+      "categories": [
+        "cs.AR",
+        "cs.CR",
+        "cs.LO"
+      ]
+    },
+    "2609.08511": {
+      "title": "PGMT: Perceptive General Motion Tracking for Humanoid Robots",
+      "authors": [
+        "Hongyi Li",
+        "Li Peizhuo",
+        "Yucheng Tao",
+        "Ze Wang",
+        "Fangzhou Xu",
+        "Jinyi Chen",
+        "Yanyan Yuan",
+        "Dapeng Jia",
+        "Yongbin Jin",
+        "Mingfeng Fan",
+        "Guillaume Sartoretti",
+        "Hongtao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08511",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.09808": {
+      "title": "GTA-2: A Multi-VLM Framework for Synthesizing Robot Manipulation Skills via Grounded Task Axes",
+      "authors": [
+        "M. Yunus Seker",
+        "Shobhit Aggarwal",
+        "Ruwan Wickramarachchi",
+        "Jonathan Francis",
+        "Oliver Kroemer"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09808",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.09941": {
+      "title": "HaWMPO: Hallucination-Aware World Model-based Policy Optimization for Generalist Robot Policy",
+      "authors": [
+        "Zengjue Chen",
+        "Peidong Liu",
+        "Jiawei Li",
+        "Qi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09941",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.09983": {
+      "title": "Dependency-Aware ROM/CBD Correctness Bounds for ML-KEM-768 at the Heuristic Failure Scale",
+      "authors": [
+        "Aurélie Duriez",
+        "Christophe Tommasini"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09983",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.10105": {
+      "title": "Beyond Training: A Feasibility Taxonomy for Inference-Time AI Governance",
+      "authors": [
+        "Samar Ansari"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10105",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2609.09533": {
+      "title": "Scalable Oversight for AI in Mental Health: Lessons from 350,000 AI Coaching Conversations between Therapy Sessions",
+      "authors": [
+        "Matthew A. Scult",
+        "John L. Havlik",
+        "Kevin Ramotar",
+        "Ethan Goh",
+        "Manoj Kanagaraj"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09533",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.09687": {
+      "title": "Chance, Persistent Advantage, and the Generative-AI Era in Open-Source Package Careers",
+      "authors": [
+        "Hazem Ibrahim",
+        "Yasir Zaki"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09687",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ]
+    },
+    "2609.08370": {
+      "title": "Map-Free Single-Anchor Position Localization Using Multipath Uncertainty at Upper Mid-Band",
+      "authors": [
+        "Xingchen Liu",
+        "Mingjun Ying",
+        "Xinquan Wang",
+        "Dipankar Shakya",
+        "Homa Nikbakht",
+        "Daniel Abraham",
+        "Theodore S. Rappaport"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08370",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.09784": {
+      "title": "Cooperative LEO-Terrestrial Multistatic ISAC: CRLB Analysis, Scaling Laws, and Satellite Selection",
+      "authors": [
+        "Yunhui Li",
+        "Kaitao Meng",
+        "Emad Alsusa",
+        "Kaiting You"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09784",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.09844": {
+      "title": "Semi-Cooperative Passive Integrated Sensing and Communication by Utilizing Physical Layer Information of 5G Signals",
+      "authors": [
+        "Bo Wei",
+        "Ryusei Ogane",
+        "Hang Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09844",
+      "categories": [
+        "eess.SY",
+        "cs.SY",
+        "eess.SP"
+      ]
+    },
+    "2609.10241": {
+      "title": "Spatial sparse sampling-based iterative optimization framework for GNSS Direct Position Estimation",
+      "authors": [
+        "Wei Gao",
+        "Rong Yang",
+        "Jihong Huang",
+        "Xingqun Zhan",
+        "Yonggang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10241",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.10300": {
+      "title": "Shaping Delay-Doppler Ambiguity in Practical OFDM-ISAC",
+      "authors": [
+        "Cheng Luo",
+        "Luping Xiang",
+        "Kun Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10300",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.10117": {
+      "title": "Understanding the Security Boundary of Obfuscation-based On-Device LLM Protection",
+      "authors": [
+        "Hanyi Zhou",
+        "Chenyang Li",
+        "Yuanzhe Pang",
+        "Ke Xu",
+        "Mingwei Xu",
+        "Zhuotao Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10117",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.10243": {
+      "title": "RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects",
+      "authors": [
+        "Chenhuan Liu",
+        "Yi Xu",
+        "Feng Wu",
+        "Hanyang Wang",
+        "Wenxiao Kuai",
+        "Weihao Ding",
+        "Shan Wang",
+        "Yang Liu",
+        "Shuyong Gao",
+        "Wenqiang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10243",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.10515": {
+      "title": "PASCAL: A Progress Divergence-Aware Shared-Cache Model",
+      "authors": [
+        "Zhongchun Zhou",
+        "Ya Wang",
+        "Chengtao Lai",
+        "Songtao Mao",
+        "Wei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10515",
+      "categories": [
+        "cs.PF",
+        "cs.AR",
+        "cs.DC"
+      ]
+    },
+    "2609.09554": {
+      "title": "BuzzASR: A Swarm of 100+ Monolingual Speech Recognition Models",
+      "authors": [
+        "Shivam Singh",
+        "Aditya Yadavalli",
+        "Catherine Arnett",
+        "Alex Warstadt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09554",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.10537": {
+      "title": "Towards Tackling Application Logic Flaws through Autonomous Formal-Logic Modeling and Automated Reasoning",
+      "authors": [
+        "Yiwei Fang",
+        "Yichen Liu",
+        "Luyi Xing"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10537",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.09867": {
+      "title": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+      "authors": [
+        "Wenxuan Xiao",
+        "Xu Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09867",
+      "categories": [
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2609.10264": {
+      "title": "Maverick: Private and Verifiable LLM Inference Made Practical via Matrix-Vector Multiplication Delegation",
+      "authors": [
+        "Ben Merbaum",
+        "Mohammad Amin Raeisi",
+        "Wenhao Wang",
+        "Charalampos Papamanthou",
+        "Katerina Sotiraki",
+        "Fan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10264",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2609.10021": {
+      "title": "RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility",
+      "authors": [
+        "Runze Xu",
+        "Yuanfan Xu",
+        "Cuijie Xu",
+        "Shuang Dai",
+        "Yining Li",
+        "Yu Wang",
+        "Jincheng Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10021",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.10506": {
+      "title": "DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot Manipulation",
+      "authors": [
+        "Nisarga Nilavadi",
+        "Ralf Römer",
+        "Moritz Reuss",
+        "Michael Krawez",
+        "Tobias Jülg",
+        "Angela P. Schoellig",
+        "Rudolf Lioutikov",
+        "Wolfram Burgard"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10506",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.09492": {
+      "title": "Actuator Dynamics Curricula for Narrow-Viability Tasks in Legged Robot Learning",
+      "authors": [
+        "Kousheek Chakraborty",
+        "Chandan K. Rajendra",
+        "Ayham Alharbat",
+        "Abeje Y. Mersha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09492",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.09727": {
+      "title": "A Fully Wave-Domain Wideband MU MIMO OFDM Transmitter via Stacked Intelligent Metasurfaces",
+      "authors": [
+        "Zheao Li",
+        "Jiancheng An",
+        "Chau Yuen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09727",
+      "categories": [
+        "eess.SP",
+        "cs.AR"
+      ]
+    },
+    "2609.09496": {
+      "title": "The Mutations of Machine Speech",
+      "authors": [
+        "Mauricio Figueroa"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09496",
+      "categories": [
+        "cs.CL",
+        "cs.CY",
+        "cs.HC"
+      ]
+    }
+  }
+}

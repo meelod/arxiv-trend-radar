@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-10",
+  "paper_count": 729,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "729 new papers, with concentrated work on Gaussian Splatting and reconstruction models",
+  "executive_overview": "729 papers were announced across 49 primary categories, led by cs.CV (205), cs.LG (125) and cs.RO (79). The other concentrated groups today are Vision-Language-Action Models and robotic manipulation and channel estimation and communication systems. The closest match to the listed interests is “Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs”. 13 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and reconstruction models",
+      "summary": "45 papers. Distinctive terms: Gaussian Splatting, reconstruction models, geometry, geometric, scene. Closest to the center of the group: Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction (2612.08286): “We propose to adapt both to the evolving Gaussian geometry.” Pictorial Bias in Two-View Feed-Forward 3D Reconstruction (2612.14400): “Their depth predictions may draw on both the appearance of individual images and geometric evidence across views.”",
+      "paper_ids": [
+        "2612.08286",
+        "2612.14400",
+        "2612.14568",
+        "2612.14494",
+        "2612.14840",
+        "2612.14445"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Vision-Language-Action Models and robotic manipulation",
+      "summary": "35 papers. Distinctive terms: Vision-Language-Action Models, robotic manipulation, VLA, success, execution. Closest to the center of the group: Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model (2612.14139): “To address this limitation, we propose Gaia-VLA, a hierarchical VLA framework with Visual-Action Spatial Guidance.” Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon… (2612.14495): “To address these limitations, we propose HERM-VLA, a Hybrid Episodic-Recurrent Memory Vision-Language-Action model that pairs a compact working state with fine-grained episodic memory accessed through query-dependent retrieval.”",
+      "paper_ids": [
+        "2612.14139",
+        "2612.14495",
+        "2612.15093",
+        "2612.14488",
+        "2612.14078",
+        "2612.14388"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Channel estimation and communication systems",
+      "summary": "34 papers. Distinctive terms: channel estimation, communication systems, beam, phase, noise. Closest to the center of the group: Multi-Band MIMO Indoor Channel Measurements and Modeling across Sub-6 GHz, Mid-Band and… (2612.15119): “In this work, we conduct double-directional MIMO channel measurements to provide a fair comparison of three frequency bands across different indoor propagation scenarios.” Amalgamated Chirp and OFDM for ISAC: Impairment Analysis and Mitigation (2612.14812): “This paper examines the practical challenges of combining a linear chirp with OFDM for ISAC, where we focus our attention on two design-specific effects that arise when a chirp is intentionally mapped on the resource elements (REs) of the 5G New Radio (NR)…”",
+      "paper_ids": [
+        "2612.15119",
+        "2612.14812",
+        "2612.14722",
+        "2612.14124",
+        "2612.14796",
+        "2612.15339"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Robot policies and reinforcement learning",
+      "summary": "32 papers. Distinctive terms: robot policies, reinforcement learning, success, simulation, navigation. Closest to the center of the group: Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies (2612.13884): “Finally, we show a preliminary demonstration in which an agent pilots the policy by approving or overriding its proposed commands.” Dynamics-Supervised Continuous Action Learning (2612.14443): “We propose Dynamics-Supervised Continuous Action Learning (DSAL), positing continuous dynamical evolution as a more fundamental learning object than discrete samples and placing continuity at the supervision level for the first time.”",
+      "paper_ids": [
+        "2612.13884",
+        "2612.14443",
+        "2612.15351",
+        "2612.14682",
+        "2612.14359",
+        "2612.15247"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Receiver operating characteristic and lesion segmentation",
+      "summary": "38 papers. Distinctive terms: receiver operating characteristic, lesion segmentation, clinical, imaging, MRI. Closest to the center of the group: MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT (2612.13994): “We developed MM-PET-AI, a shared model for 18F-fluorodeoxyglucose (FDG), 68Ga-dodecanetetraacetic acid-tyrosine-3-octreotate (DOTATATE), and 18F/68Ga-labeled prostate-specific membrane antigen (PSMA) ligands.” A unified model for multitracer PET-only brain parcellation and quantification (2612.14396): “We developed DCCC Seg, a unified PET-only whole-brain parcellation model, and evaluated its quantitative and clinical performance.”",
+      "paper_ids": [
+        "2612.13994",
+        "2612.14396",
+        "2612.09029",
+        "2612.15165",
+        "2612.13762",
+        "2612.15382"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.15240",
+      "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+      "plain_english": "We then consider the potential roles of developers, cloud intermediaries, statistical agencies, and international organizations, as well as the safeguards needed for evidence produced by commercial actors.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.14076",
+      "title": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
+      "plain_english": "We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 729 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.13723",
+      "title": "Actionable Signals in Prediction Markets: Evaluating Public and Private Information through Systematic Trading",
+      "plain_english": "We study whether these observable market signals reliably identify profitable trading opportunities. We find that they exhibit markedly different levels of reliability.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 729 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.15297",
+      "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
+      "plain_english": "This paper investigates how a national language corpus can be governed as just digital public infrastructure (DPI) through a detailed case study of the proposed Kenya language corpus (KLC) framework.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.14407",
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "plain_english": "To remove both constraints, we propose Physical-Action Distillation (PAD), which treats the teacher purely as a black-box source of physical actions. On LIBERO-Long, PAD raises a pi0.5 student that has never seen a LIBERO-Long demonstration from 0.2% to 91.9%, close to its 93.8% teacher, and loses only 4 points under mismatched normalization, whereas velocity distillation loses 11 even with a static affine adapter.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 729 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.13943",
+      "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving",
+      "plain_english": "We develop PressureCache, an experimental framework that integrates external resource pressure with KV-cache locality and inference load. Independent executions of equivalent routing policies exhibit relative within-seed P95 latency standard deviations of 3.6% for Qwen2.5-7B and 12.5% for Mistral-7B.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.15436",
+      "title": "Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation",
+      "plain_english": "This study examines how women-led small and medium-sized enterprises (SMEs) translate digital investments into inclusive firm performance, focusing on cybersecurity resilience and the moderating roles of institutional support and digital culture.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 729 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.13719",
+      "title": "MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices",
+      "plain_english": "We find that compressing experts into shared Bases and expert-specific Deltas offers an opportunity to overcome this trade-off: dense shared Bases favor GPU execution, while compact and sparsely activated Deltas are better suited to the CPU. Experiments across different models and hardware platforms show that MoEWeaver improves accuracy by 13.1%--57.1% over compression baselines, and achieves up to 2.1x speedup over offloading baselines.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 729 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.15128",
+      "one_liner": "We study a learning-free alternative."
+    },
+    {
+      "arxiv_id": "2612.14118",
+      "one_liner": "This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud."
+    },
+    {
+      "arxiv_id": "2612.15329",
+      "one_liner": "We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions."
+    },
+    {
+      "arxiv_id": "2612.14861",
+      "one_liner": "We therefore introduce SpreadRAG, a Wikipedia-based stress test with 31,089 audited queries and broad spread variation within each evidence count."
+    },
+    {
+      "arxiv_id": "2612.14117",
+      "one_liner": "We propose NETSTOP, a network-aware optimal-stopping framework that decides after every reasoning token whether to continue locally, answer, or escalate the partial reasoning trace to a frontier model."
+    },
+    {
+      "arxiv_id": "2612.14378",
+      "one_liner": "We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks."
+    },
+    {
+      "arxiv_id": "2612.14257",
+      "one_liner": "We introduce X-PEC (eXplainable and eXecutable Pairwise Embedding Comparison), a graph-spectral framework that unifies mismatch detection, localization, and alignment."
+    },
+    {
+      "arxiv_id": "2612.13753",
+      "one_liner": "We investigate the performance of Small Language Models (SLMs) (lightweight LLMs with less than 10B parameters) on the task of portfolio optimization to assess their feasibility for financial tasks that require on-prem deployment of models…"
+    }
+  ],
+  "paper_index": {
+    "2612.13719": {
+      "title": "MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices",
+      "authors": [
+        "Xiangwen Zhuge",
+        "Helei Liu",
+        "Shen Xu",
+        "Yingkun Hu",
+        "Zheng Yang",
+        "Qiang Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13719",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.13723": {
+      "title": "Actionable Signals in Prediction Markets: Evaluating Public and Private Information through Systematic Trading",
+      "authors": [
+        "Oriol Saguillo",
+        "Fabio Giacomelli",
+        "Lucianna Kiffer"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13723",
+      "categories": [
+        "q-fin.GN",
+        "q-fin.TR"
+      ]
+    },
+    "2612.13753": {
+      "title": "Exploring the Performance of Lightweight LLMs for Portfolio Optimization",
+      "authors": [
+        "Deddy Jobson",
+        "Yuichi Takano"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13753",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG"
+      ]
+    },
+    "2612.13762": {
+      "title": "Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models",
+      "authors": [
+        "Shichen Shangguan",
+        "Junyi Hu",
+        "Fuan Zhi",
+        "Jie Zhao",
+        "Han Qiao",
+        "Yimin Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13762",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2612.13884": {
+      "title": "Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies",
+      "authors": [
+        "Denis Liu",
+        "Johnathan Tucker",
+        "Hang Liu",
+        "Shaoting Peng",
+        "Javier Yu",
+        "Yu Zeng",
+        "Rowan McAllister",
+        "Mac Schwager",
+        "Katherine Driggs-Campbell"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13884",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.14117": {
+      "title": "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge",
+      "authors": [
+        "Beining Wu",
+        "Jun Huang",
+        "Liang Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14117",
+      "categories": [
+        "cs.NI",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.14257": {
+      "title": "X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison",
+      "authors": [
+        "Mohammad Reza Ghasemi Madani",
+        "Rina Carines Cabral",
+        "Joonho Paik",
+        "Kyungreem Han",
+        "Jey Han Lau",
+        "Soyeon Caren Han"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14257",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.14359": {
+      "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Sehyeok Kang",
+        "Se-Young Yun"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14359",
+      "categories": [
+        "cs.LG",
+        "cs.MA",
+        "cs.RO"
+      ]
+    },
+    "2612.14378": {
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "authors": [
+        "Jingliang Li",
+        "Daoyuan Zhu",
+        "Jindou Jia",
+        "Jiahua Dong",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Yuman Gao",
+        "Jianfei Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14378",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.08286": {
+      "title": "Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction",
+      "authors": [
+        "Lorenzo De Rebotti",
+        "Emanuele Giacomini",
+        "Luca Di Giammarino",
+        "Martin R. Oswald",
+        "Giorgio Grisetti"
+      ],
+      "abs": "https://arxiv.org/abs/2612.08286",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2612.09029": {
+      "title": "Multimodal Deep Feature Generation for the Categorization of Alzheimer's Disease Using MRI and PET Images",
+      "authors": [
+        "Metin Sagik",
+        "Mehmet Zubeyir Unlu",
+        "Abdurrahman Gumus",
+        "Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "abs": "https://arxiv.org/abs/2612.09029",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.13994": {
+      "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
+      "authors": [
+        "Haoyue Zhang",
+        "Alesia Vazquez-Quiroga",
+        "Fahmida Haque",
+        "Esther Mena",
+        "Evrim B Turkbey",
+        "Jorge A. Carrasquillo",
+        "M. Liza Lindenberg",
+        "Charalampos S. Floudas",
+        "Rosandra N. Kaplan",
+        "Elizabeth M. Hill",
+        "Karel Pacak",
+        "Svetlana D. Pack",
+        "Frank I. Lin",
+        "Peter L. Choyke",
+        "Baris Turkbey",
+        "Stephanie Harmon"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13994",
+      "categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ]
+    },
+    "2612.14078": {
+      "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models",
+      "authors": [
+        "Kumar Manas",
+        "Sanjay Haresh",
+        "Pankhuri Vanjani",
+        "Zhuoyue Li",
+        "Rudolf Lioutikov",
+        "Georgia Chalvatzaki"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14078",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.14388": {
+      "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+      "authors": [
+        "Shulin Tian",
+        "Shoukang Hu",
+        "Heecheol Kim",
+        "Seongheon Park",
+        "Yukang Cao",
+        "Namiko Saito",
+        "Hongyuan Zhu",
+        "Yasuyuki Matsushita",
+        "Ziwei Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14388",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.14396": {
+      "title": "A unified model for multitracer PET-only brain parcellation and quantification",
+      "authors": [
+        "Cheng Tang",
+        "Hanyi Fang",
+        "Anqi Tang",
+        "Mengyu Wan",
+        "Weiwei Ruan",
+        "Yongkang Gai",
+        "Jian Rong",
+        "Zhihou Liang",
+        "Ying Su",
+        "Dong Zhang",
+        "Junyi Wang",
+        "Kuangyu Shi",
+        "Fang Xie",
+        "Xun Sun",
+        "Xiaoli Lan",
+        "for the Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14396",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.14400": {
+      "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction",
+      "authors": [
+        "Yuhe Hu",
+        "Aizierjiang Aiersilan",
+        "Shao-Jun Xia",
+        "Qingpo Wuwu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14400",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.14445": {
+      "title": "Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting",
+      "authors": [
+        "Yu Fu",
+        "Mohana Kannan Ravikumar",
+        "Tanishq Singh Rathore",
+        "Sunghyun Cho",
+        "Ravi Ramamoorthi",
+        "Manmohan Chandraker"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14445",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.14494": {
+      "title": "Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling",
+      "authors": [
+        "Roy Amoyal",
+        "Ianir Ideses",
+        "Sagie Benaim",
+        "Tal Darom"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14494",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.14495": {
+      "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+      "authors": [
+        "Jiacong Zhou",
+        "Jiaxu Miao",
+        "Yourun Lin",
+        "Tian Xu",
+        "Xiaoxing You",
+        "Jun Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14495",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.14568": {
+      "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "authors": [
+        "Jingrui Ye",
+        "Ziqi Zhang",
+        "Linjie Guan",
+        "Zhongang Qi",
+        "Lixin Gao",
+        "Kanzhi Wu",
+        "Wei Li",
+        "Yuhuan Xie",
+        "Yuzhi Huang",
+        "Chao Wang",
+        "Ronggang Wang",
+        "Yujiu Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14568",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.14840": {
+      "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting",
+      "authors": [
+        "Valerio Spagnoli",
+        "Lorenzo De Rebotti",
+        "Emanuele Giacomini",
+        "Giorgio Grisetti",
+        "Luca Di Giammarino"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14840",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.15165": {
+      "title": "Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI",
+      "authors": [
+        "Yassien Tawfik",
+        "Mazen Marwan",
+        "Mohamed Yasser",
+        "Nancy Mahmoud",
+        "Madonna Mosaad",
+        "Mahmoud Salman",
+        "Tamer Basha",
+        "Aya Khalaf"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15165",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.13943": {
+      "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving",
+      "authors": [
+        "Srinivasan Subramanian"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13943",
+      "categories": [
+        "cs.DC",
+        "cs.OS",
+        "cs.PF"
+      ]
+    },
+    "2612.14076": {
+      "title": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
+      "authors": [
+        "Marko Sladojevic",
+        "Marko Arsenović"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14076",
+      "categories": [
+        "cs.IR",
+        "cs.DB",
+        "cs.PF"
+      ]
+    },
+    "2612.14139": {
+      "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+      "authors": [
+        "Xin Liu",
+        "Qichen Tan",
+        "Ziyi Liu",
+        "Pingfu Chao",
+        "Zhijun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14139",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.14407": {
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "authors": [
+        "Linglin Jing",
+        "Junpan Wu",
+        "Yuki Huang",
+        "bin Hu",
+        "Jun Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14407",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.14443": {
+      "title": "Dynamics-Supervised Continuous Action Learning",
+      "authors": [
+        "Qishen Wang",
+        "Jisong Cai",
+        "Yitian Liu",
+        "Zanxin Chen",
+        "Hengtao Li",
+        "Pengxiang Ding",
+        "Dahua Lin",
+        "Weinan Zhang",
+        "Feng Zhao",
+        "Yao Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14443",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.14488": {
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "authors": [
+        "Woojin Jang",
+        "Seojin Ji",
+        "Junseo Park",
+        "Seungchan Kim",
+        "Hyung-Sin Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14488",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.14682": {
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Kuiyu Chen",
+        "Zhi Hou",
+        "Yangang Ren",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14682",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.15093": {
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "authors": [
+        "Bingxuan Li",
+        "Yizhuo Wu",
+        "Siqi Song",
+        "Rui Yang",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15093",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.15247": {
+      "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+      "authors": [
+        "Fan Yang",
+        "David Hoeller",
+        "Mitja Alge",
+        "Dylan Vogel",
+        "Julian Nubert",
+        "Nikita Rudin",
+        "Cesar Cadena",
+        "Marco Hutter"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15247",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.15351": {
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "authors": [
+        "Fan Yang",
+        "Ziqian Wang",
+        "Jialan Wu",
+        "Dmitry Berenson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15351",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.15436": {
+      "title": "Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation",
+      "authors": [
+        "Tahereh Hasani"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15436",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2612.14861": {
+      "title": "SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval",
+      "authors": [
+        "Sahngmin Yoo",
+        "Sehyun Kwon"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14861",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.15128": {
+      "title": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
+      "authors": [
+        "Tsuyoshi Yamashita",
+        "Andrew Shin",
+        "Kunitake Kaneko"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15128",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.15329": {
+      "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+      "authors": [
+        "Martin Bichler",
+        "Philip Hierhager",
+        "Kassian Köck",
+        "Fabian Pieroth"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15329",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.MA",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2612.14118": {
+      "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+      "authors": [
+        "Anagi Gamachchi",
+        "Ruwan Nagahawatta",
+        "Chandima Wickramatunga",
+        "Chintha Kaluarachchi",
+        "Kaushalya Nallaperuma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14118",
+      "categories": [
+        "cs.CY",
+        "cs.ET"
+      ]
+    },
+    "2612.15297": {
+      "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
+      "authors": [
+        "Melissa Omino",
+        "Leonida Mutuku",
+        "Loise Mboo",
+        "Lilian Wanzare",
+        "Mark Irura"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15297",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.14124": {
+      "title": "Energy-Efficient Full-Duplex HAPS Relaying for Integrated Terrestrial-NTN",
+      "authors": [
+        "Animesh Yadav",
+        "Halim Yanikomeroglu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14124",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.14722": {
+      "title": "Channel Parameter Estimation for Multiuser MIMO-OTFS: Toward Grid-Independent Regime",
+      "authors": [
+        "Hanning Wang",
+        "Rong-Rong Chen",
+        "Arman Farhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14722",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.14796": {
+      "title": "On Channel Estimation in Repeater-Assisted MIMO",
+      "authors": [
+        "Martin Andersson",
+        "Anubhab Chowdhury",
+        "Erik G. Larsson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14796",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2612.14812": {
+      "title": "Amalgamated Chirp and OFDM for ISAC: Impairment Analysis and Mitigation",
+      "authors": [
+        "Pankaj Kumar",
+        "Mohammed El-Hajjar",
+        "Ibrahim A. Hemadeh",
+        "Yasser Mestrah",
+        "Lajos Hanzo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.14812",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.15119": {
+      "title": "Multi-Band MIMO Indoor Channel Measurements and Modeling across Sub-6 GHz, Mid-Band and mmWave Bands under LOS and OLOS Conditions",
+      "authors": [
+        "Faruk Pasic",
+        "Florian Kiss",
+        "Florian Asperger",
+        "Diego Dupleich",
+        "Stefan Schwarz",
+        "Markus Rupp"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15119",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.15339": {
+      "title": "Impairment-Aware Sensing in SETFS: Bounds, Hardware-Informed Estimation and Hardware Reuse",
+      "authors": [
+        "Michele Mirabella",
+        "Pasquale Di Viesti",
+        "Christos Masouros",
+        "Giorgio Matteo Vitetta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15339",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.15382": {
+      "title": "Muscle-specific analysis of surface electromyographic features in low bone density disorder: an exploratory mixed-effects study",
+      "authors": [
+        "Shahdab Khan",
+        "Subhojit Jash",
+        "Akshay Daydar",
+        "Lipika Boruah",
+        "Saurabh Kumar",
+        "Subramani Kanagaraj"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15382",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.15240": {
+      "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+      "authors": [
+        "Matthew Sharp",
+        "Ole Teutloff",
+        "Bharat Chandar",
+        "Mateo Petel",
+        "Rishi Bommasani"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15240",
+      "categories": [
+        "cs.CY",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    }
+  }
+}

@@ -1,0 +1,813 @@
+{
+  "date": "2026-09-01",
+  "paper_count": 1101,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,101 new papers, with concentrated work on Gaussian Splatting and scene reconstruction",
+  "executive_overview": "1,101 papers were announced across 57 primary categories, led by cs.CV (261), cs.CL (225) and cs.LG (191). The other concentrated groups today are coding agents and software engineering and action generation and reinforcement learning. The closest match to the listed interests is “Applications of Risk Science to AI Fairness Evaluation: Principles, Challenges, and Best Practices”. 24 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and scene reconstruction",
+      "summary": "73 papers. Distinctive terms: Gaussian Splatting, scene reconstruction, geometric, geometry, spatial. Closest to the center of the group: ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views (2608.28895): “We introduce ReconSplat, a feed-forward model for 3D scene reconstruction that aims to address the longstanding trade-off between plausible view generation for unobserved regions and geometric consistency, providing both geometrically aligned novel views and…” LightFuse: Relightable Interactive Gaussian Scene Reconstruction via Multi-Scan Fusion… (2608.29269): “We present LightFuse, a 2D Gaussian inverse rendering framework that bridges this gap by extending interactive scene reconstruction with explicit material-illumination decomposition and physically based relighting.”",
+      "paper_ids": [
+        "2608.28895",
+        "2608.29269",
+        "2608.30870",
+        "2608.30423",
+        "2608.30054",
+        "2608.28674"
+      ],
+      "size": 73
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "61 papers. Distinctive terms: coding agents, software engineering, agentic, execution, workflow. Closest to the center of the group: A Phased Workflow for Operating LLM-Based Coding Agents (2608.30701): “We report on a phased workflow for operating coding agents developed by the AI research team at Infobip.” A Systematic Survey of Agentic Skills: Architecture, Lifecycle, and Security (2608.29596): “We formalize skills as externalized procedural knowledge bridging high-level cognitive planning with deterministic execution environments, and systematically delineate the architecture across a nine-stage lifecycle: autonomous discovery, authoring and…”",
+      "paper_ids": [
+        "2608.30701",
+        "2608.29596",
+        "2608.29204",
+        "2608.30300",
+        "2608.28795",
+        "2608.30322"
+      ],
+      "size": 61
+    },
+    {
+      "name": "Action generation and reinforcement learning",
+      "summary": "56 papers. Distinctive terms: action generation, reinforcement learning, VLA, manipulation, success. Closest to the center of the group: PAVE: Predictive Alignment and Value-Guided Evolution for World-Action Policies (2608.30378): “We introduce \\method, a direct world-action policy that combines outcome-agnostic predictive learning with outcome-aware policy improvement. \\method first retains a local fixed-offset JEPA objective and adds trajectory-relative multi-horizon transition…” Behavior-Skill: A Fine-Grained Benchmark for Evaluating Vision-Language-Action Policies… (2608.30536): “We present Behavior-Skill, a benchmark that reformulates the learning and evaluation of long-horizon tasks around executable constituent skills.”",
+      "paper_ids": [
+        "2608.30378",
+        "2608.30536",
+        "2608.29078",
+        "2608.29749",
+        "2608.28995",
+        "2608.31167"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Social media and prompting",
+      "summary": "51 papers. Distinctive terms: social media, prompting, conversation, conversational, demographic. Closest to the center of the group: Do LLMs Change Their Minds Like Humans? Diagnosing Human--LLM Divergence in Single-Turn… (2608.29803): “We conduct a systematic comparison using a naturally occurring online persuasion corpus in which original posters explicitly verify whether a reply changed their view.” Personas Differ from Native-Language Generation: Language Pathways Shape LLM… (2608.30873): “Using 600 interpersonal advice questions across 13 languages and eight LLMs, we compare native-language generation followed by translation (NL) with native-speaker persona prompting (NP), measuring linguistic style, behavioral scaffolding, and forced-choice…”",
+      "paper_ids": [
+        "2608.29803",
+        "2608.30873",
+        "2608.29591",
+        "2608.29198",
+        "2608.29738",
+        "2608.29446"
+      ],
+      "size": 51
+    },
+    {
+      "name": "Mechanistic interpretability and question answering",
+      "summary": "50 papers. Distinctive terms: mechanistic interpretability, question answering, languages, multilingual, English. Closest to the center of the group: Apples to Apples? Towards Comparable Crosslingual Language Model Evaluation (2608.25089): “We systematically examine crosslingual evaluation approaches using controlled monolingual language models trained on parallel data with varying tokenizer vocabulary sizes and model sizes, and further validate our findings on multilingual LLMs.” XHotpotQA: A Benchmark for Cross-Lingual Knowledge Composition in Multi-Hop Question… (2608.27481): “We introduce XHotpotQA, a controlled benchmark for cross-lingual knowledge composition over mixed-language evidence.”",
+      "paper_ids": [
+        "2608.25089",
+        "2608.27481",
+        "2608.28860",
+        "2608.28924",
+        "2608.28776",
+        "2608.28645"
+      ],
+      "size": 50
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.29478",
+      "title": "Applications of Risk Science to AI Fairness Evaluation: Principles, Challenges, and Best Practices",
+      "plain_english": "In this work, we examine this in depth by conducting a literature review of scholarly works purporting to evaluate the bias or fairness of technological systems used for tasks related to hiring and employment. Through analysis of 22 common fairness evaluation metrics and studies using them, we find that most characterize the severity of bias- or fairness-related consequences but do not follow best practices to characterize the uncertainty around either the occurrence of these consequences or severity…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,101 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.29306",
+      "title": "The relationship between professional and general ethics in generative AI",
+      "plain_english": "We then show how our framework can be the basis for a systematic empirical assessment of AI models' professional ethics in various domains, identifying the nuances of the models' favored ethic by examining their production in a series of similar but not identical scenarios.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,101 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.28925",
+      "title": "Stress-testing university AI governance: A prospective method for locating policy breakpoints",
+      "plain_english": "This study develops Institutional AI Governance Stress Testing (IAGST), a prospective documentary method for locating where publicly documented governance ceases to yield an accountable response.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,101 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.29055",
+      "title": "Why Organizational Rules Fail AI: O-I-B-A-R and the Externalization of Decision Boundaries",
+      "plain_english": "We argue that a recurring class of organizational AI failures arises partly from a knowledge representation problem at the sociotechnical interface: the AI receives the procedure, while the organization operates on the procedure plus negative boundaries, runtime judgments, responsibility assignments, and learning history.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,101 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.30384",
+      "title": "RSLM: Training-Free Vector Quantization for Approximate Nearest Neighbor Search",
+      "plain_english": "State-of-the-art systems filter candidates using coarse partitions, approximately score them to narrow the set, and then rescore the best with higher precision representations (often >=8 bits per dimension).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,101 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.30509",
+      "title": "CHIPSMORE: Compute-in-Interconnect and -Memory Chiplets for Multi-Mode Multi-Request LLM Inference Acceleration",
+      "plain_english": "This paper presents CHIPSMORE, a multi-mode and multi-request LLM inference accelerator that integrates compute-in-interconnect and CIM to support both base-mode and low-rank adaptation (LoRA) inference under diverse workloads. Compared with Nvidia H100, CHIPSMORE achieves up to 2.38× higher throughput and 27× higher energy efficiency on Mistral-7B inference while eliminating weight replication for multi-request serving.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,101 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.28973",
+      "title": "Free Speech and Artificial Intelligence",
+      "plain_english": "This paper analyzes the free speech issues raised by two distinct AI technologies: social media recommendation algorithms and conversational AI (i.e., chatbots powered by large language models).",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #4 of 1,101 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.29023",
+      "title": "Teaching Robot Policies to Humans Using Erroneous Examples",
+      "plain_english": "We propose using erroneous examples to teach robot policies, extending an existing policy teaching framework.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,101 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.31018",
+      "one_liner": "This work presents \"accuracy\" as a case-study for differing requirements of social worlds, the technological machine learning community and the legal community."
+    },
+    {
+      "arxiv_id": "2608.30536",
+      "one_liner": "We present Behavior-Skill, a benchmark that reformulates the learning and evaluation of long-horizon tasks around executable constituent skills."
+    },
+    {
+      "arxiv_id": "2608.29749",
+      "one_liner": "To address this issue, we introduce DriftingVLA, a native one-step VLA that generates a complete action chunk with a single action-expert forward pass."
+    },
+    {
+      "arxiv_id": "2608.30880",
+      "one_liner": "We argue that robots need to learn from their own physical interactions on the fly during real-world deployment and use this knowledge to inform subsequent actions."
+    },
+    {
+      "arxiv_id": "2608.29305",
+      "one_liner": "In this work, we propose that LLM web agents can learn simple environment observations at test time."
+    },
+    {
+      "arxiv_id": "2608.28667",
+      "one_liner": "This paper presents GreenBench, a benchmarking framework that evaluates the energy efficiency, throughput, and carbon footprint of five open-source LLMs (3-9B parameters) across three NLP tasks on an Apple M4 Pro with 48 GB unified memory."
+    },
+    {
+      "arxiv_id": "2608.29093",
+      "one_liner": "We propose Titans-QFWP, a hybrid reinforcement learning architecture integrating a Quantum Fast Weight Programmer with Titans-style memory (Persistence, Surprise, and Forgetting) for adaptive portfolio optimization."
+    },
+    {
+      "arxiv_id": "2608.30730",
+      "one_liner": "We introduce E-Commerce Bench, the first open-source benchmark that integrates multi-round counterpart negotiation and dynamic events into a year-long business operation."
+    }
+  ],
+  "paper_index": {
+    "2608.28645": {
+      "title": "Cross Lingual Transfer in Tulu Legal Comprehension: Script-Dependent Improvement and RAG-Induced Knowledge Conflict",
+      "authors": [
+        "Sindhu Shetty",
+        "Spurthi Setty",
+        "Natan Vidra"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28645",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.28667": {
+      "title": "GreenBench: Benchmarking Energy Efficiency and Carbon Footprint of Open-Source LLM Inference on Apple Silicon",
+      "authors": [
+        "Rajeswari Kannan",
+        "Raj Firke",
+        "Shreya Bengle",
+        "Srushti Deshmukh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28667",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.PF"
+      ]
+    },
+    "2608.29093": {
+      "title": "Titans-QFWP: A Regime-Aware Hybrid Quantum Fast Weight Programmer for Portfolio Optimization",
+      "authors": [
+        "Ming-Kai Hung",
+        "Jun-Hao Chen",
+        "Yun-Cheng Tsai",
+        "Samuel Yen-Chi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29093",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.30054": {
+      "title": "When 3D Gaussian Splatting Recovers Real Surfaces",
+      "authors": [
+        "Songhe Wang",
+        "David Johnathan Miller"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30054",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2608.30384": {
+      "title": "RSLM: Training-Free Vector Quantization for Approximate Nearest Neighbor Search",
+      "authors": [
+        "Rastislav Lenhardt",
+        "Teodora Dobos",
+        "Thomas Vecchiato",
+        "Jiri Isa",
+        "Igor Ginzburg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30384",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    "2608.30423": {
+      "title": "ObjectSplat: Improving Mesh Fidelity and Interactivity for 3D Scenes via Object-Level Mesh Splatting",
+      "authors": [
+        "Minhas Kamal",
+        "Hiranya Garbha Kumar",
+        "Mahedi Kamal",
+        "Balakrishnan Prabhakaran"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30423",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.30730": {
+      "title": "E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation",
+      "authors": [
+        "Wei Fan",
+        "Xinjie Shen",
+        "Xudong Guo",
+        "Jianhong Tu",
+        "Yang Su",
+        "Yinger Zhang",
+        "Lianghao Deng",
+        "Fengyu Wang",
+        "Baohua Dong",
+        "Yangqiu Song",
+        "Dayiheng Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30730",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2608.25089": {
+      "title": "Apples to Apples? Towards Comparable Crosslingual Language Model Evaluation",
+      "authors": [
+        "Xiulin Yang",
+        "Ethan Gotlieb Wilcox",
+        "Catherine Arnett"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25089",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.27481": {
+      "title": "XHotpotQA: A Benchmark for Cross-Lingual Knowledge Composition in Multi-Hop Question Answering",
+      "authors": [
+        "Iman Barati",
+        "Arash Ghafouri",
+        "Behrouz Minaei-Bidgoli"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27481",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.28776": {
+      "title": "Evaluating Multilingual Sentence Embeddings for Translation Error Detection:An English--Greek Contrastive Study",
+      "authors": [
+        "Eleftherios Kalogeros",
+        "Athanasios Ntalakas",
+        "Manolis Gergatsoulis",
+        "Paschalis Nikolaou",
+        "Sotiria-Lito Alexaki"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28776",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.28924": {
+      "title": "Causal Interventions Reveal Typologically Organized Syntactic Mechanisms in Multilingual Language Models",
+      "authors": [
+        "Sasha Boguraev",
+        "Toshiki Nakai",
+        "Kyle Mahowald",
+        "Julius Steuer"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28924",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.29198": {
+      "title": "How Identity and Opinion Shape Political Sycophancy in LLMs",
+      "authors": [
+        "Li-Ni Fu",
+        "Chang-Chih Meng",
+        "Chien-Hua Chen",
+        "Hen-Hsen Huang",
+        "I-Chen Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29198",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2608.29591": {
+      "title": "How You Ask Shapes What You Get: A Theory-Seeded Measurement of Articulation in Advice-Seeking LLM Conversations",
+      "authors": [
+        "Juneha Baek",
+        "Suhyeon Lee",
+        "Donghyuk Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29591",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.29738": {
+      "title": "Evaluating the Capabilities of LLMs for Persuasive Dialogue",
+      "authors": [
+        "Jordan Robinson",
+        "Angus R. Williams",
+        "Katie Atkinson",
+        "Anthony G. Cohn"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29738",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.29803": {
+      "title": "Do LLMs Change Their Minds Like Humans? Diagnosing Human--LLM Divergence in Single-Turn Persuasion Judgments",
+      "authors": [
+        "Lin Chen",
+        "Yitong Chen",
+        "Yong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29803",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2608.30322": {
+      "title": "Ignorance or Incompetence? Constructing Knowledge-Gated, Verifiable Tasks for LLM Agents",
+      "authors": [
+        "Hanlin Tian",
+        "Minhao Li",
+        "Yu Mi",
+        "Sihan Zhu",
+        "Zhao Yang",
+        "Yuxiang Wang",
+        "Hongquan Zhu",
+        "Qiufei Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30322",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.30873": {
+      "title": "Personas Differ from Native-Language Generation: Language Pathways Shape LLM Interpersonal Advice",
+      "authors": [
+        "Jinhee Won",
+        "Xinlan Emily Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30873",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.28674": {
+      "title": "Multi-exposure HDR Imaging: A Review of Pixel-level and Feature-level Reconstruction Methods",
+      "authors": [
+        "Qian Tao",
+        "Wei Wang",
+        "Chaobing Zheng",
+        "Zhengguo Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28674",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.28895": {
+      "title": "ReconSplat: Generalizable 3D Scene Reconstruction Beyond Observed Views",
+      "authors": [
+        "Giuseppe Stracquadanio",
+        "Kevin Raj",
+        "Julia Grabinski",
+        "Stefan Roth"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28895",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.30870": {
+      "title": "VCAR: Training-Free 3DGS Segmentation via View Completeness and Axis-Aware Boundary Refinement",
+      "authors": [
+        "Kun Cao",
+        "Di Wang",
+        "Haibin Zhu",
+        "Haozhi Huang",
+        "Xu Wang",
+        "Zheng Shi",
+        "Guanghua Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30870",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.30509": {
+      "title": "CHIPSMORE: Compute-in-Interconnect and -Memory Chiplets for Multi-Mode Multi-Request LLM Inference Acceleration",
+      "authors": [
+        "Yue Jiet Chong",
+        "Yimin Wang",
+        "Zhen Wu",
+        "Zixuan Wang",
+        "Wei Zhang",
+        "Xuanyao Fong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30509",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2608.29023": {
+      "title": "Teaching Robot Policies to Humans Using Erroneous Examples",
+      "authors": [
+        "Rithika Narayan",
+        "Suresh Kumaar Jayaraman",
+        "Henny Admoni"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29023",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.29078": {
+      "title": "DREAM: Deployment-Time Demonstration Generation via Real-to-Sim for Scalable Policy Adaptation",
+      "authors": [
+        "Makoto Sato",
+        "Tatsuya Matsushima",
+        "Yutaka Matsuo",
+        "Yusuke Iwasawa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29078",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.29749": {
+      "title": "DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting",
+      "authors": [
+        "Yuxuan Gao",
+        "Shiqi Zhang",
+        "Yedong Shen",
+        "Yifan Duan",
+        "Wenhao Yu",
+        "Xin Zhang",
+        "Siyuan Cao",
+        "Jiajun Deng",
+        "Yanyong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29749",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.30536": {
+      "title": "Behavior-Skill: A Fine-Grained Benchmark for Evaluating Vision-Language-Action Policies in Long-Horizon Tasks",
+      "authors": [
+        "Chunyun Ma",
+        "Lun Luo",
+        "Xingjian Luo",
+        "Xiexing Feng",
+        "Hang Zhang",
+        "Wei Liu",
+        "Feng Qiao",
+        "Yaonan Wang",
+        "Huimin Lu",
+        "Xieyuanli Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30536",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.30701": {
+      "title": "A Phased Workflow for Operating LLM-Based Coding Agents",
+      "authors": [
+        "Ante Kapetanovic",
+        "Tomislav Duricic",
+        "Andro Mercep",
+        "Emanuel Lacic"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30701",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.28925": {
+      "title": "Stress-testing university AI governance: A prospective method for locating policy breakpoints",
+      "authors": [
+        "Biranchi Poudyal"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28925",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.28973": {
+      "title": "Free Speech and Artificial Intelligence",
+      "authors": [
+        "Etienne Brown"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28973",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.29055": {
+      "title": "Why Organizational Rules Fail AI: O-I-B-A-R and the Externalization of Decision Boundaries",
+      "authors": [
+        "Chao Li",
+        "Chunyi Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29055",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.29306": {
+      "title": "The relationship between professional and general ethics in generative AI",
+      "authors": [
+        "Omri Asscher",
+        "Mirco Musolesi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29306",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.29478": {
+      "title": "Applications of Risk Science to AI Fairness Evaluation: Principles, Challenges, and Best Practices",
+      "authors": [
+        "Kyra Wilson",
+        "Sabrina Kang",
+        "Saloni Dash",
+        "Aylin Caliskan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29478",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.31018": {
+      "title": "Law of Large Numbers: Accuracy as Statistical Measure for AI Compliance and Competition",
+      "authors": [
+        "Rabanus Derr",
+        "Alina Wernick",
+        "Robert C. Williamson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.31018",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.28860": {
+      "title": "Latent-Space Intervention for Cross-Lingual Factual Consistency: Consistency Improvements without Accuracy Drops",
+      "authors": [
+        "Faeze Ghorbanpour",
+        "Constanza Fierro",
+        "Alexander Fraser",
+        "Anders Søgaard"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28860",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.30378": {
+      "title": "PAVE: Predictive Alignment and Value-Guided Evolution for World-Action Policies",
+      "authors": [
+        "Botong Zhao",
+        "Fang Yu",
+        "Tim Yu",
+        "Senhua Zhu",
+        "Xinyuan Chen",
+        "Yue Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30378",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.31167": {
+      "title": "SUN: Agentic Robot Policy Learning with Persistent Task Programs",
+      "authors": [
+        "Weiqi Wang",
+        "Zhi Li",
+        "Yudong Lei",
+        "David Martinez",
+        "Xiaofeng Gao",
+        "Yuxin Jiang",
+        "Chenfanfu Jiang",
+        "Yingnian Wu",
+        "Demetri Terzopoulos",
+        "Ran Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.31167",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.29596": {
+      "title": "A Systematic Survey of Agentic Skills: Architecture, Lifecycle, and Security",
+      "authors": [
+        "Sanket Badhe",
+        "Deep Shah",
+        "Priyanka Tiwari",
+        "Nehal Kathrotia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29596",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2608.28995": {
+      "title": "Hydra: A Navigation World Action Model with Discrete Latent Planning and Continuous Flow-Matching Execution",
+      "authors": [
+        "Mohammad Nazeri",
+        "Alexandyr Card",
+        "Samira Huber",
+        "Anuj Pokhrel",
+        "Yujun Wang",
+        "Ruben Hammele",
+        "Daeun Song",
+        "Sören Pirk",
+        "Xuesu Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28995",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.28795": {
+      "title": "The reach of a verification tool decides its value: A controlled study of verification surface, artifact quality, and cost in AI coding agents",
+      "authors": [
+        "Achint Mehta"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28795",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.29204": {
+      "title": "AgentLogs: A Dataset for Opening the Black Box of Cloud Agents on GitHub",
+      "authors": [
+        "Jonan Richards",
+        "Kosei Horikawa",
+        "Youmei Fan",
+        "Yutaro Kashiwa",
+        "Mairieli Wessel"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29204",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.30300": {
+      "title": "Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?",
+      "authors": [
+        "Zijian Luo",
+        "Runzhi He",
+        "Pengfei Gao",
+        "Yu Kang",
+        "Zeqi Lin",
+        "Minghua Ma",
+        "Qingwei Lin",
+        "Saravan Rajmohan",
+        "Yongqiang Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30300",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.29269": {
+      "title": "LightFuse: Relightable Interactive Gaussian Scene Reconstruction via Multi-Scan Fusion and 2D Gaussian Ray Tracing",
+      "authors": [
+        "Haonan Zhou",
+        "Gaoxiang Linghu",
+        "Youlin Jia",
+        "Chuanyu Cheng",
+        "Hongyu Cui",
+        "Kewei Wei",
+        "Bruce X. B. Yu",
+        "Gaoang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29269",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.29446": {
+      "title": "Whose Assessment of Distress? Community Perspectives and LLM Alignment on Well-Being Posts",
+      "authors": [
+        "Andrew Aquilina",
+        "Xiang Lorraine Li",
+        "Yu-Ru Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29446",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.29305": {
+      "title": "Learning Simple Test-Time Environments for LLM Web Agents",
+      "authors": [
+        "Junxuan Li",
+        "Zijun Liu",
+        "Ziyi Huang",
+        "Peng Li",
+        "Yuzhou Liu",
+        "Ming Yan",
+        "Yang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.29305",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.30880": {
+      "title": "Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation",
+      "authors": [
+        "Fu Chen",
+        "Xin Ding",
+        "Bingjia Huang",
+        "Xiangyu Li",
+        "Mingju Wang",
+        "Jiawei He",
+        "Kun Li",
+        "Wei Sun",
+        "Hao Wu",
+        "Yunxin Liu",
+        "Zhibo Chen",
+        "Ting Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30880",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

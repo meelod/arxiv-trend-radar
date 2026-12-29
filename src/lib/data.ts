@@ -13,6 +13,7 @@ export interface Briefing {
     title: string;
     plain_english?: string;
     why_it_matters: string;
+    interest?: string; // short name from interests.txt; absent in LLM-era briefings
     relevance_score: number;
   }[];
   worth_noting: { arxiv_id: string; one_liner: string }[];

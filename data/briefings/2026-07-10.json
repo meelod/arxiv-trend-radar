@@ -145,7 +145,7 @@
     "2607.08010": {
       "title": "Tool-Making and Self-Evolving LLM Agents in Low-Latency Systems",
       "authors": [
-        "Kalle KujanpÃ¤Ã¤",
+        "Kalle Kujanpää",
         "Ning Liu",
         "Shahnawaz Alam",
         "Yeshwanth Reddy Sura",
@@ -163,8 +163,8 @@
     "2607.07729": {
       "title": "Collective Intelligence with Foundation Models",
       "authors": [
-        "J. de CurtÃ²",
-        "I. de ZarzÃ"
+        "J. de Curtò",
+        "I. de Zarzà"
       ],
       "abs": "https://arxiv.org/abs/2607.07729",
       "categories": [
@@ -244,7 +244,7 @@
       "title": "Playing ZendoWorld: Challenging AI Agents on Active Visual Concept Induction",
       "authors": [
         "Sophia Koehler",
-        "Antonia WÃ¼st",
+        "Antonia Wüst",
         "Inga Ibs",
         "Wasu Top Piriyakulkij",
         "Wolfgang Stammer",
@@ -681,7 +681,7 @@
     "2607.08754": {
       "title": "SLORR: Simple and Efficient In-Training Low-Rank Regularization",
       "authors": [
-        "David GonzÃ¡lez-MartÃ­nez",
+        "David González-Martínez",
         "Shiwei Liu"
       ],
       "abs": "https://arxiv.org/abs/2607.08754",

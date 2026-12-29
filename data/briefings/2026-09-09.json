@@ -1,0 +1,890 @@
+{
+  "date": "2026-09-09",
+  "paper_count": 1346,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,346 new papers, with concentrated work on robot manipulation and action generation",
+  "executive_overview": "1,346 papers were announced across 64 primary categories, led by cs.CV (299), cs.LG (251) and cs.CL (161). The other concentrated groups today are responses and answer and vision-language models and contrastive learning. The closest match to the listed interests is “Unified AI Gateway: A Framework for Joint Model Routing and KV Cache Management”. 35 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot manipulation and action generation",
+      "summary": "63 papers. Distinctive terms: robot manipulation, action generation, VLA, demonstrations, success. Closest to the center of the group: GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation (2609.05588): “We introduce Genie Envisioner Act 2.0 (GE-Act 2.0), a world-action model whose trainable generative and action components are all initialized from scratch on manipulation data.” WM-Craftnet: World Synesthesia Model for Generalizable and Robust Dexterous In-Hand… (2609.07002): “We propose WM-Craftnet, a world-model-conditioned framework that learns compact action-conditioned latent dynamics from proprioception, depth, tactile sensing, and actions, supervised by multimodal reconstruction and reward prediction.”",
+      "paper_ids": [
+        "2609.05588",
+        "2609.07002",
+        "2609.07747",
+        "2609.06256",
+        "2609.06508",
+        "2609.05832"
+      ],
+      "size": 63
+    },
+    {
+      "name": "Responses and answer",
+      "summary": "56 papers. Distinctive terms: responses, answer, social, languages, judgments. Closest to the center of the group: Human-like moral judgments conceal divergent motive attributions in large language models (2609.07353): “We asked whether LLMs that reproduce human evaluations of a whistleblower's moral character also reproduce the motive attributions that accompany them.” Navigating the digital spectrum: Assessing political bias, stability, and downstream… (2609.08637): “We introduce a robust Political Compass Test evaluation framework that samples 300 configurations across an eight-dimensional perturbation space varying language, framing, instructions, answer format, option order, and persona wording.”",
+      "paper_ids": [
+        "2609.07353",
+        "2609.08637",
+        "2609.07598",
+        "2609.05514",
+        "2609.06545",
+        "2609.07662"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Vision-language models and contrastive learning",
+      "summary": "82 papers. Distinctive terms: vision-language models, contrastive learning, multimodal, VLMs, visual question answering. Closest to the center of the group: VDiff-Bench: A Challenging Benchmark for Fine-Grained Image Difference Identification (2609.06245): “We introduce VDiff-Bench, a challenging multiple-choice benchmark for fine-grained Image Difference Identification.” TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding (2609.07937): “We show that this deficit propagates downstream, affecting various vision and language tasks.”",
+      "paper_ids": [
+        "2609.06245",
+        "2609.07937",
+        "2609.09143",
+        "2609.07815",
+        "2609.05583",
+        "2609.08242"
+      ],
+      "size": 82
+    },
+    {
+      "name": "View synthesis and Gaussian Splatting",
+      "summary": "56 papers. Distinctive terms: view synthesis, Gaussian Splatting, video generation, reconstruction, scene. Closest to the center of the group: Single Image to Textured 3D Object Generation in Frequency Domain: From Theory to Pipeline (2609.07085): “Based on our observations, we theoretically present a unified framework of hybrid optimization using multiple diffusion priors in frequency domain.” From Splats to Silicon: A Workload-Centric Survey of Efficient 3D Gaussian Splatting (2609.06157): “Existing studies optimize algorithms, GPU runtimes, and architectural support, but isolated metrics such as model size, Gaussian counts, and local speedups rarely predict end-to-end performance.”",
+      "paper_ids": [
+        "2609.07085",
+        "2609.06157",
+        "2609.06385",
+        "2609.05925",
+        "2609.05416",
+        "2609.08848"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Integrated sensing and channel model",
+      "summary": "48 papers. Distinctive terms: integrated sensing, channel model, wireless, communication, antenna. Closest to the center of the group: Pinching Antenna Assisted Integrated Sensing and Communication Using Quadrature RSMA (2609.05987): “This paper proposes a pinching antenna system (PASS)-assisted downlink quadrature rate-splitting multiple access (Q-RSMA)-based integrated sensing and communication (PASS-QRSMA-ISAC) framework for simultaneously supporting multi-user communication and target…” Non-Uniform Antenna Array Design with Large Inter-Element Spacing for Massive MIMO (2609.07698): “In this paper, we propose an electromagnetic mutual-information-theoretic (EMIT)-guided non-uniform array (NUA) design with large inter-element spacing for massive MIMO systems to address the grating lobes and spatial aliasing artifacts, and in the meantime…”",
+      "paper_ids": [
+        "2609.05987",
+        "2609.07698",
+        "2609.06996",
+        "2609.06790",
+        "2609.07995",
+        "2609.09092"
+      ],
+      "size": 48
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.06940",
+      "title": "Unified AI Gateway: A Framework for Joint Model Routing and KV Cache Management",
+      "plain_english": "We define and analyze the Unified AI Gateway as a system setting for an edge-deployed AI traffic hub. Across eight typical workload profiles, our workload-level analytical simulation reports TTFT speedups of 1.25×--13.28× and input-cost benefits of 1.20×--6.16×.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.06543",
+      "title": "A Unified Policy Architecture (UPA): The Governance Kernel for Enterprise AI Operating Systems",
+      "plain_english": "This paper introduces the Unified Policy Architecture (UPA), a governance architecture for Enterprise AI Operating Systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.06085",
+      "title": "Explainable Deep Learning for Price-Trade Dynamics: From Black-Box Forecasts to Effective Parametric Models",
+      "plain_english": "Using Shapley-based explainability, we show that the dominant contributions are concentrated at the most recent lags. It reproduces the main return-volume dependencies, outperforms the linear VAR benchmark, and achieves performance comparable to the neural network.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.07727",
+      "title": "When Is Content \"AI-Generated Enough\"? Labelling Synthetic Media under the Digital Services Act and the AI Act",
+      "plain_english": "Under the DSA, very large online platforms and search engines may use prominent markings and recipient-facing indication tools as systemic-risk mitigation measures.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,346 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.07713",
+      "title": "The Emerging AI Paper-Review Arms Race: Adversarial Co-Evolution in Scholarly Publishing",
+      "plain_english": "We argue that this separation misses an increasingly important feature of scholarly publishing: changes on one side alter the incentives, constraints, and behavior of the other.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.05975",
+      "title": "Intent Drift at SME Scale: Deployment Practice, Not Model Capability, Determines Agentic Compliance",
+      "plain_english": "We introduce Chain of Intent, a governance framework for agentic AI at small regulated firms, and validate it against a failure it was built to address.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,346 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.06251",
+      "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+      "plain_english": "To address this challenge, we propose MobileVLA-R1 2.0, an RL-enhanced VLA framework that explicitly couples structured embodied reasoning with executable mobile robot control. MobileVLA-R1 2.0 consistently outperforms strong VLA baselines, achieving an average 1.6 point improvement in SR on VLN-CE and a 10.0 point improvement in full-task success on real-world G1 mobile manipulation tasks over MobileVLA-R1, while demonstrating robust long-horizon instruction following…",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.06127",
+      "title": "PAGR: Proof-Carrying Algebraic-Geometric Retrieval: A Quiver-, Provenance-, and Sheaf-Theoretic Framework for Grounded LLM Retrieval",
+      "plain_english": "We propose Proof-Carrying Algebraic-Geometric Retrieval (PAGR), a framework that separates these questions mathematically. We show the certification criterion is invariant under arbitrary replacement of learned components.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,346 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.07542",
+      "one_liner": "We analyzed 281 AI contribution policies, and manually classified them along the six dimensions; to study how policies change, we also tracked 92 dedicated AI policy files over time."
+    },
+    {
+      "arxiv_id": "2609.07919",
+      "one_liner": "This paper presents an empirical study of these emerging policies."
+    },
+    {
+      "arxiv_id": "2609.08789",
+      "one_liner": "We introduce the silent revision rate, the share of material changes to a framework's commitments that the developer's published account does not identify, and we release the versioned, hash-pinned corpus needed to compute it."
+    },
+    {
+      "arxiv_id": "2609.05565",
+      "one_liner": "This paper connects those results and asks a practical engineering question: what do they imply when the decision point is a distributed inference control plane such as llm-d?"
+    },
+    {
+      "arxiv_id": "2609.06270",
+      "one_liner": "This paper proposes a data-parallel hardware/software mechanism for performing large-scale similarity search in-memory."
+    },
+    {
+      "arxiv_id": "2609.05512",
+      "one_liner": "We present a reasoning-aware compression framework that benchmarks quantization conditions across five reasoning benchmarks, GSM8K, FOLIO, MATH-500, ProofWriter, and MuSiQue, with hardware-level GPU energy measurement; profiles per-module…"
+    },
+    {
+      "arxiv_id": "2609.05764",
+      "one_liner": "This paper examines what these structures cost when the KV cache resides in NVM behind fixed-range converters, and designs a quantization scheme matched to that interface."
+    },
+    {
+      "arxiv_id": "2609.08853",
+      "one_liner": "We present CAST (Critic with Alternating State-value Target), which uses planner-guided behavior to improve value learning while regularizing the value estimate with the current policy."
+    }
+  ],
+  "paper_index": {
+    "2609.05512": {
+      "title": "Reasoning-Aware Compression: Identifying and Protecting Vulnerable Reasoning Circuits for Energy-Efficient LLM Deployment",
+      "authors": [
+        "Leonard Twagirayezu",
+        "Prasenjit Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05512",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.PF"
+      ]
+    },
+    "2609.05514": {
+      "title": "The Failure Happens Before the Drift: The Social Dynamics of Values in LLM Agent Societies",
+      "authors": [
+        "Farah Atif",
+        "Sougata Saha",
+        "Monojit Choudhury"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05514",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.05565": {
+      "title": "Toward Sustainable Distributed LLM Inference: A Systems Synthesis and Research Agenda for an Energy-, Carbon-, and Cache-Aware llm-d Control Plane",
+      "authors": [
+        "Twinkll Sisodia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05565",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2609.06245": {
+      "title": "VDiff-Bench: A Challenging Benchmark for Fine-Grained Image Difference Identification",
+      "authors": [
+        "Yixin Wan",
+        "Tianle Zheng",
+        "Kai-Wei Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06245",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.06543": {
+      "title": "A Unified Policy Architecture (UPA): The Governance Kernel for Enterprise AI Operating Systems",
+      "authors": [
+        "Prabhu Raghav",
+        "Balamurugan Pandi",
+        "Arul Vivek",
+        "Shek Mohammed",
+        "Sridhar S"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06543",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    "2609.06545": {
+      "title": "LLMs Mirror Country-Specific Gender Patterns If Asked, but Skew Male When Generating Media in Local Languages",
+      "authors": [
+        "Sharif Kazemi",
+        "Tanya Popli",
+        "Neil K. R. Sehgal",
+        "Sunny Rai",
+        "Niyati Malhotra",
+        "Victor Orozco-Olvera",
+        "Ana María Muñoz Boudet",
+        "Samuel P. Fraiberger",
+        "Sharath Chandra Guntuku",
+        "Manuel Tonneau"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06545",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.07662": {
+      "title": "How AI Models Manage Epistemic Authority: A Taxonomy and Comparative Analysis of Responses to User Disagreement",
+      "authors": [
+        "Riyadh Alnasser",
+        "Yusuf Mücahit Çetinkaya",
+        "Sumin Zhao",
+        "Tuğrulcan Elmas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07662",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2609.07713": {
+      "title": "The Emerging AI Paper-Review Arms Race: Adversarial Co-Evolution in Scholarly Publishing",
+      "authors": [
+        "Chenguang Wang",
+        "Ming Li",
+        "Adebayo Braimah",
+        "Chenrui Fan",
+        "Tuo Wang",
+        "Weijie Guan",
+        "Ruiyi Zhang",
+        "Tianyi Zhou",
+        "Dawei Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07713",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.07815": {
+      "title": "VoT: Vision-of-Thought for Unified Multimodal Representation Alignment",
+      "authors": [
+        "Jingxiang Sun",
+        "Chao Liao",
+        "Zhengxiong Luo",
+        "Chaorui Deng",
+        "Chen-lin Zhang",
+        "Junke Wang",
+        "Ceyuan Yang",
+        "Haoqi Fan",
+        "Weilin Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07815",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.08637": {
+      "title": "Navigating the digital spectrum: Assessing political bias, stability, and downstream fairness in Large Language Models",
+      "authors": [
+        "Luka Debevc",
+        "Nishan Chatterjee",
+        "Antoine Doucet",
+        "Senja Pollak",
+        "Matej Martinc"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08637",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.09143": {
+      "title": "Studying Image Tokenizers as Visual Languages in Unified Multimodal Models",
+      "authors": [
+        "Siting Li",
+        "Zhengyang Wang",
+        "Simon Shaolei Du",
+        "Xi Chen",
+        "Yang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09143",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2609.05416": {
+      "title": "WorldSculpt: Generating Compositional Worlds from Grounded Videos",
+      "authors": [
+        "Muyao Niu",
+        "Jixuan He",
+        "Ruihan Yu",
+        "Lian Fu",
+        "Yonghao Yu",
+        "Zheng-Hui Huang",
+        "Yifan Zhan",
+        "Fengbo Lan",
+        "Yongtao Ge",
+        "Yinqiang Zheng",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05416",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.05583": {
+      "title": "An overview of 3D Vision-Language Models",
+      "authors": [
+        "Márcus Lobo",
+        "Vitor Matias",
+        "Afonso Paiva",
+        "Jeová Farias",
+        "Tiago Novello",
+        "Moacir Ponti"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05583",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.05925": {
+      "title": "AVSplat: Dense-View Feed-Forward 3D Gaussian Splatting with Assist-View Preconditioning",
+      "authors": [
+        "Muyu Xu",
+        "Fangneng Zhan",
+        "Yu Wei",
+        "Hanspeter Pfister",
+        "Shijian Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05925",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.06385": {
+      "title": "Scaling 3D Generative Priors to Large-Scale Scene Meshes from Multi-View Images",
+      "authors": [
+        "SangEun Lee",
+        "Wonseok Chae",
+        "Hoyoung Yoo",
+        "Geunyong Kim",
+        "NackWoo Kim",
+        "Hyeonjin Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06385",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.07085": {
+      "title": "Single Image to Textured 3D Object Generation in Frequency Domain: From Theory to Pipeline",
+      "authors": [
+        "Qisen Wang",
+        "Yifan Zhao",
+        "Jia Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07085",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.05764": {
+      "title": "Interface-Aware KV Cache Quantization for Dense On-Chip NVM in Long-Context LLM Decoding",
+      "authors": [
+        "Jiahao Zheng",
+        "Yifan Qin",
+        "Xiaobo Sharon Hu",
+        "Yiyu Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05764",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2609.06940": {
+      "title": "Unified AI Gateway: A Framework for Joint Model Routing and KV Cache Management",
+      "authors": [
+        "Jiaxun Lu",
+        "Xiang Zhang",
+        "Yunfeng Shao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06940",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.05832": {
+      "title": "CR-VLA-Force: Learning Control-aware Compliance VLA Model for Robust Contact-rich Robotic Manipulation",
+      "authors": [
+        "Zhaohong Mai",
+        "Chao Wang",
+        "Chao Zeng",
+        "Sitong Mao",
+        "Heng Zhang",
+        "Shunbo Zhou",
+        "Chenguang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05832",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.06256": {
+      "title": "GloVLA: Let Geometry Move and Local VLA Interact for Robust Object-Centric Manipulation in Unstructured Environments",
+      "authors": [
+        "Truong Thanh Nguyen",
+        "Huy Hoang Nguyen",
+        "Ha Anh Nguyen",
+        "Binh Khanh Dinh",
+        "Ngo Anh Vien",
+        "Duy Nguyen Ho Minh",
+        "Minh Nhat Vu",
+        "Ngan Le"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06256",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.06508": {
+      "title": "VLA-Corrector: Stage-Aware Observable State Understanding for Prompt-Based Closed-Loop Recovery of Vision-Language-Action Policies",
+      "authors": [
+        "Chang Song",
+        "Bin Qian",
+        "Yan Feng",
+        "Zhijie Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06508",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.07002": {
+      "title": "WM-Craftnet: World Synesthesia Model for Generalizable and Robust Dexterous In-Hand Manipulation",
+      "authors": [
+        "Jie Yin",
+        "Zeyuan Zhao",
+        "Xiaojing Tan",
+        "Yang Liu",
+        "Chiyu Wang",
+        "Xinyang Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07002",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.07542": {
+      "title": "\"We Permit the Use of AI, but [...]\": The Landscape of AI Policies in Popular Open Source Projects",
+      "authors": [
+        "Andre Hora",
+        "Romain Robbes",
+        "Stefano Zacchiroli"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07542",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.07919": {
+      "title": "You can contribute if you... An Empirical Framework of AI Contribution Policies in OSS",
+      "authors": [
+        "Gregorio Robles",
+        "Daniel M. German"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07919",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.06127": {
+      "title": "PAGR: Proof-Carrying Algebraic-Geometric Retrieval: A Quiver-, Provenance-, and Sheaf-Theoretic Framework for Grounded LLM Retrieval",
+      "authors": [
+        "Xingting Wang",
+        "Min Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06127",
+      "categories": [
+        "math.RT",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2609.05975": {
+      "title": "Intent Drift at SME Scale: Deployment Practice, Not Model Capability, Determines Agentic Compliance",
+      "authors": [
+        "Ilia Voroshilov"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05975",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.07353": {
+      "title": "Human-like moral judgments conceal divergent motive attributions in large language models",
+      "authors": [
+        "Xiaoyan Wu",
+        "Jean-Claude Dreher"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07353",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.07727": {
+      "title": "When Is Content \"AI-Generated Enough\"? Labelling Synthetic Media under the Digital Services Act and the AI Act",
+      "authors": [
+        "Marie-Therese Sekwenz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07727",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.05987": {
+      "title": "Pinching Antenna Assisted Integrated Sensing and Communication Using Quadrature RSMA",
+      "authors": [
+        "Sagnik Bhattacharyya",
+        "Shiv Kumar",
+        "Keshav Singh",
+        "Chih-Peng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05987",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.06790": {
+      "title": "Tri-Hybrid Beamforming Design for DMA-Aided Secure ISAC Systems",
+      "authors": [
+        "Siyi Li",
+        "Zhuoming Li",
+        "Mohammadali Mohammadi",
+        "Jiajun He",
+        "Hien Quoc Ngo",
+        "Michail Matthaiou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06790",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.06996": {
+      "title": "Joint Communication Sensing Beamforming and Uplink Power Control for Network-Assisted Full-Duplex Cell-Free ISAC Systems",
+      "authors": [
+        "Reza Roshanghias",
+        "Seyed Mohammad Karbasi",
+        "Reza Saadat"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06996",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.07698": {
+      "title": "Non-Uniform Antenna Array Design with Large Inter-Element Spacing for Massive MIMO",
+      "authors": [
+        "Lin Chen",
+        "Qu Luo",
+        "Orestis Christogeorgos",
+        "Pei Xiao",
+        "Gabriele Gradoni",
+        "Mohsen Khalily",
+        "Yang Hao",
+        "Hongbin Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07698",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.07995": {
+      "title": "Characterization of Beam-Squint and Beam-Split Effects in RIS-assisted Multi-Frequency Networks",
+      "authors": [
+        "Mohammad Amin Saeidi",
+        "Hina Tabassum"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07995",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.09092": {
+      "title": "Omnidirectional UMi Path Loss Models for 3GPP Extension Above 100 GHz Using Extensive Empirical Data Sets from 6.75 to 142 GHz",
+      "authors": [
+        "Xingchen Liu",
+        "Homa Nikbakht",
+        "Mingjun Ying",
+        "Dipankar Shakya",
+        "Hitesh Poddar",
+        "Art Ishii",
+        "Daniel Abraham",
+        "Theodore S. Rappaport"
+      ],
+      "abs": "https://arxiv.org/abs/2609.09092",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.06085": {
+      "title": "Explainable Deep Learning for Price-Trade Dynamics: From Black-Box Forecasts to Effective Parametric Models",
+      "authors": [
+        "Manuel Naviglio",
+        "Fabrizio Lillo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06085",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "physics.data-an"
+      ]
+    },
+    "2609.07747": {
+      "title": "Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction",
+      "authors": [
+        "Ruoqu Chen",
+        "Feixiang Ruan",
+        "Liu Cao",
+        "Zihao Wang",
+        "Botian Xu",
+        "Shiqin Tong",
+        "Jiajun Liu",
+        "Mingzhi Pei",
+        "Chenyu Zhang",
+        "Wanli Xing",
+        "Kaifeng Zhang",
+        "Mengdi Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07747",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.06270": {
+      "title": "Towards Enabling Distance-Based Memory Addressing",
+      "authors": [
+        "Ananth Krishna Prasad",
+        "Sharad Bhat",
+        "Rajeev Balasubramonian",
+        "Mahdi Nazm Bojnordi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06270",
+      "categories": [
+        "cs.AR",
+        "cs.ET"
+      ]
+    },
+    "2609.07937": {
+      "title": "TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding",
+      "authors": [
+        "Harsha Patnala",
+        "Debopriyo Banerjee",
+        "Ayush Sunil Munot",
+        "Somak Aditya"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07937",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.05588": {
+      "title": "GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation",
+      "authors": [
+        "Renhang Liu",
+        "Wenzhi Zhao",
+        "Zhuo Yang",
+        "Liliang Chen",
+        "Pengfei Zhou",
+        "Shengcong Chen",
+        "Guanghui Ren",
+        "Youlun Peng",
+        "Rongjun Jin",
+        "Nan Wang",
+        "Sukai Wang",
+        "Xindong He",
+        "Jinyuan Feng",
+        "Ziyu Xiong",
+        "Linqing Zhong",
+        "Yifei Wei",
+        "Feng Han",
+        "Long Zhang",
+        "Da Huang",
+        "Nanshu Zhao",
+        "Chenghao Yin",
+        "Mo Wu",
+        "Zhaodong Yan",
+        "Kongtao Hu",
+        "Yuxiang Yan",
+        "Aogelijiang Niyazi",
+        "Yu Fang",
+        "Jia Zeng",
+        "Lizhu Meng",
+        "Daizhen Lv",
+        "Haoyu Cao",
+        "Zhiwen Hou",
+        "Lianjin Ye",
+        "Yuehan Niu",
+        "Zhikai Cai",
+        "Xuan Hu",
+        "Hui Min",
+        "Xiongfeng Cai",
+        "Yue Liao",
+        "Jing Wu",
+        "Soujanya Poria",
+        "Ye Li",
+        "Sanping Zhou",
+        "Maoqing Yao",
+        "AgiBot Research Team"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05588",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.07598": {
+      "title": "Mapping the Emerging Social Science of Large Language Models",
+      "authors": [
+        "Zhanzhan Zhao",
+        "Yi Yang",
+        "Xiao Jia",
+        "Zeyun Dong",
+        "Chenzhang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07598",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.08789": {
+      "title": "Silent Revision: Measuring Undisclosed Change in the Safety Frameworks of Frontier AI Developers",
+      "authors": [
+        "Louis Yiven Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08789",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2609.08848": {
+      "title": "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute",
+      "authors": [
+        "Hongchi Xia",
+        "Tianhang Cheng",
+        "Wei-Chiu Ma",
+        "Shenlong Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08848",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.08242": {
+      "title": "CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning",
+      "authors": [
+        "SeongJun Jeong",
+        "Minjoon Jung",
+        "Woo Suk Choi",
+        "Youwon Jang",
+        "Byoung-Tak Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08242",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.06157": {
+      "title": "From Splats to Silicon: A Workload-Centric Survey of Efficient 3D Gaussian Splatting",
+      "authors": [
+        "Minnan Pei",
+        "Qiwei Dong",
+        "Yihan Zhou",
+        "Gang Li",
+        "Yuchen Zhu",
+        "Wenju Zhao",
+        "Zhongtian Long",
+        "Siting Wang",
+        "Zeyu Zhu",
+        "Peisong Wang",
+        "Jian Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06157",
+      "categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.GR"
+      ]
+    },
+    "2609.06251": {
+      "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+      "authors": [
+        "Ting Huang",
+        "Yue Huang",
+        "Zeyu Zhang",
+        "Shuicheng Yan",
+        "Hao Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06251",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.08853": {
+      "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+      "authors": [
+        "Pietro Noah Crestaz",
+        "Mohamed Yassine Kabouri",
+        "Nicolas Mansard",
+        "Andrea Del Prete"
+      ],
+      "abs": "https://arxiv.org/abs/2609.08853",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

@@ -1,0 +1,848 @@
+{
+  "date": "2026-09-15",
+  "paper_count": 1071,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,071 new papers, with concentrated work on integrated sensing and base station",
+  "executive_overview": "1,071 papers were announced across 60 primary categories, led by cs.CV (193), cs.LG (187) and cs.CL (132). The other concentrated groups today are humanoid robots and dexterous manipulation and object detection and semantic segmentation. The closest match to the listed interests is “AI Deployment Accountability Engineering: A Vision for Accountable AI in Safety-Critical Socio-Technical Systems”. 32 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Integrated sensing and base station",
+      "summary": "33 papers. Distinctive terms: integrated sensing, base station, ISAC, channel estimation, receiver. Closest to the center of the group: Fourth-Order Co-Channel Interference-Aware OFDM-ISAC Sensing in Cluttered Environments (2609.14177): “In this paper, we develop a sensing-centric receiver for monostatic orthogonal frequency-division multiplexing integrated sensing and communication (OFDM-ISAC) in the simultaneous presence of passive clutter and a non-cooperative co-channel OFDM transmitter.” Emulation of Closely Spaced Spatial Sensing Targets Using a Parabolic Cylindrical Compact… (2609.15153): “However, existing testing solutions often suffer from limited angular flexibility, insufficient bandwidth, and prohibitive costs. {To address these challenges, this paper proposes an OTA testing system that integrates a radar target simulator (RTS), a…”",
+      "paper_ids": [
+        "2609.14177",
+        "2609.15153",
+        "2609.14771",
+        "2609.14182",
+        "2609.14373",
+        "2609.13557"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Humanoid robots and dexterous manipulation",
+      "summary": "43 papers. Distinctive terms: humanoid robots, dexterous manipulation, success, contact, robotic. Closest to the center of the group: Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous… (2609.15726): “We present Bench2Dex, a simulation benchmark for visuo-tactile bimanual manipulation across 12 dexterous hands.” GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a… (2609.14173): “We present GIFT (Glove-Inferred Force Transfer), a pipeline in which the interface between human and robot is a physical unit rather than a shared sensor: fingertip force is measured in newtons on the human side and estimated in newtons on the robot side.”",
+      "paper_ids": [
+        "2609.15726",
+        "2609.14173",
+        "2609.15921",
+        "2609.13779",
+        "2609.15198",
+        "2609.13516"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Object detection and semantic segmentation",
+      "summary": "52 papers. Distinctive terms: object detection, semantic segmentation, spatial, geometry, geometric. Closest to the center of the group: EMCStereo: Attention-Enhanced Stereo Matching for Thin-Structure Depth Estimation with a… (2609.13233): “First, EMCStereo integrates three lightweight attention modules into a PSMNet-style cost-volume backbone: Efficient Multi-scale Attention (EMA) on deep semantic features, a Multi-Scale Fusion block (MSFblock) learning spatial pyramid weights instead of…” SkyAnchor: Updating Metric-scale Aerial 3D Gaussian Scenes from Unposed Ground-View… (2609.13903): “We study how to update a pre-built aerial scene with a newly captured, unposed ground-view sequence.”",
+      "paper_ids": [
+        "2609.13233",
+        "2609.13903",
+        "2609.14521",
+        "2609.13397",
+        "2609.13263",
+        "2609.13504"
+      ],
+      "size": 52
+    },
+    {
+      "name": "AI Companions and frontier models",
+      "summary": "42 papers. Distinctive terms: AI Companions, frontier models, participants, people, prompts. Closest to the center of the group: The Addictive Intimacy of AI: Understanding User Disengagement from AI Companions and Why… (2609.13487): “We examine why and how users try to leave AI companions, why leaving is difficult for some of them, and how those users want AI companions to support leaving.” Investigating the Impacts of Generative AI on Information Seeking (2609.14638): “In the original article, we employ procedural rhetoric to analyze how generative AI chatbots leverage natural language signifiers of expertise and intelligence to influence users' perception of their trustworthiness.”",
+      "paper_ids": [
+        "2609.13487",
+        "2609.14638",
+        "2609.14886",
+        "2609.13155",
+        "2609.15046",
+        "2609.14677"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Medical image and computed tomography",
+      "summary": "44 papers. Distinctive terms: medical image, computed tomography, clinical, disease, imaging. Closest to the center of the group: Sharing standardized image-derived data in computational pathology using DICOM (2609.14530): “In this work, we describe our approach to encoding and sharing image-derived pathology data in a standardized manner within the National Cancer Institute (NCI) Imaging Data Commons (IDC), a platform that hosts and provides public access to de-identified…” Automated Distinction of Intimal and Medial Intracranial Arterial Calcification from CT… (2609.16035): “We investigate three automated approaches for subtype classification of IAC from head CT-derived segmentation masks: (1) an automated adaptation of the established radiological visual score, (2) a sphericity-based method, and (3) a method based on shape…”",
+      "paper_ids": [
+        "2609.14530",
+        "2609.16035",
+        "2609.13340",
+        "2609.15669",
+        "2609.14703",
+        "2609.16036"
+      ],
+      "size": 44
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.14592",
+      "title": "AI Deployment Accountability Engineering: A Vision for Accountable AI in Safety-Critical Socio-Technical Systems",
+      "plain_english": "Yet the engineering practices used to evaluate these systems remain predominantly model-centric, emphasizing properties such as accuracy, robustness, fairness, and interpretability before deployment.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,071 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.13188",
+      "title": "Not All That Can Be Automated Should Be Automated: Strategic Minimalism as a Disciplined and Ethically Grounded Approach to AI Adoption",
+      "plain_english": "This paper argues that not all that can be automated should be automated.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,071 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.13825",
+      "title": "ViperQ: Order Flow Pattern Recognition via Auction Market Theory for Reinforcement Learning Trading",
+      "plain_english": "We present ViperQ, a reinforcement learning system whose state representation is built explicitly from Auction Market Theory primitives: Volume Point of Control, Value Area position, Low Volume Node flags, Cumulative Volume Delta divergence, and tape-velocity signatures, assembled into a 20-dimensional Z-normalised vector. Evaluated on a held-out twelve-month partition of institutional tick data the agents have never seen, ViperQ achieves +163.6% ROI on TSLA (-27.5% max drawdown, 27,019 trades) and +116.5% ROI on NVDA (-47.8% max drawdown, 12,892 trades) under zero leverage.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,071 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.13715",
+      "title": "Event-Time Order-Flow Memory, Operational-Time Impact, and Subordinated Market Observables",
+      "plain_english": "Starting from a discrete-time random-walk bid/ask reaction--diffusion order book with a separate event clock, we identify an event-time imbalance reduction, derive the operational-time front and impact equations in the locally linear regime, and then subordinate both sign and impact observables to calendar time.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,071 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.15058",
+      "title": "Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification",
+      "plain_english": "To implement LSSG efficiently, we design an incremental insertion algorithm to prune redundant edges in both vector and label spaces, and leverage a MinHash structure to ensure scalability for large-scale labels. Benchmark experiments show that LSSG achieves ideal optimality for equality queries, and 1.06x-92.9x and 1.08x-84.1x faster than the best competing index for containment and overlap, respectively, in query speed with identical accuracy and 0.35x index size.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,071 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.15988",
+      "title": "ResSafe: Learning Safety Filtering with Residual Reinforcement Learning for Humanoids",
+      "plain_english": "In this work, we propose residual reinforcement learning as an implicit safety-filtering mechanism for safe humanoid control. We show that the residual policy can act as an implicit safety filter.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,071 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.13302",
+      "title": "AI Use Conditions and Perspective Diversity in Ethical Decision-Making: A Pilot Study of Human Reasoning Processes",
+      "plain_english": "This pilot study explored whether different AI-use conditions were associated with differences in reasoning breadth during ethical decision-making.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,071 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.15901",
+      "title": "Strategic Index Reconstitution: Differential Games, Closed-Loop Equilibria and Mean-Field Dynamics",
+      "plain_english": "We study a continuous-time, multiasset trading game around index reconstitution, in which opportunistic traders have heterogeneous beliefs about the future index constitution and interact through transient cross-asset price impact and instantaneous execution costs. Opportunistic traders build inventory based on their individual beliefs about the future index constitution before a public announcement, adjust their positions to the revealed composition, and unwind them against the indexer's prescribed rebalancing trades at the implementation date when the new…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 1,071 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.15482",
+      "one_liner": "We examine users' reactions and collective contestation surrounding China's 2026 regulation of anthropomorphic AI interaction services."
+    },
+    {
+      "arxiv_id": "2609.14638",
+      "one_liner": "In the original article, we employ procedural rhetoric to analyze how generative AI chatbots leverage natural language signifiers of expertise and intelligence to influence users' perception of their trustworthiness."
+    },
+    {
+      "arxiv_id": "2609.13642",
+      "one_liner": "We argue that a recurring failure in the evaluation of deployed AI systems occurs when data collected for operational monitoring or regulatory compliance are interpreted as if they were designed for comparative evaluation."
+    },
+    {
+      "arxiv_id": "2609.14660",
+      "one_liner": "In this work, we present MANE, a distributed inference framework that equips the server with a multi-path tail architecture, enabling a dynamic accuracy--throughput trade-off at runtime."
+    },
+    {
+      "arxiv_id": "2609.14261",
+      "one_liner": "We propose Value-Guided Flow Matching (VGFM), a scalable offline RL framework that enables dense value-guided shaping within a flow-based policy while avoiding BPTT and additional algorithmic overhead."
+    },
+    {
+      "arxiv_id": "2609.13597",
+      "one_liner": "We study seven months of synchronized 2025 Tokyo Stock Exchange data for two instruments with different trading activity: RIC 1301.T and RIC 7911.T."
+    },
+    {
+      "arxiv_id": "2609.14507",
+      "one_liner": "We propose InplaceKVCache, the first KVCache abstraction whose format fixes each byte's physical residency at write time, so that the CPU--GPU load balance can be adjusted without moving data after placement."
+    },
+    {
+      "arxiv_id": "2609.15113",
+      "one_liner": "This paper extends the isomorphism problem of aligning legal source texts with their encodings, and measures two key challenges to robot normative control: (1) the grounding isomorphism gap, where perception error grounds false atoms for…"
+    }
+  ],
+  "paper_index": {
+    "2609.13155": {
+      "title": "PAUSE: A Privacy-Preserving Self-Reflection Tool for AI-Associated Cognitive Offloading",
+      "authors": [
+        "Mahbub Ul Alam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13155",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.13188": {
+      "title": "Not All That Can Be Automated Should Be Automated: Strategic Minimalism as a Disciplined and Ethically Grounded Approach to AI Adoption",
+      "authors": [
+        "Victor Frimpong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13188",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.13233": {
+      "title": "EMCStereo: Attention-Enhanced Stereo Matching for Thin-Structure Depth Estimation with a Synthetic Tree-Branch Benchmark",
+      "authors": [
+        "Yida Lin",
+        "Bing Xue",
+        "Mengjie Zhang",
+        "Sam Schofield",
+        "Richard Green"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13233",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.13263": {
+      "title": "Multi-View Structure-from-Motion Enables Oriented Projective Shape Analysis in Three Dimensions",
+      "authors": [
+        "Musab Alamoudi",
+        "Robert L. Paige",
+        "Vic Patrangenaru"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13263",
+      "categories": [
+        "cs.CV",
+        "stat.AP"
+      ]
+    },
+    "2609.13715": {
+      "title": "Event-Time Order-Flow Memory, Operational-Time Impact, and Subordinated Market Observables",
+      "authors": [
+        "Christopher Angstmann",
+        "Tim Gebbie"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13715",
+      "categories": [
+        "q-fin.TR",
+        "cond-mat.stat-mech",
+        "math-ph",
+        "math.MP",
+        "q-fin.MF"
+      ]
+    },
+    "2609.13642": {
+      "title": "When Compliance Data Masquerades as Evaluation: Measurement Validity for Deployed AI Systems",
+      "authors": [
+        "Hung-Yu Lin",
+        "Xingran Huang",
+        "Qiming Guo",
+        "Jinwen Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13642",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.14261": {
+      "title": "VGFM: Expressive Robot Policies via Dense Value Guidance in Flow Matching",
+      "authors": [
+        "Prajwal Koirala",
+        "Mark Campbell"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14261",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2609.14507": {
+      "title": "Physically Partitioned KVCache Format for CPU--GPU Load Balancing in MoE Inference",
+      "authors": [
+        "Enda Yu",
+        "Dezun Dong",
+        "Xiangke Liao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14507",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2609.14530": {
+      "title": "Sharing standardized image-derived data in computational pathology using DICOM",
+      "authors": [
+        "Daniela P. Schacherer",
+        "Christopher P. Bridge",
+        "David Clunie",
+        "Igor Octaviano",
+        "André Homeyer",
+        "Markus D. Herrmann",
+        "Olivier Gevaert",
+        "Tabita Ghete",
+        "Markus Metzler",
+        "Henning Hoefener",
+        "Tahsin Kurc",
+        "Curtis Lisle",
+        "Kenneth Philbrick",
+        "Joel Saltz",
+        "Yuanning Zheng",
+        "Andrey Fedorov"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14530",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.14677": {
+      "title": "The Garden of Forking Prompts: How Users Explore Narrative Space in Story Generation",
+      "authors": [
+        "Advait Deshmukh",
+        "Nora Benedict",
+        "Melanie Walsh",
+        "Maria Antoniak"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14677",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.14886": {
+      "title": "PeerPen: AI-Assisted Writing for Online Mental Health Peer Support",
+      "authors": [
+        "Jiwon Kim",
+        "Sherry Gong",
+        "Maya Ajit",
+        "Soorya Ram Shimgekar",
+        "Yunhao Yuan",
+        "Dong Whi Yoo",
+        "Eshwar Chandrasekharan",
+        "Koustuv Saha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14886",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2609.13340": {
+      "title": "ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging",
+      "authors": [
+        "Ashkan Ebadi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13340",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.13397": {
+      "title": "ConeGaussian: Anti-Aliased Gaussian Ray-Tracing for Generic Central Cameras",
+      "authors": [
+        "Deheng Zhang",
+        "Letian Shi",
+        "Runyi Yang",
+        "Zhendong Li",
+        "Lei Sun",
+        "Kanzhi Wu",
+        "Ajad Chhatkuli",
+        "Danda Pani Paudel",
+        "Luc Van Gool"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13397",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.13903": {
+      "title": "SkyAnchor: Updating Metric-scale Aerial 3D Gaussian Scenes from Unposed Ground-View Sequences",
+      "authors": [
+        "Zhuoxiao Li",
+        "Xinyi Liu",
+        "Taoyu Wu",
+        "Yinrui Ren",
+        "Tongyan Hua",
+        "Ou Jing",
+        "Shuai Zhang",
+        "Dongli Wu",
+        "Rongjun Qin",
+        "Ge Lin Kan",
+        "Wufan Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13903",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2609.14521": {
+      "title": "CGGT: Curve-Grounded Geometry Transformer for 3D Parametric Curve Reconstruction",
+      "authors": [
+        "Zhirui Gao",
+        "Renjiao Yi",
+        "Yunfan Ye",
+        "Ruizhen Hu",
+        "Chenyang Zhu",
+        "Wei Chen",
+        "Kai Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14521",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.14703": {
+      "title": "Patient-Level, Leakage-Aware Deep Learning for Cross-Center Periapical Radiograph Classification",
+      "authors": [
+        "Md Jubaer Rahman",
+        "Ulas Bagci"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14703",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.15669": {
+      "title": "Benchmarking Intra-Patient 3D Deformable Multimodal Image Registration",
+      "authors": [
+        "Matteo Barbieri",
+        "Giammarco La Barbera",
+        "Juan Pablo De La Plata",
+        "Sabine Sarnacki",
+        "Isabelle Bloch",
+        "Pietro Gori"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15669",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.15726": {
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands",
+      "authors": [
+        "Zhenjie Yang",
+        "Yideng Zhang",
+        "Dongjie Zhang",
+        "Chenyu Jiang",
+        "Xianshuai Liu",
+        "Yufeng Li",
+        "Zuhao Ge",
+        "Xingyu Jiao",
+        "Zheng Zhang",
+        "Kaiyu He",
+        "He Wang",
+        "Yuwen Zhong",
+        "Yi Deng",
+        "Muyun Jiang",
+        "Xianliang Huang",
+        "Haisheng Su",
+        "Donghang Zhang",
+        "Jian Zhang",
+        "Xue Yang",
+        "Hongyang Li",
+        "Zuxuan Wu",
+        "Yu-Gang Jiang",
+        "Xiaosong Jia",
+        "Junchi Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15726",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2609.14660": {
+      "title": "MANE: A Multi-Path Adaptive Network for Edge Onloading of Deep Neural Networks",
+      "authors": [
+        "Sokratis Nikolaidis",
+        "Stylianos I. Venieris",
+        "Leonidas Malachias",
+        "Iakovos S. Venieris"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14660",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2609.15058": {
+      "title": "Fast Label-Filtering Approximate Nearest Neighbor Search via Progressive Label Set Stratification",
+      "authors": [
+        "Ziqi Wang",
+        "Jingzhe Zhang",
+        "Shuo Shen",
+        "Wei Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15058",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.13516": {
+      "title": "Constraint-Grounded Reinforcement Learning for Variable Impedance Control in Contact-Rich Robotic Insertion",
+      "authors": [
+        "Lin He",
+        "Min Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13516",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.13779": {
+      "title": "Force-Aware Reinforcement Learning with Hybrid Sensorless Force Estimation for Wheeled-Legged Loco-Manipulation",
+      "authors": [
+        "Xuanqi Zeng",
+        "Jiaming Wang",
+        "Tianlin Zhang",
+        "Lingwei Zhang",
+        "Botian Xu",
+        "Weipeng Xia",
+        "Zhongyu Li",
+        "Yun-Hui Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13779",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.15198": {
+      "title": "PredTac: Learning Contact-Rich Manipulation with Predicted Touch",
+      "authors": [
+        "Weijia Fan",
+        "Daqiang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15198",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.15921": {
+      "title": "Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing",
+      "authors": [
+        "Matteo Grimaldi",
+        "David Klee",
+        "Ziling Chen",
+        "Tong Jian",
+        "Wonju Lee",
+        "Wenjie Lu",
+        "Tao Yu",
+        "Saleh Nabi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15921",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.15988": {
+      "title": "ResSafe: Learning Safety Filtering with Residual Reinforcement Learning for Humanoids",
+      "authors": [
+        "Gechen Qu",
+        "Tong Zhang",
+        "Bike Zhang",
+        "Yen-Jen Wang",
+        "Koushil Sreenath",
+        "Claire Tomlin",
+        "Jason Jangho Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15988",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.14592": {
+      "title": "AI Deployment Accountability Engineering: A Vision for Accountable AI in Safety-Critical Socio-Technical Systems",
+      "authors": [
+        "Murat Kantarcioglu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14592",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.CY"
+      ]
+    },
+    "2609.13302": {
+      "title": "AI Use Conditions and Perspective Diversity in Ethical Decision-Making: A Pilot Study of Human Reasoning Processes",
+      "authors": [
+        "Byeongmu Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13302",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.14638": {
+      "title": "Investigating the Impacts of Generative AI on Information Seeking",
+      "authors": [
+        "Alexi Orchard",
+        "Shannon Lodoen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14638",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.15046": {
+      "title": "Personalizing Personal Health Interfaces: Co-Design with Generative AI",
+      "authors": [
+        "Karthik S. Bhat",
+        "Vidhi Shah",
+        "Vedika Agnihotri",
+        "Dong Whi Yoo",
+        "Koustuv Saha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15046",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.15482": {
+      "title": "When AI Companions Disappear: Relational Continuity and Collective Contestation during China's National AI Regulatory Transition",
+      "authors": [
+        "Yunhao Yuan",
+        "Kejia Zhang",
+        "Yuqi Niu",
+        "Yajing Wang",
+        "Renwen Zhang",
+        "Talayeh Aledavood"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15482",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.13557": {
+      "title": "Noise-Domain OTFS: Statistical Delay-Doppler Signaling for Future Wireless Networks",
+      "authors": [
+        "Mahmoud Aldababsa"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13557",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.14177": {
+      "title": "Fourth-Order Co-Channel Interference-Aware OFDM-ISAC Sensing in Cluttered Environments",
+      "authors": [
+        "Tri Nhu Do",
+        "Yosefine Triwidyastuti",
+        "Gunes Karabulut Kurt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14177",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.14182": {
+      "title": "Inverse Maxwell-Based Wall-Aware OFDM-ISAC for Slow-Moving Target Sensing",
+      "authors": [
+        "Tri Nhu Do",
+        "Yosefine Triwidyastuti",
+        "Gunes Karabulut Kurt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14182",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.14771": {
+      "title": "A Novel Pulse Radar Framework for ISAC-FD-enabled URLLC Systems",
+      "authors": [
+        "Atefeh Rezaei",
+        "Ata Khalili",
+        "Falko Dressler",
+        "and Robert Schober"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14771",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.15153": {
+      "title": "Emulation of Closely Spaced Spatial Sensing Targets Using a Parabolic Cylindrical Compact Range with a Multi-Feed Amplitude-Phase Controlled Linear Array",
+      "authors": [
+        "Zhangzhang Jiang",
+        "Guokai Jiang",
+        "Le Yu",
+        "Chunhui Li",
+        "Zhengpeng Wang",
+        "Wei Fan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15153",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.13825": {
+      "title": "ViperQ: Order Flow Pattern Recognition via Auction Market Theory for Reinforcement Learning Trading",
+      "authors": [
+        "Asser Moustafa",
+        "Rares-Mihail Neagu",
+        "Jugal Kalita"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13825",
+      "categories": [
+        "cs.AI",
+        "q-fin.TR"
+      ]
+    },
+    "2609.16036": {
+      "title": "Anatomy-Change-Aware Bidirectional Selective State-Space Memory for Clinically Deployed Thoracic Radiotherapy Auto-Contouring",
+      "authors": [
+        "Galib Ahmed",
+        "Istiak Ahmed",
+        "Aritra Islam Saswato",
+        "Asib Mostakim Fony",
+        "Kazi Shahriar Sanjid",
+        "Md. Tanzim Hossain",
+        "Md. Anwarul Islam",
+        "Md. Nishan Khan",
+        "Md. Misbah Khan",
+        "Labiba Faiza Karim",
+        "Jobaer Rahman",
+        "S M Hasibul Hoque",
+        "Rahnuma Shahrin Rista",
+        "Kamruzzaman Rumman",
+        "Md Arifur Rahman",
+        "Syed Md. Akram Hussain",
+        "Mohammad Ashrafuzzaman Khan",
+        "M. Monir Uddin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16036",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.16035": {
+      "title": "Automated Distinction of Intimal and Medial Intracranial Arterial Calcification from CT Head",
+      "authors": [
+        "Benjamin Jin",
+        "Maria del C. Valdés Hernández",
+        "Richard Bortsov",
+        "Joanna M. Wardlaw",
+        "Daniel Bos",
+        "Grant Mair"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16035",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.14173": {
+      "title": "GIFT: Glove-Inferred Force Transfer: Force-Aware Human-to-Robot Skill Transfer from a Wearable Sensing Glove to a Robot Hand Without Tactile Sensors",
+      "authors": [
+        "Tzach Sarusi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14173",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.13597": {
+      "title": "Same Book, Different Fills: Partial Identification of FIFO Execution from Aggregate Order Books",
+      "authors": [
+        "Riya Danait",
+        "Yuliana Zamora",
+        "Ioana Boier"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13597",
+      "categories": [
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2609.15901": {
+      "title": "Strategic Index Reconstitution: Differential Games, Closed-Loop Equilibria and Mean-Field Dynamics",
+      "authors": [
+        "Lukas-Benedikt Fiechtner",
+        "Jose Blanchet"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15901",
+      "categories": [
+        "math.OC",
+        "q-fin.MF",
+        "q-fin.TR"
+      ]
+    },
+    "2609.15113": {
+      "title": "Legislating World-Model-Based Planning with Legal Reasoning",
+      "authors": [
+        "Dylan Waldner",
+        "Yiannis Kantaros",
+        "Guido Governatori",
+        "Risto Miikkulainen",
+        "Amir Banifatemi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15113",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LO"
+      ]
+    },
+    "2609.14373": {
+      "title": "Low-Complexity Near-Field Channel Estimation and Subcarrier-Cooperative Hybrid Precoding for Wideband XL-MIMO OFDM Systems",
+      "authors": [
+        "Kangda Zhi",
+        "Tianyu Yang",
+        "Giuseppe Caire"
+      ],
+      "abs": "https://arxiv.org/abs/2609.14373",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.13504": {
+      "title": "RIGOR: Rig-Informed Geometry for Omnidirectional Reconstruction",
+      "authors": [
+        "Tingjun Huang",
+        "Dmitry Rudshin",
+        "Mathieu Meyer",
+        "Pietro Bonazzi",
+        "Marc Pollefeys",
+        "Emilia Szymanska"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13504",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.13487": {
+      "title": "The Addictive Intimacy of AI: Understanding User Disengagement from AI Companions and Why Some Relationships with AI Become Difficult to Leave",
+      "authors": [
+        "Qing Xiao",
+        "Ziyue Feng",
+        "Ziyu Deng",
+        "Cindy Peng",
+        "Hong Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13487",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    }
+  }
+}

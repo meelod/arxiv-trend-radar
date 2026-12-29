@@ -1,0 +1,921 @@
+{
+  "date": "2026-12-01",
+  "paper_count": 1571,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,571 new papers, with concentrated work on dexterous manipulation and robot demonstrations",
+  "executive_overview": "1,571 papers were announced across 65 primary categories, led by cs.CV (470), cs.LG (278) and cs.RO (212). The other concentrated groups today are human motion and Unitree G1 and recursive self-improvement and LLM agents. The closest match to the listed interests is “Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance”. 27 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Dexterous manipulation and robot demonstrations",
+      "summary": "73 papers. Distinctive terms: dexterous manipulation, robot demonstrations, success, execution, vision-language-action. Closest to the center of the group: GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos (2611.40739): “We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning.” Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and… (2611.39453): “We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills.”",
+      "paper_ids": [
+        "2611.40739",
+        "2611.39453",
+        "2611.38699",
+        "2611.41460",
+        "2611.40428",
+        "2611.40563"
+      ],
+      "size": 73
+    },
+    {
+      "name": "Human motion and Unitree G1",
+      "summary": "71 papers. Distinctive terms: human motion, Unitree G1, contact, humanoid, physical. Closest to the center of the group: Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation (2611.40646): “Yet this promise remains limited by a persistent gap between the laboratory demonstrations and the reliability required for real-world deployment.” HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction (2611.41593): “We present HapTwin, which reconstructs a force-grounded articulated twin from a single natural hand interaction recorded with RGB-D cameras and a fingertip force sensor.”",
+      "paper_ids": [
+        "2611.40646",
+        "2611.41593",
+        "2611.41803",
+        "2611.40448",
+        "2611.41472",
+        "2611.39633"
+      ],
+      "size": 71
+    },
+    {
+      "name": "Recursive self-improvement and LLM agents",
+      "summary": "67 papers. Distinctive terms: recursive self-improvement, LLM agents, agentic, execution, harness. Closest to the center of the group: RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting… (2611.39431): “We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system…” Agentic Robotics: A Functional Perspective (2611.39572): “This survey investigates how recent robotic systems address this challenge through four functional aspects: perception and state representation; action interfaces and execution requirements; decision-making, planning, and coordination; and closed-loop…”",
+      "paper_ids": [
+        "2611.39431",
+        "2611.39572",
+        "2611.38911",
+        "2611.38531",
+        "2611.40700",
+        "2611.40914"
+      ],
+      "size": 67
+    },
+    {
+      "name": "Video understanding and visual content",
+      "summary": "60 papers. Distinctive terms: video understanding, visual content, frames, temporal, question. Closest to the center of the group: Think Before Watching: Planning to Select Frames for Video Understanding (2611.39331): “We present Think Before Watching (TBW), a training-free, planning-guided frame-selection framework that enhances video understanding without modifying the underlying model.” EOV-Bench: An Evidence-Oriented Benchmark for Long-Horizon Streaming Video Understanding (2611.38004): “We introduce EOV-Bench, comprising 4,337 open-ended questions over 54.3 hours of video.”",
+      "paper_ids": [
+        "2611.39331",
+        "2611.38004",
+        "2611.38573",
+        "2611.38744",
+        "2611.38051",
+        "2611.39323"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Edge devices and LLM Inference",
+      "summary": "69 papers. Distinctive terms: edge devices, LLM Inference, GPU, accelerators, energy. Closest to the center of the group: CAMPA: A Cross-Algorithm Multithreaded PQC Accelerator with Dynamic Scheduling (2611.40374): “We present \\campa, a \\riscv PQC coprocessor supporting \\mlkem, \\mldsa, and \\slhdsa-SHAKE.” SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding (2611.39543): “In this paper, we present SplitVerify, which partitions each layer's verification attention between the host CPU and GPU, allowing the CPU to attend to a portion of the offloaded KV cache in place.”",
+      "paper_ids": [
+        "2611.40374",
+        "2611.39543",
+        "2611.40809",
+        "2611.40538",
+        "2611.39960",
+        "2611.40493"
+      ],
+      "size": 69
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.39422",
+      "title": "Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance",
+      "plain_english": "In this paper, we propose a unifying conceptual architecture for technical governance informed by major ethical constructs.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,571 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.40392",
+      "title": "Position: Predicting AI's Impact on Labor Is a Core Machine Learning Problem",
+      "plain_english": "This paper argues that predicting AI's impact on labor is a core problem for the AI and ML community to engage with, not solely a societal or ethical question, and that ML has a distinctive role to play in the broader interdisciplinary agenda.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,571 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.41104",
+      "title": "Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems",
+      "plain_english": "The EU AI Act sets requirements for high-risk AI systems that demand legal and technical knowledge. [Question/problem] We study how well a tool tailors the requirements of the Act to a system from its documentation. [Principal ideas/results] We evaluate TERE4AI, an open source tool that holds the Act as a knowledge graph. A judge model agreed with the experts' majority on correctness and completeness for all 37, and less often on clarity and specificity. [Contribution] The results indicate that TERE4AI can generate requirements consistent with the Act's cited wording and specific to a system.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,571 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.35740",
+      "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+      "plain_english": "We argue that solving these two problems is enough for a commodity market in AI inference to assemble itself.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,571 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.41574",
+      "title": "Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study",
+      "plain_english": "This study develops and evaluates a measure of public trust in GenAI in China and situates individual trust judgments within broader public discourse.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,571 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.39297",
+      "title": "QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks",
+      "plain_english": "We examine how these assumptions shape model comparisons while using the same prices and portfolio decisions in each accounting comparison.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,571 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.40151",
+      "title": "SAFE-AI: Evidence-linked Privacy Assessment before University AI Deployment",
+      "plain_english": "This paper develops SAFE-AI, the Structured Assessment Framework for Educational AI, from a targeted review of research, Australian regulatory guidance and public university policies.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #4 of 1,571 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.41836",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Social Norms in Large Language Models",
+      "plain_english": "We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 1,571 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.38407",
+      "one_liner": "Drawing on actor-network theory, we argue that this misplaces responsibility."
+    },
+    {
+      "arxiv_id": "2611.38999",
+      "one_liner": "We introduce a beacon that draws entropy from trading data across a configurable window of time, and uses an entropy-based circuit breaker to fail when entropy is insufficient."
+    },
+    {
+      "arxiv_id": "2611.38656",
+      "one_liner": "We introduce A0, a cryptographic-proof auditing system whose reward specification is three versioned \"books\": (i) an audit playbook for search; (ii) a per-case answerbook of reference flaws; and (iii) a grading playbook for assigning…"
+    },
+    {
+      "arxiv_id": "2611.39198",
+      "one_liner": "We find that mismatched similarity score distributions make this combination challenging in realistic cross-model, cross-modal upgrades."
+    },
+    {
+      "arxiv_id": "2611.41192",
+      "one_liner": "This paper presents the Learned Effort BuDGEting for Recall (a.k.a."
+    },
+    {
+      "arxiv_id": "2611.41622",
+      "one_liner": "We propose topology-aware valuation, which bounds realizable value and reports hub exposures."
+    },
+    {
+      "arxiv_id": "2611.39340",
+      "one_liner": "In this study, we propose PoliticalSim, a novel framework for simulating the political activities of voters, parliament representatives, and institutional interactions, enabling controlled experiments that enable and disable individual…"
+    },
+    {
+      "arxiv_id": "2611.39925",
+      "one_liner": "We present RAVEL-KV, a controlled request-level characterization of heterogeneous KV-cache compression."
+    }
+  ],
+  "paper_index": {
+    "2611.38004": {
+      "title": "EOV-Bench: An Evidence-Oriented Benchmark for Long-Horizon Streaming Video Understanding",
+      "authors": [
+        "Zelin Dai",
+        "Jianqin Liu",
+        "Meiling Tao",
+        "Yang Yang",
+        "Peng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38004",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.39297": {
+      "title": "QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks",
+      "authors": [
+        "Jimmy Chan",
+        "Kevin Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39297",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.ST"
+      ]
+    },
+    "2611.39543": {
+      "title": "SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding",
+      "authors": [
+        "Aswin Raj R"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39543",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2611.39633": {
+      "title": "Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models",
+      "authors": [
+        "Zongyao Yi",
+        "Joachim Hertzberg",
+        "Martin Atzmueller"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39633",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2611.39925": {
+      "title": "RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression",
+      "authors": [
+        "Saim Rehman",
+        "Muhammad Shafique"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39925",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.40392": {
+      "title": "Position: Predicting AI's Impact on Labor Is a Core Machine Learning Problem",
+      "authors": [
+        "Yong Suk Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40392",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.40448": {
+      "title": "Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model",
+      "authors": [
+        "Yifei Yuan",
+        "Xianlian Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40448",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2611.38531": {
+      "title": "Rethinking Task Success for Embodied LLM Agents",
+      "authors": [
+        "Zhimei Chen",
+        "Mu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38531",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.38911": {
+      "title": "Seed-Evolve-X: Synthesizing Diverse Agentic Tasks through Multi-Strategy Evolution",
+      "authors": [
+        "Shiyu Liu",
+        "Meixiu Long",
+        "Dan Yang",
+        "Junming Yang",
+        "Junjie Wang",
+        "Lei Liu",
+        "Lin Zhang",
+        "Yue Shen",
+        "Jian Wang",
+        "Jinjie Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38911",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.39340": {
+      "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+      "authors": [
+        "Eri Onami",
+        "Takehiro Takayanagi",
+        "Ryutaro Mori",
+        "Ryuji Hashimoto",
+        "Kyung-Gu Lee",
+        "Naoaki Okazaki"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39340",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.38051": {
+      "title": "LarkupVideo: Towards Efficient and Grounded Agentic Long-Form Video Question Answering",
+      "authors": [
+        "Abdelrahman Abounida",
+        "Sergey Yurchenko"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38051",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.38573": {
+      "title": "Revisiting Compact Streaming Video Memory: Preserving Both Past and Present",
+      "authors": [
+        "Hongyeob Kim",
+        "Seunggyu Kim",
+        "Suyeon Hwang",
+        "Tae-Hyun Oh",
+        "Sungeun Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38573",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.38699": {
+      "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+      "authors": [
+        "Xinyi Chen",
+        "Bin Wang",
+        "Zhongxi Chen",
+        "Haotian Liang",
+        "Kailin Li",
+        "Zhixuan Liang",
+        "Yao Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38699",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.38744": {
+      "title": "ReViM: Rethinking the Memory Lifecycle through Associative Memory and Experience Learning for Agentic Long Video Understanding",
+      "authors": [
+        "Junbo Wang",
+        "Yuhao Qin",
+        "Yuke Li",
+        "Yining Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38744",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.39323": {
+      "title": "SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding",
+      "authors": [
+        "Yaoyu Zhu",
+        "Yudi Xie",
+        "Zhengru Fang",
+        "Jun Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39323",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.39331": {
+      "title": "Think Before Watching: Planning to Select Frames for Video Understanding",
+      "authors": [
+        "Heng Yu",
+        "Yue Zhao",
+        "Mohammad Abbasi",
+        "Juze Zhang",
+        "Ehsan Adeli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39331",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.41593": {
+      "title": "HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction",
+      "authors": [
+        "Tiantian Wei",
+        "Junsheng Ding",
+        "Luca Collorone",
+        "Weihang Li",
+        "Yordanka Velikova",
+        "Benjamin Busam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41593",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.41803": {
+      "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+      "authors": [
+        "Hang Ye",
+        "Yuan Xu",
+        "Baiting Zhan",
+        "Jinlu Zhang",
+        "Tianshu Wu",
+        "Qin Xu",
+        "Hao Dong",
+        "Yizhou Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41803",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.40374": {
+      "title": "CAMPA: A Cross-Algorithm Multithreaded PQC Accelerator with Dynamic Scheduling",
+      "authors": [
+        "Zhengpeng Zhao",
+        "Wenbo Xu",
+        "Jiayi Li",
+        "Dongsheng Liu",
+        "Jiahao Lu",
+        "Ang Hu",
+        "Huanyu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40374",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.40493": {
+      "title": "ABLE: Anchor-Based Linear Equivalence for Reconstructing DRAM Address Mappings",
+      "authors": [
+        "Jiajie Wen",
+        "Xin Xin",
+        "Hengyue Kang",
+        "Jian Chen",
+        "Mingyang Liu",
+        "Congming Gao",
+        "Jiwu Shu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40493",
+      "categories": [
+        "cs.AR",
+        "cs.CR"
+      ]
+    },
+    "2611.40538": {
+      "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
+      "authors": [
+        "Arkapravo Ghosh",
+        "XinXin Wang",
+        "Shuhan Liu",
+        "Varun Manjunath",
+        "H. -S. Philip Wong",
+        "Priyadarshini Panda"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40538",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.40809": {
+      "title": "Rogue: A Streaming CGRA With Versatile ISA for Integer Approximation of Activation Functions",
+      "authors": [
+        "Alessio Naclerio",
+        "David Mallasén",
+        "Davide Schiavone",
+        "Mariagrazia Graziano",
+        "David Atienza"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40809",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.41192": {
+      "title": "Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search",
+      "authors": [
+        "Raghav Mittal",
+        "Minghao Li",
+        "Nick Koudas",
+        "Gautam Das"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41192",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.CG",
+        "cs.IR"
+      ]
+    },
+    "2611.39431": {
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "authors": [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Haoyuan Deng",
+        "Haichao Liu",
+        "Puming Jiang",
+        "Huang Huang",
+        "Peiqi Yu",
+        "Zihan Ding",
+        "Quanyi Li",
+        "Zeyi Li",
+        "Jiayi Li",
+        "Yanzhe Chen",
+        "Yiyuan Pan",
+        "Shangtao Li",
+        "Siyuan Cen",
+        "Haoyi Duan",
+        "Chen Gao",
+        "Jindou Jia",
+        "Jiachen Li",
+        "Zhigen Zhao",
+        "Kaixin Li",
+        "Kevin Qinghong Lin",
+        "Kevin Yuchen Ma",
+        "Anxing Xiao",
+        "Cunjun Yu",
+        "Kaiyuan Chen",
+        "Yongxi Lai",
+        "Shuangyu Xie",
+        "Xiaopan Zhang",
+        "Haoyu Zhao",
+        "Uksang Yoo",
+        "Zehao Wang",
+        "Yuhang Zheng",
+        "Xinyue Zhu",
+        "Kaichen Zhou",
+        "Zhenyu Wei",
+        "Mike Zheng Shou",
+        "Ziwei Wang",
+        "Yan Wu",
+        "Mingyu Ding",
+        "Zhuo Xu",
+        "Jiachen Li",
+        "Yilun Du",
+        "Yuke Zhu",
+        "Jiajun Wu",
+        "David Hsu",
+        "Ken Goldberg",
+        "Jianfei Yang",
+        "Shuicheng Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39431",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.39453": {
+      "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+      "authors": [
+        "Zijian Xiao",
+        "Jinkun Hao",
+        "Yibin Liu",
+        "Zipeng Ye",
+        "Zilin Zhou",
+        "Zihan Gao",
+        "Yuchen Xie",
+        "Ran Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39453",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.40428": {
+      "title": "RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation",
+      "authors": [
+        "Zihan Yang",
+        "Zhangzheng Tu",
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zanxin Chen",
+        "Xiangwei Jiang",
+        "Xiaokang Yang",
+        "Yao Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40428",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.40563": {
+      "title": "CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation",
+      "authors": [
+        "Pianran Huang",
+        "Ziyi Liu",
+        "Zhaoxin Luo",
+        "Qichen Tan",
+        "Jiajie Xu",
+        "He Huang",
+        "Min Zhang",
+        "Zhijun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40563",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.40646": {
+      "title": "Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation",
+      "authors": [
+        "Zhaoyuan Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40646",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.40739": {
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "authors": [
+        "Angyuan Ma",
+        "Boyuan Wang",
+        "Bingyao Yu",
+        "Chaojun Ni",
+        "Fengnian Zhang",
+        "Guan Huang",
+        "Guo Li",
+        "Guosheng Zhao",
+        "Hao Huang",
+        "Haoyun Li",
+        "Jiwen Lu",
+        "Jiangnan Shao",
+        "Lingfeng Wang",
+        "Mingxuan Ma",
+        "Peng Li",
+        "Qiuping Deng",
+        "Songling Liu",
+        "Wentao Tan",
+        "Xinze Chen",
+        "Xiaojie Jin",
+        "Xiaoyu Tian",
+        "Xiaofeng Wang",
+        "Xinyu Zhou",
+        "Yifan Chang",
+        "Yanping Fu",
+        "Yiquan Gao",
+        "Yang Wang",
+        "Yun Ye",
+        "Zongyan Deng",
+        "Zihan Guan",
+        "Zhanqian Wu",
+        "Zhekai Wang",
+        "Zheng Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40739",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.41460": {
+      "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+      "authors": [
+        "Yuxuan Chen",
+        "Yihao Shen",
+        "Xuantong Liu",
+        "Weijian Luo",
+        "Tianyang Hu",
+        "Yuan Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41460",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.41472": {
+      "title": "A 7-DOF PAM-Driven Anthropomorphic Arm with Load-Adaptive, History-Aware Neural Control",
+      "authors": [
+        "Qiyao Wang",
+        "Zhonghan Lin",
+        "Yinglei Zhu",
+        "Qi Shao",
+        "Xin-Jun Liu",
+        "Huichan Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41472",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.38656": {
+      "title": "Can AI Agents Find Flaws in Cryptographic Proofs?",
+      "authors": [
+        "Tiancheng Mai",
+        "Qiang Tang",
+        "Sri AravindaKrishnan Thyagarajan",
+        "Ziyue Wang",
+        "Liyi Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38656",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.38999": {
+      "title": "High-Frequency Financial Data for Public Randomness",
+      "authors": [
+        "Silvia Onofri",
+        "Andrey Shternshis",
+        "Stefano Marmi",
+        "Jeremy Clark"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38999",
+      "categories": [
+        "cs.CR",
+        "q-fin.ST",
+        "q-fin.TR"
+      ]
+    },
+    "2611.39960": {
+      "title": "Short Matrix Refreshes for Leakage-Resilient Arithmetic Circuits",
+      "authors": [
+        "Tomasz Kazana"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39960",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.40151": {
+      "title": "SAFE-AI: Evidence-linked Privacy Assessment before University AI Deployment",
+      "authors": [
+        "Abhishek Sebastian",
+        "Sree Lakshmi Girisan",
+        "Deepali Vinayak",
+        "Jai Padmakar Telang",
+        "Devadatta Bhat"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40151",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2611.41104": {
+      "title": "Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems",
+      "authors": [
+        "José Siqueira de Cerqueira",
+        "Kai-Kristian Kemell",
+        "João Rossi",
+        "Edna Dias Canedo",
+        "Rebekah Rousi",
+        "Nannan Xi",
+        "Juho Hamari",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41104",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.39198": {
+      "title": "PoTAS: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases",
+      "authors": [
+        "Jaeseok Byun",
+        "Joonyoung Chang",
+        "Taesup Moon"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39198",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.39422": {
+      "title": "Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance",
+      "authors": [
+        "Giovanni Sileno",
+        "Tomasz Zurek"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39422",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2611.38407": {
+      "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+      "authors": [
+        "Shubhendra Pal Singhal"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38407",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.41574": {
+      "title": "Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study",
+      "authors": [
+        "Zhiyuan Lai",
+        "Wanxin Ran",
+        "Pu Yan",
+        "Zhouhan Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41574",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.35740": {
+      "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+      "authors": [
+        "Nicholas R. Sarantinos"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35740",
+      "categories": [
+        "econ.GN",
+        "cs.GT",
+        "q-fin.EC",
+        "q-fin.TR"
+      ]
+    },
+    "2611.41622": {
+      "title": "The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets",
+      "authors": [
+        "Weilin Li",
+        "Jiahua Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41622",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "q-fin.PR"
+      ]
+    },
+    "2611.40700": {
+      "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+      "authors": [
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Xiaobo Chen",
+        "Chu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40700",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.41836": {
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Social Norms in Large Language Models",
+      "authors": [
+        "Stavros Anagnou",
+        "Christoph Salge"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41836",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ]
+    },
+    "2611.39572": {
+      "title": "Agentic Robotics: A Functional Perspective",
+      "authors": [
+        "Shaoli Hu",
+        "Kaichen Zhou",
+        "Xuan Qi",
+        "Yuhong Zhao",
+        "Yue Ma",
+        "Feng Chen",
+        "Yuelei Li",
+        "Zhuoyang Liu",
+        "Ao Qu",
+        "Mazeyu Ji",
+        "Ruihai Wu",
+        "Haolin Yang",
+        "Xiaomeng Hu",
+        "Zhiqin Yang",
+        "Chenxin Li",
+        "Tsung-Yi Ho",
+        "Zhiyong Fan",
+        "Qifeng Chen",
+        "Jinhua Zhao",
+        "Wenhan Luo",
+        "Yike Guo",
+        "Mengyu Wang",
+        "Mac Schwager",
+        "Paul Liang",
+        "Fangneng Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39572",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.40914": {
+      "title": "Access Control for Agentic AI: From Permissions to Effects",
+      "authors": [
+        "Feng Wei",
+        "Guojun Xiong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40914",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    }
+  }
+}

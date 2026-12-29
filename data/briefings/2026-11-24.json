@@ -1,0 +1,966 @@
+{
+  "date": "2026-11-24",
+  "paper_count": 1360,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,360 new papers, with concentrated work on vision-language-action models and robotic manipulation",
+  "executive_overview": "1,360 papers were announced across 61 primary categories, led by cs.CV (398), cs.LG (217) and cs.RO (155). The other concentrated groups today are Gaussian Splatting and diffusion transformer and robot manipulation and world-action models. The closest match to the listed interests is “Operational Assurance for LLM-Based Systems under Governance Opacity”. 29 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Vision-language-action models and robotic manipulation",
+      "summary": "61 papers. Distinctive terms: vision-language-action models, robotic manipulation, success, VLA, LIBERO. Closest to the center of the group: ζ_0: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid… (2611.29277): “We present ζ_0, a framework that turns vision-language-action policies into World Action Models by foreseeing future visual features and measured joint trajectories in a shared latent representation.” More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot… (2611.29339): “Latent reasoning lets Vision-Language-Action (VLA) models deliberate at a fraction of the cost of explicit chain-of-thought, increasingly through visual foresight, which we show to be indispensable for predicting actions.”",
+      "paper_ids": [
+        "2611.29277",
+        "2611.29339",
+        "2611.28551",
+        "2611.30907",
+        "2611.28839",
+        "2611.30024"
+      ],
+      "size": 61
+    },
+    {
+      "name": "Gaussian Splatting and diffusion transformer",
+      "summary": "65 papers. Distinctive terms: Gaussian Splatting, diffusion transformer, scene, reconstruction, geometry. Closest to the center of the group: Complementary Geometry in Gaussian Splatting (2611.29236): “Based on this observation, we propose REVEAL, a general framework that selectively refines novel-view depth using complementary geometric information.” Seeing 3D Occupancy Through Scene-Adaptive Projection (2611.28629): “To address this challenge, we propose SAP, a scene-adaptive projection framework that leverages depth-based geometric priors to guide view transformation.”",
+      "paper_ids": [
+        "2611.29236",
+        "2611.28629",
+        "2611.30802",
+        "2611.28792",
+        "2611.28673",
+        "2611.28666"
+      ],
+      "size": 65
+    },
+    {
+      "name": "Robot manipulation and world-action models",
+      "summary": "59 papers. Distinctive terms: robot manipulation, world-action models, success, physical, execution. Closest to the center of the group: Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation (2611.29208): “We present Force2Act, a hybrid force-position policy built on two complementary mechanisms.” MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World… (2611.29501): “To bridge this gap, we present MAWAM, a multi-agent world action model that jointly predicts the future observations of multiple embodiments and decodes each agent's actions from them for collaborative manipulation.”",
+      "paper_ids": [
+        "2611.29208",
+        "2611.29501",
+        "2611.27689",
+        "2611.31115",
+        "2611.30637",
+        "2611.27042"
+      ],
+      "size": 59
+    },
+    {
+      "name": "Medical image and chest X-ray",
+      "summary": "56 papers. Distinctive terms: medical image, chest X-ray, segmentation, Dice, imaging. Closest to the center of the group: Beyond Fidelity: Evaluating Synthetic Medical Imaging Data (2611.28154): “We present the ScoreCard Toolkit that operationalizes six of the seven dimensions found within the 7Cs approach for SMD evaluation across Congruence, Coverage, Completeness, Consistency, Constraint, and Comprehension.” CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D… (2611.31222): “We introduce CTLink, a text-prompted 3D segmentation model that segments findings described in a chest CT report.”",
+      "paper_ids": [
+        "2611.28154",
+        "2611.31222",
+        "2611.29348",
+        "2611.29027",
+        "2611.29278",
+        "2611.28997"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "56 papers. Distinctive terms: coding agents, software engineering, repositories, functional correctness, repair. Closest to the center of the group: Automated Safety Analysis for Agentic Workflows (2611.28469): “We present Apsis, a static safety analyzer that detects workflow bugs before deployment.” sudo L7: Can Coding Agents Act Like Staff Engineers? (2611.30517): “We present sudo L7, a benchmark of 60 software-engineering tasks written by staff-level engineers, mostly in private production codebases and each built around a place where a frontier model failed.”",
+      "paper_ids": [
+        "2611.28469",
+        "2611.30517",
+        "2611.28671",
+        "2611.30894",
+        "2611.30621",
+        "2611.28763"
+      ],
+      "size": 56
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.28834",
+      "title": "Operational Assurance for LLM-Based Systems under Governance Opacity",
+      "plain_english": "This work proposes a pragmatic operational assurance framework inspired by Zero-Trust principles from cybersecurity, which shifts effective auditing efforts toward the application layer, where risk acquires observable, contextualized, and operationally verifiable properties.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,360 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.28016",
+      "title": "Cultural and Regional Influences on Global AI Apprehension",
+      "plain_english": "This study examines how these factors shape AI apprehension in various regions, including Africa, Asia, Latin America, and the Middle East.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,360 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.27189",
+      "title": "A Frugal AI Framework for India: Responsible and Right-sized AI",
+      "plain_english": "We argue that India is resource-imbalanced rather than resource-poor, and that frugal principles offer the most viable route to population-scale deployment, fit naturally with India's digital public infrastructure, and make sovereignty operational by preserving India's capacity to specify, deploy, govern, inspect and adapt its AI systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,360 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.29899",
+      "title": "World Models and the Law",
+      "plain_english": "This article asks how AI regulation in three major legal contexts, the European Union, California, and China, copes with the distinctive challenges they raise.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,360 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.31083",
+      "title": "AI-Assisted Programming and Labor Demand",
+      "plain_english": "We study the firm-level adoption of GitHub Copilot, an AI coding assistant, across 5,414 multinational firms accounting for 38% of the U.S. programming workforce. After one year, GitHub Copilot adoption reduces quarterly technical hiring by 29% among review-induced adopters, with no effect on separations, overall technical headcount, or vacancy duration.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,360 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.25112",
+      "title": "TripleKV: Predict, Prefetch, Protect - KV Cache Management for AI Agents",
+      "plain_english": "To address this problem, we present TripleKV, a three-tier KV cache management system that hides the delays of these retrievals. It also reduces P95 time to first token (TTFT) by up to 49% compared with vLLM extended with DRAM and SSD KV-cache tiers, and achieves 1.5-7× lower P95 TTFT than recent agent-aware systems.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,360 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.28377",
+      "title": "Using the Tool That Replaces You: Generative AI and the Adoption Bind among Bangladeshi Platform Freelancers",
+      "plain_english": "This letter asks how these two findings look to workers who are both users of the technology and exposed to it.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 1,360 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.28995",
+      "title": "S^2LMR: Supervised Sequential Long-Context Multi-Step Retriever",
+      "plain_english": "We show that this gap stems not from supervised training itself, but from three misalignments between training and inference: easy training negatives, noisy retrieval prefixes, and position-agnostic scoring. On long-context reasoning, multi-hop QA, and needle-in-a-haystack benchmarks with context lengths ranging from 4K to 10M tokens, S^2LMR achieves performance comparable to state-of-the-art methods, substantially outperforming prior supervised retrievers.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,360 papers that day for Retrieval.",
+      "relevance_score": 10
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.30848",
+      "one_liner": "Criminology has mostly treated AI as a tool for human offenders."
+    },
+    {
+      "arxiv_id": "2611.29975",
+      "one_liner": "However, as we show in this work, presenting an entire ruleset to a judge model---rather than asking it to judge one rule at a time---changes the way the model interprets the requirements, making it reach conclusions that conflict with its…"
+    },
+    {
+      "arxiv_id": "2611.29434",
+      "one_liner": "We propose a shared topology of the research programme: a structured representation that connects questions, claims, assumptions, sources, tests and decisions while recording their provenance, dependencies and verification status."
+    },
+    {
+      "arxiv_id": "2611.29590",
+      "one_liner": "We study how effectively coding agents use these new, potentially unfamiliar extensions to write fast code."
+    },
+    {
+      "arxiv_id": "2611.29497",
+      "one_liner": "This paper presents Gossamer, a KV cache compression architecture for reasoning LLMs that bridges the algorithm--system--hardware gap."
+    },
+    {
+      "arxiv_id": "2611.28881",
+      "one_liner": "We introduce FormaFin, a framework that trains small open language models to translate financial rules into reusable SMT formulas."
+    },
+    {
+      "arxiv_id": "2611.29684",
+      "one_liner": "We examine a novel community-developed dispute resolution mechanism called an AI duidu, or livestreamed drawing bet, used when an artist is suspected of using generative AI."
+    },
+    {
+      "arxiv_id": "2611.31198",
+      "one_liner": "Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library."
+    }
+  ],
+  "paper_index": {
+    "2611.28016": {
+      "title": "Cultural and Regional Influences on Global AI Apprehension",
+      "authors": [
+        "Victor Frimpong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28016",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.28671": {
+      "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates",
+      "authors": [
+        "Haoyuan Zheng",
+        "Dongting Li",
+        "Hancheng Ye",
+        "Qinsi Wang",
+        "Mingyuan Ma",
+        "Yuncheng Yao",
+        "Yifei Wang",
+        "Baijun Zhou",
+        "Zishan Shao",
+        "Tingjun Chen",
+        "Hai Helen Li",
+        "Danyang Zhuo",
+        "Yiran Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28671",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.28881": {
+      "title": "FormaFin: Verifiable Financial Analysis with Solver-Guided Reinforcement Learning",
+      "authors": [
+        "Bethel Hall",
+        "William Eiers"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28881",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.28995": {
+      "title": "S^2LMR: Supervised Sequential Long-Context Multi-Step Retriever",
+      "authors": [
+        "Qiang Hu",
+        "Kaiyi Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28995",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.28997": {
+      "title": "Elicitation format changes zero-shot classification accuracy in a medical vision-language model: a two-center evaluation on colorectal histopathology",
+      "authors": [
+        "Anay Sinhal",
+        "Amit Sinhal",
+        "Arpana Sinhal"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28997",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.29277": {
+      "title": "ζ_0: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control",
+      "authors": [
+        "Yizhi Chen",
+        "Zhanxiang Cao",
+        "Yitong Wang",
+        "Junyu Liu",
+        "Hongchu Zeng",
+        "Xinyi Peng",
+        "Chuxuan Huang",
+        "Yicheng Su",
+        "Zihao Zhou",
+        "Shengcheng Fu",
+        "Haoyang Li",
+        "Liyun Yan",
+        "Tianyue Zhan",
+        "Jianming Ma",
+        "Yang Zhang",
+        "Keqi Zhu",
+        "Xiaxi Si",
+        "Jinming Yao",
+        "Qiao Sun",
+        "Shizeng Zhang",
+        "Jiangwei Zhong",
+        "Yue Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29277",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.27189": {
+      "title": "A Frugal AI Framework for India: Responsible and Right-sized AI",
+      "authors": [
+        "Balaraman Ravindran",
+        "K. S. Venkataraghavan",
+        "Gokul S Krishnan",
+        "Balaji Srinivasan",
+        "Balkrishna C. Rao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27189",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.30637": {
+      "title": "SWEEP-Bench: Do Embodied Policies Act on the Speed They See?",
+      "authors": [
+        "Hiroaki Honda",
+        "Koya Sakamoto",
+        "Shu Morikuni",
+        "Yusuke Iwasawa",
+        "Taiki Miyanishi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30637",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.30907": {
+      "title": "DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation",
+      "authors": [
+        "Vinay Udit Mohan",
+        "Xuchuan Huang",
+        "Rolandos Alexandros Potamias"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30907",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.31198": {
+      "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+      "authors": [
+        "Rui Sun",
+        "Junhua Huang",
+        "Luca Zancato",
+        "Md Mofijul Islam",
+        "Kai-Wei Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31198",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.27689": {
+      "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+      "authors": [
+        "Zhenxuan Fan",
+        "Zhuoya Wang",
+        "Yuqian Yuan",
+        "Wenqiao Zhang",
+        "Juncheng Li",
+        "Jun Xiao",
+        "Siliang Tang",
+        "Yueting Zhuang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27689",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.MA"
+      ]
+    },
+    "2611.28154": {
+      "title": "Beyond Fidelity: Evaluating Synthetic Medical Imaging Data",
+      "authors": [
+        "Seyed Kahaki",
+        "Alexander R. Webber",
+        "Tahsin Rahman",
+        "Elim Thompson",
+        "Jana Delfino",
+        "Aldo Badano"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28154",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.28629": {
+      "title": "Seeing 3D Occupancy Through Scene-Adaptive Projection",
+      "authors": [
+        "Yuan Wu",
+        "Zhiqiang Yan",
+        "Zhengxue Wang",
+        "Guangfa Wang",
+        "Jun Li",
+        "Jian Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28629",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.28666": {
+      "title": "RecallWorld: Episodic Memory for Persistent Embodied Video World Models",
+      "authors": [
+        "Sarosij Bose",
+        "Gitika Karumuri",
+        "Chenqi Li",
+        "Allen Tu",
+        "Srikumar Sastry",
+        "Mellon Zhang",
+        "Avinash Ravichandran",
+        "Alexander Schwing",
+        "Konstantinos Karydis",
+        "Amit K. Roy Chowdhury"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28666",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.28673": {
+      "title": "ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding",
+      "authors": [
+        "Sarosij Bose",
+        "Arindam Dutta",
+        "Konstantinos Karydis",
+        "Amit K. Roy Chowdhury"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28673",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.28792": {
+      "title": "ArgsWorld: Unifying 3DGS Scene Reconstruction, Generation and Extrapolation with Autoregressive Diffusion Transformer",
+      "authors": [
+        "Weiming Chen",
+        "Shuaiyan Liu",
+        "Xinyu Shao",
+        "Zhewen Chen",
+        "Tian Guan",
+        "Yonghong He",
+        "Xitong Ling"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28792",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.28839": {
+      "title": "Spatially Grounded Latent Lookahead for Vision-Language-Action Models",
+      "authors": [
+        "Qihang Chen",
+        "Tengjie Li",
+        "Hongwei Lu",
+        "Jason Wu",
+        "Chyna Qu",
+        "Shikui Tu",
+        "Lei Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28839",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.29027": {
+      "title": "3D-EMCAD: Efficient Multi-scale Convolutional Attention Decoding for Volumetric Brain Tumor Segmentation",
+      "authors": [
+        "Iftakhar Hossain",
+        "Israt Jahan Sinthia",
+        "Md. Hadiur Rahman Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29027",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2611.29236": {
+      "title": "Complementary Geometry in Gaussian Splatting",
+      "authors": [
+        "Mingle Jiang",
+        "Jikui Zhou",
+        "Chenghan Lyu",
+        "Rui Xu",
+        "Yunke Wang",
+        "Chang Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29236",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.29278": {
+      "title": "One-shot is Enough: Boosting SAM for Medical Image Segmentation through Structured Information Modeling",
+      "authors": [
+        "Guilin Guan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29278",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.29339": {
+      "title": "More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation",
+      "authors": [
+        "Xin Zhang",
+        "Yushuo Hou",
+        "Anqi Zhao",
+        "Moyun Liu",
+        "Xingwei Zhao",
+        "Bo Tao",
+        "Jiawei Du",
+        "Joey Tianyi Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29339",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.29348": {
+      "title": "A Multi-Criteria Evaluation of Color Normalization Methods in Histopathology: Nuclei Preservation, Artifact Sensitivity, Background Fidelity, and Downstream Performanc",
+      "authors": [
+        "Falah Jabar",
+        "Aria Torkpour",
+        "Pasquale Lombardi",
+        "Masoud Tafavvoghi",
+        "Per Niklas Benzler Waaler",
+        "Sigve Andersen",
+        "Ilona Urbarova",
+        "David J. Pinato",
+        "Mehrdad Rakaee",
+        "Tom Donnem",
+        "Lill-Tove Rasmussen Busund",
+        "Elin Richardsen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29348",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.30802": {
+      "title": "Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views",
+      "authors": [
+        "Jiawei Jiang",
+        "Haonan Zhou",
+        "Wendi Hu",
+        "Jiabei Hu",
+        "Yina Xiang",
+        "Kaiyue Zhou",
+        "Gaoang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30802",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.31115": {
+      "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+      "authors": [
+        "Yanzhe Chen",
+        "Zhijun Cao",
+        "Zechen Bai",
+        "Wenzheng Zeng",
+        "Kevin Yuchen Ma",
+        "Yiqi Lin",
+        "Guoqiang Liang",
+        "Xiaokang Liu",
+        "Ke Sun",
+        "Kevin Qinghong Lin",
+        "Mike Zheng Shou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31115",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.MM"
+      ]
+    },
+    "2611.31222": {
+      "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans",
+      "authors": [
+        "Mohammed Baharoon",
+        "Sung Eun Kim",
+        "Mahmoud Hussain Alabbad",
+        "Lucas Bijnens",
+        "Ali Piracha",
+        "Reem Alwasiah",
+        "Talal Yahyan",
+        "Abdulrahman Alamoudi",
+        "Mashael Alshehri",
+        "Rayan Alsager",
+        "Hannah Hancock",
+        "Anna M. Hunkemöller",
+        "Peter Youssef",
+        "Mona A. Alhammad",
+        "Afnan Aljumayan",
+        "Brecht Van Berkel",
+        "Eric Bijnens",
+        "Saud Alhussain",
+        "Maarten Steyvers",
+        "Rolf Symons",
+        "Bryan Eelen",
+        "Ayed Alaklubi",
+        "Maha Buraykan Alshammari",
+        "Amirah Fahad Alshammeri",
+        "Tomas Gilvydis",
+        "Ibrahim AlTurki",
+        "Monerah Almohideb",
+        "Ali Alburkani",
+        "Shahad Alhomaiani",
+        "Fatima Jabali",
+        "Abdulrhman Aljouie",
+        "Daesung Kim",
+        "Junha Im",
+        "Michael Moritz",
+        "Hassan R. Alomaish",
+        "Pranav Rajpurkar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31222",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.25112": {
+      "title": "TripleKV: Predict, Prefetch, Protect - KV Cache Management for AI Agents",
+      "authors": [
+        "Shashwat Jaiswal",
+        "Chloe Alverti",
+        "Mengmei Ye",
+        "Chen Wang",
+        "Hubertus Franke",
+        "Fan Lai",
+        "Tianyin Xu",
+        "Josep Torrellas"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25112",
+      "categories": [
+        "cs.DC",
+        "cs.AR",
+        "cs.OS"
+      ]
+    },
+    "2611.29497": {
+      "title": "Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs",
+      "authors": [
+        "Feng Cheng",
+        "Cong Guo",
+        "Junyao Zhang",
+        "Haoxuan Shan",
+        "Chiyue Wei",
+        "Hong Wang",
+        "Hai Li",
+        "Yiran Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29497",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.27042": {
+      "title": "RoboColiseum: Co-evolution of Simulation, Evaluation, and Models",
+      "authors": [
+        "Chenghao Yin",
+        "Da Huang",
+        "Di Yang",
+        "Jichao Wang",
+        "Junhui Wu",
+        "Nanshu Zhao",
+        "Tong Ran",
+        "Zhijun Li",
+        "Gang Zhao",
+        "Linting Guo",
+        "Rui Feng",
+        "Sheng Zhang",
+        "Tianyu Jiang",
+        "Wenjun Sun",
+        "Yongxin Su",
+        "Zhaobo Liu",
+        "Zheyuan Xing",
+        "Sukai Wang",
+        "Yue Zhou",
+        "Qihan Jiang",
+        "Jianhua Jiang",
+        "Chuang Men",
+        "Yuxiang Yan",
+        "Daizhen Lv",
+        "Kunyu Yu",
+        "Yongjian Shen",
+        "Tianxiang Zhu",
+        "Siying Zhang",
+        "Wenhao Wang",
+        "Jun Zhao",
+        "Bowen Jiang",
+        "Zhi Zeng",
+        "Maoqing Yao",
+        "Qian Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.27042",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.28551": {
+      "title": "PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations",
+      "authors": [
+        "Junjie Li",
+        "Dawei Yan",
+        "Guoting Wei",
+        "Ruike Song",
+        "Lu Wang",
+        "Qingguo Chen",
+        "Zhenbo Luo",
+        "Haokui Zhang",
+        "Chunhua Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28551",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.29501": {
+      "title": "MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model",
+      "authors": [
+        "Rongze Tang",
+        "Chenyu Zhou",
+        "Jianjie Fang",
+        "Ziming Liu",
+        "Zhaolu Wang",
+        "Ziyou Wang",
+        "Xvyuan Liu",
+        "Wei Wu",
+        "Chen Gao",
+        "Yong Li",
+        "Zhibo Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29501",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.30024": {
+      "title": "FlexWAM: Learning Flexible Visual Routing for World Action Models",
+      "authors": [
+        "Mingyu Mei",
+        "Haojie Xu",
+        "Zibo Dai",
+        "Hongjie Fang",
+        "Shirun Tang",
+        "Zhengrui Lv",
+        "Yang Liu",
+        "Chen Guang",
+        "Xingyue Zhao",
+        "Huiliang Shen",
+        "Zaixing He"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30024",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.28763": {
+      "title": "Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub",
+      "authors": [
+        "Gabi Nakibly",
+        "Zvika Babo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28763",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.28834": {
+      "title": "Operational Assurance for LLM-Based Systems under Governance Opacity",
+      "authors": [
+        "Pedro Pinacho-Davidson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28834",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2611.30621": {
+      "title": "AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call Mediation",
+      "authors": [
+        "Pascal Joos",
+        "Michael Pradel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30621",
+      "categories": [
+        "cs.CR",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2611.30894": {
+      "title": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
+      "authors": [
+        "Carlos Rafael Catalan",
+        "Lheane Marie Dizon",
+        "Patricia Nicole Monderin",
+        "Hyo Jin Do",
+        "Qiaosi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30894",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.28377": {
+      "title": "Using the Tool That Replaces You: Generative AI and the Adoption Bind among Bangladeshi Platform Freelancers",
+      "authors": [
+        "Naim Bin Hasan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28377",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.29434": {
+      "title": "Managing Verification Debt: A Framework for Responsible Human-AI Research Partnerships",
+      "authors": [
+        "Abdulkadir Celik",
+        "Sir Bashir M. Al-Hashimi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29434",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.29899": {
+      "title": "World Models and the Law",
+      "authors": [
+        "Claudio Novelli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29899",
+      "categories": [
+        "cs.ET",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.29975": {
+      "title": "Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters",
+      "authors": [
+        "Michel Liao",
+        "Nimra Nadeem",
+        "Luxi He",
+        "Peter Henderson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29975",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.30848": {
+      "title": "Deviant Machines: Innovation, Containment, and the Prevention of Autonomous Misalignment",
+      "authors": [
+        "Frederic Lemieux",
+        "Shadi Abouzeid"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30848",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.31083": {
+      "title": "AI-Assisted Programming and Labor Demand",
+      "authors": [
+        "Lindsey Raymond",
+        "Eleanor Wiske Dillon"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31083",
+      "categories": [
+        "econ.GN",
+        "cs.AI",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2611.29208": {
+      "title": "Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation",
+      "authors": [
+        "Keerthi Vasan Murugan",
+        "Fangguo Zhao",
+        "Jiafei Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29208",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.30517": {
+      "title": "sudo L7: Can Coding Agents Act Like Staff Engineers?",
+      "authors": [
+        "Nick Heiner",
+        "Ian Niebres",
+        "Nick Robin",
+        "Ryan McWhorter",
+        "Omar Alrifai",
+        "Suhaas Garre",
+        "Sushant Mehta",
+        "Edwin Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30517",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.28469": {
+      "title": "Automated Safety Analysis for Agentic Workflows",
+      "authors": [
+        "Yanju Chen",
+        "Ying Li",
+        "Bosi Zhang",
+        "Hanzhi Liu",
+        "Hongbo Wen",
+        "Yufei Ding",
+        "Yuan Tian",
+        "Yu Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28469",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.29590": {
+      "title": "KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware",
+      "authors": [
+        "Shuaiwei Huang",
+        "Weihua Du",
+        "Allen Wu",
+        "Ivan Fox",
+        "Manupa Karunaratne",
+        "Yiming Yang",
+        "Sean Welleck"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29590",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2611.29684": {
+      "title": "Reconfiguring Market Trust: Live-Streaming Adjudication of Suspected Generative AI Use in Digital Art Commission Communities",
+      "authors": [
+        "Elise Chenxinran Shen",
+        "Dashiel Carrera",
+        "Michelle Annett",
+        "Daniel Wigdor"
+      ],
+      "abs": "https://arxiv.org/abs/2611.29684",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    }
+  }
+}

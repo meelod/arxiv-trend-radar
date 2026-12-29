@@ -1,0 +1,811 @@
+{
+  "date": "2026-08-24",
+  "paper_count": 363,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "363 new papers, with concentrated work on LLM Agents and AI Infrastructure",
+  "executive_overview": "363 papers were announced across 38 primary categories, led by cs.CV (81), cs.LG (51) and cs.CL (43). The other concentrated groups today are human demonstrations and trajectory tracking and foundation models and object detection. The closest match to the listed interests is “AIREP: A Protocol for Per-Decision Evidence in AI Runtime Governance”. 5 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM Agents and AI Infrastructure",
+      "summary": "42 papers. Distinctive terms: LLM Agents, AI Infrastructure, workflows, lifecycle, agentic. Closest to the center of the group: BC-Bench: Evaluating Agentic Engineering in a Domain-Specific Language for ERP (2608.20851): “We introduce BC-Bench, a benchmark designed to evaluate agentic engineering on real-world tasks in AL, the DSL for Microsoft Dynamics 365 Business Central.” Testing and Evaluation of Agentic AI Systems In Military Command and Control (2608.20597): “Through a structured review of 240 documented Testing and Evaluation (T&E) practices, spanning eight evaluation dimensions and three lifecycle stages, we identify eight assumptions that established methods make about their test article, grouped into four…”",
+      "paper_ids": [
+        "2608.20851",
+        "2608.20597",
+        "2608.21101",
+        "2608.20485",
+        "2608.21341",
+        "2608.20903"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Human demonstrations and trajectory tracking",
+      "summary": "34 papers. Distinctive terms: human demonstrations, trajectory tracking, manipulation, robotic, motion. Closest to the center of the group: DECOWAM: Decoupled Whole-Body World-Action Model for Legged Mobile Manipulation (2608.20114): “Here we introduce DECOWAM, a whole-body world-action model that separates these factors through dedicated conditional interfaces.” Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and… (2608.20823): “We synthesise natural humanoid STS motion from scratch using reinforcement learning, without demonstrations or reference trajectories.”",
+      "paper_ids": [
+        "2608.20114",
+        "2608.20823",
+        "2608.21355",
+        "2608.20946",
+        "2608.20852",
+        "2608.20936"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Foundation models and object detection",
+      "summary": "36 papers. Distinctive terms: foundation models, object detection, geometric, scenes, spatial. Closest to the center of the group: VisTa3D: A Dataset and Benchmark for Thin Object Reconstruction from Vision, Tactile, and… (2608.20740): “To test if tactile data can help, we introduce the first visual-range-tactile 3D reconstruction model as a baseline.” Stream3Dv2: Geometric-Semantic Fusion Enhanced Streaming Zero-Shot 3D Scene Understanding (2608.21136): “To address these critical limitations, we propose Stream3Dv2, a novel training-free framework designed for robust streaming 3D perception.”",
+      "paper_ids": [
+        "2608.20740",
+        "2608.21136",
+        "2608.20788",
+        "2608.20602",
+        "2608.20639",
+        "2608.20534"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Representation learning and foundation models",
+      "summary": "39 papers. Distinctive terms: representation learning, foundation models, clinical, interpretable, segmentation. Closest to the center of the group: When Adaptation Hurts: Connecting Representational Drift to OOD Failures in MedSAM… (2608.21300): “This work systematically examines how MedSAM generalizes across diverse medical imaging benchmarks, with six adaptation strategies: full-model and encoder-only LoRA, shallow and deep visual prompt tuning (VPT), and decoder-only and full fine-tuning.” LHMCF-Net: A Learned Hyperbolic Mean Curvature Flow Network for Medical Images… (2608.20942): “Motivated by the classical Chan-Vese model and the ability of deep priors to capture complex spatial structures, we develop a segmentation model that leverages learned hyperbolic mean curvature flow (LHMCF) as a mathematical foundation for integrating feature…”",
+      "paper_ids": [
+        "2608.21300",
+        "2608.20942",
+        "2608.20557",
+        "2608.20809",
+        "2608.20561",
+        "2608.21180"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Software development and retrieval-augmented generation",
+      "summary": "29 papers. Distinctive terms: software development, retrieval-augmented generation, version, gap, trusted. Closest to the center of the group: Large Language Models at the Intersection of Software Engineering and Software… (2608.21107): “In addition to a task taxonomy, we introduce an assurance framework that separates functional correctness, security, operational reliability, evidence provenance, and agent authority.” ARQ: Agentic CodeQL Query Refinement for C/C++ Vulnerability Detection (2608.20637): “We present ARQ, an agentic framework that refines C/C++ CodeQL queries with execution-grounded evidence from synthesized programs.”",
+      "paper_ids": [
+        "2608.21107",
+        "2608.20637",
+        "2608.20685",
+        "2608.20628",
+        "2608.20664",
+        "2608.20432"
+      ],
+      "size": 29
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.21363",
+      "title": "AIREP: A Protocol for Per-Decision Evidence in AI Runtime Governance",
+      "plain_english": "This paper presents AIREP, a vendor- and model-independent protocol for per-decision AI runtime evidence.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 363 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.21204",
+      "title": "Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning",
+      "plain_english": "We propose Q-Planning, which equips a large visuomotor BC policy with a small off-policy Q-function. On two contact-rich bimanual real-robot tasks, the same loop (BC frozen, no human intervention) improves purely from its own deployment rollouts: stack-cups 40% to 90% and insert-wallet 25% to 80% in five iterations, whereas SFT on successful rollouts alone stalls at 55% and 30%.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 363 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.21240",
+      "title": "SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration",
+      "plain_english": "To address these challenges, this paper presents SPICE, a speculative prefetching framework for MoE offloading that combines lightweight expert prediction with confidence-aware CPU-GPU orchestration. Evaluated on DeepSeek-V2-Lite and Qwen2-57B-A14B across diverse GPU platforms, SPICE achieves up to 3.12 speedup in Time Per Output Token (TPOT) with minimal quality loss, showing that effective MoE offloading requires not only predicting future experts, but also deciding which misses deserve…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 363 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.20494",
+      "title": "Towards Traffic Modelling of Multi-Agent Systems: The Role of Coordination Topology",
+      "plain_english": "We present an empirical characterisation of LLM-call interarrival time distributions across sequential, star, and full-mesh agentic coordination topologies, using a multi-layer measurement framework over 500 repeated runs per topology. We find that topology fundamentally shapes the arrival process of requests to the LLM backend: fan-out coordination introduces a structural bimodality absent in sequential execution, and the reasoningphase component is best described by a log-normal distribution, with the Poisson exponential null…",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 363 papers that day for Agents.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.20789",
+      "title": "Chat First, Worry Later: Understanding Individuals' Privacy Perceptions Using ChatGPT in a Work Context",
+      "plain_english": "To investigate this issue, we conducted a user study with N=224 participants from a range of different employment sectors that have integrated ChatGPT into their work routines. Our findings reveal organizational policies are significantly positively associated with privacy-related ChatGPT proficiency, however, the overall proficiency is low.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 363 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.20784",
+      "title": "Rethinking Demonstration Unlearning in Imitation Learning for Robotics",
+      "plain_english": "We therefore introduce a retrain-calibrated audit that reads demonstration unlearning along two axes: behavior, whether the edited policy acts like one retrained without the removed demonstrations, and evidence, whether an auditor can still detect it was trained on them.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 363 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.20823",
+      "title": "Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and Staged Rewards",
+      "plain_english": "We synthesise natural humanoid STS motion from scratch using reinforcement learning, without demonstrations or reference trajectories. On a deterministic force-free evaluator, the policy attains more than 97% balanced-standing success across eight chair heights.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #3 of 363 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.20903",
+      "title": "Generation of Web Apps with Agentic IDEs: An Empirical Assessment",
+      "plain_english": "To fill this gap, we propose a rigorous comparative analysis of three popular agentic IDEs (Copilot, Cursor, and Windsurf) in the generation of five full-stack Web applications from scratch. Overall, results show that Agentic IDEs cannot replace developers but shift their role toward building software by orchestrating LLM-based agents through natural-language instructions and iterative refinement.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #2 of 363 papers that day for Agents.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.21326",
+      "one_liner": "While significant bodies of work address AI accountability, transparency and explainability in healthcare, existing frameworks are largely clinician-centered and assume regulatory conditions that do not uniformly exist in low-resource…"
+    },
+    {
+      "arxiv_id": "2608.21101",
+      "one_liner": "We argue that agentic risk is progressive: it can enter at four loci of the agent control loop--skill admission, invocation-time intent, execution-time effect, and post-action consequence--while a denied dangerous objective can reappear…"
+    },
+    {
+      "arxiv_id": "2608.20886",
+      "one_liner": "Yet existing re-rankers either compress such multifaceted relevance into an opaque embedding or rely on free-form chain-of-thought that easily omits or hallucinates fine-grained constraints."
+    },
+    {
+      "arxiv_id": "2608.19816",
+      "one_liner": "One scenario, which we investigated through role-based analysis, concerned the risk of scheming in the deployment of an AI coding agent in a robotics company and the other scenario was for the higher uncertainty, more decision-critical…"
+    },
+    {
+      "arxiv_id": "2608.20421",
+      "one_liner": "Yet these debates remain structured by persistent folk theories--intuitive, informal explanatory models that guide attitudes and actions."
+    },
+    {
+      "arxiv_id": "2608.20556",
+      "one_liner": "We introduce Logic-VLA, a formal-requirement-aware VLA that conditions on Signal Temporal Logic (STL) specifications supplied at inference time."
+    },
+    {
+      "arxiv_id": "2608.20840",
+      "one_liner": "To address these gaps, we introduce KoViDoRe, a benchmark for Korean visual document retrieval."
+    },
+    {
+      "arxiv_id": "2608.21237",
+      "one_liner": "We explore an indexing-based solution for document analysis and propose a hierarchical plain-text index that is built once per document and consulted by subsequent queries."
+    }
+  ],
+  "paper_index": {
+    "2608.20557": {
+      "title": "Learning Prostate Anatomy at Test Time for Cancer Detection in Micro-Ultrasound",
+      "authors": [
+        "Obed Korshie Dzikunu",
+        "Mohammad Mahdi Abootorabi",
+        "Mohamed Harmanani",
+        "Paul F. R. Wilson",
+        "Emma Willis",
+        "Ferdinand Luger",
+        "Adam Kinnaird",
+        "Brian Wodlinger",
+        "Parvin Mousavi",
+        "Purang Abolmaesumi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20557",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.20561": {
+      "title": "Consistency Models for Fast MRI Reconstruction Using Regularization by Denoising",
+      "authors": [
+        "Merve Gülle",
+        "Junno Yun",
+        "Yaşar Utku Alçalar",
+        "Mehmet Akçakaya"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20561",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "physics.med-ph"
+      ]
+    },
+    "2608.20685": {
+      "title": "Temporal Validity on Real Software Histories: Eliminating Stale-Fact Errors in Code-Assistant Memory over GitHub Fixes",
+      "authors": [
+        "Neeraj Yadav"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20685",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.20784": {
+      "title": "Rethinking Demonstration Unlearning in Imitation Learning for Robotics",
+      "authors": [
+        "Jiazhuo Li",
+        "Yu Zhang",
+        "Yiming Fei",
+        "Kangkang Dong",
+        "Xiaojun Zhu",
+        "Houde Liu",
+        "Jinze Tao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20784",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.20886": {
+      "title": "EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking",
+      "authors": [
+        "Enjun Du",
+        "Siyi Liu",
+        "Zirong Chen",
+        "Xinyu Zuo",
+        "Jinwen Luo",
+        "Ruiwen Tao",
+        "Lisheng Duan",
+        "Haijin Liang",
+        "Jin Ma",
+        "Junfu Pu",
+        "Yongqi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20886",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.21204": {
+      "title": "Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning",
+      "authors": [
+        "Varun Giridhar",
+        "Anant Khandelwal",
+        "Jeremy A. Collins",
+        "Ignat Georgiev",
+        "Animesh Garg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21204",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.20432": {
+      "title": "ProofJudge: Tool-Grounded LLM Evaluation of Formal Proof Quality in Mathlib",
+      "authors": [
+        "Shane Caldwell"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20432",
+      "categories": [
+        "cs.LO",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.20534": {
+      "title": "Grounded-Exo2Ego: Structured Semantic Grounding for Robust Exocentric-to-Egocentric Video Generation",
+      "authors": [
+        "Shengze Wang",
+        "Michael Stengel",
+        "Tianye Li",
+        "Seonwook Park",
+        "Amrita Mazumdar",
+        "Koki Nagano",
+        "Alex Trevithick",
+        "Shalini De Mello"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20534",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20602": {
+      "title": "Sparse Light Field Sampling Improves Casual 3D and 4D Reconstruction",
+      "authors": [
+        "Shamus Li",
+        "Ruiming Cao",
+        "Laura Waller",
+        "Kristina Monakhova",
+        "Sara Fridovich-Keil"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20602",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2608.20639": {
+      "title": "MV2GF: Multi-view Pedestrian Detection with a Visual Geometric Foundation Model",
+      "authors": [
+        "Taiga Yamane",
+        "Satoshi Suzuki",
+        "Ryo Masumura",
+        "Shota Orihashi",
+        "Tomohiro Tanaka",
+        "Mana Ihori",
+        "Naoki Makishima"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20639",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20788": {
+      "title": "M2Depth: Unifying Monocular Depth Foundation Priors with Multi-View Stereo",
+      "authors": [
+        "Byeonggwon Lee",
+        "Sanggi Lee",
+        "Siwoo Lee",
+        "Khang Truong Giang",
+        "Soohwan Song"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20788",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20942": {
+      "title": "LHMCF-Net: A Learned Hyperbolic Mean Curvature Flow Network for Medical Images Segmentation",
+      "authors": [
+        "Shuangshuang Duan",
+        "Chunlei He",
+        "Shoujun Huang",
+        "Dexing Kong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20942",
+      "categories": [
+        "cs.CV",
+        "math-ph",
+        "math.MP"
+      ]
+    },
+    "2608.21136": {
+      "title": "Stream3Dv2: Geometric-Semantic Fusion Enhanced Streaming Zero-Shot 3D Scene Understanding",
+      "authors": [
+        "Jie Xu",
+        "Na Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21136",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.21180": {
+      "title": "Toward Vision Language Model-based Assessment of Clinical Quality and Usability of LGE-MR Images for Cardiac Ablation Planning",
+      "authors": [
+        "Bipasha Kundu",
+        "Abhishek Chaturvedi",
+        "Axel W. E. Wismueller",
+        "Richard Simon",
+        "Cristian A. Linte"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21180",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2608.21237": {
+      "title": "Indexing Long Documents for LLM-Based Analysis",
+      "authors": [
+        "Donna Pham"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21237",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.20114": {
+      "title": "DECOWAM: Decoupled Whole-Body World-Action Model for Legged Mobile Manipulation",
+      "authors": [
+        "Siyuan Ma",
+        "Boshi Zhang",
+        "Yutian Zhang",
+        "Qinglian Wu",
+        "Jiaqi Zhai",
+        "Dong Wei",
+        "Qiaojun Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20114",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2608.20556": {
+      "title": "Logic-VLA: A Temporal Logic Conditioned Vision-Language-Action Model",
+      "authors": [
+        "Celina Shiyu Wang",
+        "Yiqi Zhao",
+        "Junjie Ye",
+        "Yue Wang",
+        "Jyotirmoy V. Deshmukh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20556",
+      "categories": [
+        "cs.RO",
+        "cs.LO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2608.20823": {
+      "title": "Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and Staged Rewards",
+      "authors": [
+        "Meet Pal Singh",
+        "Vyankatesh Ashtekar",
+        "Ashish Dutta"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20823",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.20852": {
+      "title": "Demonstration-Guided Humanoid Stand-Up on an Emulated Deformable Surface",
+      "authors": [
+        "Aniruddh Kushwah",
+        "Vyankatesh Ashtekar",
+        "Ashish Dutta"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20852",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.20936": {
+      "title": "Graph-Operator World Models for Morphology-Parameter Generalization in Continuous Control",
+      "authors": [
+        "Xu Yang",
+        "Yiqin Yang",
+        "Qianchuan Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20936",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2608.20946": {
+      "title": "Fast Coordinated Bimanual Motion Planning With Hard Constraints",
+      "authors": [
+        "Borna Paro",
+        "Luka Petrović",
+        "Ivan Marković"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20946",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.21355": {
+      "title": "ViTacPhys: Physical Property-Aware Grasping from Human Visual-Tactile Demonstrations",
+      "authors": [
+        "Yiwen Liu",
+        "Yujun Zhu",
+        "Kui Jia",
+        "Zhao Liao",
+        "Yangwei You",
+        "Shuaijun Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21355",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.20789": {
+      "title": "Chat First, Worry Later: Understanding Individuals' Privacy Perceptions Using ChatGPT in a Work Context",
+      "authors": [
+        "Christoph Nirschl",
+        "Magdalena Glas",
+        "Gerhard Messmann",
+        "Günther Pernul"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20789",
+      "categories": [
+        "cs.HC",
+        "cs.CR",
+        "cs.CY"
+      ]
+    },
+    "2608.21101": {
+      "title": "ClawSentry: A Progressive Multi-Tier Security Monitor for Safeguarding Autonomous LLM Agents",
+      "authors": [
+        "Kai Wang",
+        "Zeming Wei",
+        "BiaoJie Zeng",
+        "Chang Jin",
+        "An Wang",
+        "Xiaokun Luan",
+        "Zhixiao Lin",
+        "Jingjing Qu",
+        "Xia Hu",
+        "Xingcheng Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21101",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.20485": {
+      "title": "Terminal Agents: A Survey of AI Agents in Command-Line Environments",
+      "authors": [
+        "Yi Bin",
+        "Xiaoyang Yuan",
+        "Haoxi Zeng",
+        "Wencheng Ye",
+        "Wenqi Shao",
+        "Chen Qian",
+        "Wei Ye",
+        "Yujuan Ding",
+        "Zheng Wang",
+        "Pengpeng Zeng",
+        "Jingkuan Song",
+        "Heng Tao Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20485",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.20597": {
+      "title": "Testing and Evaluation of Agentic AI Systems In Military Command and Control",
+      "authors": [
+        "Ulysse Richard",
+        "Heather Frase",
+        "Sarah Cao",
+        "Di Cooke",
+        "Sebastian Kwon",
+        "Adrianna Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20597",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.20628": {
+      "title": "Behavior Specification-Guided Program Synthesis for Binary Deobfuscation",
+      "authors": [
+        "Kangchen Zhu",
+        "Shangwen Wang",
+        "Zhiliang Tian",
+        "Zhouyang Jia",
+        "Xiaoling Li",
+        "Jun Ma",
+        "Jie Yu",
+        "Xiaoguang Mao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20628",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.20664": {
+      "title": "DreamBench-SWE: A Multi-Session Memory-Hygiene Benchmark for Software Agents",
+      "authors": [
+        "Sarthak Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20664",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.20851": {
+      "title": "BC-Bench: Evaluating Agentic Engineering in a Domain-Specific Language for ERP",
+      "authors": [
+        "Haoran Sun",
+        "Klaus Marius Hansen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20851",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.20903": {
+      "title": "Generation of Web Apps with Agentic IDEs: An Empirical Assessment",
+      "authors": [
+        "Manuel Marceca",
+        "Maria Teresa Rossi",
+        "Leonardo Mariani"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20903",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.21107": {
+      "title": "Large Language Models at the Intersection of Software Engineering and Software Security:An Evidence-Centered Structured Survey and Research Agenda",
+      "authors": [
+        "Wei Lin",
+        "Tao Zhou",
+        "Zhaofei Xie",
+        "Changgui Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21107",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.21341": {
+      "title": "Natural-Language Workflows Are Not Software Yet: Artifact-Driven Compilation for Reliable Agent Execution",
+      "authors": [
+        "Xiangzhe Xu",
+        "Hanxi Guo",
+        "Guangyu Shen",
+        "Siyuan Cheng",
+        "Xiangyu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21341",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.20494": {
+      "title": "Towards Traffic Modelling of Multi-Agent Systems: The Role of Coordination Topology",
+      "authors": [
+        "Davide Lamagna",
+        "Albert Cabellos",
+        "Alberto Rodriguez-Natal",
+        "Gábor Rétvári",
+        "Berta Serracanta"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20494",
+      "categories": [
+        "cs.NI",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.19816": {
+      "title": "Understanding as an Explicit and Assessable Component of Frontier AI Safety Decisions",
+      "authors": [
+        "Stephen Barrett",
+        "Robin Bloomfield",
+        "Alexandra Chirilă",
+        "Mamoon Masud",
+        "David Meredith Hardy",
+        "Phillip Mulvana"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19816",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.20421": {
+      "title": "Six misconceptions about large language models: A minimal model and diagnostic taxonomy",
+      "authors": [
+        "Zhicheng Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20421",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.21326": {
+      "title": "Invisible Agents, Uninformed Patients: Towards Responsible Deployment Of Autonomous AI Diagnostic Agents In Sub-Saharan Africa",
+      "authors": [
+        "Percy Brown",
+        "Kweku Yamoah"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21326",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.20740": {
+      "title": "VisTa3D: A Dataset and Benchmark for Thin Object Reconstruction from Vision, Tactile, and 3D Point Clouds",
+      "authors": [
+        "Shania Guo",
+        "Yeongsik Seo",
+        "Andrew Fu",
+        "Mei Hao",
+        "Iris Xia",
+        "Jiwon Jenny Lee",
+        "Xinyi Mary Xie",
+        "Hyoungseob Park",
+        "Aaron Dollar",
+        "Alex Wong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20740",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.21300": {
+      "title": "When Adaptation Hurts: Connecting Representational Drift to OOD Failures in MedSAM Fine-Tuning",
+      "authors": [
+        "Marko Haralović",
+        "Sounic Akkaraju",
+        "Carlo Baretta",
+        "Vasil Zapryanov",
+        "Alexia Briassouli"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21300",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.21240": {
+      "title": "SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration",
+      "authors": [
+        "Yongxiang Lyu",
+        "Ning Li",
+        "Bonian Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21240",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2608.21363": {
+      "title": "AIREP: A Protocol for Per-Decision Evidence in AI Runtime Governance",
+      "authors": [
+        "Ali Toygar Abak"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21363",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2608.20809": {
+      "title": "TRACE: Training-time Report-guided and Clinically Ordered Concept Editing",
+      "authors": [
+        "Wentao Yue",
+        "Tianyou Lai",
+        "Jiayu Luo",
+        "Qingyu Mao",
+        "Ziying Wang",
+        "Zhenyuan Ning",
+        "Qilei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20809",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.20840": {
+      "title": "KoViDoRe: A Benchmark for Korean Visual Document Retrieval",
+      "authors": [
+        "Yongbin Choi",
+        "Yongwoo Song",
+        "Mujeen Sung"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20840",
+      "categories": [
+        "cs.IR",
+        "cs.CV"
+      ]
+    },
+    "2608.20637": {
+      "title": "ARQ: Agentic CodeQL Query Refinement for C/C++ Vulnerability Detection",
+      "authors": [
+        "Chunyi Wang",
+        "Yunfei Ke",
+        "Junfeng Yang",
+        "Yun-Yun Tsai",
+        "Penghui Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20637",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    }
+  }
+}

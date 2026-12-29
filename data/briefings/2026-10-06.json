@@ -1,0 +1,848 @@
+{
+  "date": "2026-10-06",
+  "paper_count": 1351,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,351 new papers, with concentrated work on action generation and robot policies",
+  "executive_overview": "1,351 papers were announced across 58 primary categories, led by cs.LG (370), cs.CV (226) and cs.CL (144). The other concentrated groups today are LLM Agents and tool calls and vision-language models and visual tokens. The closest match to the listed interests is “Data Colonisation and AI Governance in South Africa: Data Protection, Algorithmic Power, and the Struggle for Digital Sovereignty”. 22 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Action generation and robot policies",
+      "summary": "69 papers. Distinctive terms: action generation, robot policies, manipulation, success, VLA. Closest to the center of the group: Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence (2609.39870): “We introduce Magic-W0, a world-action foundation model that jointly models structured physical state evolution and continuous actions.” ForeAct3D: Policy-Grounded Future World Modeling for VLA Policies (2610.04607): “We introduce ForeAct3D, a framework for policy-grounded future world modeling within VLA policies.”",
+      "paper_ids": [
+        "2609.39870",
+        "2610.04607",
+        "2610.06598",
+        "2610.06349",
+        "2610.04767",
+        "2610.04255"
+      ],
+      "size": 69
+    },
+    {
+      "name": "LLM Agents and tool calls",
+      "summary": "64 papers. Distinctive terms: LLM Agents, tool calls, execution, harness, agentic. Closest to the center of the group: AgentSpy: Making AI Agent Behavior Observable (2610.06001): “We present AgentSpy, an approach that observes an agent from outside the agent.” Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness… (2610.04921): “In this work, we conduct the first empirical study to systematically investigate the test adequacy of harness in real-world agentic systems.”",
+      "paper_ids": [
+        "2610.06001",
+        "2610.04921",
+        "2610.06047",
+        "2610.04710",
+        "2610.06274",
+        "2610.05241"
+      ],
+      "size": 64
+    },
+    {
+      "name": "Vision-language models and visual tokens",
+      "summary": "72 papers. Distinctive terms: vision-language models, visual tokens, training-free, videos, frames. Closest to the center of the group: FlashGaze: Training-Free Multi-Scale Patch Pruning For Efficient Video Understanding (2610.04225): “To address these limitations, we propose FlashGaze, a training-free method that reduces spatiotemporal redundancy before ViT encoding without introducing auxiliary networks.” SemCam: Semantic Camera Motion Control for Video Generation (2610.05141): “We introduce semantic camera motion control, a novel video-to-video task in which a reference video and a target motion label specify the desired subject-relative camera behavior without an explicit target trajectory.”",
+      "paper_ids": [
+        "2610.04225",
+        "2610.05141",
+        "2610.04318",
+        "2610.04506",
+        "2610.06616",
+        "2610.06378"
+      ],
+      "size": 72
+    },
+    {
+      "name": "Gaussian Splatting and remote sensing",
+      "summary": "65 papers. Distinctive terms: Gaussian Splatting, remote sensing, imagery, object, pixel. Closest to the center of the group: VCURF: Virtual Camera-based Uncertainty of Radiance Fields (2610.04076): “In this paper, we propose a new approach for pixel-wise uncertainty quantification based on measuring the inconsistencies among renderings by the radiance field model in virtual cameras sampled near the target viewpoint.” EagleDepth: Efficient Fine-Grained Depth Estimation via Pixel Diffusion Decoder (2610.04554): “To address those issues, we present EagleDepth, an efficient framework for high-resolution monocular depth estimation that combines the geometric priors of latent diffusion with fine-grained pixel-space generation.”",
+      "paper_ids": [
+        "2610.04076",
+        "2610.04554",
+        "2610.06508",
+        "2610.05115",
+        "2610.05911",
+        "2610.06035"
+      ],
+      "size": 65
+    },
+    {
+      "name": "Quantum computing and classical",
+      "summary": "41 papers. Distinctive terms: quantum computing, classical, circuit, prove, polynomial. Closest to the center of the group: Lower Bounds for Preprocessing Attacks on Quantum Cryptography (2610.02101): “We prove near-optimal lower bounds for preprocessing attacks on quantum cryptography in the random oracle model.” Verifiable Quantum Advantage and Computation via Quantum Circuit Obfuscation (2609.40289): “As qiO is the basis for our results, we propose an approach to constructing qiO by adapting the local-mixing framework of Canetti--Chamon--Mucciolo--Ruckenstein.”",
+      "paper_ids": [
+        "2610.02101",
+        "2609.40289",
+        "2610.04674",
+        "2610.06721",
+        "2610.04359",
+        "2609.39495"
+      ],
+      "size": 41
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.04485",
+      "title": "Data Colonisation and AI Governance in South Africa: Data Protection, Algorithmic Power, and the Struggle for Digital Sovereignty",
+      "plain_english": "This paper argues that South Africa's legal framework does not yet adequately regulate algorithmic opacity, externally controlled digital infrastructure, biometric surveillance, automated profiling, collective data harms, or the extraction of value from South African data.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,351 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.03932",
+      "title": "Govern, Map, Measure, Absorb: The Legibility Trap in Public Sector Participatory AI Governance",
+      "plain_english": "We develop the concept of the legibility trap, in which institutional mechanisms for documenting participation systematically select for forms of community input that fit institutional categories and filter out the forms that would most constrain state power, including foundational dissent, demands for non-deployment, and what Kelly…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,351 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.05123",
+      "title": "HiNa-MoE: High-Performance, Non-Intrusive MoE Inference on CPUs with Matrix Engines",
+      "plain_english": "We present HiNa-MoE, a high-performance, non-intrusive operator library for MoE inference on CPUs with Intel AMX. Across multiple MoE models, HiNa-MoE achieves up to 3.37x speedup for FFN kernels and up to 2.09x end-to-end inference speedup over state-of-the-art baselines, while remaining plug-and-play with existing frameworks and deployment workflows.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,351 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.05991",
+      "title": "From Trust-by-Design to Continuous Trust in the Era of Artificial Intelligence",
+      "plain_english": "To address this challenge, we propose the concept of continuous trust.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,351 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.06069",
+      "title": "Attention Tax, Handoff Tax: A Stylised Model of When Multi-Agent LLM Systems Help",
+      "plain_english": "We argue that much of the disagreement comes from modelling different bottlenecks, and introduce a stylised reliability model built around two trade-offs.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,351 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.04412",
+      "title": "Large Language Models and Augmented Democracy",
+      "plain_english": "In this thesis, I investigate the opportunities and challenges of digital twins (DTs) based on Large Language Models (LLMs) as intermediaries in augmented democracy, focusing on individual preference representation, collective representation of political organizations, and the vulnerability of those representations to attackers.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,351 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.05305",
+      "title": "Characterizing Parallelism Strategies in LLM Inference: Fundamental Compute-Communication Trade-offs",
+      "plain_english": "In this paper, we present a unified analytical framework for modeling distributed LLM inference under TP, PP, and HB.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 1,351 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.06412",
+      "title": "Measuring Trade Direction in a Prediction Market: Settlement Ground Truth and Trading-Cost Measurement on Polymarket",
+      "plain_english": "We validate the side of Polymarket's public trade prints against the taker leg of each print's on-chain settlement. On twelve selected days between April and August 2026, spanning both exchange generations, 92.1% to 100.0% of prints match a settled taker leg, with exact side and token agreement on all 24.5 million matched pairs.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,351 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.04961",
+      "one_liner": "Inspired by the tremendous success of deep learning, we propose to construct LLM agent systems in a modular manner, similar to building a deep neural network."
+    },
+    {
+      "arxiv_id": "2610.06748",
+      "one_liner": "We introduce BazaarBench, a simulated C2C marketplace and benchmark for evaluating the safety of these agents."
+    },
+    {
+      "arxiv_id": "2610.05717",
+      "one_liner": "We investigate the performance of ICR under a flexible class of distributional shifts that substantially extends prior work \\citep{li2024fine,guo2025retrieval}, and establish theoretical guarantees that quantify the benefits and pitfalls…"
+    },
+    {
+      "arxiv_id": "2610.06479",
+      "one_liner": "We argue that cache compression should instead preserve the predictive behavior of the full-cache model, retaining entries whose removal would substantially change the model's output distribution."
+    },
+    {
+      "arxiv_id": "2610.05238",
+      "one_liner": "This Article offers a comprehensive analysis of legal and policy landscape surrounding DeepSeek, drawing upon its key technical features-including reinforcement learning, mixture-experts architecture, multi-head latent attention mechanism…"
+    },
+    {
+      "arxiv_id": "2610.04084",
+      "one_liner": "This paper develops a formal framework for assigning AI participation and assurance at the level of individual workflow units."
+    },
+    {
+      "arxiv_id": "2610.04808",
+      "one_liner": "This works introduce Alkaid, a free and open source domain specific compiler that translates sub-microsecond latency dataflow kernels into platform agnostic Register Transfer Level (RTL) or High-Level Synthesis (HLS)-ready code in seconds."
+    },
+    {
+      "arxiv_id": "2610.06306",
+      "one_liner": "To this end, we introduce Inspect Robots, a modular, open-source framework for developing and running evaluations of embodied agents."
+    }
+  ],
+  "paper_index": {
+    "2610.04767": {
+      "title": "Flow Policies as Actions of Skill-Level World Models: Learned and Symbolic Abstractions for Long-Horizon Planning",
+      "authors": [
+        "Andreu Matoses Gimenez",
+        "Andrei-Carlo Papuc",
+        "Chris Pek",
+        "Javier Alonso-Mora"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04767",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2610.05305": {
+      "title": "Characterizing Parallelism Strategies in LLM Inference: Fundamental Compute-Communication Trade-offs",
+      "authors": [
+        "Javad Mirzaei",
+        "Jeebak Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05305",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2610.06069": {
+      "title": "Attention Tax, Handoff Tax: A Stylised Model of When Multi-Agent LLM Systems Help",
+      "authors": [
+        "Akshit Anchan",
+        "Nayonika Sen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06069",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.06748": {
+      "title": "BazaarBench: Delegation Safety in Decentralized C2C Marketplaces Run by LLM Agents",
+      "authors": [
+        "Ziyan Wang",
+        "Shuqing Shi",
+        "James Oldfield",
+        "Samuele Marro",
+        "Jialin Yu",
+        "Philip Torr",
+        "Yali Du",
+        "Adel Bibi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06748",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.04412": {
+      "title": "Large Language Models and Augmented Democracy",
+      "authors": [
+        "Jairo Gudiño-Rosero"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04412",
+      "categories": [
+        "cs.CY",
+        "cs.CL",
+        "cs.CR"
+      ]
+    },
+    "2610.04961": {
+      "title": "Building LLM Agent Systems the Deep Learning Way: From Modular Design to Architecture Search",
+      "authors": [
+        "Tao Feng",
+        "Pengrui Han",
+        "Zhongjie Dai",
+        "Jiaxuan You"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04961",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.06479": {
+      "title": "Behavior-Preserving KV Cache Compression",
+      "authors": [
+        "Doo Hwan Hwang",
+        "Junyoung Jang",
+        "Junho Na",
+        "Hosung Lim",
+        "Kee-Eung Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06479",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.04076": {
+      "title": "VCURF: Virtual Camera-based Uncertainty of Radiance Fields",
+      "authors": [
+        "Liyan Chen",
+        "Nathaniel Burgdorfer",
+        "Philippos Mordohai"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04076",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.04084": {
+      "title": "Dependable AI-Assisted Engineering: A Formal Framework for AI Participation and Assurance in Safety-Critical Workflows",
+      "authors": [
+        "Puxue Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04084",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.04225": {
+      "title": "FlashGaze: Training-Free Multi-Scale Patch Pruning For Efficient Video Understanding",
+      "authors": [
+        "Ziye Zhu",
+        "Yanghao Zhou",
+        "Lixing Tan",
+        "Jialiang Kang",
+        "Shuxuan Li",
+        "Xiao Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04225",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.04255": {
+      "title": "Grounded in Time: A Multi-Source Dataset and Benchmark for Temporal Grounding in Robotic Manipulation",
+      "authors": [
+        "Yi Wang",
+        "Yang Yang",
+        "Guangqi Xu",
+        "Sumin Lin",
+        "Ning Kang",
+        "Pengxiang Lu",
+        "Xiaotong Chen",
+        "Zeyu Xue",
+        "Ping Deng",
+        "Xing Liu",
+        "Chenguang Yang",
+        "Zhenyu Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04255",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2610.04318": {
+      "title": "Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency",
+      "authors": [
+        "Sixun Dong",
+        "Wei Li",
+        "Andong Deng",
+        "Qi Qian",
+        "Victor Zhu",
+        "Zhengping Ji",
+        "Chen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04318",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.04506": {
+      "title": "EgoExo-Next:Benchmarking Vision-Language Models on Visual-Option Next-State and Cross-View Reasoning",
+      "authors": [
+        "Yutong Li",
+        "Molin Wang",
+        "Xiaotong Li",
+        "Yanyan Fang",
+        "Daoguo Dong",
+        "Ziyi Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04506",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.04554": {
+      "title": "EagleDepth: Efficient Fine-Grained Depth Estimation via Pixel Diffusion Decoder",
+      "authors": [
+        "Bowen Chai",
+        "Tianbao Zhang",
+        "Shuyu Wu",
+        "Dexin Zuo",
+        "Zhaoxin Fan",
+        "Danping Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04554",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.05115": {
+      "title": "PCLM: Small-target localization with frozen CLIP via prototype contrast and local magnification",
+      "authors": [
+        "Zhipeng Ye",
+        "Feng Jiang",
+        "Qiufeng Wang",
+        "Hao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05115",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.05141": {
+      "title": "SemCam: Semantic Camera Motion Control for Video Generation",
+      "authors": [
+        "Janna Bruner",
+        "Omer Talmi",
+        "Ianir Ideses",
+        "Lior Fritz",
+        "Lior Wolf",
+        "Sagie Benaim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05141",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.06035": {
+      "title": "Casual Flash Lighting for Gaussian Splat Inverse Rendering",
+      "authors": [
+        "Jiamin Xu",
+        "Dongheng Wei",
+        "Jiarong Zhao",
+        "Qi Wang",
+        "James Tompkin",
+        "Weiwei Xu",
+        "Gang Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06035",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.06378": {
+      "title": "MTOR: Generalizable AI-Generated Video Detection with Multimodal Semantics and Temporal Over-Regularity",
+      "authors": [
+        "Hang Wang",
+        "Chao Shen",
+        "Lei Zhang",
+        "Zhi-Qi Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06378",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.06508": {
+      "title": "A General Pipeline for Dense Illuminant Estimation via Physically Based Synthetic Data",
+      "authors": [
+        "Luca Cogo",
+        "Gianmarco Corti",
+        "Simone Bianco",
+        "Raimondo Schettini"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06508",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.04808": {
+      "title": "Alkaid: A Compiler Framework for Ultra-Low-Latency Kernels on Hardware",
+      "authors": [
+        "Chang Sun",
+        "Zhiqiang Que",
+        "Dimitrios Danopoulos",
+        "Maurizio Pierini",
+        "Wayne Luk",
+        "Maria Spiropulu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04808",
+      "categories": [
+        "cs.AR",
+        "hep-ex"
+      ]
+    },
+    "2610.05123": {
+      "title": "HiNa-MoE: High-Performance, Non-Intrusive MoE Inference on CPUs with Matrix Engines",
+      "authors": [
+        "Weiling Yang",
+        "Junwen Zhang",
+        "Dezun Dong",
+        "Jianbin Fang",
+        "Enda Yu",
+        "Zhe Bai",
+        "Xiaopeng Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05123",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.39870": {
+      "title": "Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence",
+      "authors": [
+        "Xuhua Chen",
+        "Zhenhan Yin",
+        "Yuan Zhang",
+        "Lingfeng Zhang",
+        "He Zheng",
+        "Tong Mu",
+        "Shun Zuo",
+        "Dian Zhou",
+        "Di Wu",
+        "Xuan Zhou",
+        "Shaojie Wan",
+        "Rongtian Shen",
+        "Qiulong Xu",
+        "Yiduo Li",
+        "Yinglong Wang",
+        "Yanqian Wang",
+        "Kun Wang",
+        "Tao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39870",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.06306": {
+      "title": "Inspect Robots: Evaluating the Capabilities and Safety of Embodied AI",
+      "authors": [
+        "Christopher Leet",
+        "Achu Menon",
+        "Sravanthi Machcha",
+        "Sabrina Zou",
+        "Aayushya Patel",
+        "Aditya Kumar Singh",
+        "Anish Kr Singh",
+        "Galaba Vamsi",
+        "Javin Ahuja",
+        "Sai Asish Yamani",
+        "Tushar Anand",
+        "Vedang Alle",
+        "Zihan Jack Zhang",
+        "Tzu Kit Chan",
+        "Jay Chooi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06306",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39495": {
+      "title": "On quantum interactive proofs with a laconic prover",
+      "authors": [
+        "Zihan Hu",
+        "Yupan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39495",
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "cs.CR"
+      ]
+    },
+    "2609.40289": {
+      "title": "Verifiable Quantum Advantage and Computation via Quantum Circuit Obfuscation",
+      "authors": [
+        "Alexandru Gheorghiu",
+        "Aparna Gupte",
+        "Vojtěch Havlíček",
+        "Yunchao Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.40289",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2610.02101": {
+      "title": "Lower Bounds for Preprocessing Attacks on Quantum Cryptography",
+      "authors": [
+        "Fangqi Dong",
+        "Alex Lombardi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.02101",
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "cs.CR"
+      ]
+    },
+    "2610.04674": {
+      "title": "Indistinguishability Lifting for Keyed Oracles, Compressed Ideal Cipher, and More Applications",
+      "authors": [
+        "Ritam Bhaumik",
+        "Yu-Hsuan Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04674",
+      "categories": [
+        "cs.CR",
+        "quant-ph"
+      ]
+    },
+    "2610.06721": {
+      "title": "Tight Query Lower Bounds for Quantum Sampling, with an Application to Certified Randomness",
+      "authors": [
+        "Keshav Bhateja",
+        "Mehdi Esmaili",
+        "Atul Mantri"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06721",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2610.04921": {
+      "title": "Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness in the Wild",
+      "authors": [
+        "Yifan Xiong",
+        "Jingyi Ge",
+        "Zhenpeng Chen",
+        "Yiling Lou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04921",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.05241": {
+      "title": "StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions",
+      "authors": [
+        "Yongyuan Peng",
+        "Zhou Feng",
+        "Tongying Wu",
+        "Jiahao Chen",
+        "Yuan Su",
+        "Chunyi Zhou",
+        "Tianyu Du",
+        "Shouling Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05241",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.05991": {
+      "title": "From Trust-by-Design to Continuous Trust in the Era of Artificial Intelligence",
+      "authors": [
+        "Peter Fettke",
+        "Wolfgang Reisig"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05991",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.06001": {
+      "title": "AgentSpy: Making AI Agent Behavior Observable",
+      "authors": [
+        "Christoph Bühler",
+        "Matteo Biagiola",
+        "Luca Di Grazia",
+        "Guido Salvaneschi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06001",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.06047": {
+      "title": "Let the Agent Do It? How Software Practitioners Understand and Make Permission Decisions in Agentic AI Assistants",
+      "authors": [
+        "Larissa Salerno",
+        "Haoyu Gao",
+        "Gregory Gay",
+        "Alexander Serebrenik",
+        "Philipp Leitner"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06047",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.04710": {
+      "title": "Organising Trajectory Evidence for Language-Model Agent Assurance: Fragments, Methods, and the Residual",
+      "authors": [
+        "Xiaowei Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04710",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2610.03932": {
+      "title": "Govern, Map, Measure, Absorb: The Legibility Trap in Public Sector Participatory AI Governance",
+      "authors": [
+        "Srijan Pandey",
+        "Devansh Saxena"
+      ],
+      "abs": "https://arxiv.org/abs/2610.03932",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2610.04485": {
+      "title": "Data Colonisation and AI Governance in South Africa: Data Protection, Algorithmic Power, and the Struggle for Digital Sovereignty",
+      "authors": [
+        "Takudzwa Musekiwa",
+        "Kimon Kieslich"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04485",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.05238": {
+      "title": "The Law of DeepSeek",
+      "authors": [
+        "Jyh-An Lee",
+        "Xuan Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05238",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.06412": {
+      "title": "Measuring Trade Direction in a Prediction Market: Settlement Ground Truth and Trading-Cost Measurement on Polymarket",
+      "authors": [
+        "Philipp D. Dubach"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06412",
+      "categories": [
+        "q-fin.TR",
+        "econ.EM"
+      ]
+    },
+    "2610.04607": {
+      "title": "ForeAct3D: Policy-Grounded Future World Modeling for VLA Policies",
+      "authors": [
+        "Zhe Tao",
+        "Feiran Wang",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Yan Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04607",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2610.06349": {
+      "title": "KineWorld: Action-Induced Transport Fields for Embodied World Modeling",
+      "authors": [
+        "Ziying Song",
+        "Yuchen Liu",
+        "Zhuoran Xu",
+        "Ziyang Liu",
+        "Jian Jin",
+        "Jiangtao Su",
+        "Haibao Yu",
+        "Lei Yang",
+        "Yuanpei Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06349",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.05717": {
+      "title": "Retrieval-Based In-Context Learning: A Domain Adaptation Framework",
+      "authors": [
+        "Yilun Zhu",
+        "Naihao Deng",
+        "Yingcong Li",
+        "Naichen Shi",
+        "Clayton Scott"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05717",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    "2610.05911": {
+      "title": "Every View Counts: View-Consistent Panoptic Quality for Multi-view Panoptic Segmentation",
+      "authors": [
+        "Youngmin Lee",
+        "Byungha Ko",
+        "Guhnoo Yun",
+        "Dong Hwan Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.05911",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.06598": {
+      "title": "SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models",
+      "authors": [
+        "Xiaodong Wang",
+        "Tianle Li",
+        "Chuanxin Song",
+        "Junliang Xie",
+        "Zhanmi Zhong",
+        "Suiying Wu",
+        "Peixi Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06598",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2610.06274": {
+      "title": "When the Agent Edits Its Own Limits: Evaluating a Write-Time Floor Against Prompt Prohibitions",
+      "authors": [
+        "Sajib Hossain",
+        "Moeen Uddin Mahmud"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06274",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.04359": {
+      "title": "A Cheat-Sensitive Primitive for Destination-Private Quantum Routing",
+      "authors": [
+        "Salvatore F. E. Oliviero",
+        "Silvia Onofri",
+        "Vittorio Giovannetti"
+      ],
+      "abs": "https://arxiv.org/abs/2610.04359",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2610.06616": {
+      "title": "Image-First Video Encoding",
+      "authors": [
+        "Jusheng Zhang",
+        "Wenhao Wang",
+        "Longqi Cai",
+        "Liangzhe Yuan",
+        "Yuxiao Wang",
+        "Ming-Hsuan Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.06616",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

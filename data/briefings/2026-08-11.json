@@ -1,0 +1,827 @@
+{
+  "date": "2026-08-11",
+  "paper_count": 994,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "994 new papers, with concentrated work on coding agents and execution feedback",
+  "executive_overview": "994 papers were announced across 54 primary categories, led by cs.CV (259), cs.LG (166) and cs.CL (95). The other concentrated groups today are robotic manipulation and language instructions and named entity recognition and question answering. The closest match to the listed interests is “Bridging AI Risk Frameworks: Reconciling ISO/IEC 42001, the NIST AI Risk Management Framework, and the EU AI Act into a Uni ed Governance Taxonomy”. 39 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Coding agents and execution feedback",
+      "summary": "60 papers. Distinctive terms: coding agents, execution feedback, developers, programs, verification. Closest to the center of the group: SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories (2608.09799): “We identify specification-path sensitivity, a failure mode in which requirement histories that are equivalent in their final meaning lead the same agent system to produce behaviorally different programs.” From Runnable to Verifiable: An Independent Reproducibility Study of LLM/Agent-Driven… (2608.09567): “We conduct a pre-registered reproducibility audit of this literature.”",
+      "paper_ids": [
+        "2608.09799",
+        "2608.09567",
+        "2608.04513",
+        "2608.09072",
+        "2608.08266",
+        "2608.06315"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Robotic manipulation and language instructions",
+      "summary": "45 papers. Distinctive terms: robotic manipulation, language instructions, embodied, VLA, action generation. Closest to the center of the group: HarnessWAM: Bridging Prediction and Deliberation in World Action Models (2608.09516): “To address this gap, we propose HarnessWAM, an agentic framework for WAMs.” SG-WAM: Text-Grounded and Spatial-aware Semantic Guidance for World-Action Models (2608.08839): “To overcome this limitation, we propose SG-WAM, a semantic guidance method for world-action models that leverages a vision-language model (VLM) as a semantic planner to enhance the instruction-grounding capacity of world-action models.”",
+      "paper_ids": [
+        "2608.09516",
+        "2608.08839",
+        "2608.09381",
+        "2608.06375",
+        "2608.07619",
+        "2608.08558"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Named entity recognition and question answering",
+      "summary": "49 papers. Distinctive terms: named entity recognition, question answering, languages, English, multilingual. Closest to the center of the group: From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch (2608.09925): “We present the \"Grip on LLMs\" framework, a systematic evaluation suite for Dutch governmental use developed in collaboration with domain experts from a major Dutch municipal organisation.” Hidden Language Consistency Phenomena in Reasoning LLMs (2608.08447): “In this paper, we study task difficulty, task accuracy, thinking-language consistency (TC), and answer-language consistency (AC) across reasoning models using PolyMath benchmark in eight languages and four difficulty levels.”",
+      "paper_ids": [
+        "2608.09925",
+        "2608.08447",
+        "2608.09126",
+        "2608.09046",
+        "2608.04375",
+        "2608.07862"
+      ],
+      "size": 49
+    },
+    {
+      "name": "LLM Agents and prompt injection",
+      "summary": "41 papers. Distinctive terms: LLM Agents, prompt injection, attacks, safety, skills. Closest to the center of the group: Query-Only Backdoor Attacks on Self-Evolving Skills via Trajectory Poisoning (2608.08303): “To demonstrate the threat, we propose Trajectory Backdoor Attack (TBA), a query-only attack that steers a trusted skill-evolution pipeline toward producing a backdoored skill.” Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding… (2608.08793): “We present Skill Runtime Intelligence, a passive runtime-intelligence system that reconstructs supported Skill-lifecycle stages across heterogeneous harnesses while preserving unsupported stages as unknown.”",
+      "paper_ids": [
+        "2608.08303",
+        "2608.08793",
+        "2608.09885",
+        "2608.08131",
+        "2608.09732",
+        "2608.09476"
+      ],
+      "size": 41
+    },
+    {
+      "name": "AI agents and governance",
+      "summary": "34 papers. Distinctive terms: AI agents, governance, research, social, people. Closest to the center of the group: Studying People to Study AI: Expert Perspectives on the Epistemic Fit and Barriers of… (2608.05656): “To examine this apparent gap in the acceptance of human research, we conduct an expert survey (n=93) and expert interviews (n=17) with AI Safety & Ethics (AISE) researchers from Technical, Sociotechnical, Governance, and Normative backgrounds.” Unaccountable Delegation, Fading Skills: Mapping the Risks of Workplace AI Agents (2608.08601): “First, we developed a multi-layer framework from a literature review of AI agents.”",
+      "paper_ids": [
+        "2608.05656",
+        "2608.08601",
+        "2608.07515",
+        "2608.08408",
+        "2608.09828",
+        "2608.08022"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.07515",
+      "title": "Bridging AI Risk Frameworks: Reconciling ISO/IEC 42001, the NIST AI Risk Management Framework, and the EU AI Act into a Uni ed Governance Taxonomy",
+      "plain_english": "Although these instruments share the goal of trustworthy AI, they differ fundamentally in legal status, governance subject, and conception of risk, so that the control-level crosswalks now common in practice are both incomplete and, in places, misleading.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 994 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.09214",
+      "title": "AkasicDB: Demonstrating Omni RAG with a Unified Vector-Graph-Relational DBMS",
+      "plain_english": "However, existing database architectures struggle to support such complex RAG workflows efficiently, as they rely on out-of-DB pipelines or in-DB non-native integration, leading to high overhead.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 994 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.08601",
+      "title": "Unaccountable Delegation, Fading Skills: Mapping the Risks of Workplace AI Agents",
+      "plain_english": "First, we developed a multi-layer framework from a literature review of AI agents. Fourth, workers found our taxonomy easier to use for a risk classification task than two other taxonomies and preferred it in 64% of non-tied comparisons with a recent generative AI risk taxonomy.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 994 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.07830",
+      "title": "Hardware is an AI Ethics Problem: Expert Visions for a Sustainable and Equitable Semiconductor Industry",
+      "plain_english": "To address this gap, we conducted a participatory futuring workshop with experts from academia, industry, and policy.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 994 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.08261",
+      "title": "Scout: Scalable Document Extraction via Data Similarity",
+      "plain_english": "We present Scout, a tool that generates accurate and cost-effective programs (that we call rules) to extract data at scale. Experiments on six real-world datasets show that Scout matches the accuracy of the strongest baseline, a frontier LLM agent that reads each full document, while being 61x to over 1000x cheaper on a collection of 1,000 documents, and is 61% more accurate than the strongest prior program-based…",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 994 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.08564",
+      "title": "Qualifying and Quantifying Risk Under the EU AI Act",
+      "plain_english": "While the term 'risk' implies quantification, resulting from the combination of the probability and severity of harm, the AI Act refers to risks to fundamental rights, thereby engaging a qualitative perspective.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 994 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.08732",
+      "title": "AnchorFold: A Focus-Then-Fold Framework via Recursive Attention Propagation for Efficient Multi-Vector Visual Document Retrieval",
+      "plain_english": "We introduce AnchorFold, a training-free focus-then-fold framework for document-side index compression. On ViDoRe v1/v2, it retains 98.3% of full-index NDCG@5 on average at 5× compression, achieving near-lossless compression, and 92.4% at 20× compression.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 994 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.09023",
+      "title": "AI-AI co-creation outperforms human pairs in creative tasks",
+      "plain_english": "We argue these conclusions underestimate AI's potential because most studies do not allow iterative, multi-agent exchanges that mirror the social processes underpinning human creativity. Both AI-AI co-creation conditions consistently outperformed single-AI creation and human pairs on creativity and novelty.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #4 of 994 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.07688",
+      "one_liner": "We present IntelliAudit, a retrieval-grounded multi-agent system for IT audit evidence evaluation."
+    },
+    {
+      "arxiv_id": "2608.05656",
+      "one_liner": "To examine this apparent gap in the acceptance of human research, we conduct an expert survey (n=93) and expert interviews (n=17) with AI Safety & Ethics (AISE) researchers from Technical, Sociotechnical, Governance, and Normative…"
+    },
+    {
+      "arxiv_id": "2608.08413",
+      "one_liner": "In this paper, we present an empirical study of testing practices in LLM-based agent applications using a large corpus of mined open-source projects."
+    },
+    {
+      "arxiv_id": "2608.06375",
+      "one_liner": "We present ω-0, a latent predictive whole-body world-action model for real-world humanoid concurrent loco-manipulation."
+    },
+    {
+      "arxiv_id": "2608.08749",
+      "one_liner": "To address this, we propose OnEvoMemory, a value-guided memory module for pretrained robot policies."
+    },
+    {
+      "arxiv_id": "2608.09642",
+      "one_liner": "This study introduces the Effective Cognitive Population (ECP), a decomposable unit that weights population by capability and by the conditions under which capability is deployed, anchored to the World Bank Human Capital Index Plus (HCI+)…"
+    },
+    {
+      "arxiv_id": "2608.09225",
+      "one_liner": "We present KVGov, a governance layer addressing all three attack families' prefix-cache paths under one mechanism."
+    },
+    {
+      "arxiv_id": "2608.08940",
+      "one_liner": "We propose query-difficulty-gated fusion of reasoning views."
+    }
+  ],
+  "paper_index": {
+    "2608.07515": {
+      "title": "Bridging AI Risk Frameworks: Reconciling ISO/IEC 42001, the NIST AI Risk Management Framework, and the EU AI Act into a Uni ed Governance Taxonomy",
+      "authors": [
+        "Vinod Dhiman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07515",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.08266": {
+      "title": "On the Robustness of LLMs' Internal Representation of Code Correctness",
+      "authors": [
+        "Francisco Ribeiro",
+        "Sohaila Abdulsattar",
+        "Renata Gonzalez",
+        "Mahmoud Kassem",
+        "Sarah Nadi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08266",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.09828": {
+      "title": "Multi-Agent AI Safety as an Institutional Design Problem",
+      "authors": [
+        "Abdullah X"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09828",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.07688": {
+      "title": "IntelliAudit: Using Large Language Models to Evaluate Audit Controls",
+      "authors": [
+        "Allison Wilson",
+        "Sina Moradi Sabet",
+        "Diar Shakimov",
+        "Panteha Shahrivar",
+        "Mohammad Reza Bagheri",
+        "Dean Konenkamp",
+        "Mohammad A. Tayebi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07688",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR",
+        "cs.HC",
+        "cs.MA"
+      ]
+    },
+    "2608.07862": {
+      "title": "SurakshaEval: An Indic Safety Benchmark for Multilingual LLMs",
+      "authors": [
+        "Debopriyo Banerjee",
+        "Kapil Rajesh Kavitha",
+        "Angana Borah",
+        "Xudong Han",
+        "Yuxia Wang",
+        "Parameswari Krishnamurthy",
+        "Utkarsh Agarwal",
+        "Atharva Kulkarni",
+        "Swaran Lata",
+        "Ayush Munot",
+        "Dhruv Sahnan",
+        "Aaryamonvikram Singh",
+        "Preslav Nakov",
+        "Monojit Choudhury"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07862",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.08732": {
+      "title": "AnchorFold: A Focus-Then-Fold Framework via Recursive Attention Propagation for Efficient Multi-Vector Visual Document Retrieval",
+      "authors": [
+        "Haoyu Zuo",
+        "Yibo Yan",
+        "Xin Zou",
+        "Shuliang Liu",
+        "Yi Cao",
+        "Mingdong Ou",
+        "Xuming Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08732",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2608.09046": {
+      "title": "Measuring the Tokenization Premium: A Cost Audit for Underserved Language Communities",
+      "authors": [
+        "Avijit Roy",
+        "Proma Roy",
+        "Hrishitva Patel"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09046",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2608.09126": {
+      "title": "Subjective Multi-Bias Detection with Large Language Models",
+      "authors": [
+        "Ruiyu Li",
+        "Zhiying Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09126",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.09925": {
+      "title": "From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch",
+      "authors": [
+        "Laurens Samson",
+        "Iva Gornishka",
+        "Gossa Lô",
+        "Yuki M. Asano",
+        "Sennay Ghebreab"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09925",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.08839": {
+      "title": "SG-WAM: Text-Grounded and Spatial-aware Semantic Guidance for World-Action Models",
+      "authors": [
+        "Junjie He",
+        "Junfeng Li",
+        "Zhide Zhong",
+        "Haodong Yan",
+        "Ruixin Li",
+        "Yangyang Zheng",
+        "Jiaguan Zhu",
+        "Tianran Zhang",
+        "Yuqiao Du",
+        "Wen Chen",
+        "Shunbo Zhou",
+        "Haoang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08839",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.09885": {
+      "title": "SHE: Trajectory-driven Safety Harness Evolution for LLM Agents",
+      "authors": [
+        "Wanying Qu",
+        "Qinghua Mao",
+        "Yu Li",
+        "Jiyao Liu",
+        "Xin Zhang",
+        "Dadi Guo",
+        "Yanxu Zhu",
+        "Qingyu Liu",
+        "Leitao Yuan",
+        "Xi Lin",
+        "Shanfeng Zhu",
+        "Yanwei Fu",
+        "Jing Shao",
+        "Xia Hu",
+        "Dongrui Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09885",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2608.08261": {
+      "title": "Scout: Scalable Document Extraction via Data Similarity",
+      "authors": [
+        "Yiming Lin",
+        "Chiyu Hao",
+        "Shreya Shankar",
+        "Aditya G. Parameswaran"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08261",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.09214": {
+      "title": "AkasicDB: Demonstrating Omni RAG with a Unified Vector-Graph-Relational DBMS",
+      "authors": [
+        "Geonho Lee",
+        "Jeongho Park",
+        "Donghyoung Han",
+        "Min-Soo Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09214",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ]
+    },
+    "2608.06375": {
+      "title": "ω-0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation",
+      "authors": [
+        "Zhe Li",
+        "Zhenzhe Zhang",
+        "Yangyang Wei",
+        "Wenjie Zhang",
+        "Xichen Yuan",
+        "Peiyuan Zhi",
+        "Gen Li",
+        "Xinying Guo",
+        "Fengjie Gao",
+        "Jianfei Yang",
+        "Shanghang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06375",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.07619": {
+      "title": "GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning",
+      "authors": [
+        "Yanping Zhao",
+        "Hang Yu",
+        "Yiwei Wang",
+        "Chen Ye",
+        "Siyu Tian",
+        "Di Zhang",
+        "Qingjun Wang",
+        "Qian Chen",
+        "Junqiao Zhao",
+        "Chen Ye",
+        "Guang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07619",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.08558": {
+      "title": "Vid2WAM: Distilling Video Diffusion Priors into World Action Models",
+      "authors": [
+        "Chenhao Qiu",
+        "Ruixiang Wang",
+        "Runyi Zhao",
+        "Sixu Lin",
+        "Songen Gu",
+        "Shufeng Nan",
+        "Guiliang Liu",
+        "Kui Jia",
+        "Yanwei Fu",
+        "Simo Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08558",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.08749": {
+      "title": "OnEvoMemory: Evolving Memory through Online Robot Rollouts for Pretrained Robot Policies",
+      "authors": [
+        "Zhongxi Chen",
+        "Shenqi Zong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08749",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.09381": {
+      "title": "JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling",
+      "authors": [
+        "Yihan Lin",
+        "Jiawei He",
+        "Shifeng Bao",
+        "Chen Zhao",
+        "Yang Li",
+        "Xiaobo Wang",
+        "Yan Wang",
+        "Cheng Chi",
+        "Jing Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09381",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.04375": {
+      "title": "Large Language Models and Social Media Information Integrity: Opportunities, Challenges, and Research Directions",
+      "authors": [
+        "Junjie Xiong",
+        "Zhengyuan Jiang",
+        "Xiaoran Xu",
+        "Chi Zhang",
+        "Changjia Zhu",
+        "Ning Wang",
+        "Mingkui Wei",
+        "Zhuo Lu",
+        "Yao Liu",
+        "Lingyao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04375",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.06315": {
+      "title": "A Sound Translation from Tamarin to ProVerif: Enabling Comparative Analysis",
+      "authors": [
+        "Kevin Morio",
+        "Yavor Ivanov",
+        "Robert Künnemann"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06315",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.08131": {
+      "title": "Compositional Threat Analysis of Latent Compromise in LLM Agent Systems: The Order 66 Scenario",
+      "authors": [
+        "Satoshi Matsuoka"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08131",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.09225": {
+      "title": "Governing the KV Cache: Preventing Timing Side-Channel Leakage in Multi-Tenant LLM Inference",
+      "authors": [
+        "Tejasvi C. Addagada"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09225",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.09476": {
+      "title": "ActBench: Self-Evolving Benchmark of Behavioral Safety in Cowork Agents",
+      "authors": [
+        "Hongwei Yao",
+        "Yiming Liu",
+        "Meihui Chen",
+        "Jieling Chen",
+        "Zikun Chen",
+        "Yiling He",
+        "Wangze Ni",
+        "Cong Wang",
+        "Kui Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09476",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.09732": {
+      "title": "ColluSkill: Adversarial Cross-Skill Composition for Evading Agent Skill Scanners",
+      "authors": [
+        "Puyu Zeng",
+        "Simeng Qin",
+        "Jingzhi Li",
+        "Ju Jia",
+        "Zheli Liu",
+        "Xiaojun Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09732",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.04513": {
+      "title": "Technical Report: A Formal Semantics for Java Symbolic Evaluation using Large-Block Encoding",
+      "authors": [
+        "Soha Hussein",
+        "Stephen McCamant",
+        "Kelton OBrien",
+        "Kuen-Bang Hou",
+        "Michael Whalen",
+        "Vaibhav Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04513",
+      "categories": [
+        "cs.SC",
+        "cs.SE"
+      ]
+    },
+    "2608.08413": {
+      "title": "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
+      "authors": [
+        "Rangeet Pan",
+        "Tyler Stennett",
+        "Divya Sankar",
+        "Bridget McGinn",
+        "Alessandro Orso",
+        "Raju Pavuluri",
+        "Saurabh Sinha",
+        "Maja Vukovic"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08413",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.09072": {
+      "title": "A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents",
+      "authors": [
+        "Xin Zhou",
+        "Chun Yong Chong",
+        "Kisub Kim",
+        "Yun Peng",
+        "Rui Shu",
+        "Zihan Wu",
+        "Xu Han",
+        "Guowen Yuan",
+        "Zeyang Zhuang",
+        "Jounghoon Kim",
+        "Jeongjin Ju",
+        "Seongmin Ju",
+        "Taein Yoon",
+        "David Lo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09072",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.09799": {
+      "title": "SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories",
+      "authors": [
+        "Yangfan Wu",
+        "Haozhe Wang",
+        "Huanyu Yang",
+        "Jianmin Ji",
+        "Fangzhen Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09799",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.08940": {
+      "title": "Difficulty-Gated Fusion of Reasoning Views for Temporal Retrieval",
+      "authors": [
+        "Jamie Holdcroft",
+        "Abdelrahman Abdallah",
+        "Adam Jatowt"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08940",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.08303": {
+      "title": "Query-Only Backdoor Attacks on Self-Evolving Skills via Trajectory Poisoning",
+      "authors": [
+        "Yuyang Luo",
+        "Haoran Wang",
+        "Kai Shu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08303",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.05656": {
+      "title": "Studying People to Study AI: Expert Perspectives on the Epistemic Fit and Barriers of Human Research in AI Safety & Ethics",
+      "authors": [
+        "Jessica Y. Bo",
+        "Paula Akemi Aoyagui",
+        "Shalaleh Rismani",
+        "Dipto Das",
+        "Syed Ishtiaque Ahmed",
+        "Ashton Anderson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05656",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.07830": {
+      "title": "Hardware is an AI Ethics Problem: Expert Visions for a Sustainable and Equitable Semiconductor Industry",
+      "authors": [
+        "Naira Paola Arnez-Jordan",
+        "Chiara Ullstein",
+        "Michel Hohendanner",
+        "Jens Grossklags",
+        "Lorenzo Servadei",
+        "Alejandro Merino-Madrid",
+        "Orestis Papakyriakopoulos"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07830",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.08022": {
+      "title": "Legal Responsibilities Using Autonomous Agents For Artificial Intelligence",
+      "authors": [
+        "Mark Burgess"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08022",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.09023": {
+      "title": "AI-AI co-creation outperforms human pairs in creative tasks",
+      "authors": [
+        "Yingyue Luna Luan",
+        "Luning Sun",
+        "Yeun Joon Kim",
+        "Jindong Wang",
+        "Xing Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09023",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.09642": {
+      "title": "Beyond headcount and human capital: The Effective Cognitive Population as a decomposable capacity unit for AI-era planning",
+      "authors": [
+        "Kwan Soo Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09642",
+      "categories": [
+        "econ.GN",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2608.08601": {
+      "title": "Unaccountable Delegation, Fading Skills: Mapping the Risks of Workplace AI Agents",
+      "authors": [
+        "Gabriele La Malfa",
+        "Lakmal Meegahapola",
+        "Edyta Bogucka",
+        "Jie M. Zhang",
+        "Michael Luck",
+        "Elizabeth Black",
+        "Daniele Quercia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08601",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.08564": {
+      "title": "Qualifying and Quantifying Risk Under the EU AI Act",
+      "authors": [
+        "Gustavo Gil Gasiola",
+        "Sarah H. Cen",
+        "Frederike Zufall"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08564",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.08447": {
+      "title": "Hidden Language Consistency Phenomena in Reasoning LLMs",
+      "authors": [
+        "Muhammad Ali Shafique",
+        "Kelly Marchisio"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08447",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.09516": {
+      "title": "HarnessWAM: Bridging Prediction and Deliberation in World Action Models",
+      "authors": [
+        "Zhaopeng Gu",
+        "Bingke Zhu",
+        "Tianxi Lin",
+        "Guibo Zhu",
+        "Yingying Chen",
+        "Kai Wang",
+        "Tingyu Yuan",
+        "Fan Yang",
+        "Chaoyang Zhao",
+        "Zhaowen Li",
+        "Peng Su",
+        "Jinqiao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09516",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.08793": {
+      "title": "Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding Agents",
+      "authors": [
+        "Xueping Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08793",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.08408": {
+      "title": "Abstracted Away: Resisting Alienation and Ungrounded Abstraction in AI Research Communities",
+      "authors": [
+        "Vyoma Raman",
+        "Isabel O. Gallegos",
+        "Neha Srivathsa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08408",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.09567": {
+      "title": "From Runnable to Verifiable: An Independent Reproducibility Study of LLM/Agent-Driven Vulnerability Validation Artifacts",
+      "authors": [
+        "Bo Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09567",
+      "categories": [
+        "cs.CR"
+      ]
+    }
+  }
+}

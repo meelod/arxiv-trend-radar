@@ -150,14 +150,14 @@
     "2606.20014": {
       "title": "Hierarchical Control in Multi-Agent Games: LLM-based Planning and RL Execution",
       "authors": [
-        "Jannik HÃ¶sch",
+        "Jannik Hösch",
         "Alessandro Sestini",
         "Florian Fuchs",
         "Amir Baghi",
         "Joakim Bergdahl",
         "Konrad Tollmar",
         "Jean-Philippe Barrette-LaPierre",
-        "Linus GisslÃ©n"
+        "Linus Gisslén"
       ],
       "abs": "https://arxiv.org/abs/2606.20014",
       "categories": [
@@ -425,7 +425,7 @@
     "2605.09708": {
       "title": "Metal-Sci: A Scientific Compute Benchmark for Evolutionary LLM Kernel Search on Apple Silicon",
       "authors": [
-        "VÃ­ctor Gallego"
+        "Víctor Gallego"
       ],
       "abs": "https://arxiv.org/abs/2605.09708",
       "categories": [

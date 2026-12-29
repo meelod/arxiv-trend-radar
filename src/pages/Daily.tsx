@@ -57,7 +57,8 @@ export default function Daily() {
   const old = writtenByLLM(briefing.model);
   const index = briefing.paper_index;
   const show = (id: string) => !(hideRead && isRead(id));
-  const policyToday = policy.filter((p) => p.date === briefing.date).sort((a, b) => b.score - a.score);
+  const picked = new Set(briefing.top_picks.map((p) => p.arxiv_id));
+  const policyToday = policy.filter((p) => p.date === briefing.date && !picked.has(p.id)).sort((a, b) => b.score - a.score);
 
   return (
     <div className="space-y-12">
@@ -88,7 +89,7 @@ export default function Daily() {
                 authors={index[p.arxiv_id]?.authors}
                 categories={index[p.arxiv_id]?.categories}
                 summary={p.plain_english || p.why_it_matters}
-                notes={[old && p.plain_english ? p.why_it_matters : null]}
+                notes={[p.interest ? `Picked for ${p.interest}` : old && p.plain_english ? p.why_it_matters : null]}
                 date={briefing.date}
               />
             ))}
@@ -99,7 +100,7 @@ export default function Daily() {
       {policyToday.length > 0 && (
         <section>
           <SectionHead title="AI policy">
-            <Link to="/topics/ai-policy" className={`${link} text-[14px] shrink-0`}>{policyToday.length > POLICY_SHOWN ? `All ${policyToday.length} and earlier` : 'Earlier papers'}</Link>
+            <Link to="/topics/ai-policy" className={`${link} text-[14px] shrink-0`}>{policyToday.length > POLICY_SHOWN ? 'See them all' : 'Earlier papers'}</Link>
           </SectionHead>
           <PaperList>
             {policyToday.filter((p) => show(p.id)).slice(0, POLICY_SHOWN).map((p) => (

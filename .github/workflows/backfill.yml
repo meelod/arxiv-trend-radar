@@ -69,8 +69,6 @@ jobs:
         run: python pipeline/embed.py --since "$FROM_DATE"
 
       - name: Write missing briefings
-        env:
-          INTERESTS: ${{ secrets.INTERESTS }}
         run: python pipeline/daily_brief.py --since "$FROM_DATE"
 
       - name: Update topics

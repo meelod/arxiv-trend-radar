@@ -1,0 +1,859 @@
+{
+  "date": "2026-09-25",
+  "paper_count": 690,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "690 new papers, with concentrated work on action generation and reinforcement learning",
+  "executive_overview": "690 papers were announced across 45 primary categories, led by cs.LG (119), cs.CV (111) and cs.CL (87). The other concentrated groups today are speech recognition and character error rate and contact-rich manipulation and tactile sensing. The closest match to the listed interests is “Unsnarling the Red Tape: Computational Infrastructure for Regulatory Systems”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Action generation and reinforcement learning",
+      "summary": "45 papers. Distinctive terms: action generation, reinforcement learning, manipulation, robotic, success. Closest to the center of the group: Online Sim-to-Real Adaptation via Closed-Loop System Modeling (2609.28878): “We propose OSRAM (Online Sim-to-Real Adaptation via Closed-Loop System Modeling), a framework that instead adapts the reference commands provided to an existing controller.” Faster Visuomotor Policy Learning on Action Manifolds via Riemannian MeanFlow (2609.30127): “Here, we present Riemannian MeanFlow Policy (RMFP), which learns the conditioned flow map of the probability path on the robot action manifold.”",
+      "paper_ids": [
+        "2609.28878",
+        "2609.30127",
+        "2609.29669",
+        "2609.30213",
+        "2609.29490",
+        "2609.29000"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Speech recognition and character error rate",
+      "summary": "32 papers. Distinctive terms: speech recognition, character error rate, audio, speaker, corpus. Closest to the center of the group: VietPrism: A large-scale Vietnamese speech and deepfake corpus with diverse dialects and… (2609.30005): “We introduce VietPrism, an open, multi-domain corpus that brings these dimensions together at scale: 993.4 hours and 403,941 bona fide utterances from 1,262 verified speakers across 8,388 real-world videos.” Temporal Taxation Compounds Under Post-Training Compression of Whisper Models (2609.28739): “We ask whether post-training weight compression, which alters model weights rather than the audio signal or its feature representation, redistributes error burden across demographic groups.”",
+      "paper_ids": [
+        "2609.30005",
+        "2609.28739",
+        "2609.29123",
+        "2609.28727",
+        "2609.28758",
+        "2609.29448"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Contact-rich manipulation and tactile sensing",
+      "summary": "24 papers. Distinctive terms: contact-rich manipulation, tactile sensing, success, simulation, motion. Closest to the center of the group: Body-Grounded Replanning for Physically Adaptive Manipulation (2609.30024): “We propose body-grounded high-level replanning, which uses internal physical state to adapt manipulation strategies during execution.” CALM: Current Aligned Link Manipulation for Single Arm Oversized Object Lifting (2609.29017): “To address these challenges, we propose Current-Aligned Link Manipulation, a framework for learning long-horizon contact-rich manipulation using motor current as joint load related feedback.”",
+      "paper_ids": [
+        "2609.30024",
+        "2609.29017",
+        "2609.29760",
+        "2609.29091",
+        "2609.30082",
+        "2609.29822"
+      ],
+      "size": 24
+    },
+    {
+      "name": "Medical image and drug discovery",
+      "summary": "36 papers. Distinctive terms: medical image, drug discovery, segmentation, classification, clinical. Closest to the center of the group: SAMI3D-DW: Interactive Segmentation of Any 3D Medical Images (2609.25743): “We present SAMI3D-DW V1 (hereafter SAMI3D-DW), an interactive 3D segmentation model trained on Deepwise's large-scale proprietary medical image datasets.” Integrating Local Detail and Global Context: A Dual-Input Multi-Task Learning Framework… (2609.28732): “To address the limitations of existing single-view models, we present a dual-input, multi-task learning framework that, to our knowledge, is the first to apply bidirectional cross-modal attention between a lesion crop and the full radiograph for joint…”",
+      "paper_ids": [
+        "2609.25743",
+        "2609.28732",
+        "2609.30223",
+        "2609.29726",
+        "2609.29156",
+        "2609.28590"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Object detection and GPU memory",
+      "summary": "40 papers. Distinctive terms: object detection, GPU memory, LiDAR, frames, geometric. Closest to the center of the group: M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis (2609.30056): “We present M3GD, a Camera--LiDAR multimodal representation for generative NVS that composes independently pretrained 2D image and 3D point-cloud foundation models without separately pretraining a cross-modal translator.” TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations (2609.30222): “We introduce TrackEverything, a 3D point tracker that breaks this trade-off by representing videos as persistent 3D scene tracks in world coordinates.”",
+      "paper_ids": [
+        "2609.30056",
+        "2609.30222",
+        "2609.29224",
+        "2609.28931",
+        "2609.28976",
+        "2609.29235"
+      ],
+      "size": 40
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.28482",
+      "title": "Unsnarling the Red Tape: Computational Infrastructure for Regulatory Systems",
+      "plain_english": "This paper argues that computational approaches--including knowledge representation, artificial intelligence, natural-language processing, and cryptography--can help reduce forms of regulatory \"red tape\" by improving efficiency, transparency, and institutional responsiveness.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 690 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.29701",
+      "title": "Multi-Agent Debate for Explainable Trading: Reasoning, Consensus, and Performance in Simulated Markets",
+      "plain_english": "We investigate this question using a multi-agent debate framework for portfolio allocation in historical market simulations, where specialized agents propose, critique, and revise investment decisions. Structured prompting increases measured reasoning quality from about 0.72 to 0.84 (+17.7%, Cohen's d about 2.0), but these gains do not consistently translate into higher returns.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 690 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.29455",
+      "title": "A Systematic Multi-Domain Evaluation of Document Retrievers",
+      "plain_english": "To address this gap, we conduct a large-scale empirical evaluation of document retrievers, covering three families (sparse, dense, and expansion-based) and evaluating 33 retrievers across seven IR datasets, analyzing retrieval quality, runtime, and failure points. Among sparse retrievers, we find that SPLADE-v3 rivals the top-performing approach despite much lower latency, and even achieves top scores on MS MARCO.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 690 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.29345",
+      "title": "The Last Human Gate: Forward Deployed Engineering for Governance Automation",
+      "plain_english": "We develop a task-substitution framework for Digital Governance Frameworks (DGF), treating each gate as an executable contract. Gemini 3.8 Flash, GPT-5.6 Luna, and DeepSeek v4.1 Flash achieve strict gate success of 94.98%, 83.29%, and 74.18%; complete-route success is 76.92%, 42.33%, and 24.67%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 690 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.29689",
+      "title": "Mapping the Authorized Boundary: A Comparative Policy-Vignette Study of Generative AI Governance in Australian Higher Education",
+      "plain_english": "We analyzed binding instruments (Layer A) separately from the full official environment (Layer B), then classified each combination as clearly permitted, permitted with conditions, potential policy breach, clearly prohibited, or indeterminate. Overall agreement reached 57.3% (unweighted Cohen's kappa = 0.395; bootstrap 95% CI [0.244, 0.539]).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 690 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.30058",
+      "title": "Can Labor Markets Function in the Age of AI? The Evaluation Bottleneck in Hiring",
+      "plain_english": "We study this tradeoff in a hiring market where applicants differ in experience and latent match quality and firms use noisy application materials to decide whom to screen. Our results show how AI can shift the central friction in hiring from submitting applications to obtaining credible evaluation, creating entry barriers for high-fit workers without prior experience.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 690 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.29108",
+      "title": "Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints",
+      "plain_english": "This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID II, MiFIR, and EMIR.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 690 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.30010",
+      "title": "Quantifying AI impact in energy transitions: The Energy Justice Impact Assessment (EJIA) framework",
+      "plain_english": "This paper addresses that gap through a systematic review of AI impact assessment approaches, followed by the development of a new framework. Reviewing 26 peer-reviewed frameworks using PRISMA methodology, we find that most address a single impact dimension, only three provide quantifiable indicators, and although 21 reference justice implications, only two operationalize justice-relevant constructs through measurable indicators.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 690 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.28693",
+      "one_liner": "We introduce skilder, a framework that packages capabilities into roles: bundles of skills, tools, and instructions, together with the limits that bound them."
+    },
+    {
+      "arxiv_id": "2609.29547",
+      "one_liner": "Using a 63-artifact audit, we examine its public visibility across 46 research papers and 17 engineering, documentation, security, and governance sources."
+    },
+    {
+      "arxiv_id": "2609.30092",
+      "one_liner": "In this work, we introduce Self-Adaptive VLA, a novel post-training recipe that enables the policy to iteratively adapt to deployment-time hardware shifts leveraging its own rollouts as context."
+    },
+    {
+      "arxiv_id": "2609.29370",
+      "one_liner": "This paper presents an application of LLMs as \"AI respondents\" for generating structured survey responses from policy texts."
+    },
+    {
+      "arxiv_id": "2609.29571",
+      "one_liner": "We present SPECTRA-GOV, a Tri-Layer Adaptive Governance Architecture (TLAGA) connecting international treaty coordination, national adaptive licensing, and real-time enforcement."
+    },
+    {
+      "arxiv_id": "2609.29649",
+      "one_liner": "State-of-the-art dense encoders and agentic search pipelines built around frontier language models exhibit a large first-stage bottleneck on these tasks, while the same language models reliably verify relevance when shown candidates."
+    },
+    {
+      "arxiv_id": "2609.29000",
+      "one_liner": "To effectively exploit such experience, we propose Predictive Action Chunk Learning (PACL)."
+    },
+    {
+      "arxiv_id": "2609.29015",
+      "one_liner": "We introduce MeshHeal, a fully decentralized self-healing framework that couples ability-matched peer review across two timescales."
+    }
+  ],
+  "paper_index": {
+    "2609.28482": {
+      "title": "Unsnarling the Red Tape: Computational Infrastructure for Regulatory Systems",
+      "authors": [
+        "Vinay K. Chaudhri",
+        "Henry F. Korth",
+        "Patrick A. McLaughlin",
+        "Leora Morgenstern",
+        "Jaromir Savelka",
+        "Wee Kee Toh",
+        "Helen Wright"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28482",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2609.29490": {
+      "title": "RoboLDA: A Probabilistic Generative Model for Uncovering Embodied Hierarchical Structures in Voxel-based Soft Robots",
+      "authors": [
+        "Junru Song",
+        "Yang Yang",
+        "Jingdan Shi",
+        "Guozhen Li",
+        "Weien Zhou",
+        "Ying Wen",
+        "Feifei Wang",
+        "Wen Yao",
+        "Tingsong Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29490",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.29669": {
+      "title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+      "authors": [
+        "Gaytri Jena",
+        "Kapil Wanaskar",
+        "Vinija Jain",
+        "Aman Chadha",
+        "Vasu Sharma",
+        "Amitava Das"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29669",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.29571": {
+      "title": "From Spectrum Regulation to Computational Enforcement: An Auditable Governance Architecture for Adaptive Spectrum Sharing",
+      "authors": [
+        "Navaneetha Krishnan Kamalakannan",
+        "Harinisri Velmurugan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29571",
+      "categories": [
+        "cs.CR",
+        "cs.IT",
+        "cs.NI",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2609.29547": {
+      "title": "When Agents Act Unwatched: The Reduced-Supervision Paradox in Agentic AI",
+      "authors": [
+        "Hanjing Shi",
+        "Dominic DiFranzo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29547",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.29689": {
+      "title": "Mapping the Authorized Boundary: A Comparative Policy-Vignette Study of Generative AI Governance in Australian Higher Education",
+      "authors": [
+        "Biranchi Poudyal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29689",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.29701": {
+      "title": "Multi-Agent Debate for Explainable Trading: Reasoning, Consensus, and Performance in Simulated Markets",
+      "authors": [
+        "Juli Huang",
+        "Alanood Alrassan",
+        "Deveen Harischandra",
+        "Theodore Wu",
+        "Veljko Skarich",
+        "Matthew Hayes"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29701",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2609.28758": {
+      "title": "BiMamba2 Masked Discrete-Unit Prediction for Multilingual Speech Representation for Unsupervised Speech in the Wild Challenge",
+      "authors": [
+        "Prakriti Subedi",
+        "Howard Prioleau",
+        "Saurav K Aryal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28758",
+      "categories": [
+        "cs.SD",
+        "cs.CL"
+      ]
+    },
+    "2609.28590": {
+      "title": "TAM-Chain: Multi-Scale Thyroid Cytology Classification via Absorbing Markov Chains and Shannon Entropy Uncertainty Quantification for False-Negative Suppression and Domain-Shift Adaptation",
+      "authors": [
+        "Hai Pham Ngoc"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28590",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2609.29000": {
+      "title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+      "authors": [
+        "Yangang Ren",
+        "Yujie Yan",
+        "Zirui Li",
+        "Jiaming Guo",
+        "Di Zeng",
+        "Ji Tao",
+        "Lan Yu",
+        "Xuesong Tian",
+        "Chen Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29000",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.28727": {
+      "title": "PTC-Bias: Phoneme-Level Temporal Competition for Bias Retrieval and Post-Decoding Correction in Speech LLMs",
+      "authors": [
+        "Zhiqi Ai",
+        "Han Cheng",
+        "Shiyi Mu",
+        "Yongjin Zhou",
+        "Shugong Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28727",
+      "categories": [
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2609.28739": {
+      "title": "Temporal Taxation Compounds Under Post-Training Compression of Whisper Models",
+      "authors": [
+        "Srishti Ginjala",
+        "Eric Fosler-Lussier",
+        "Christopher W. Myers",
+        "Srinivasan Parthasarathy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28739",
+      "categories": [
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2609.29015": {
+      "title": "MeshHeal: Two-Timescale Self-Healing for Gray Failures in Decentralized LLM Agent Networks",
+      "authors": [
+        "Keru Chen",
+        "Sen Lin",
+        "Yingbin Liang",
+        "Nathaniel D. Bastian",
+        "Shaofeng Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29015",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DC"
+      ]
+    },
+    "2609.29123": {
+      "title": "Accent Analogy Guidance: More Speaker Similarity at Equal Accent in Cross-Lingual Voice Cloning",
+      "authors": [
+        "Yoomee Cho",
+        "Jisun Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29123",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2609.29370": {
+      "title": "From Policy Documents to Structured Survey Responses: Evaluating Large Language Models for Policy Monitoring",
+      "authors": [
+        "Carolyn Cole",
+        "Matthias Deschryvere",
+        "Toqeer Ehsan",
+        "Arash Hajikhani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29370",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.29448": {
+      "title": "YODAS v3: Over 1 Million Hours of High-Bandwidth, Stereophonic, Multilingual Speech",
+      "authors": [
+        "William Chen",
+        "Shinnosuke Takamichi",
+        "Sayaka Shiota",
+        "Satoru Fukayama",
+        "Samuele Cornell",
+        "Shinji Watanabe"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29448",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.30005": {
+      "title": "VietPrism: A large-scale Vietnamese speech and deepfake corpus with diverse dialects and code-switching",
+      "authors": [
+        "Minh Hoang",
+        "Thai Le"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30005",
+      "categories": [
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2609.25743": {
+      "title": "SAMI3D-DW: Interactive Segmentation of Any 3D Medical Images",
+      "authors": [
+        "Ping Gong",
+        "Shiyuan Su",
+        "Fandong Zhang",
+        "Xinchen Han",
+        "Haowei Sun",
+        "Yiming Li",
+        "Yizhou Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.25743",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.28732": {
+      "title": "Integrating Local Detail and Global Context: A Dual-Input Multi-Task Learning Framework for Bone Tumor Diagnosis",
+      "authors": [
+        "S. M. Nasif Uddin",
+        "Rusab Sarmun",
+        "Muhammad E. H. Chowdhury",
+        "Adam Mushtak",
+        "Israa Al-Hashimi",
+        "Sohaib Bassam Zoghoul"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28732",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.28931": {
+      "title": "HelloWorld: Towards Practical Applications of Generative Driving World Models",
+      "authors": [
+        "Fan Lu",
+        "Hanshi Wang",
+        "Zijing Wang",
+        "Quan Feng",
+        "Zhi Wang",
+        "Shijie Chen",
+        "Xianming Zeng",
+        "Yujian Zhang",
+        "Jiazhe Wang",
+        "Xin Zha",
+        "Kai Wang",
+        "Zhijie Zhao",
+        "Lin Zhu",
+        "Tianyi Yang",
+        "Yucheng Xu",
+        "Tao Ji",
+        "Haodong Zhang",
+        "Zhipeng Zhang",
+        "Peixi Peng",
+        "Guang Chen",
+        "Xingliang Liu",
+        "Lei Yang",
+        "Jianyun Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28931",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.29156": {
+      "title": "Med-AR: Autoregressive Vision-Language Pretraining for Long-Tailed Chest X-Ray Classification and Uncertainty-Aware Evaluation",
+      "authors": [
+        "Janhavi Prabhu",
+        "Sahil",
+        "Akshay V",
+        "Shivam Shukla",
+        "Manoj Tadepalli",
+        "Preetham Putha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29156",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.29224": {
+      "title": "FounRef: Robust, Structure-Preserving, and Fast Metric Refinement of Frozen Monocular Foundation Priors with Sparse Anchors",
+      "authors": [
+        "Dan Halperin",
+        "Mirko Mählisch"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29224",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.29235": {
+      "title": "SARFusion: Scene-Aware Routing Fusion for Robust Camera-LiDAR 3D Object Detection",
+      "authors": [
+        "Yuting Zhao",
+        "Ziyi Zheng",
+        "Shuxiao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29235",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.29726": {
+      "title": "A Multimodal Dataset for Survival Prediction in Resected Pancreatic Ductal Adenocarcinoma",
+      "authors": [
+        "Anh-Tien Nguyen",
+        "Mawuko Tettey",
+        "Jacqueline Michelle Metsch",
+        "Teresa Zimmer",
+        "Niklas Ullrich",
+        "Mario Duker",
+        "Sandra Rungeling",
+        "Kirsten Reuter-Jessen",
+        "Tessa Rosenthal",
+        "Lena-Christin Conradi",
+        "Michael Ghadimi",
+        "Alexander Konig",
+        "Elisabeth Hessmann",
+        "Volker Ellenrieder",
+        "Philipp Strobel",
+        "Hanibal Bohnenberger",
+        "Anne-Christin Hauschild"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29726",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.30056": {
+      "title": "M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis",
+      "authors": [
+        "Yang Zhou",
+        "Jiuhong Xiao",
+        "Shizhao Ye",
+        "Long Quang",
+        "Carlos Nieto-Granda",
+        "Giuseppe Loianno"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30056",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.30092": {
+      "title": "Self-Adaptive VLA for Robust Robot Deployment",
+      "authors": [
+        "Hongxin Zhang",
+        "Chunru Lin",
+        "Tsun-Hsuan Wang",
+        "Zhenjia Xu",
+        "Chuang Gan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30092",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.30222": {
+      "title": "TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations",
+      "authors": [
+        "Ayush Jain",
+        "Sreeharsha Paruchuri",
+        "Ishita Gupta",
+        "Fan Zhang",
+        "Tanner Schmidt",
+        "Jakob Engel",
+        "Katerina Fragkiadaki",
+        "Adam W. Harley"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30222",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2609.28878": {
+      "title": "Online Sim-to-Real Adaptation via Closed-Loop System Modeling",
+      "authors": [
+        "Yuhao Huang",
+        "Samuel A. Moore",
+        "Boyuan Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28878",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28976": {
+      "title": "ReVNM: Learning-Based Visual Navigation from a Remote Camera",
+      "authors": [
+        "Michikuni Eguchi",
+        "Kohei Honda",
+        "Masafumi Endo",
+        "Yasuhiro Yoshimura",
+        "Ryo Yonetani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28976",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.29017": {
+      "title": "CALM: Current Aligned Link Manipulation for Single Arm Oversized Object Lifting",
+      "authors": [
+        "Jun Hu",
+        "Sihan Chen",
+        "Kosta Jovanovic",
+        "David Navarro-Alarcon",
+        "Xueqian Wang",
+        "Jia Pan",
+        "Peng Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29017",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.29091": {
+      "title": "From Passive Execution to Active Exploration: Agentic Embodied Manipulation in Realistic Environments",
+      "authors": [
+        "Shilin Ma",
+        "Chubin Zhang",
+        "Xulong Bai",
+        "Zifeng Gao",
+        "Shiyi Zhang",
+        "Yansong Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29091",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.29822": {
+      "title": "Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning",
+      "authors": [
+        "Tomohiro Motoda",
+        "Masaki Murooka",
+        "Keisuke Shirai",
+        "Hanbit Oh",
+        "Ryoichi Nakajo",
+        "Shotaro Miwa",
+        "Roman Mykhailyshyn",
+        "Hugo Duarte",
+        "Yukiyasu Domae"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29822",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30024": {
+      "title": "Body-Grounded Replanning for Physically Adaptive Manipulation",
+      "authors": [
+        "Namiko Saito",
+        "Hiroshi Kera"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30024",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30082": {
+      "title": "Real-Time Force Regulation for Whole-Hand Dexterous Grasping",
+      "authors": [
+        "Sang Min Kim",
+        "Alexander Alexiev",
+        "Tzu-Yuan Lin",
+        "Sangbae Kim",
+        "Young Min Kim",
+        "Yonghyeon Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30082",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.30127": {
+      "title": "Faster Visuomotor Policy Learning on Action Manifolds via Riemannian MeanFlow",
+      "authors": [
+        "S. Talha Bukhari",
+        "Austin Garrett",
+        "Yi Wei",
+        "Ruiqi Ni",
+        "Zachary Kingston",
+        "Aniket Bera"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30127",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30213": {
+      "title": "ReVAMP: Vector-Accelerated Motion Planning for Kinematically-Constrained Systems via Reparameterization",
+      "authors": [
+        "Shrutheesh R. Iyer",
+        "Thomas Cohn",
+        "Zachary Kingston"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30213",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28693": {
+      "title": "Progressive Skill Discovery as Access Control for Tool-Using LLM Agents: Structural Governance through Role-Scoped Capability Delivery",
+      "authors": [
+        "Michael Stettler",
+        "Benjamin Girardet",
+        "Jonas Canton",
+        "Nicolas Corod"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28693",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.MA",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.29345": {
+      "title": "The Last Human Gate: Forward Deployed Engineering for Governance Automation",
+      "authors": [
+        "Jeremy Canale"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29345",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2609.29455": {
+      "title": "A Systematic Multi-Domain Evaluation of Document Retrievers",
+      "authors": [
+        "Valentin Velev",
+        "Andreas Spitz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29455",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.29649": {
+      "title": "OBLIQ-IR: Training a Dense Retriever for Oblique Queries",
+      "authors": [
+        "Mahmoud Abdalla",
+        "Abdelrahman Abdallah",
+        "Shaimaa Sedek",
+        "Adam Jatowt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29649",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.30010": {
+      "title": "Quantifying AI impact in energy transitions: The Energy Justice Impact Assessment (EJIA) framework",
+      "authors": [
+        "Emily Bringmann",
+        "Florian Kutzner",
+        "Bianca Weber",
+        "Celina Kacperski"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30010",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.30058": {
+      "title": "Can Labor Markets Function in the Age of AI? The Evaluation Bottleneck in Hiring",
+      "authors": [
+        "Itai Ashlagi",
+        "Ramesh Johari",
+        "Jon Kleinberg",
+        "Anushka Murthy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30058",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.CY",
+        "econ.TH"
+      ]
+    },
+    "2609.29108": {
+      "title": "Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints",
+      "authors": [
+        "Walter Kurz",
+        "Wojtek Stricker"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29108",
+      "categories": [
+        "cs.AI",
+        "cs.SY",
+        "eess.SY",
+        "q-fin.GN",
+        "q-fin.TR"
+      ]
+    },
+    "2609.29760": {
+      "title": "PolyUMI: Accessible Visual-Tactile-Audio Data Collection for Object Inference and Manipulation",
+      "authors": [
+        "Conor W. Hayes",
+        "Rickmer Krohn",
+        "Aravind Ramaswami",
+        "Anunth Ramaswami",
+        "Nils Dengler",
+        "Kevin M. Lynch",
+        "J. Edward Colgate",
+        "Georgia Chalvatzaki",
+        "Matthew L. Elwin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.29760",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30223": {
+      "title": "UnionCE: Union-Based Cross-Entropy for 3D Instance-Aware Medical Segmentation",
+      "authors": [
+        "Luc Bouteille",
+        "Frederic Jonske",
+        "Jens Kleesiek",
+        "Alexander Jaus"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30223",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

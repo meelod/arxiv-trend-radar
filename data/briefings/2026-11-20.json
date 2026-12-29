@@ -1,0 +1,874 @@
+{
+  "date": "2026-11-20",
+  "paper_count": 676,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "676 new papers, with concentrated work on robotic manipulation and test-time adaptation",
+  "executive_overview": "676 papers were announced across 43 primary categories, led by cs.CV (179), cs.LG (119) and cs.RO (81). The other concentrated groups today are Gaussian Splatting and generative image and open-weight LLMs and question answering. The closest match to the listed interests is “Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and test-time adaptation",
+      "summary": "45 papers. Distinctive terms: robotic manipulation, test-time adaptation, success, vision-language-action, VLA. Closest to the center of the group: Learning to Move from and for Manipulation Policies: Spatializing Latent Action… (2611.25366): “To address these challenges, we propose Learning to Move from and for Manipulation Policies (M4M), a framework that learns manipulation-aware mobility directly from pretrained manipulation policies.” CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via… (2611.23803): “To address this challenge, we propose CoT-WAM, a jointly trained WAM-VLM framework.”",
+      "paper_ids": [
+        "2611.25366",
+        "2611.23803",
+        "2611.25251",
+        "2611.26596",
+        "2611.25589",
+        "2611.25243"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Gaussian Splatting and generative image",
+      "summary": "42 papers. Distinctive terms: Gaussian Splatting, generative image, scene, reconstruction, appearance. Closest to the center of the group: VideoRNG: Relightable Neural Gaussians from Generative Video Models (2611.25338): “We introduce VideoRNG, a two-stage method that generates complete, relightable 3D assets from a text prompt or a single image without prescribing a mesh or analytic material model.” Multi-View Relighting with Mergeable Radiance Fields (2611.25523): “We propose MergeableRF, a method for radiance field relighting through model parameter merging.”",
+      "paper_ids": [
+        "2611.25338",
+        "2611.25523",
+        "2611.25340",
+        "2611.25113",
+        "2611.25930",
+        "2611.25414"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Open-weight LLMs and question answering",
+      "summary": "51 papers. Distinctive terms: open-weight LLMs, question answering, answer, know, fixed. Closest to the center of the group: Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges (2611.25588): “To quantify this, we propose a scale-reversal probe that inverts score anchors without altering evaluation criteria.” Anchor and Check: Deterministic Cross-Prompt, Cross-Model Reconciliation for Auditable… (2611.25818): “We study a small, fully specified reconciliation contract: commit the target model's greedy answer (the anchor), draw one or two greedy checks that reach the answer by a different route (an alternate prompt, or a model from another family), and let a pure…”",
+      "paper_ids": [
+        "2611.25588",
+        "2611.25818",
+        "2611.26073",
+        "2611.25361",
+        "2611.25314",
+        "2611.26584"
+      ],
+      "size": 51
+    },
+    {
+      "name": "LLM Agents and programs",
+      "summary": "35 papers. Distinctive terms: LLM Agents, programs, verified, attack, unauthorized. Closest to the center of the group: ChainAgent: Automated Chainable Vulnerability Discovery in PHP Web Applications (2611.25412): “We present ChainAgent, a goal-directed LLM-agent framework that jointly discovers exploit-chain components and their capability dependencies in source code.” Hardening JavaScript Programs against LLM-Based Vulnerability Detection (2611.25718): “To mitigate this emerging threat, we present AntiAgent, a defense that lets developers harden their programs against such detection agents.”",
+      "paper_ids": [
+        "2611.25412",
+        "2611.25718",
+        "2611.26601",
+        "2611.26553",
+        "2611.25470",
+        "2611.26131"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Closed-loop and execution",
+      "summary": "27 papers. Distinctive terms: closed-loop, execution, episodes, embodied, success. Closest to the center of the group: Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and… (2611.26444): “We introduce Mind2Act World, a diagnostic benchmark of 30 simulated manipulation tasks from five real-world application domains.” Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy… (2611.26046): “We present AgenticTask, an agent-based framework that expands existing task collections under human intent.”",
+      "paper_ids": [
+        "2611.26444",
+        "2611.26046",
+        "2611.26341",
+        "2611.26376",
+        "2611.26613",
+        "2611.25005"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.25985",
+      "title": "Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)",
+      "plain_english": "Agent communication and authentication protocols, principally the Model Context Protocol and the Agent2Agent Protocol, are maturing quickly, but maturity at the protocol layer does not produce legal legibility at the governance layer.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 676 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.25585",
+      "title": "AI-Driven Transformation of Digital Platform Work: A Task-Based Model for Measuring Labour Disruption and Vulnerability, with Early Evidence from Online Freelancing in Kenya",
+      "plain_english": "This article introduces a task-based framework that distinguishes AI-driven disruption, defined as the extent of change in how work is performed, from livelihood vulnerability associated with that change.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 676 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.25269",
+      "title": "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues",
+      "plain_english": "This paper leverages the concept of help-seeking behaviour to investigate whether and how AI usage shapes colleague relationships.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 676 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.25263",
+      "title": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
+      "plain_english": "Here we investigate these effects through a longitudinal deactivation experiment with active ChatGPT users (N=625), in which participants were randomly assigned to abstain from using AI assistants for either fourteen days (treatment) or one day (control). Participants used AI predominantly for instrumental purposes, with 84.7% reporting productivity as their most frequent use case.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 676 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.25251",
+      "title": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
+      "plain_english": "We present WEVO, a teleoperation-free framework for post-training a whole-body humanoid VLA in an action-conditioned video world model (WM). Across three real robot tasks, play data improves every evaluated WM metric and downstream policy success; video WM RL raises mean success from 23.3% to 75.0%, compared with 48.3% for real robot RL.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 676 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.25433",
+      "title": "RoCoKV: Accelerating LLM Inference Serving through Uncertainty and Redundancy Aware KV Cache Compression",
+      "plain_english": "We propose RoCoKV, a KV cache compression method designed for large reasoning models. For DeepSeek-R1-Distill-Llama-8B in vLLM, RoCoKV achieves a 1.27X speedup and 38% higher throughput on AIME25, the most challenging evaluated reasoning benchmark, and a 1.43X speedup and 45% higher throughput on the long synthetic benchmark, compared with Full-KV.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 676 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.24133",
+      "title": "Evaluating LIM Trading Agents: A Critical Review of Backtesting Validity and Reporting Practices",
+      "plain_english": "We identify six common threats to validity in LLM investment evaluations and apply them to 18 published studies. Across 108 assessments, we find substantial gaps in reporting.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 676 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.25870",
+      "title": "X Hedging: towards an eXplainable artificial intelligence option Hedging framework",
+      "plain_english": "We propose X Hedging, an alternative to the Deep Hedging framework that addresses computational and explainability limitations of neural-network-based hedging strategies. In controlled experiments, X Hedging achieves performance comparable to Deep Hedging while offering greater user-centered explainability, improved computational efficiency, and substantially higher robustness when training data are limited.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 676 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.25762",
+      "one_liner": "We characterize its effect on institutional expenditure in a Bayesian quantity game with avoidable activation and uniform-price terminal completion."
+    },
+    {
+      "arxiv_id": "2611.26609",
+      "one_liner": "Beyond these theoretical results, we design a beam predictor using features inspired by fine-grained analysis of ABS, trained via a constrained objective that minimizes mean distance computations subject to a target recall."
+    },
+    {
+      "arxiv_id": "2611.25202",
+      "one_liner": "Drone swarms coordinated with human operators, known as human-swarm teaming, provide a productive case to review the field of crisis governance."
+    },
+    {
+      "arxiv_id": "2611.26030",
+      "one_liner": "We investigate a complementary question: When can a policy that is Pareto-optimal on pre-deployment data be outperformed by a fairer policy once each is evaluated on the population it induces, reducing costs for one stakeholder without…"
+    },
+    {
+      "arxiv_id": "2611.25582",
+      "one_liner": "With rapid advances in LLM agent capabilities, we ask how well these agents can autonomously build RAG systems and how effectively they can improve them through iteration."
+    },
+    {
+      "arxiv_id": "2611.25252",
+      "one_liner": "We examine this question in prognostics and health management (PHM), where every model must work on unseen equipment."
+    },
+    {
+      "arxiv_id": "2611.25529",
+      "one_liner": "We show that what the policy lacks is not a skill but the next step."
+    },
+    {
+      "arxiv_id": "2611.18714",
+      "one_liner": "Because of the difficulties with a normative account, we instead propose a research program to explore descriptive moral agency."
+    }
+  ],
+  "paper_index": {
+    "2611.25252": {
+      "title": "Moving Generality from Model to Modeler: LLM Agents for PHM on a Deployment-Style Benchmark",
+      "authors": [
+        "Zhenling Chen",
+        "Zhiguo Zeng",
+        "Anne Barros"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25252",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.25818": {
+      "title": "Anchor and Check: Deterministic Cross-Prompt, Cross-Model Reconciliation for Auditable LLM Decisions",
+      "authors": [
+        "Sivakameswara Reddy Chejarla"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25818",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.25870": {
+      "title": "X Hedging: towards an eXplainable artificial intelligence option Hedging framework",
+      "authors": [
+        "Bjørn André Aaslund",
+        "Johannes Berge",
+        "Ayoub Haida",
+        "Ying Ni",
+        "Rita Pimentel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25870",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2611.26030": {
+      "title": "The Delayed Societal Cost of Unfairness",
+      "authors": [
+        "Giovani Valdrighi",
+        "Isabel Valera",
+        "Marcos Medeiros Raimundo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26030",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.18714": {
+      "title": "How to make a moral agent: sentimentalism and rationalism as lenses on AI",
+      "authors": [
+        "David Gottlieb",
+        "Jared Moore"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18714",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.25314": {
+      "title": "Enhancing Understanding of Language Models with Varied Explanations",
+      "authors": [
+        "Jingyi Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25314",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.25361": {
+      "title": "Incorporating argumentation frameworks for LLM decision-making: Task-specific design and evaluation",
+      "authors": [
+        "Bochen Han",
+        "Anshu Xiong",
+        "Mingyang Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25361",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.25433": {
+      "title": "RoCoKV: Accelerating LLM Inference Serving through Uncertainty and Redundancy Aware KV Cache Compression",
+      "authors": [
+        "Payman Behnam",
+        "Elaheh Sobhani",
+        "Saad Amin",
+        "Yahya Hassan",
+        "Daniyal Khan",
+        "Biswadeep Chakraborty",
+        "Tanish Patwa",
+        "Souvik Kundu",
+        "Alexey Tumanov"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25433",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.25582": {
+      "title": "AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development",
+      "authors": [
+        "Hang Zhang",
+        "Yuzhi Pan",
+        "Ziyao Zhong",
+        "Chaokun Wang",
+        "Shuo Cao",
+        "Zeyu Huang",
+        "Yue Xue",
+        "Fang Niu",
+        "Bofan Xie",
+        "Guanchen Ge",
+        "Zecheng Li",
+        "Leqi Zheng",
+        "Ziyang Liu",
+        "Wei Wang",
+        "Miao Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25582",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2611.25588": {
+      "title": "Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges",
+      "authors": [
+        "Chanwoo Kim",
+        "Doyun Kim",
+        "Minsoo Song",
+        "Sihyeon Lee",
+        "Chanjun Park"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25588",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.26613": {
+      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
+      "authors": [
+        "Yiyang Du",
+        "Yuxuan Kuang",
+        "Qitao Zhao",
+        "Yixuan Wang",
+        "Zhanqiu Guo",
+        "Yi Xu",
+        "Xin Li",
+        "Wenbin He",
+        "Liu Ren",
+        "Chenyan Xiong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26613",
+      "categories": [
+        "cs.RO",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2611.25005": {
+      "title": "Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback",
+      "authors": [
+        "Yao Zhang",
+        "Zhuchenyang Liu",
+        "Yu Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25005",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.25113": {
+      "title": "Do Deep Stereo Models Learn Shape Priors?",
+      "authors": [
+        "Linbo Tang",
+        "Aneel Damaraju",
+        "Todd Zickler"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25113",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.25338": {
+      "title": "VideoRNG: Relightable Neural Gaussians from Generative Video Models",
+      "authors": [
+        "Bowen Xue",
+        "Saeed Hadadan",
+        "Fabrice Rousselle",
+        "Ravi Ramamoorthi",
+        "Zahra Montazeri",
+        "Miloš Hašan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25338",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.25340": {
+      "title": "SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video",
+      "authors": [
+        "Bowen Xue",
+        "Saeed Hadadan",
+        "Fabrice Rousselle",
+        "Zahra Montazeri",
+        "Ravi Ramamoorthi",
+        "Milos Hasan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25340",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.25414": {
+      "title": "Watertight Mesh Optimization of Textured Objects",
+      "authors": [
+        "Nathaniel Burgdorfer",
+        "Philippos Mordohai"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25414",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.25523": {
+      "title": "Multi-View Relighting with Mergeable Radiance Fields",
+      "authors": [
+        "Yinan Wang",
+        "Rohan Kadkol",
+        "Hyunjin Yoo",
+        "Jean-François Lalonde",
+        "James J. Clark"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25523",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.25930": {
+      "title": "Why Flat Drafts Stay Flat: Region-Mean Latents Govern Texture in Flow-Based Image Generation",
+      "authors": [
+        "Zihan Gu",
+        "Jiangcan Jia",
+        "Hua Zhang",
+        "Lulu Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25930",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.26444": {
+      "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
+      "authors": [
+        "Yuzhi Huang",
+        "Jie Wu",
+        "Fanding Huang",
+        "Junchao Lin",
+        "Weichen Zhang",
+        "Ziyi Xiong",
+        "Yang Li",
+        "Zhengwei Xie",
+        "Zhimin Wang",
+        "Zhen Liu",
+        "Jiazhen Huang",
+        "Yuzheng Zhang",
+        "Yuche Liu",
+        "Hongyi Yang",
+        "Chen Tang",
+        "Shixiang Tang",
+        "Hakan Aktas",
+        "Adam Wu",
+        "Duo Wu",
+        "Kangye Ji",
+        "Shuzhao Xie",
+        "Huanan Liu",
+        "Weijue Bu",
+        "Chenxin Li",
+        "Xinyuan Wang",
+        "Tianyi Bai",
+        "Yinan Mao",
+        "Jiawei Wang",
+        "Minglei Li",
+        "Heng Yu",
+        "Ehsan Adeli",
+        "Minchen Li",
+        "Yong-Lu Li",
+        "Cengiz Öztireli",
+        "Huazhe Xu",
+        "Chao Yu",
+        "Jing Zhang",
+        "Shanghang Zhang",
+        "Weitao Zhou",
+        "Wenwu Zhu",
+        "Cheng Chi",
+        "Jingyan Jiang",
+        "Zhi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26444",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.25470": {
+      "title": "ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents",
+      "authors": [
+        "Zihao Dan",
+        "Jinyu Zhang",
+        "Jinzhao Lian",
+        "Yun Chen",
+        "Shinan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25470",
+      "categories": [
+        "cs.CR",
+        "cs.AR"
+      ]
+    },
+    "2611.26609": {
+      "title": "Variants of Beam Search for DiskANN",
+      "authors": [
+        "Viraj Agrawal",
+        "Kirankumar Shiragur"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26609",
+      "categories": [
+        "cs.DS",
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2611.23803": {
+      "title": "CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents",
+      "authors": [
+        "Jinhao Zhang",
+        "Yushen Zuo",
+        "Ke Rui",
+        "Weitao Zhou",
+        "Haibao Yu",
+        "Honglong Tian",
+        "Xiaoheng Ma",
+        "Jie Mei",
+        "Jiawei Wang",
+        "Minglei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23803",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.25202": {
+      "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
+      "authors": [
+        "Anthony Longo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25202",
+      "categories": [
+        "cs.CY",
+        "cs.ET",
+        "cs.HC",
+        "cs.RO"
+      ]
+    },
+    "2611.25243": {
+      "title": "Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans",
+      "authors": [
+        "Chrisantus Eze",
+        "Christopher Crick"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25243",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.25251": {
+      "title": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
+      "authors": [
+        "Qianzhong Chen",
+        "Muyuan Lin",
+        "Yuyin Sun",
+        "Mac Schwager",
+        "Cheng-Hao Kuo",
+        "Roberto Martín-Martín"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25251",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.25366": {
+      "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
+      "authors": [
+        "Siyuan Zheng",
+        "Zhong Cao",
+        "Henry X. Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25366",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.25529": {
+      "title": "CoachSI: Self-Improvement of Robot Policies with a Language Coach",
+      "authors": [
+        "Jiachen Tao",
+        "Gengyu Zhang",
+        "Haoxuan Wang",
+        "Bing Liu",
+        "Yan Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25529",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.25589": {
+      "title": "GraF-VTA: Neuro-Symbolic Trajectory Generation from Vision and Temporal Logic via Graph-Based Fusion",
+      "authors": [
+        "Zezhi Liu",
+        "Zhiwei Zheng",
+        "Hanqian Luo",
+        "Deyun Qin",
+        "Shizhen Wu",
+        "Yongchun Fang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25589",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26376": {
+      "title": "Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience",
+      "authors": [
+        "Ziyue Wang",
+        "Yaopeng Yang",
+        "Liyi Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26376",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26596": {
+      "title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
+      "authors": [
+        "Kai Lu",
+        "Chenyang Ma",
+        "Ioannis Havoutis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26596",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.24133": {
+      "title": "Evaluating LIM Trading Agents: A Critical Review of Backtesting Validity and Reporting Practices",
+      "authors": [
+        "Long Xu",
+        "Fuyi Wang",
+        "Xiaolu Hu",
+        "Chao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24133",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.25412": {
+      "title": "ChainAgent: Automated Chainable Vulnerability Discovery in PHP Web Applications",
+      "authors": [
+        "Xinyi Wang",
+        "Yeting Li",
+        "Shizhe Cui",
+        "Jiaming Guo",
+        "Qin Mai",
+        "Yecheng Sun",
+        "Hengyu Yang",
+        "Yujie Sun",
+        "Huina Chao",
+        "Yang Xiao",
+        "Feng Li",
+        "Wei Huo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25412",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.25718": {
+      "title": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection",
+      "authors": [
+        "Zhenhao Tian",
+        "Jintong Yu",
+        "Jingwei Feng",
+        "Jianwei Zhuge",
+        "Penghui Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25718",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.26131": {
+      "title": "SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis",
+      "authors": [
+        "Tim Barsch",
+        "Bruno Nogueira",
+        "Tobias Wienand",
+        "Jan Fopma",
+        "Flavio Toffalini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26131",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.26601": {
+      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
+      "authors": [
+        "Amine Lbath",
+        "Manan Suri",
+        "Aurelien Delaitre",
+        "Vadim Okun",
+        "Massih-Reza Amini",
+        "Dinesh Manocha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26601",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.25985": {
+      "title": "Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)",
+      "authors": [
+        "Natasha E Blycha",
+        "James Myint",
+        "Chen Feng",
+        "Dr Amani Soysa",
+        "Koshin Jama",
+        "Schellie-Jayne Price",
+        "Matthew Blycha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25985",
+      "categories": [
+        "cs.CE",
+        "cs.AI",
+        "cs.ET",
+        "cs.MA"
+      ]
+    },
+    "2611.25263": {
+      "title": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
+      "authors": [
+        "Dora Zhao",
+        "Grace Wang",
+        "Yutong Zhang",
+        "Lujain Ibrahim",
+        "Robert E. Kraut",
+        "Diyi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25263",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.25269": {
+      "title": "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues",
+      "authors": [
+        "Kevin Chow",
+        "Sophia Deng",
+        "Bowen He",
+        "Hanyi Min",
+        "Qiaosi Wang",
+        "Koustuv Saha",
+        "Vedant Das Swain"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25269",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.25585": {
+      "title": "AI-Driven Transformation of Digital Platform Work: A Task-Based Model for Measuring Labour Disruption and Vulnerability, with Early Evidence from Online Freelancing in Kenya",
+      "authors": [
+        "Farhan Latif"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25585",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.26073": {
+      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "authors": [
+        "Nagham Omar",
+        "Rotem Dror",
+        "Almog Gueta",
+        "Avigdor Gal",
+        "Roi Reichart",
+        "Nitay Calderon"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26073",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.25762": {
+      "title": "Trading Before a Committed Rebalance",
+      "authors": [
+        "Khizar Qureshi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25762",
+      "categories": [
+        "q-fin.TR",
+        "math.OC",
+        "q-fin.MF"
+      ]
+    },
+    "2611.26584": {
+      "title": "Represented but misread: Post-training changes how language models read out what they represent",
+      "authors": [
+        "Jochen Laubrock"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26584",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.26046": {
+      "title": "Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation",
+      "authors": [
+        "Kang Wang",
+        "Xiaolei Zhou",
+        "Xiaoyu Wu",
+        "Zhendong Wang",
+        "Huamin Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26046",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26341": {
+      "title": "Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation",
+      "authors": [
+        "Zilang Cen",
+        "Chao Tang",
+        "Fangcheng Liu",
+        "Weishi Mi",
+        "Wei Hao",
+        "JiaYu Xu",
+        "Dehao Huang",
+        "Yehui Tang",
+        "Xiaohui Cui",
+        "Tingguang Li",
+        "Xiaoyuan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26341",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.26553": {
+      "title": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
+      "authors": [
+        "Mengxiao Wang",
+        "Mahbub Alam",
+        "Kalyan Nakka",
+        "Nitesh Saxena"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26553",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    }
+  }
+}

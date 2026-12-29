@@ -1,0 +1,929 @@
+{
+  "date": "2026-10-16",
+  "paper_count": 759,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "759 new papers, with concentrated work on robotic manipulation and human videos",
+  "executive_overview": "759 papers were announced across 44 primary categories, led by cs.LG (173), cs.CV (141) and cs.CL (105). The other concentrated groups today are received signal and integrated sensing and camera motion and spatial reasoning. The closest match to the listed interests is “Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and human videos",
+      "summary": "44 papers. Distinctive terms: robotic manipulation, human videos, success, vision-language-action, VLA. Closest to the center of the group: TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot… (2610.21922): “We present TS-WAM, a lightweight Teacher-Student World-Action Model that addresses these challenges through self-supervised temporal learning and explicit future prediction.” RM-WAM: Reliable Memory-Augmented World Action Models for Long-Horizon Robot Manipulation (2610.15305): “We propose RM-WAM, a reliable memory-augmented World Action Model that treats memory as a context-dependent predictive resource rather than universally useful historical context.”",
+      "paper_ids": [
+        "2610.21922",
+        "2610.15305",
+        "2610.22363",
+        "2610.21798",
+        "2610.20904",
+        "2610.22323"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Received signal and integrated sensing",
+      "summary": "27 papers. Distinctive terms: received signal, integrated sensing, wireless, communication, receiver. Closest to the center of the group: Evolution Toward Sensing-Enabled RAN: Practical Bistatic Sensing via Uplink (2610.20923): “A practical sensing signal processing procedure is presented, combining 5G positioning function with multi-antenna array processing for passive target localization.” Sensing-Assisted OFDM with Index Modulation: A Waveform for Optical Wireless Integrated… (2610.21753): “This paper proposes sensing-assisted OFDM with index modulation (SA-OFDM-IM) for joint communication and localisation over optical wireless systems.”",
+      "paper_ids": [
+        "2610.20923",
+        "2610.21753",
+        "2610.21888",
+        "2610.21225",
+        "2610.21905",
+        "2610.21617"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Camera motion and spatial reasoning",
+      "summary": "37 papers. Distinctive terms: camera motion, spatial reasoning, scene, geometric, multi-view. Closest to the center of the group: GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama (2610.21297): “To address these challenges, we introduce GeoPano, a feed-forward framework for single-view panoramic 3D reconstruction that recovers a geometrically accurate and consistent point cloud from a single panorama.” SUPRA-TEX: 3D Generation with Super-Aligned Texture (2610.22352): “To resolve these challenges, we introduce SUPRA-Tex, built on the principle of decoupling visible-material estimation, surface alignment, and observation-guided 3D completion.”",
+      "paper_ids": [
+        "2610.21297",
+        "2610.22352",
+        "2610.21850",
+        "2610.22343",
+        "2610.21190",
+        "2610.22108"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Multi-agent systems and frontier models",
+      "summary": "36 papers. Distinctive terms: multi-agent systems, frontier models, agentic, RL, self-improvement. Closest to the center of the group: Co-Evolving Acting and Forecasting for Language Agents (2610.20597): “We propose CoPE, which adds a third kind of multi-step action targets.” AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks (2610.20675): “We introduce AlphaDiana, a measurement system with modular interfaces for datasets, agents, environments, and scorers.”",
+      "paper_ids": [
+        "2610.20597",
+        "2610.20675",
+        "2610.22316",
+        "2610.21887",
+        "2610.21055",
+        "2610.22194"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Predictive control and trajectory optimization",
+      "summary": "27 papers. Distinctive terms: predictive control, trajectory optimization, simulation, manipulator, motion. Closest to the center of the group: LEAP: Gradient Flow Augmented Lagrangian Trajectory Optimization for Contact Constrained… (2610.20936): “This paper introduces LEAP, which transcribes the OCP with pseudospectral collocation and, instead of a Newton or SQP solve, integrates a primal--dual gradient flow of a Powell--Hestenes--Rockafellar augmented Lagrangian to compute a solution.” CBF-Based Control Allocation for Omnidirectional Tiltrotor Aerial Robots (2610.22057): “We propose a control allocation method based on control barrier functions (CBF-CA) that coordinates rotor thrusts and tilt rates to preserve wrench feasibility.”",
+      "paper_ids": [
+        "2610.20936",
+        "2610.22057",
+        "2610.20957",
+        "2610.20925",
+        "2610.20895",
+        "2610.21239"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.21144",
+      "title": "Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review",
+      "plain_english": "We surveyed 239 practitioners from 31 countries using matched HPR and AIPR questions to compare trust, evidence requirements, and verification practices within respondents. Unclear ownership was also more likely to pause AIPR review (29.3% versus 14.6%).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 759 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.21676",
+      "title": "ConStore: Search-Overlapped Prefetch and Co-Retrieval-Aware Content Storage for Disk-Based ANNS",
+      "plain_english": "We present ConStore, a content storage engine combining two complementary techniques to reduce end-to-end retrieval latency. Across three multi-hop QA workloads with K from 10 to 1600, ConStore reduces end-to-end retrieval latency over the best per-document-read baseline by up to 48% on DiskANN and 25% on SPANN.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 759 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.21948",
+      "title": "Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI",
+      "plain_english": "In this paper, we report an overview of findings from an online study with n=56 AI-literate participants and 392 Video Question Answering trials. Delegation also increased with task order after adjustment for momentary and participant-level trust (OR=1.22, 95% CI [1.02,1.45]), indicating an experience-related component that self-reported trust ratings alone could not capture.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 759 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.21915",
+      "title": "What Should Robot Policies Learn to Predict? Rethinking Supervision Targets in Vision-Language-Action Learning",
+      "plain_english": "We ask whether, under a fixed budget, allocating a substantial share of training samples to such objectives, rather than to further action prediction, can improve policy learning. FV generally outperforms LA, although the strongest LA target remains competitive on CALVIN.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 759 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.22201",
+      "title": "Decentralized LLM Workflows via Sequential Auctions",
+      "plain_english": "We present a scalable framework for solving multi-step tasks through a decentralized market of self-interested agents.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 759 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.21607",
+      "title": "Market Incentives for AI Safety Investment",
+      "plain_english": "We show how profit maximization shapes safety investment in an AI supply chain with an upstream LLM provider and several competing downstream firms. We find that downstream competition generally induces downstream firms to invest more in safety than the industry-profit-optimal level.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 759 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.20921",
+      "title": "A Multi-Tiered AI Accessibility Model (MAIAM): Proportionate Access and Capability Limits for Comprehensive Frontier AI Safety",
+      "plain_english": "We propose a Multi-Tiered AI Accessibility Model (MAIAM) that sorts access by purpose, safety, and capability instead of by release artifact. We show why publishing frontier-class weights forfeits every safety lever a developer has after release, and, using evidence that safety fine-tuning can be stripped from open weights for a few hundred dollars, why an evaluation of the base model says little about its derivatives.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 759 papers that day for AI policy.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.14959",
+      "title": "AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery",
+      "plain_english": "To address this, we introduce AlphaRLM, a reinforcement-learning framework that trains LLMs to construct executable symbolic factors from financial literature without input factor expressions. Notably, the 8B model achieves strong cross-market performance, highlighting the promise of literature-conditioned, market-aligned factor generation.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 759 papers that day for Markets.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.21491",
+      "one_liner": "We develop NEST, a stale-robust protocol that separates this shared-history fit from conditional measurement value."
+    },
+    {
+      "arxiv_id": "2610.22316",
+      "one_liner": "In this work, we propose a steering agent that supervises execution on the fly and steers the system back on track when drift occurs."
+    },
+    {
+      "arxiv_id": "2610.21330",
+      "one_liner": "To investigate its potential risks in voting scenarios (VoteGEO), we introduce VoteGEO-Bench, a benchmark covering the 2024 U.S. presidential election and the 2026 Japanese House of Representatives election, combining election-related…"
+    },
+    {
+      "arxiv_id": "2610.21434",
+      "one_liner": "We introduce a policy-aligned predictive verifier (PAV) that anticipates the consequences of candidate action prefixes and evaluates their compatibility with successful continuation before execution."
+    },
+    {
+      "arxiv_id": "2610.22368",
+      "one_liner": "We present Value as Memory (VaM), a framework that addresses these challenges through value caching and online real-world reinforcement learning (RL)."
+    },
+    {
+      "arxiv_id": "2610.21306",
+      "one_liner": "We therefore propose VLA-Δ, a general framework that uses physical changes between current and future states as explicit learning targets."
+    },
+    {
+      "arxiv_id": "2610.21378",
+      "one_liner": "We present DPA-MoE, a runtime precision control framework that makes routed experts any-precision."
+    },
+    {
+      "arxiv_id": "2610.21267",
+      "one_liner": "We present TRACER, a retrieval front-end that indexes observed tool-call sequences in a trie and ranks continuations using a learned blend of empirical and contextual priors."
+    }
+  ],
+  "paper_index": {
+    "2610.14959": {
+      "title": "AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery",
+      "authors": [
+        "Jie Huang",
+        "Yuecheng Hong",
+        "Yao Chen",
+        "Hao Zhong",
+        "Linfeng Xiao",
+        "Xudong Liu",
+        "Qiang Ye",
+        "Hao Xia",
+        "Jianxuan Xin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.14959",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "q-fin.PM"
+      ]
+    },
+    "2610.20597": {
+      "title": "Co-Evolving Acting and Forecasting for Language Agents",
+      "authors": [
+        "Haofei Yu",
+        "Yixing Chen",
+        "Yining Zhao",
+        "Xuyan Ye",
+        "Yuxiang Liu",
+        "Zhigang Hua",
+        "Yan Xie",
+        "Shuang Yang",
+        "Jiaxuan You"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20597",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.20675": {
+      "title": "AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks",
+      "authors": [
+        "Zhanke Zhou",
+        "Zongze Li",
+        "Weikai Huang",
+        "Xuan Li",
+        "Chentao Cao",
+        "Xiao Feng",
+        "Xiangyu Lu",
+        "Jinbo Hu",
+        "Yi Xie",
+        "Nico Pelleriti",
+        "Shiyang Liu",
+        "Menghan Lu",
+        "Max Zimmer",
+        "Brando Miranda",
+        "Jiangchao Yao",
+        "Bo Liu",
+        "Sanmi Koyejo",
+        "Sebastian Pokutta",
+        "Bo Han"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20675",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.20925": {
+      "title": "Planning to Learn: Real-Time Robust Adaptive Control on the GPU with Guaranteed Future Learning",
+      "authors": [
+        "Anutam Srinivasan",
+        "Siddhant Panse",
+        "Glen Chou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20925",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY",
+        "math.OC"
+      ]
+    },
+    "2610.21055": {
+      "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research",
+      "authors": [
+        "Yufa Zhou",
+        "Yichen Wang",
+        "Jiakun Fan",
+        "Ziqi Shu",
+        "Zhichao Liu",
+        "Anru R. Zhang",
+        "Neiwen Ling",
+        "Zijun Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21055",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2610.21434": {
+      "title": "Policy-Aligned Predictive Verification for Adaptive VLA Action-Chunk Execution",
+      "authors": [
+        "Minkyu Kim",
+        "Junhoo Lee",
+        "Seungyeon Kim",
+        "Suhyun Jeon",
+        "Baekseung Kim",
+        "Donghoon Han",
+        "Nojun Kwak"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21434",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2610.22316": {
+      "title": "Learning to Steer LLM Agents and Multi-Agent Systems",
+      "authors": [
+        "Leyang Shen",
+        "Yaxin Gong",
+        "Yang Zhang",
+        "Chenxiao Fan",
+        "Jiakai Wang",
+        "Dong Wang",
+        "Yang Liu",
+        "Fuli Feng",
+        "Chun Kai Ling",
+        "Tat-Seng Chua"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22316",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.22343": {
+      "title": "GeoState: Learning View-Decoupled Geometry States for 3D World Modeling",
+      "authors": [
+        "Hongchang Liu",
+        "Jian Liu",
+        "Yujuan Ding",
+        "Liang Peng",
+        "Xun Jiang",
+        "Fei Ma",
+        "Xing Xu",
+        "Yi Bin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22343",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2610.21267": {
+      "title": "TRACER: Trajectory-Aware Tool Retrieval for LLM Agents",
+      "authors": [
+        "Tanish Kher",
+        "Sarvesh DK",
+        "Abedelkadir Asi",
+        "Sparsha Chennarayapatna Sundaresh",
+        "Dezhi Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21267",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2610.21330": {
+      "title": "VoteGEO-Bench: Measuring the Impact of Generative Engine Optimization on Electoral Visibility",
+      "authors": [
+        "Shiqi Zhang",
+        "Xiaokui Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21330",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2610.21378": {
+      "title": "DPA-MoE: A Runtime Precision Control Framework for MoE Inference",
+      "authors": [
+        "Jaeyun Kim",
+        "Hoonki Lee",
+        "Susie Shin",
+        "Hyunmin Kim",
+        "Dahyun Lee",
+        "Sangyeob Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21378",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.22194": {
+      "title": "AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning",
+      "authors": [
+        "Bingxiang He",
+        "Pengqi Sun",
+        "Shihao Peng",
+        "Shaoxuan Li",
+        "Huiyu Xiao",
+        "Hongjian Shi",
+        "Zixuan Fu",
+        "Ziqing Qiao",
+        "Yuxin Zuo",
+        "Cheng Qian",
+        "Xinqiang Yu",
+        "Jiayi Li",
+        "Xiusi Chen",
+        "Yizhen Song",
+        "Xiangyang Wang",
+        "Iofai Lei",
+        "Yudong Wang",
+        "Ning Ding",
+        "Zhiyuan Liu",
+        "Xiaozhi Wang",
+        "Chaojun Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22194",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.20904": {
+      "title": "EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos",
+      "authors": [
+        "Meng Cao",
+        "Can Zhao",
+        "Jinjie Wei",
+        "Haonan Zhao",
+        "Yulong Zhang",
+        "Duo Han",
+        "Xiaofan Li",
+        "Ziwu Song",
+        "Rongtao Xu",
+        "Ruyi Gan",
+        "Hao Wang",
+        "Qian Wang",
+        "Daolin Ma",
+        "Ian Reid",
+        "Xiaodan Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20904",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2610.21297": {
+      "title": "GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama",
+      "authors": [
+        "Jing OU",
+        "Zidong Cao",
+        "Liaoyuan Fan",
+        "Zhuoxiao Li",
+        "Shuai Zhang",
+        "Yinrui Ren",
+        "Dongli Wu",
+        "Haoang Li",
+        "Hui Xiong",
+        "Wufan Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21297",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.21306": {
+      "title": "VLA-Δ: Learning Physical State Transition for Vision-Language-Action Models",
+      "authors": [
+        "Qi Lu",
+        "Jiarun Li",
+        "Ce Zhang",
+        "Miao Pan",
+        "Yi Pan",
+        "Xu Wang",
+        "Wenqi Zhang",
+        "Xuhong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21306",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.21850": {
+      "title": "Seeing Both the Forest and the Trees: Reusing Holistic 3D Priors for Part-Decomposed Generation",
+      "authors": [
+        "Yiqun Zhao",
+        "Binbin Huang",
+        "Haobin Duan",
+        "Zibo Zhao",
+        "Shenghua Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21850",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.21948": {
+      "title": "Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI",
+      "authors": [
+        "Agnese Chiatti",
+        "Matteo Matteucci",
+        "Viola Schiaffonati"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21948",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2610.22352": {
+      "title": "SUPRA-TEX: 3D Generation with Super-Aligned Texture",
+      "authors": [
+        "Chen Yang",
+        "Jiemin Fang",
+        "Fanpeng Meng",
+        "Zihao Huang",
+        "Jichen Pang",
+        "Guanjun Wu",
+        "Zhikuan Bao",
+        "Qi Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22352",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.21676": {
+      "title": "ConStore: Search-Overlapped Prefetch and Co-Retrieval-Aware Content Storage for Disk-Based ANNS",
+      "authors": [
+        "Zhutao Zhuang",
+        "Nong Xiao",
+        "Zhiguang Chen",
+        "Yue Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21676",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2610.15305": {
+      "title": "RM-WAM: Reliable Memory-Augmented World Action Models for Long-Horizon Robot Manipulation",
+      "authors": [
+        "Cui Miao",
+        "Junhao Yu",
+        "Ping Liu",
+        "Ning Yang",
+        "Xuhua Chen",
+        "He Zheng",
+        "Xiaodong Wang",
+        "Tao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.15305",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.20895": {
+      "title": "BubbleCBF: Constructive Safety for Second-Order Systems and Application to Autonomous Robot Navigation in Unknown Environments",
+      "authors": [
+        "Mani Amani",
+        "Mohammed Alyaseen",
+        "Zhirui Dai",
+        "Ki Myung Brian Lee",
+        "Nikolay Atanasov",
+        "Jorge Cortes"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20895",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.20936": {
+      "title": "LEAP: Gradient Flow Augmented Lagrangian Trajectory Optimization for Contact Constrained Robots",
+      "authors": [
+        "César E. Ramos Chuquiure",
+        "Ryan Tsai",
+        "Yutong Zhou",
+        "Zihang Huang",
+        "Vansh Thakur",
+        "Akshunn Trivedi",
+        "Zachary Lin",
+        "Pearl Lin",
+        "Ruikai Yang",
+        "Challen Enninful Adu",
+        "Ram Vasudevan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20936",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.20957": {
+      "title": "Adaptive Prescribed Performance Trajectory Tracking for Uncertain Autonomous Underwater Vehicles With Input Saturation",
+      "authors": [
+        "Athanasios K. Gkesoulis",
+        "Christos Vlachos",
+        "George K. Fourlas",
+        "Charalampos P. Bechlioulis",
+        "George C. Karras"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20957",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.21239": {
+      "title": "CLIS-MPPI: Closed-Loop Model Predictive Path Integral Control With Initial-State Sampling Under Execution Delay",
+      "authors": [
+        "Zidong Liu",
+        "Xu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21239",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.21798": {
+      "title": "Cross-Embodiment Causal Transfer from Human Videos to Robot Manipulation",
+      "authors": [
+        "Xingyu Zhang",
+        "Yingchao Li",
+        "Peizheng Guo",
+        "Jie Hu",
+        "Changwen Zheng",
+        "Wenwen Qiang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21798",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.21915": {
+      "title": "What Should Robot Policies Learn to Predict? Rethinking Supervision Targets in Vision-Language-Action Learning",
+      "authors": [
+        "Haitao Shen",
+        "Hanyu Liu",
+        "Yihan Lin",
+        "Huiping Liu",
+        "Junbo Cui",
+        "Daoheng Li",
+        "Yang Li",
+        "Jing Zhang",
+        "Wenxin Li",
+        "Yuan Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21915",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.21922": {
+      "title": "TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot Control",
+      "authors": [
+        "Menghao Yin",
+        "Jiaju Yin",
+        "Xiyue Dong",
+        "Lixin Xu",
+        "Zhenhui Zhang",
+        "Ke Zhang",
+        "Yating Feng",
+        "Renjing Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21922",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.22108": {
+      "title": "CF-Splat: Closed-Form Triangle Splatting with Mesh Priors",
+      "authors": [
+        "Yixin Fang",
+        "Liang Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22108",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.22323": {
+      "title": "Mem4Act: Learning Effective Latent Memory for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Yun Zhang",
+        "Zhiyu Huang",
+        "Tianhui Cai",
+        "Chen Tang",
+        "Wei Wang",
+        "Jiaqi Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22323",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.22368": {
+      "title": "Value as Memory: Online Value-Guided Post-training for General Robot Policies",
+      "authors": [
+        "Wenye Yu",
+        "Yijin Chen",
+        "Kaiyi Xiong",
+        "Wenbo Han",
+        "Wendi Chen",
+        "Yang Jin",
+        "Han Xue",
+        "Jun Lv",
+        "Cewu Lu",
+        "Chuan Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22368",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.21491": {
+      "title": "NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack",
+      "authors": [
+        "Doohwi Cha",
+        "Minsuk Sung",
+        "Minjae Lee",
+        "Hyeonjun Yeo",
+        "Hanhee Kim",
+        "Seunghan Son",
+        "Donghwa Seo",
+        "Juyeong Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21491",
+      "categories": [
+        "q-fin.TR",
+        "cs.CR"
+      ]
+    },
+    "2610.21144": {
+      "title": "Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review",
+      "authors": [
+        "Md Shamimur Rahman",
+        "Khairul Alam",
+        "Banani Roy",
+        "Chanchal K. Roy"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21144",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.20921": {
+      "title": "A Multi-Tiered AI Accessibility Model (MAIAM): Proportionate Access and Capability Limits for Comprehensive Frontier AI Safety",
+      "authors": [
+        "Chai K. Toh",
+        "Vasu Raj Jain"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20921",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.22201": {
+      "title": "Decentralized LLM Workflows via Sequential Auctions",
+      "authors": [
+        "Ian Gemp",
+        "Shubhendu Trivedi",
+        "Adam Fisch",
+        "Fantine Huot",
+        "Michael Kaisers",
+        "Mirella Lapata",
+        "William W. Cohen",
+        "Alekh Agarwal",
+        "Kate Larson",
+        "Jacob Eisenstein"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22201",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.21225": {
+      "title": "Micro-Doppler Sensing for UAV Flight-State Estimation in ISAC Networks",
+      "authors": [
+        "Henglin Pu",
+        "Lu Su",
+        "Zhu Han",
+        "Athina P. Petropulu",
+        "Husheng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21225",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.21888": {
+      "title": "Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols",
+      "authors": [
+        "Wonill Kim",
+        "Yumin Kim",
+        "Hyeonsu Lyu",
+        "Hyun Jong Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21888",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.21905": {
+      "title": "Seeing Through Sparse Signals: CS-Enhanced Sensing With QoS Guarantees for 6G ISAC",
+      "authors": [
+        "Yifei Wang",
+        "Pradyumna Kumar Bishoyi",
+        "Marina Petrova"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21905",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.22363": {
+      "title": "Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation",
+      "authors": [
+        "Zirui Wu",
+        "Chen Guo",
+        "Tianjian Jiang",
+        "Zeren Jiang",
+        "Zeming Li",
+        "Lingchen Yang",
+        "Longteng Duan",
+        "Ying Xue",
+        "Handi Yin",
+        "Shenyuan Gao",
+        "Martin R. Oswald",
+        "Jun Zhang",
+        "Ping Tan",
+        "Jie Song"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22363",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.21607": {
+      "title": "Market Incentives for AI Safety Investment",
+      "authors": [
+        "Nikita Tsoy"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21607",
+      "categories": [
+        "cs.LG",
+        "cs.GT",
+        "stat.ML"
+      ]
+    },
+    "2610.21753": {
+      "title": "Sensing-Assisted OFDM with Index Modulation: A Waveform for Optical Wireless Integrated Communication and Localisation",
+      "authors": [
+        "Ali Waqar Azim",
+        "Mohamed Sufyan Islim",
+        "Muhammad Ali Imran",
+        "Harald Hass",
+        "Hanaa Abumarshoud"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21753",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.20923": {
+      "title": "Evolution Toward Sensing-Enabled RAN: Practical Bistatic Sensing via Uplink",
+      "authors": [
+        "Kenan Turbic",
+        "Khanh-Toan Pham",
+        "Slawomir Stanczak"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20923",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.21887": {
+      "title": "MetaShare: Failure-Aware Collective Self-Improvement for Open-Ended Agents",
+      "authors": [
+        "Vishal Bhutani",
+        "Prasang Gupta",
+        "Sumanth Chundru",
+        "Kevin Paul"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21887",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2610.21617": {
+      "title": "Dual-Purpose SSB Design for Joint Time-Frequency Synchronization Using Relocated DMRS",
+      "authors": [
+        "Sadiq Iqbal",
+        "Abdelali Arous",
+        "Huseyin Arslan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21617",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.21190": {
+      "title": "ControlFlow3D: Distilling Multi-View Knowledge into Latent Flow Matching for Point Cloud Upsampling",
+      "authors": [
+        "Yuang Liu",
+        "Zhi Zuo",
+        "Zhengkai Zhao",
+        "Lirui Zhang",
+        "Pan Gao",
+        "Hao Feng",
+        "Zhengzhe Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21190",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.22057": {
+      "title": "CBF-Based Control Allocation for Omnidirectional Tiltrotor Aerial Robots",
+      "authors": [
+        "Seobeom Lee",
+        "Hyondong Oh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.22057",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

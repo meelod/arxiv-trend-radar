@@ -1,0 +1,856 @@
+{
+  "date": "2026-07-29",
+  "paper_count": 432,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "432 new papers, with concentrated work on LLM Agents and AI systems",
+  "executive_overview": "432 papers were announced across 41 primary categories, led by cs.CV (87), cs.LG (79) and cs.CL (41). The other concentrated groups today are motion planning and imitation learning and coding agent and static analysis. The closest match to the listed interests is “Why Public Service AI Governance Frameworks Risk Failing in the Age of General-Purpose AI: Lessons from Policing”. 10 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM Agents and AI systems",
+      "summary": "49 papers. Distinctive terms: LLM Agents, AI systems, judgments, game, interaction. Closest to the center of the group: HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following (2607.25398): “We present HANDBOOK_md, a benchmark of 65 agentic tasks modeled on how employees follow company handbooks.” Toward an Organizational Science of Multi-Agent LLM Systems: Decoupling Who, How, and… (2607.25446): “We use this separation to conduct controlled comparisons in which organizational assignments vary while the collaboration protocol is held fixed.”",
+      "paper_ids": [
+        "2607.25398",
+        "2607.25446",
+        "2607.25032",
+        "2607.25019",
+        "2607.24866",
+        "2607.25765"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Motion planning and imitation learning",
+      "summary": "32 papers. Distinctive terms: motion planning, imitation learning, success, manipulation, simulation. Closest to the center of the group: HiFi-UMI: Learning Deployable Manipulation Policies from High-Fidelity UMI Data Alone (2607.25895): “We ask whether raising the fidelity of robot-free UMI data, rather than shrinking the real-robot fraction, can remove that anchor.” Tri-Manual Visuomotor Imitation Learning of Robot Policies (2607.25731): “We present TriManPolicy, a tri-manual imitation learning system that allows one operator to demonstrate behaviours for three arms.”",
+      "paper_ids": [
+        "2607.25895",
+        "2607.25731",
+        "2607.25798",
+        "2607.25397",
+        "2607.25138",
+        "2607.25918"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Coding agent and static analysis",
+      "summary": "41 papers. Distinctive terms: coding agent, static analysis, runtime, backdoors, attack. Closest to the center of the group: Trusting-Trust Attack against an Entire Linux Distribution through Binary Manipulation (2607.24888): “We show that it is not.” ZIMPAF & RedPhuzz: High-fidelity Web Application Fuzzing via Branch, Language Construct… (2607.25012): “We present ZIMPAF, runtime interpreter instrumentation, and RedPhuzz, a fuzzer, to realize high-fidelity fuzzing framework.”",
+      "paper_ids": [
+        "2607.24888",
+        "2607.25012",
+        "2607.25325",
+        "2607.25333",
+        "2607.25141",
+        "2607.25996"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Image segmentation and representation learning",
+      "summary": "27 papers. Distinctive terms: image segmentation, representation learning, disease, clinical, classification. Closest to the center of the group: Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based… (2607.25393): “We propose DMCoStain, a novel Data-Model Co-optimization framework for Stain transfer.” OrganLens: Organ-Specific Representation Learning for CT Foundation Models (2607.25164): “We introduce OrganLens for organ-specific representation learning through self-supervision.”",
+      "paper_ids": [
+        "2607.25393",
+        "2607.25164",
+        "2607.26043",
+        "2607.25014",
+        "2607.25497",
+        "2607.25432"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Generative recommendation and recommender systems",
+      "summary": "20 papers. Distinctive terms: generative recommendation, recommender systems, item, Semantic IDs, SID. Closest to the center of the group: Grevo: A Unified Generative Recommendation Framework with Evolutionary Item Indexing (2607.25329): “To address this issue, we propose Grevo, a unified Generative recommendation framework with evolutionary item indexing, which treats the SID assignment itself as an evolvable discrete variable that adapts to behavioral feedback rather than as a tokenizer to…” SPARC: Sequence-aware Progressive Attribute Routing and Compression Framework for… (2607.25339): “We propose SPARC, \\uline{S}equence-aware \\uline{P}rogressive \\uline{A}ttribute \\uline{R}outing and \\uline{C}ompression Framework for Generative recommendation.”",
+      "paper_ids": [
+        "2607.25329",
+        "2607.25339",
+        "2607.25209",
+        "2607.25901",
+        "2607.25216",
+        "2607.25344"
+      ],
+      "size": 20
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.25648",
+      "title": "Why Public Service AI Governance Frameworks Risk Failing in the Age of General-Purpose AI: Lessons from Policing",
+      "plain_english": "We argue that the properties that make these models attractive - their generality, accessibility, and low deployment cost - undermine the conditions under which AI safety has historically been pursued. We recommend a clear taxonomic distinction between narrow and general-purpose AI in governance documentation, a preference for technological parsimony, a pause on operational deployment of GPAI in policing until adequate evidence exists, and a coordinated national safety infrastructure with the…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 432 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.25541",
+      "title": "P3: Probabilistic Policy Propagation for Stable VAE-Based Robot Learning",
+      "plain_english": "We identify a fundamental but overlooked theoretical cause: naive single-sample approximations in stochastic latent space induce significant variance and bias in the surrogate loss. Code is available at https://github.com/ylyem9x/P3_Open.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 432 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.24866",
+      "title": "The Missing Layer: Specification Infrastructure for AI Oversight",
+      "plain_english": "We propose six design principles for Layer 2, from elicitability and composability to adversary-awareness, traceability, and governability, made concrete through worked examples and a reference architecture turning specifications into runtime enforcement, evaluation, and escalation.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 432 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.25057",
+      "title": "Psychological Influences of Conversational AI: Research and Design Directions for Reducing Harm and Promoting Well-Being",
+      "plain_english": "Drawing on prior research and empirical observations of AI chatbot behavior, we propose a set of aspirational directions for guiding the behavior of general-purpose AI systems in ways that may reduce potential psychological harms and support user well-being.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 432 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.25566",
+      "title": "ARCHER: Agentic Rule and Compliance Harness for Executable Regulations",
+      "plain_english": "We introduce ARCHER (Agentic Rule and Compliance Harness for Executable Regulations), a test-driven, deterministically orchestrated multi-agent program-synthesis harness that generates auditable verification code from regulatory Codes of Practice, enabling transparent, adaptable, and scalable compliance checking. Our cost-accuracy analysis further shows that using the ARCHER harness, a self-hosted open-weights model can reach 97.8% of frontier-API accuracy at a quarter of the cost, making data-sovereign compliance checking practical.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 432 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.25446",
+      "title": "Toward an Organizational Science of Multi-Agent LLM Systems: Decoupling Who, How, and Which Algorithm",
+      "plain_english": "We use this separation to conduct controlled comparisons in which organizational assignments vary while the collaboration protocol is held fixed. It also turns protocol choice into a variable that can be learned: Adaptive Org Routing, a contextual-bandit meta-protocol, selects a protocol per task under an explicit quality-cost tradeoff, outperforms every fixed protocol in a controlled study, and trains online on real benchmark and LLM-judge…",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 432 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.26034",
+      "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
+      "plain_english": "We study this using a framed behavioural experiment based on an idealised AI race, in which paired participants repeatedly chose between Safe and Unsafe development under an uncertain time horizon. Unsafe development gave faster progress and higher immediate payoffs but accumulated private risk up to a treatment-specific maximum of 10%, 60%, or 90%; the race's competitive structure was held constant, and only this maximum risk varied.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 432 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.25487",
+      "title": "CoTinyVLA: Chain-of-Thought Distillation for a Sub-Billion-Parameter Vision-Language-Action Model",
+      "plain_english": "We present CoTinyVLA, a 0.9B-parameter action model on a Qwen3.5-0.8B backbone that obtains that robustness by structuring supervision instead of enlarging the model. The gains concentrate on the hardest axes of the benchmark: across the eleven published baselines none exceeds 53.2% on Robot Initial States in any suite, whereas CoTinyVLA reaches 73.6% on Goal against 39.9% for the strongest baseline.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 432 papers that day for Robotics.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.25240",
+      "one_liner": "This paper argues that the answer lies in the evolution of information processing capacity."
+    },
+    {
+      "arxiv_id": "2607.24759",
+      "one_liner": "We present llm-wiki-memory-template, a reusable, agent-aware instantiation, and argue it is a substrate for heterogeneous collaborative knowledge work along three axes (multi-human, multi-AI-agent, multi-domain) with each axis supported by…"
+    },
+    {
+      "arxiv_id": "2607.24875",
+      "one_liner": "We present FinAbstain, a research framework for uncertainty-calibrated multimodal retrieval-augmented generation (RAG) with selective prediction."
+    },
+    {
+      "arxiv_id": "2607.25731",
+      "one_liner": "We present TriManPolicy, a tri-manual imitation learning system that allows one operator to demonstrate behaviours for three arms."
+    },
+    {
+      "arxiv_id": "2607.25346",
+      "one_liner": "We introduce an LLM-native two-tower framework engineered for high-throughput, large-scale retrieval."
+    },
+    {
+      "arxiv_id": "2607.25516",
+      "one_liner": "In this paper, we propose an infer-diagnose-refine (IDR) framework, a model-agnostic framework that can be integrated with diverse VLA architectures for refining action predictions at test time."
+    },
+    {
+      "arxiv_id": "2607.24775",
+      "one_liner": "This paper introduces two interlinked conceptual models to explain and address this limitation."
+    },
+    {
+      "arxiv_id": "2607.25066",
+      "one_liner": "We propose ARC (Addressable Recall Compaction), a context-management framework that separates archival storage from active-context presentation."
+    }
+  ],
+  "paper_index": {
+    "2607.24759": {
+      "title": "Beyond Memory: A Templated Substrate for Heterogeneous Collaborative Knowledge Work with LLM Agents",
+      "authors": [
+        "Priscila Saboia Moreira",
+        "Christopher R. Sweet"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24759",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.DL"
+      ]
+    },
+    "2607.24775": {
+      "title": "Empathy and the Human-Moment Gaps of AI Chatbots: Insights from Empathy Displacement Theory",
+      "authors": [
+        "Victor Frimpong"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24775",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2607.24875": {
+      "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+      "authors": [
+        "Dorothy Torres",
+        "Wei Cheng",
+        "Henan Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24875",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.25446": {
+      "title": "Toward an Organizational Science of Multi-Agent LLM Systems: Decoupling Who, How, and Which Algorithm",
+      "authors": [
+        "Huan Chen",
+        "Xiang Song",
+        "Jian Jin",
+        "Pan Ren",
+        "Liang-Jie Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25446",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.25895": {
+      "title": "HiFi-UMI: Learning Deployable Manipulation Policies from High-Fidelity UMI Data Alone",
+      "authors": [
+        "Simple AI",
+        ":",
+        "Yuteng Wei",
+        "Jinming Ma",
+        "Jiawei Wang",
+        "Weitao Zhou",
+        "Yushen Zuo",
+        "Ke Rui",
+        "Minglei Li",
+        "Jinhao Zhang",
+        "Zhikang Pan",
+        "Xiang Wang",
+        "Haoran Jia",
+        "Huan Du",
+        "Zicheng Zeng",
+        "Jun Ma",
+        "Guiyu Qin",
+        "Di Zhang",
+        "Xiaofei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25895",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2607.26043": {
+      "title": "Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis",
+      "authors": [
+        "Adarsh Bhandary Panambur",
+        "Siming Bayer",
+        "Andreas Maier"
+      ],
+      "abs": "https://arxiv.org/abs/2607.26043",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.25066": {
+      "title": "Addressable Recall Compaction for Long Context-Window Control in AI Agents",
+      "authors": [
+        "Thang Dang",
+        "Yuma Ichikawa",
+        "Sakina Fatima",
+        "Koichi Shirahata"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25066",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2607.25765": {
+      "title": "WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing",
+      "authors": [
+        "Hao Liang",
+        "Meiyi Qiang",
+        "Sizhe Qiu",
+        "Linzhuang Sun",
+        "Wentao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25765",
+      "categories": [
+        "cs.CL",
+        "cs.DB"
+      ]
+    },
+    "2607.25014": {
+      "title": "Unifying Active Learning and Semi-Supervised Learning for Medical Image Segmentation",
+      "authors": [
+        "Bahram Jafrasteh",
+        "Cheng Wan",
+        "Heejong Kim",
+        "Johannes C. Paetzold",
+        "Qingyu Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25014",
+      "categories": [
+        "cs.CV",
+        "stat.ML"
+      ]
+    },
+    "2607.25432": {
+      "title": "Bi-Level Collaborative Learning for Few-Shot Scribble-Supervised Medical Image Segmentation",
+      "authors": [
+        "Xiang-Xiang Su",
+        "Yufan Ye",
+        "Yihang Zheng",
+        "Min Gan",
+        "Guang-Yong Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25432",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.25487": {
+      "title": "CoTinyVLA: Chain-of-Thought Distillation for a Sub-Billion-Parameter Vision-Language-Action Model",
+      "authors": [
+        "Minhyeok Lee",
+        "Chiyoung Kim",
+        "Chanhoe Gu",
+        "Seongrok Kim",
+        "Sanghyuk Roy Choi",
+        "Donghwan Hwang",
+        "Donghun Ryu",
+        "Seokhyun Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25487",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2607.25393": {
+      "title": "Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based on Multimodal Expert-Guided Assessment",
+      "authors": [
+        "Siyuan Xu",
+        "Yan Wang",
+        "Haofei Song",
+        "Lili Gao",
+        "Jiansheng Wang",
+        "Qing Zhang",
+        "Dan Huang",
+        "Boxiang Yun",
+        "Hongkai Xiong",
+        "Qingli Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25393",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.25138": {
+      "title": "Reactive 3D Motion Planning for a Franka Arm via Star-World Workspace Reshaping",
+      "authors": [
+        "Gia Dcosta",
+        "Saayuj Deshpande",
+        "Samhitha Vedire"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25138",
+      "categories": [
+        "cs.RO",
+        "math.OC"
+      ]
+    },
+    "2607.25516": {
+      "title": "A Causality-aware Infer-diagnose-refine Framework for Test-time Modality Adaptation in VLA Models",
+      "authors": [
+        "Haoyu Zhang",
+        "Yuwei Wu",
+        "Jin Chen",
+        "Gao Zhi",
+        "Zhenxin Diao",
+        "Mingyang Gao",
+        "Kun Wu",
+        "Yongchun Liu",
+        "Fan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25516",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.25798": {
+      "title": "Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-design",
+      "authors": [
+        "Huy Ha",
+        "C. Karen Liu",
+        "Shuran Song"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25798",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.25918": {
+      "title": "DC-WAM: Dynamic-Centric Visual Supervision and Reasoning for World-Action Models",
+      "authors": [
+        "Haoyuan Ji",
+        "Lingxiang Fan",
+        "Shang Su",
+        "Yinqiao Lu",
+        "Mengkai Shi",
+        "Jun Gao",
+        "Shuo Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25918",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.24866": {
+      "title": "The Missing Layer: Specification Infrastructure for AI Oversight",
+      "authors": [
+        "Satyam Kumar",
+        "Saurabh Jha"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24866",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.25032": {
+      "title": "Authoring Agent Skills: A Software-Engineering Approach",
+      "authors": [
+        "Giuseppe Destefanis"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25032",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2607.25141": {
+      "title": "Specification-Driven DevOps for Multi-Service Environments",
+      "authors": [
+        "Oleg Grynets",
+        "Kyrylo Fursov",
+        "Vasyl Lyashkevych",
+        "Volodymyr Veres"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25141",
+      "categories": [
+        "cs.SE",
+        "cs.LO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2607.25325": {
+      "title": "NFR-to-Code Traceability in a Blockchain-IoT System: An Empirical Study",
+      "authors": [
+        "Yifei Wang",
+        "Jacky Keung",
+        "Xiaoxue Ma",
+        "Shijie Zhang",
+        "Yishu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25325",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.25996": {
+      "title": "RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models",
+      "authors": [
+        "Yanlin Wang",
+        "Suiquan Wang",
+        "Yanli Wang",
+        "Bowen Zhang",
+        "Daya Guo",
+        "Jiachi Chen",
+        "Zibin Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25996",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.25209": {
+      "title": "VaLiDRec: Variable-Length LLM-Aligned Semantic IDs for Generative Recommendation",
+      "authors": [
+        "Shutong Qiao",
+        "Wei Yuan",
+        "Tong Chen",
+        "Hao Wang",
+        "Quoc Viet Hung Nguyen",
+        "Hongzhi Yin"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25209",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2607.25216": {
+      "title": "TopoGR: Revealing and Preserving Latent Structure of Semantic ID in Generative Recommendation",
+      "authors": [
+        "Ziyu Zheng",
+        "Zhengshun Du",
+        "Yaming Yang",
+        "Bin Tong",
+        "Guan Wang",
+        "Meng Yan",
+        "Ziyu Guan",
+        "Wei Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25216",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2607.25329": {
+      "title": "Grevo: A Unified Generative Recommendation Framework with Evolutionary Item Indexing",
+      "authors": [
+        "Huanjie Wang",
+        "Liwei Guan",
+        "Zekai Sun",
+        "Hongwei Zhang",
+        "Honghui Bao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25329",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.25344": {
+      "title": "Reward Guided Decoding for Generative Recommendation",
+      "authors": [
+        "Ruochen Yang",
+        "Yusheng Huang",
+        "Youfeng Zheng",
+        "Shuang Wen",
+        "Liangliang Chen",
+        "Pengbo Xu",
+        "Xiaoyu Zhang",
+        "Shijun Wang",
+        "Shuang Yang",
+        "Zhaojie Liu",
+        "Lantao Hu",
+        "Wenwu Ou",
+        "Jiawei Sheng",
+        "Tingwen Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25344",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.25057": {
+      "title": "Psychological Influences of Conversational AI: Research and Design Directions for Reducing Harm and Promoting Well-Being",
+      "authors": [
+        "Jina Suh",
+        "Mihaela Vorvoreanu",
+        "Forough Poursabzi-Sangdeh",
+        "Emily Tseng",
+        "Eugenia Kim",
+        "Luke Nicholls",
+        "James W. Pennebaker",
+        "Eric Horvitz"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25057",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.25240": {
+      "title": "From Compressing Complexity to Accommodating Complexity: How AI Transforms Standardization and Individualization",
+      "authors": [
+        "Li Li",
+        "Yu Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25240",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.25648": {
+      "title": "Why Public Service AI Governance Frameworks Risk Failing in the Age of General-Purpose AI: Lessons from Policing",
+      "authors": [
+        "Sam Relins",
+        "Daniel Birks"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25648",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.26034": {
+      "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
+      "authors": [
+        "Elias Fernández Domingos",
+        "The Anh Han"
+      ],
+      "abs": "https://arxiv.org/abs/2607.26034",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.GT",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2607.25346": {
+      "title": "The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers",
+      "authors": [
+        "Zhe Xu",
+        "Prachi Agrawal",
+        "Kavosh Asadi",
+        "Tianyi Chen",
+        "Carl Hu",
+        "Justin Johnson",
+        "Wuwei Lan",
+        "Mingfu Liang",
+        "Xi Liu",
+        "Tik On Lui",
+        "Oladipo Ositelu",
+        "Sandeep Pandey",
+        "Ankit Peshin",
+        "Feng Qi",
+        "Anil Ramakrishna",
+        "Kaushik Rangadurai",
+        "Frank Shyu",
+        "Luke Simon",
+        "Yang Yang",
+        "Chiyu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25346",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.25901": {
+      "title": "RecoReward: Recommender-Guided Multimodal Description Generation for Recommendation",
+      "authors": [
+        "Guohong Mu",
+        "Yueyang Liu",
+        "Jiangxia Cao",
+        "Changxin Lao",
+        "Zijie Zhuang",
+        "Yuhui Zhang",
+        "Jiaqi Feng",
+        "Ruochen Yang",
+        "Shuang Yang",
+        "Zhaojie Liu",
+        "Qibin Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25901",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.25398": {
+      "title": "HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following",
+      "authors": [
+        "Liudas Panavas",
+        "Sebastian Minus",
+        "Bradley Monton",
+        "Derek Ray",
+        "Suhaas Garre",
+        "Sushant Mehta",
+        "Edwin Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25398",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2607.25731": {
+      "title": "Tri-Manual Visuomotor Imitation Learning of Robot Policies",
+      "authors": [
+        "James Zhao",
+        "Mingyuan Ba",
+        "Weiming Zhi"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25731",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.25497": {
+      "title": "A Distributional Robustness Margin For Pathology Foundation Models",
+      "authors": [
+        "Clément Grisi",
+        "Jeroen van der Laak",
+        "Geert Litjens"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25497",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2607.25339": {
+      "title": "SPARC: Sequence-aware Progressive Attribute Routing and Compression Framework for Generative Recommendation",
+      "authors": [
+        "Chang Liu",
+        "Changfa Wu",
+        "Hui Qian",
+        "Binbin Cao",
+        "Jian Wu",
+        "Yuliang Yan",
+        "Han Zhu",
+        "Bo Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25339",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2607.25566": {
+      "title": "ARCHER: Agentic Rule and Compliance Harness for Executable Regulations",
+      "authors": [
+        "Chiraag Singh Anand",
+        "Xue Wen Tan",
+        "Lionel Teo",
+        "Eric Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25566",
+      "categories": [
+        "cs.MA",
+        "cs.CE",
+        "cs.SE"
+      ]
+    },
+    "2607.25019": {
+      "title": "Interactive Alignment",
+      "authors": [
+        "Sylvain Chassang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25019",
+      "categories": [
+        "econ.TH",
+        "cs.GT",
+        "cs.MA"
+      ]
+    },
+    "2607.25012": {
+      "title": "ZIMPAF & RedPhuzz: High-fidelity Web Application Fuzzing via Branch, Language Construct, and Function Call Monitoring",
+      "authors": [
+        "Tennov Simanjuntak",
+        "Christoph Csallner"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25012",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.25397": {
+      "title": "Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations",
+      "authors": [
+        "Yizhou Chen",
+        "Hang Xu",
+        "Dongjie Yu",
+        "Yupu Lu",
+        "Tengye Xu",
+        "Zeqing Zhang",
+        "Wei Zhang",
+        "Yi Ren",
+        "Ben M. Chen",
+        "Jia Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25397",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.25541": {
+      "title": "P3: Probabilistic Policy Propagation for Stable VAE-Based Robot Learning",
+      "authors": [
+        "Liyun Yan",
+        "Jianming Ma",
+        "Yang Zhang",
+        "Shengcheng Fu",
+        "Zhanxiang Cao",
+        "Keqi Zhu",
+        "Yizhi Chen",
+        "Yue Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25541",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.25164": {
+      "title": "OrganLens: Organ-Specific Representation Learning for CT Foundation Models",
+      "authors": [
+        "Zhixuan Ge",
+        "Anqi Li",
+        "Sadeer Al-Kindi",
+        "Hanwen Xu",
+        "Wei Qiu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25164",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2607.25333": {
+      "title": "Specular: Push-Button Model Checking of Real-World Systems",
+      "authors": [
+        "Qian Cheng",
+        "Saad Mohammad Rafid Pial",
+        "Ruize Tang",
+        "Mahdiya Rahman Sukanya",
+        "Munim Thahmid",
+        "Bingzhuo Li",
+        "Xudong Sun",
+        "Todd Lipcon",
+        "Murat Demirbas",
+        "Markus Kuppe",
+        "Yu Huang",
+        "Tianyin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.25333",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.DC",
+        "cs.OS"
+      ]
+    },
+    "2607.24888": {
+      "title": "Trusting-Trust Attack against an Entire Linux Distribution through Binary Manipulation",
+      "authors": [
+        "Julien Malka",
+        "Aman Sharma",
+        "Martin Monperrus",
+        "Stefano Zacchiroli",
+        "Théo Zimmermann"
+      ],
+      "abs": "https://arxiv.org/abs/2607.24888",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    }
+  }
+}

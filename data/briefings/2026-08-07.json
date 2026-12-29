@@ -1,0 +1,841 @@
+{
+  "date": "2026-08-07",
+  "paper_count": 484,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "484 new papers, with concentrated work on Earth observation and remote sensing",
+  "executive_overview": "484 papers were announced across 42 primary categories, led by cs.CV (112), cs.LG (75) and cs.CL (52). The other concentrated groups today are generation mechanism and language understanding and robot manipulation and pretrained video. The closest match to the listed interests is “Validity, Reliability, and Transparency in Artificial Intelligence Regulation”. 13 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Earth observation and remote sensing",
+      "summary": "56 papers. Distinctive terms: Earth observation, remote sensing, geometry, scene, appearance. Closest to the center of the group: GARD-GS: Geometry-Guided Anchor-Regularized Distillation from Point Clouds to Gaussian… (2608.05704): “In this paper, we present GARD-GS, a method that converts a dense point cloud into a 3DGS model without training or per-scene optimization: each point receives a Gaussian whose covariance comes from the local neighborhood, so the model keeps the measured…” Confidence matters: Leveraging Multi-view Geometric Priors for GS-based Reconstruction (2608.06117): “In this work, we investigate the integration of geometric priors, in the form of predicted normal and depth maps, into the 3DGS framework to improve the reconstruction quality.”",
+      "paper_ids": [
+        "2608.05704",
+        "2608.06117",
+        "2608.05482",
+        "2608.05356",
+        "2608.06021",
+        "2608.05569"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Generation mechanism and language understanding",
+      "summary": "50 papers. Distinctive terms: generation mechanism, language understanding, retrieval, documents, corpus. Closest to the center of the group: MameLoshnLM: Yiddish Language Model and Evaluation Benchmark (2608.05850): “We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish.” How to Recognize New Words: A Comparison Between Context Biasing Methods and Speech LLMs (2608.05759): “We compare two strategies for this: context biasing methods, where an ASR model is extended such that during inference a word list can be supplied, and speech large language models (LLMs) prompted with context directly.”",
+      "paper_ids": [
+        "2608.05850",
+        "2608.05759",
+        "2608.03105",
+        "2608.05741",
+        "2608.02376",
+        "2608.05447"
+      ],
+      "size": 50
+    },
+    {
+      "name": "Robot manipulation and pretrained video",
+      "summary": "31 papers. Distinctive terms: robot manipulation, pretrained video, trajectories, motion, simulation. Closest to the center of the group: JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment (2608.05674): “We propose JoyAI-RA 0.5, a generalist Vision-Language-World-Action (VLWA) framework that couples physical world-dynamics priors with visual semantics and scales manipulation learning across such data via dual action alignment.” MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight (2608.04657): “To densify supervision, we further propose Chain-of-Foresight (CoF): intermediate representations sequentially predict a chain of future latent chunks, each step conditioned on its predecessor.”",
+      "paper_ids": [
+        "2608.05674",
+        "2608.04657",
+        "2608.05799",
+        "2608.06332",
+        "2608.06374",
+        "2608.05999"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Medical image and clinical",
+      "summary": "41 papers. Distinctive terms: medical image, clinical, imaging, cohort, assessment. Closest to the center of the group: Positive-Unlabeled Preference Optimization For Chest X-ray Report Generation (2608.05341): “We propose PU-DPO, a preference optimization framework to prevent omission noise from corrupting the preference signal.” THBKG: A Temporal Biomedical Knowledge Graph for Decision-Aligned Clinical Advancement… (2608.05982): “We present the Temporal Heterogeneous Biomedical Knowledge Graph (THBKG), which describes and predicts therapeutic target--disease links through time: 110,396 entities and 11.1M edges across nineteen relation types, each edge carrying the year its evidence…”",
+      "paper_ids": [
+        "2608.05341",
+        "2608.05982",
+        "2608.05195",
+        "2608.06253",
+        "2608.06288",
+        "2608.05615"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Video generation and visual evidence",
+      "summary": "28 papers. Distinctive terms: video generation, visual evidence, long, temporal, multimodal. Closest to the center of the group: Beyond Frame Selection: Rethinking Long-Video Understanding with MLLMs (2608.05592): “We propose VideoRouter (VR), which rethinks long-video understanding as coordinating complementary evidence views rather than selecting a single subset of frames.” One Ranking, Any Budget: Matryoshka Evidence-to-Context Frame Selection for Long-Video… (2608.05707): “We therefore introduce Matryoshka Evidence-to-Context (MEC) Frame Selection, a training-free framework that builds a reusable sparse video index, discovers candidates through sparse probing and local zooming, and greedily constructs a position-adaptive…”",
+      "paper_ids": [
+        "2608.05592",
+        "2608.05707",
+        "2608.05803",
+        "2608.05776",
+        "2608.05976",
+        "2608.05745"
+      ],
+      "size": 28
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.05800",
+      "title": "Validity, Reliability, and Transparency in Artificial Intelligence Regulation",
+      "plain_english": "We argue that regulation must therefore examine the legitimacy of the inferential step connecting data to claims and claims to decisions. We show why predictive performance alone cannot provide this warrant.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 484 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.06364",
+      "title": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+      "plain_english": "This research examines how Artificial Intelligence (AI) in Nigerian mobile applications affects digital sovereignty, examined through platform transparency as a key indicator of user awareness and control.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 484 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.05668",
+      "title": "F^2Agent: Financial Fusion of Agentic Intelligence for Multimodal Trading",
+      "plain_english": "To address these challenges, we propose F^2Agent, a novel multimodal agentic paradigm driven by the Financial Fusion of Agentic Intelligence. Notably, F^2Agent delivers returns of 120.48% on GOOG and 148.41% on TSLA, demonstrating its efficacy and robustness in varying market dynamics.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 484 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.05441",
+      "title": "Filtered Vector Search in a Disaggregated Lakehouse: Composing Table-Format Pruning with Per-File ANN",
+      "plain_english": "We ask what happens when both live inside an open lakehouse table (Apache Iceberg over Parquet on object storage), where the engine already owns a mature file-pruning stack (partition pruning, zone-maps, a bitmap index). On an 11.5M x 768 table, warm IVF search is ~32x faster than brute force at recall@10 >= 0.90, a selective predicate having pruned 355 of 444 data files before ANN runs; on 5M real IBM Granite embeddings, a filter arriving across a join prunes four of five region partitions and runs nearly two…",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 484 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.06353",
+      "title": "Resourced Authority A Mechanism-Design Model for Participatory Governance of Deployed AI Agents",
+      "plain_english": "We give a formal mechanism design model for the continuous participatory governance of a deployed AI agent.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 484 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.05373",
+      "title": "Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution",
+      "plain_english": "We show that this manipulation leaves a distinctive dynamic signature: a pump-and-crash pattern visible in the velocity of market state, rather than its level. Under the closed-world assumption that unlabeled days are normal, precision remains near 25%.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 484 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.05173",
+      "title": "The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI",
+      "plain_english": "In this paper we analyze which world events and changes to the state of AI development would make future governance more difficult or even effectively impossible.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 484 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.06374",
+      "title": "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
+      "plain_english": "To overcome these limitations, we propose DyPES-VLA, a cross-embodiment VLA that learns shared Dynamics Priors and Embodiment-Specific control. As a generalist policy, our \\ourmethod achieves state-of-the-art performance across simulation and real-world evaluations, reaching 98.0% success on LIBERO, 59.25% on RoboCasa-GR1, and 89.02% on RoboTwin~2.0.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 484 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.05738",
+      "one_liner": "We show, both empirically and analytically, that free-form textual CoT degrades low-level control: the reasoning it produces is ungrounded, its latency breaks closed-loop timing, and, crucially, the reasoning and action tokens are…"
+    },
+    {
+      "arxiv_id": "2608.05172",
+      "one_liner": "We study how tasks should be weighted in this aggregation."
+    },
+    {
+      "arxiv_id": "2608.05999",
+      "one_liner": "To address this limitation, we propose Hierarchical Robotic Control (HiRoC), a hierarchical post-training framework that decouples high-level task planning from low-level action execution."
+    },
+    {
+      "arxiv_id": "2608.06188",
+      "one_liner": "We report a live validation of carbon-aware inference routing on multi-region GPU testbeds driven by marginal operating emissions rate (MOER) signals, with three properties uncommon in prior work: a blind baseline that is an actual…"
+    },
+    {
+      "arxiv_id": "2608.05857",
+      "one_liner": "We study how similarity scores can be related by learning mappings between score distributions rather than embeddings."
+    },
+    {
+      "arxiv_id": "2608.05497",
+      "one_liner": "We show that no method we tested on the frozen token embeddings recovers this constraint; the difficulty lies in identifying the excluded topic, which depends on the query alone."
+    },
+    {
+      "arxiv_id": "2608.05519",
+      "one_liner": "We introduce EcoAgent-Bench, in which every task specifies priced actions and an explicit budget."
+    },
+    {
+      "arxiv_id": "2608.06112",
+      "one_liner": "Despite explosive growth of AI in healthcare market and accelerating investment, an estimated 70-80% of healthcare AI pilots fail to scale, largely due to governance gaps, fragmented data, and missing integration blueprints."
+    }
+  ],
+  "paper_index": {
+    "2608.05172": {
+      "title": "Estimating time spent on work tasks",
+      "authors": [
+        "Stephane Hatgis-Kessell",
+        "Tomás Aguirre",
+        "Alexander Wan",
+        "Rishi Bommasani"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05172",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.05173": {
+      "title": "The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI",
+      "authors": [
+        "Peter Barnett"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05173",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.05195": {
+      "title": "CLARA: Clarification of Language Ambiguity through Result Analysis for Natural-Language Cancer Genomics Queries",
+      "authors": [
+        "Pratyush Kumar Shukla",
+        "Manveer Singh Tib",
+        "Siddhant Garg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05195",
+      "categories": [
+        "q-bio.GN",
+        "cs.LG",
+        "q-bio.QM"
+      ]
+    },
+    "2608.05341": {
+      "title": "Positive-Unlabeled Preference Optimization For Chest X-ray Report Generation",
+      "authors": [
+        "Yuta Kobayashi",
+        "Pradyun Ramesh",
+        "Muhammad Ahmed Chaudhry",
+        "Vincent Jeanselme",
+        "Judy Wawira Gichoya",
+        "Sanmi Koyejo",
+        "Kathleen Capaccione",
+        "Shalmali Joshi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05341",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.05373": {
+      "title": "Velocity- and Regime-Aware Detection of Intraday Options Market Manipulation, with Explainable Attribution",
+      "authors": [
+        "Alex Chen",
+        "Maria Hybinette"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05373",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "q-fin.ST"
+      ]
+    },
+    "2608.05519": {
+      "title": "EcoAgent-Bench: Evaluating Economic Decision-Making in Budget-Constrained LLM Agents",
+      "authors": [
+        "Jie Wu",
+        "Ming Gong",
+        "Feixiang Cheng",
+        "Qinqin Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05519",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.05982": {
+      "title": "THBKG: A Temporal Biomedical Knowledge Graph for Decision-Aligned Clinical Advancement Prediction",
+      "authors": [
+        "Pui Chung Siu",
+        "Claudia Cabrera",
+        "Mani Mudaliar",
+        "Arkaitz Zubiaga"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05982",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ]
+    },
+    "2608.06253": {
+      "title": "MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction",
+      "authors": [
+        "Dohyun Ku",
+        "Min Gu Kwak",
+        "Francisco J. Pasquel",
+        "Jing Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06253",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.06288": {
+      "title": "Surv-IPTB: An Attention-Based Model for Estimating Individual Probability of Treatment Benefit with Survival Data",
+      "authors": [
+        "Lev V. Utkin",
+        "Stanislav K. Kogan",
+        "Andrei V. Konstantinov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06288",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2608.02376": {
+      "title": "Token-Native Storage: Read and Write in your Agent's Language",
+      "authors": [
+        "Kumar Shivendu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02376",
+      "categories": [
+        "cs.DB",
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2608.03105": {
+      "title": "HomoEnsNER: Does Language Alignment Outperform Architectural Complexity in Gujarati Named Entity Recognition?",
+      "authors": [
+        "Chandrakant K. Bhogayata"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03105",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.05447": {
+      "title": "Example-Guided Prompting for Document-Level Text Simplification",
+      "authors": [
+        "Marina Litvak",
+        "Ariel Perstin",
+        "Ilan Shtilman",
+        "Michael Färber"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05447",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.05759": {
+      "title": "How to Recognize New Words: A Comparison Between Context Biasing Methods and Speech LLMs",
+      "authors": [
+        "Christian Huber",
+        "Alexander Waibel"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05759",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.05857": {
+      "title": "Mapping Similarity Spaces across Embedding Models with Synthetic Query Probing",
+      "authors": [
+        "Marcin Rozmus",
+        "Peter van der Putten"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05857",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.04657": {
+      "title": "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
+      "authors": [
+        "Zehua Fan",
+        "Junjie He",
+        "Wenxuan Song",
+        "Xi Wang",
+        "Wenqi Lyu",
+        "Linge Zhao",
+        "Fuhao Li",
+        "Zihan You",
+        "Yifei Yang",
+        "Kaiming Xu",
+        "Qi Jiang",
+        "Yue Jiang",
+        "Haoang Li",
+        "Cheng Chi",
+        "Feng Gao",
+        "Bailin Li",
+        "Yan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04657",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05482": {
+      "title": "CDSeg: A Renderable Gaussian Carrier for Image-to-3D Label Transfer",
+      "authors": [
+        "Wentao Sun",
+        "Yiping Chen",
+        "Zhengsen Xu",
+        "Jonathan Li",
+        "John S. Zelek"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05482",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05569": {
+      "title": "CoordRefer: Coordinate-Aware 3D Visual Grounding from Multiview Images",
+      "authors": [
+        "Haijie Li",
+        "Jiaxin Zhang",
+        "Dave Zhenyu Chen",
+        "Youyu Chen",
+        "Yanmin Wu",
+        "Jian Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05569",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05799": {
+      "title": "XEWorld: Can Action-Conditioned World Models Generalize to Unseen Robot Embodiments?",
+      "authors": [
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Qisen Ma",
+        "Keji He",
+        "Peiyan Li",
+        "Kai Wang",
+        "Ziheng He",
+        "Xiangnan Wu",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05799",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.05976": {
+      "title": "Diff-VF: Training-free High-quality Long Video Generation via Diffusion Model",
+      "authors": [
+        "Haoning Yang",
+        "Xinyuan Chen",
+        "Yaohui Wang",
+        "Guo Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05976",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06117": {
+      "title": "Confidence matters: Leveraging Multi-view Geometric Priors for GS-based Reconstruction",
+      "authors": [
+        "Hongyu Zhou",
+        "Zorah Lähner"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06117",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2608.05441": {
+      "title": "Filtered Vector Search in a Disaggregated Lakehouse: Composing Table-Format Pruning with Per-File ANN",
+      "authors": [
+        "Rakesh Jain",
+        "Thomas Griffin",
+        "Syed Zawad"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05441",
+      "categories": [
+        "cs.DB",
+        "cs.DC",
+        "cs.ET",
+        "cs.IR"
+      ]
+    },
+    "2608.06188": {
+      "title": "Routing LLM Inference to the Cleanest Grid in Real Time",
+      "authors": [
+        "Aleks Bernhard",
+        "Arif Baran Yardimci"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06188",
+      "categories": [
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2608.05674": {
+      "title": "JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment",
+      "authors": [
+        "RA Team"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05674",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.05738": {
+      "title": "In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use",
+      "authors": [
+        "Jiarui Yang",
+        "Wen Huang",
+        "Jiale Zhang",
+        "Maowei Hu",
+        "Hang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05738",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.05999": {
+      "title": "Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation",
+      "authors": [
+        "He Kong",
+        "Zengjue Chen",
+        "Qi Wang",
+        "Qianli Xing",
+        "Runliang Niu",
+        "Peidong Liu",
+        "Jiawei Li",
+        "Shiqi Wang",
+        "Yi Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05999",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.06021": {
+      "title": "Topometric Autonomous Vehicle Localization by Combining Visual Embeddings and Feed-Forward 3D Models",
+      "authors": [
+        "Eulogio Quemada-Torres",
+        "Alberto Jaenal",
+        "Francisco-Angel Moreno",
+        "Javier Gonzalez-Jimenez"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06021",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.06374": {
+      "title": "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
+      "authors": [
+        "Junfeng Li",
+        "Junjie He",
+        "Zhide Zhong",
+        "Yangyang Zheng",
+        "Pingyue Sheng",
+        "Jiayu Dong",
+        "Ruixin Li",
+        "Haodong Yan",
+        "Jiaguan Zhu",
+        "Tianran Zhang",
+        "Runze Yu",
+        "Wen Chen",
+        "Liuqing Yang",
+        "Yuxiang Gao",
+        "Haoang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06374",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.05668": {
+      "title": "F^2Agent: Financial Fusion of Agentic Intelligence for Multimodal Trading",
+      "authors": [
+        "Changshuo Liu",
+        "Yanzheng Jin",
+        "Shangfeng Cai",
+        "Peng Fang",
+        "Xiaokui Xiao",
+        "Beng Chin Ooi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05668",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.MM"
+      ]
+    },
+    "2608.06353": {
+      "title": "Resourced Authority A Mechanism-Design Model for Participatory Governance of Deployed AI Agents",
+      "authors": [
+        "Praphul Chandra",
+        "Sujit Gujar",
+        "Ganesh Ghalme"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06353",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.06364": {
+      "title": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
+      "authors": [
+        "George Grispos",
+        "Sajda Qureshi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06364",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.05356": {
+      "title": "LoDA: A Level of Detection Aware Method and a Multimodal Sensing Benchmark for Object Level Change Detection",
+      "authors": [
+        "Haitian Wang",
+        "Xinyu Wang",
+        "Sheldon Fung",
+        "Xian Zhang",
+        "Zichen Geng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05356",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2608.05745": {
+      "title": "UniVVT: A Unified End-to-End Framework for High-Fidelity Video Virtual Try-on",
+      "authors": [
+        "Yushe Cao",
+        "Shikun Feng",
+        "Fei Shen",
+        "Haikuo Peng",
+        "Jianqiang Xia",
+        "Yiheng Zhu",
+        "Dianxi Shi",
+        "Chun Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05745",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.05850": {
+      "title": "MameLoshnLM: Yiddish Language Model and Evaluation Benchmark",
+      "authors": [
+        "Uri Katz",
+        "Omer Goldman",
+        "Tomasz Limisiewicz",
+        "Reut Tsarfaty",
+        "Noah A. Smith"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05850",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.05741": {
+      "title": "Once a Response, Always a Response: Detecting LLM-generated Text via Latent Prompt Restoration",
+      "authors": [
+        "Hongrui Bao",
+        "Yubing Ren",
+        "Jinhan You",
+        "Fang Fang",
+        "Shi Wang",
+        "Yanan Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05741",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.05592": {
+      "title": "Beyond Frame Selection: Rethinking Long-Video Understanding with MLLMs",
+      "authors": [
+        "Ziling Huang",
+        "Yuki M. Asano",
+        "Shin'ichi Satoh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05592",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05707": {
+      "title": "One Ranking, Any Budget: Matryoshka Evidence-to-Context Frame Selection for Long-Video Understanding",
+      "authors": [
+        "Wang Chen",
+        "Yu Chen",
+        "Xiang Wang",
+        "Shuai Li",
+        "Jinfa Huang",
+        "Xiawu Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05707",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05800": {
+      "title": "Validity, Reliability, and Transparency in Artificial Intelligence Regulation",
+      "authors": [
+        "A. Mukundan",
+        "Debayan Gupta",
+        "Subhashis Banerjee"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05800",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.06332": {
+      "title": "GeniWorld: A Generalizable Interactive World Model for Robotic Manipulation via Visual Actions",
+      "authors": [
+        "Chenghao Gu",
+        "Hanyang Yu",
+        "Jingbo Zhang",
+        "Haitao Lin",
+        "Wenyao Zhang",
+        "Jinghe Wang",
+        "Hanglei Jin",
+        "Shuzhao Xie",
+        "Jingyan Jiang",
+        "Zhi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06332",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.05776": {
+      "title": "Vorch-Director: Interactive World Story Model via Noise-Aware Error Rectification",
+      "authors": [
+        "Lisai Zhang",
+        "Yidi Wu",
+        "Qi Liu",
+        "Xin Ma",
+        "Yang Ding",
+        "Gang Yue",
+        "Siqian Yang",
+        "Jingyuan Chen",
+        "Lin Ma",
+        "Yaohui Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05776",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05803": {
+      "title": "Vorch-Omni: Multi-Task Orchestration of Sight and Sound",
+      "authors": [
+        "Vorch Team",
+        "Xiaoyu Chen",
+        "Yang Ding",
+        "Cong Han",
+        "Menglin Han",
+        "Yuxin Hong",
+        "Jiebo Hou",
+        "Zequn Jie",
+        "Xiang Li",
+        "Jing Liu",
+        "Qi Liu",
+        "Yulei Lu",
+        "Siyuan Luo",
+        "Lin Ma",
+        "Xin Ma",
+        "Yinlong Qian",
+        "Peng Shi",
+        "Fang Wan",
+        "Siqi Wang",
+        "Yaohui Wang",
+        "Yaole Wang",
+        "Yidi Wu",
+        "Siqian Yang",
+        "Mingyu Yin",
+        "Haoran Yu",
+        "Gang Yue",
+        "Lisai Zhang",
+        "Yuting Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05803",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06112": {
+      "title": "From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems",
+      "authors": [
+        "Manideep Dhar",
+        "Ritwik Singh",
+        "Sharat Chandra Kumar Manikonda"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06112",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2608.05615": {
+      "title": "ALTER: Modeling Longitudinal Changes via Regional Differencing for 3D CT Report Generation",
+      "authors": [
+        "Dongchen Li",
+        "Jitao Liang",
+        "Wei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05615",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05497": {
+      "title": "EXCISE: Query-Side Exclusion for Late-Interaction Retrieval",
+      "authors": [
+        "Mohammed Ali",
+        "Abdelrahman Abdallah",
+        "Adam Jatowt"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05497",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.05704": {
+      "title": "GARD-GS: Geometry-Guided Anchor-Regularized Distillation from Point Clouds to Gaussian Splatting",
+      "authors": [
+        "Puyuan Zhang",
+        "Jianming Huang",
+        "Wenkai Ye",
+        "Wei Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05704",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

@@ -327,9 +327,9 @@
       "title": "Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs",
       "authors": [
         "Jasper Dekoninck",
-        "Nikola JovanoviÄ",
+        "Nikola Jovanović",
         "Tim Gehrunger",
-        "KÃ¡ri RÃ¶gnvalddson",
+        "Kári Rögnvalddson",
         "Ivo Petrov",
         "Chenhao Sun",
         "Martin Vechev"
@@ -393,9 +393,9 @@
     "2605.00800": {
       "title": "Generating Statistical Charts with Validation-Driven LLM Workflows",
       "authors": [
-        "Pavlin G. PoliÄar",
-        "AndraÅ¾ Pevcin",
-        "BlaÅ¾ Zupan"
+        "Pavlin G. Poličar",
+        "Andraž Pevcin",
+        "Blaž Zupan"
       ],
       "abs": "https://arxiv.org/abs/2605.00800",
       "categories": [

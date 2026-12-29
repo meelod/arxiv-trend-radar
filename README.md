@@ -10,7 +10,7 @@ It runs by itself on GitHub Actions, calls no paid APIs, and ships as a static s
 
 ## What it produces
 
-- **Daily briefing**: top picks ranked against a configured interest profile, the day's themes, and the full feed.
+- **Daily briefing**: top picks ranked against the interests in [`interests.txt`](./interests.txt), the day's themes, and the full feed.
 - **Topics**: searchable reading lists for AI policy, AI safety, inference, agents, robotics, retrieval and markets. AI policy is split into sub-areas such as regulation, audits and standards, geopolitics, and jobs, and lists who is publishing.
 - **Weekly trends**: 60 research groups ranked by how far their recent output exceeds what their earlier share of arXiv predicts, plus the vocabulary that is rising fastest.
 
@@ -22,7 +22,7 @@ No text on the site is written by a language model. Labels are phrases that occu
 
 1. **Fetch** (`pipeline/fetch.py`): arXiv's OAI-PMH bulk-metadata channel. Papers are filed under the day they were first announced. A run covers every day since the newest one on disk, so a failed run is filled in by the next.
 2. **Embed** (`pipeline/embed.py`): title + abstract through `bge-small-en-v1.5` (384 dimensions, MIT licence) on CPU, stored as int8. A normal day takes a minute or two on a free runner.
-3. **Brief** (`pipeline/daily_brief.py`): each line of the interest profile is embedded separately. A paper's score is how many standard deviations it sits above the day's average on its closest interest. Themes come from clustering the day's papers.
+3. **Brief** (`pipeline/daily_brief.py`): each line of `interests.txt` is embedded separately. A paper's score is how many standard deviations it sits above the day's average on its closest interest. Themes come from clustering the day's papers.
 4. **Topics** (`pipeline/topics.py`): a paper joins a topic when its embedding is close to the topic's descriptions and its text uses the topic's vocabulary, or when either signal is very strong. The rules are in `pipeline/topics.json`; edit that file to add or tune a topic.
 
 ### Weekly
@@ -62,7 +62,7 @@ Briefings and reports up to that point used OpenAI embeddings and were written b
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env        # edit INTERESTS and CATEGORIES
+cp .env.example .env        # edit CATEGORIES; interests are in interests.txt
 python pipeline/fetch.py --daily
 python pipeline/embed.py
 python pipeline/daily_brief.py

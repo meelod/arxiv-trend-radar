@@ -1,0 +1,801 @@
+{
+  "date": "2026-08-31",
+  "paper_count": 388,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "388 new papers, with concentrated work on LLM agents and software engineering",
+  "executive_overview": "388 papers were announced across 37 primary categories, led by cs.CV (77), cs.LG (63) and cs.CL (57). The other concentrated groups today are Gaussian Splatting and reconstruction and power constraints and channel. The closest match to the listed interests is “Operationalizing Regulations into Code: A Model to Enhance Governance and Compliance in LLM Selection for Software Engineering”. 7 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM agents and software engineering",
+      "summary": "40 papers. Distinctive terms: LLM agents, software engineering, agentic, calls, final. Closest to the center of the group: RealSWE: A Compositional Evaluation of Coding Agents under Realistic User Requests (2608.27831): “We find that requests carrying only a problem statement, alone or with limited additional context, account for 88% of real prompts but just 7% of benchmark problems.” Acquire, Repair, Preserve: A Diagnosis-Guided Post-Training Recipe for Small-Model… (2608.28458): “We study this setting in the LM Playschool Challenge with a 2B open-weight model, and find that many failures are not only broad knowledge failures but also local decision failures: repeated guesses, malformed actions, and violations of feedback that the…”",
+      "paper_ids": [
+        "2608.27831",
+        "2608.28458",
+        "2608.27487",
+        "2608.28182",
+        "2608.28378",
+        "2608.28490"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Gaussian Splatting and reconstruction",
+      "summary": "37 papers. Distinctive terms: Gaussian Splatting, reconstruction, scene, camera, geometric. Closest to the center of the group: 3D-USE: From Image-Level to Scene-Level Underwater Enhancement (2608.28020): “Since paired enhanced 3D references are hard to obtain in real ocean scenes, underwater 3D methods largely rely on physics-based restoration.” Manifold4D: Denoising on Point Cloud Rendered Manifolds for Video Re-shooting (2608.28174): “We argue that because a point-cloud render is pixel-aligned with the target view, it does not need to be continuously provided as a conditioning signal throughout denoising.”",
+      "paper_ids": [
+        "2608.28020",
+        "2608.28174",
+        "2608.28033",
+        "2608.28240",
+        "2608.28549",
+        "2608.27735"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Power constraints and channel",
+      "summary": "22 papers. Distinctive terms: power constraints, channel, wireless, beamforming, communications. Closest to the center of the group: Data-Aided Asynchronous OFDM Integrated Sensing and Communications: A Mean-Field… (2608.27739): “In this paper, we propose a data-aided variational Bayesian (VB) framework for asynchronous uplink OFDM-ISAC systems.” Robust Joint Beamforming and Configuration Design in FARIS-Aided Systems (2608.27835): “In this paper, we propose a robust transmission design for multi-user systems assisted by a fluid active reconfigurable intelligent surface (FARIS), which enables both active reflection and dynamic port selection and thereby offers enhanced flexibility, under…”",
+      "paper_ids": [
+        "2608.27739",
+        "2608.27835",
+        "2608.27614",
+        "2608.27837",
+        "2608.28085",
+        "2608.28351"
+      ],
+      "size": 22
+    },
+    {
+      "name": "Hidden states and languages",
+      "summary": "39 papers. Distinctive terms: hidden states, languages, linguistic, gap, multilingual. Closest to the center of the group: A Formal Limitation on Learning Human Language From Textual Corpora (2608.28560): “We provide empirical evidence in support of the theory through experiments on artificial languages, Mandarin zero-pronoun resolution, and color reference.” CNeo-Bench: Diagnosing Large Language Models on Chinese Neologisms (2608.28053): “We introduce CNeo-Bench, a benchmark of 4,759 such neologisms with reference definitions, organized into five top-level categories and nine subcategories by the linguistic mechanism behind each expression.”",
+      "paper_ids": [
+        "2608.28560",
+        "2608.28053",
+        "2608.27848",
+        "2608.28382",
+        "2608.27756",
+        "2608.27813"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Embedding models and retrieval-augmented generation",
+      "summary": "36 papers. Distinctive terms: embedding models, retrieval-augmented generation, documents, question, RAG. Closest to the center of the group: Comparing Chunking and Embedding Strategies for Turkish RAG Systems (2608.26192): “We compare Turkish document question answering across three chunking strategies (fixed-length, semantic, and layout-aware Docling), five embedding models, and two LLMs, over three documents with contrasting layouts.” Select, Don't Train: The Benefits of Modular Entity Disambiguation with LLM-Based… (2608.27470): “In this paper, we present a systematic comparison of retrieval strategies for candidate generation under a shared LLM-based selection stage, combining sparse retrieval (BM25), Web KB search, and a state-of-the-art trained dense retriever with several open-…”",
+      "paper_ids": [
+        "2608.26192",
+        "2608.27470",
+        "2608.27661",
+        "2608.27746",
+        "2608.27809",
+        "2608.27925"
+      ],
+      "size": 36
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.27703",
+      "title": "Operationalizing Regulations into Code: A Model to Enhance Governance and Compliance in LLM Selection for Software Engineering",
+      "plain_english": "This paper proposes a model to support governance and compliance in LLM selection for software engineering projects.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 388 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.27609",
+      "title": "PHR-VLA: Planning Horizon Reasoning for Vision-Language-Action Models",
+      "plain_english": "We present PHR-VLA, a framework that enables planning-horizon reasoning in VLAs through privileged latent representations of future dynamics. Patch-level supervision from a third-person camera also improves performance on Meta-World from 56.70% to 57.8%.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 388 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.28048",
+      "title": "AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall",
+      "plain_english": "Using the transformer's computational structure and roofline analysis as a common framework, we show that the decisive constraint on LLM acceleration is not arithmetic but memory: the autoregressive decode phase is bandwidth-bound, the key-value cache can rival the model weights in size, and data movement dominates energy. Comparing platforms on compute, memory, energy, programmability, and scalability, we find that no single architecture is optimal across workloads: GPUs remain the flexible default and the workhorse of training; domain-specific ASICs win at scale for stable, high-volume workloads…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 388 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.28399",
+      "title": "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents",
+      "plain_english": "We compare returns during long and flat intervals along the same stock's intraday path after removing the overall fraction of long decisions. These results reveal stable, recoverable directional structure in sequential LLM financial decisions and a behavioral signal for studying how another participant could respond to a predictable policy.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 388 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.28490",
+      "title": "LLM-Based Agents for Software and Systems Security: Approaches, Applications, and Assessment",
+      "plain_english": "To gain a comprehensive and coherent view of this area hence inform relevant future research, this paper provides a systematic literature review of the (1) technical approaches, including agent architecture, perception, memory, reasoning and planning, action space, orchestration, and self-improvement, (2) applications, with respect to… Our synthesis reveals a field that has built agents able to act but not yet agents whose authority is bounded or whose behavior is auditable.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 388 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.27663",
+      "title": "A Versioned Unified Graph Index for Dynamic Timestamp-Aware Nearest Neighbor Search",
+      "plain_english": "We present TiGER (Time-Integrated Graph for Efficient Retrieval), a novel approach for performing fast time-aware approximate nearest neighbor searches on dynamic vector datasets with flexibility over any possible time range. Empirical evaluations show that our method attains up to a 5x improvement in queries per second (QPS) without compromising accuracy over baselines based on filtering or per-time-segment sub-graphs.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 388 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.27079",
+      "title": "GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation",
+      "plain_english": "We introduce GRAFT (Grounded Reinforcement Adaptation for Fast Task Learning), a framework for efficient online VLA adaptation through grounded perception.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 388 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.27017",
+      "title": "ProRetrieval: Learning to Orchestrate Hybrid Search via Executable Program Synthesis",
+      "plain_english": "We propose ProRetrieval, which recasts the language model as a retrieval orchestrator: given a natural-language query, it synthesizes an executable program in a hybrid DSL interleaving SQL operators over structured fields with vector-retrieval primitives over text and images, with SQL itself providing the logical algebra that fuses…",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 388 papers that day for Retrieval.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.27975",
+      "one_liner": "However, we find that existing smart caches suffer from objective mismatches and instability."
+    },
+    {
+      "arxiv_id": "2608.28044",
+      "one_liner": "We evaluate this LLM inference energy model on NVIDIA H100 and H200 GPUs across dense and mixture-of-experts (MoE) models, reporting both request energy and token energy as functions of model type (M), phase (P), batch size (B), context…"
+    },
+    {
+      "arxiv_id": "2608.26418",
+      "one_liner": "We present an end-to-end AI system that collapses the software-to-silicon stack into a single optimization loop, where hardware and software are co-designed and verified under one objective."
+    },
+    {
+      "arxiv_id": "2608.28266",
+      "one_liner": "In this paper, we introduce CoCoBench, a construct-level benchmark for evaluating multi-agent embodied coordination in executable household tasks."
+    },
+    {
+      "arxiv_id": "2608.28090",
+      "one_liner": "As a first step toward seated loco-manipulation, we study omnidirectional seated locomotion on a passive mobile chair with casters, a robot-chair-floor system that requires unfixed pelvis-seat contact and intermittent foot-floor propulsion…"
+    },
+    {
+      "arxiv_id": "2608.27927",
+      "one_liner": "Based on our decades of qualitative SE research expertise and experience combined with an understanding of the emerging landscape of AI-assisted QDA, this paper presents a catalog of antipatterns in AI-assisted QDA - a set of assumptions…"
+    },
+    {
+      "arxiv_id": "2608.28318",
+      "one_liner": "To this end, we propose VeriTS, the first verifiable time-series query framework for blockchain systems."
+    },
+    {
+      "arxiv_id": "2608.26192",
+      "one_liner": "We compare Turkish document question answering across three chunking strategies (fixed-length, semantic, and layout-aware Docling), five embedding models, and two LLMs, over three documents with contrasting layouts."
+    }
+  ],
+  "paper_index": {
+    "2608.27470": {
+      "title": "Select, Don't Train: The Benefits of Modular Entity Disambiguation with LLM-Based Selection",
+      "authors": [
+        "Fina Polat",
+        "Daniel Daza",
+        "Pengyu Zhang",
+        "Klim Zaporojets",
+        "Paul Groth"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27470",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2608.27746": {
+      "title": "NormasTCU --- A Brazilian Portuguese IR Dataset and an Evaluation of LLM-as-a-Judge for Relevance Assessment",
+      "authors": [
+        "Leandro Carísio Fernandes",
+        "Marcus Vinícius Borela de Castro",
+        "Leandro dos Santos Ribeiro",
+        "Leonardo Augusto da Silva Pacheco",
+        "Edans Flávius de Oliveira Sandes"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27746",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.28044": {
+      "title": "Characterization of Request and Token Energy Costs for LLM Inference Workloads on GPU Platforms",
+      "authors": [
+        "Prabhu Vellaisamy",
+        "Vanessa Lam",
+        "Shawn Blanton",
+        "John Paul Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28044",
+      "categories": [
+        "cs.PF",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2608.28458": {
+      "title": "Acquire, Repair, Preserve: A Diagnosis-Guided Post-Training Recipe for Small-Model Dialogue Game Agents",
+      "authors": [
+        "Nan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28458",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.26192": {
+      "title": "Comparing Chunking and Embedding Strategies for Turkish RAG Systems",
+      "authors": [
+        "Mustafa Sertaç Türkel",
+        "Fatma Nur Korkmaz",
+        "Ahmet Tuğrul Bayrak"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26192",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.27661": {
+      "title": "Knowing Before Answering: Decoding Language Models for Reliable RAG",
+      "authors": [
+        "Syed Mahbubul Huq",
+        "Christopher Child",
+        "Tillman Weyde",
+        "Pranava Madhyastha"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27661",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.27813": {
+      "title": "Representation of syntax in LLMs through the lens of linear distance and similarity-aware entropy",
+      "authors": [
+        "Juan Pablo Vigneaux",
+        "Mary Kennedy",
+        "Khalil Iskarous",
+        "Robert Frank",
+        "Matilde Marcolli"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27813",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.27848": {
+      "title": "Is Prosody Lost in Translation? Fine-Grained Cross-Lingual Prosody Similarity Across Languages",
+      "authors": [
+        "Haopeng Xie",
+        "Ismail Rasim Ulgen",
+        "Sofia Son",
+        "Berrak Sisman",
+        "Philipp Koehn"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27848",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2608.27925": {
+      "title": "Entity-Memory Graph Retrieval Improves Evidence Coverage in Long-Conversation Question Answering",
+      "authors": [
+        "Shumao Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27925",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.28053": {
+      "title": "CNeo-Bench: Diagnosing Large Language Models on Chinese Neologisms",
+      "authors": [
+        "Kaiyan Zhao",
+        "Zhongtao Miao",
+        "Zheyong Xie",
+        "Shaosheng Cao",
+        "Yoshimasa Tsuruoka"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28053",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.28182": {
+      "title": "Benchmarking large language model agent societies against human behavioural distributions",
+      "authors": [
+        "Raad Bin Tareaf"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28182",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CL"
+      ]
+    },
+    "2608.28378": {
+      "title": "PersonaForge: Realistic Multi-Turn User Simulation for Agentic Systems",
+      "authors": [
+        "Hanglong Lv",
+        "Dawei Zhu",
+        "Lei Li",
+        "Bowen Ye",
+        "Huaqiu Liu",
+        "Yifan Song",
+        "Bofei Gao",
+        "Weimin Xiong",
+        "Jinhao Dong",
+        "Chenhong He",
+        "Lingpeng Kong",
+        "Qi Liu",
+        "Tong Yang",
+        "Fuli Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28378",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.27735": {
+      "title": "ABCD: Alpha-Composited Block Coordinate Descent: Constant-VRAM Training for Large Radiance Fields",
+      "authors": [
+        "Ka Heng Shiu",
+        "Kartic Subr"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27735",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2608.28033": {
+      "title": "ZipMVS: Multi-View Stereo with Compressed Cost Volumes",
+      "authors": [
+        "Guanglin Jin",
+        "Hongshan Yu",
+        "Javier Civera",
+        "Zhaoxin Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28033",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.28549": {
+      "title": "Video Generative Models as Geometry Learner",
+      "authors": [
+        "Haosen Yang",
+        "Jifei Song",
+        "Zhensong Zhang",
+        "Xiatian Zhu",
+        "Jiankang Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28549",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.26418": {
+      "title": "Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI",
+      "authors": [
+        "Architect Labs"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26418",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2608.28048": {
+      "title": "AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall",
+      "authors": [
+        "Siddharth Patel",
+        "Rohit Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28048",
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ]
+    },
+    "2608.27975": {
+      "title": "Learning-Augmented Heuristics: Simple, yet Smart, Robust and Interpretable Cache Eviction",
+      "authors": [
+        "Haocheng Xia",
+        "William Nixon",
+        "Bintang Dwi Marthen",
+        "Pranav Bhandari",
+        "Juncheng Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27975",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2608.27079": {
+      "title": "GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation",
+      "authors": [
+        "Yibo Qiu",
+        "Haoliang Ye",
+        "Shu'ang Sun",
+        "Zan Huang",
+        "Ronald X Xu",
+        "Mingzhai Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27079",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.27609": {
+      "title": "PHR-VLA: Planning Horizon Reasoning for Vision-Language-Action Models",
+      "authors": [
+        "Davood Soleymanzadeh",
+        "Kaidi Zhang",
+        "Zhiyuan Zhang",
+        "Bihao Zhang",
+        "Xiao Liang",
+        "Yu She",
+        "Minghui Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27609",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.28266": {
+      "title": "CoCoBench: A Cooperative Coordination Benchmark for Embodied Multi-Agent Task Planning",
+      "authors": [
+        "Yang Chen",
+        "Ye-Xin Xie",
+        "Lirong Che",
+        "Danyang Peng",
+        "Yuzhe Yang",
+        "Peiwen Lin",
+        "Xu Cao",
+        "Chuang Wang",
+        "Lei Yuan",
+        "Jian Su",
+        "Lan-Zhe Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28266",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.28351": {
+      "title": "False-CSI Attacks in Power-Domain NOMA for 6G: A Threat Taxonomy and System-Level Impacts",
+      "authors": [
+        "Samira Jafarli",
+        "Aysha Ebrahim",
+        "Suleyman Uludag"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28351",
+      "categories": [
+        "cs.CR",
+        "eess.SP"
+      ]
+    },
+    "2608.28490": {
+      "title": "LLM-Based Agents for Software and Systems Security: Approaches, Applications, and Assessment",
+      "authors": [
+        "Jingjing Nie",
+        "Jiawei Guo",
+        "Krishna Meda",
+        "Haipeng Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28490",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.27487": {
+      "title": "Grounded Checklist Partial Credit for Agent Skill Trajectories",
+      "authors": [
+        "Suliu Qin",
+        "Lu Yin",
+        "Xilu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27487",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.27703": {
+      "title": "Operationalizing Regulations into Code: A Model to Enhance Governance and Compliance in LLM Selection for Software Engineering",
+      "authors": [
+        "Jonysberg Quintino",
+        "Hermano Moura",
+        "Filipe Calegário"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27703",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.27927": {
+      "title": "Antipatterns in AI-assisted Qualitative Data Analysis: A Catalog of Temptations and Pitfalls for Software Engineering Researchers",
+      "authors": [
+        "Rashina Hoda",
+        "Carolyn Seaman",
+        "Victoria Gomes",
+        "Rodrigo Spinola"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27927",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.27017": {
+      "title": "ProRetrieval: Learning to Orchestrate Hybrid Search via Executable Program Synthesis",
+      "authors": [
+        "Chengsong You",
+        "Zhen Sun",
+        "Yunhai Hu",
+        "Junwei Zhou",
+        "Xiaoyu Cao",
+        "Binyu Li",
+        "Ziyan Zhao",
+        "Weiyao Wang",
+        "Liren Lu",
+        "Zhijie Ye",
+        "Yumo Cao",
+        "Yitao Long",
+        "Yiwei Xu",
+        "Qiyi Jiang",
+        "Xuanyi Fu",
+        "Yufan Chen",
+        "Yilun Li",
+        "Rongkang Xiong",
+        "Yiran Zou",
+        "Nan Du"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27017",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.27663": {
+      "title": "A Versioned Unified Graph Index for Dynamic Timestamp-Aware Nearest Neighbor Search",
+      "authors": [
+        "Jun Woo Chung",
+        "Weijie Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27663",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.27809": {
+      "title": "LINE Conversation History Retrieval for Personal Memory RAG: Evaluating Search Representations and Hybrid Retrieval",
+      "authors": [
+        "Akito Hattori"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27809",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.27614": {
+      "title": "Joint User Association and Pilot Assignment via Phase-Shifted Pilots for Scalable Cell-Free mMIMO",
+      "authors": [
+        "Mumtaz Ozlen",
+        "Ahmet Sacid Sumer",
+        "Ahmed Naeem",
+        "Huseyin Arslan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27614",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.27835": {
+      "title": "Robust Joint Beamforming and Configuration Design in FARIS-Aided Systems",
+      "authors": [
+        "Hong-Bae Jeon",
+        "Yonghwi Kim",
+        "Hyung-Joo Moon",
+        "Kai-Kit Wong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27835",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.27837": {
+      "title": "Enabling Secure Wireless Communications for FARIS-Aided Systems",
+      "authors": [
+        "Hong-Bae Jeon",
+        "Yonghwi Kim",
+        "Hyung-Joo Moon",
+        "Kai-Kit Wong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27837",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.28085": {
+      "title": "ODMA-based MIMO Massive Unsourced Random Access with Soft-Output Polar Codes",
+      "authors": [
+        "Tianya Li",
+        "Xiaoran Zhang",
+        "Nan Hu",
+        "Yongpeng Wu",
+        "Wenjun Zhang",
+        "Xiang-Gen Xia",
+        "Chengshan Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28085",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2608.28382": {
+      "title": "When Linguistic and Internal Confidence Diverge in Large Language Models",
+      "authors": [
+        "Hefan Zhang",
+        "Bingquan Zhang",
+        "Ming Cheng",
+        "Saeed Hassanpour",
+        "Weicheng Ma",
+        "Soroush Vosoughi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28382",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.27739": {
+      "title": "Data-Aided Asynchronous OFDM Integrated Sensing and Communications: A Mean-Field Variational Bayes Approach",
+      "authors": [
+        "Van-Chung Luu",
+        "Nuria González Prelcic",
+        "Duy H. N Nguyen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27739",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.28240": {
+      "title": "WilLaGS: Latent-Conditional 3D Appearance Fields for Robust Gaussian Splatting In-the-Wild",
+      "authors": [
+        "Yuhao Bai",
+        "Qianqiu Tan",
+        "Lilong Chen",
+        "Huanhuan Lv",
+        "Lijun Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28240",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.28318": {
+      "title": "VeriTS: Verifiable Model-Enhanced Time-Series Queries on Blockchain Systems",
+      "authors": [
+        "Zhongming Yao",
+        "Jun Pang",
+        "Chenxu Wang",
+        "Qian Ma",
+        "Peiyuan Guan",
+        "Shiliang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28318",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.28560": {
+      "title": "A Formal Limitation on Learning Human Language From Textual Corpora",
+      "authors": [
+        "Emily Cheng",
+        "Ryan Cotterell"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28560",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.27831": {
+      "title": "RealSWE: A Compositional Evaluation of Coding Agents under Realistic User Requests",
+      "authors": [
+        "Gyuhyeong Kim",
+        "Hyojung Gwon",
+        "Jeonghyeon Kim",
+        "Kyuhong Shim",
+        "Sunjae Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27831",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2608.28399": {
+      "title": "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents",
+      "authors": [
+        "Yupeng Zhang",
+        "Liuyuan Jiang",
+        "Hongyi Huang",
+        "Bingheng Li",
+        "Lisha Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28399",
+      "categories": [
+        "cs.AI",
+        "q-fin.TR"
+      ]
+    },
+    "2608.28020": {
+      "title": "3D-USE: From Image-Level to Scene-Level Underwater Enhancement",
+      "authors": [
+        "Jieyu Yuan",
+        "Yuanlin Zhang",
+        "Jihong Li",
+        "Chunle Guo",
+        "Huimin Lu",
+        "Chongyi Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28020",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.27756": {
+      "title": "Load-Bearing Context: The Question Damage Score for Evaluating Context Reliance in Linguistic Reasoning",
+      "authors": [
+        "Neh Majmudar",
+        "Elena Filatova"
+      ],
+      "abs": "https://arxiv.org/abs/2608.27756",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.28090": {
+      "title": "Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters",
+      "authors": [
+        "Kango Yanagida",
+        "Kazuki Miyazawa",
+        "Takato Horii"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28090",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.28174": {
+      "title": "Manifold4D: Denoising on Point Cloud Rendered Manifolds for Video Re-shooting",
+      "authors": [
+        "Yongqi Mao",
+        "Zijia Dai",
+        "Zhishuo Liu",
+        "Wei Xu",
+        "Kaiwei Wang",
+        "Guotao Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28174",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

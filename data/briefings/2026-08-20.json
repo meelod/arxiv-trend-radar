@@ -1,0 +1,820 @@
+{
+  "date": "2026-08-20",
+  "paper_count": 428,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "428 new papers, with concentrated work on African languages and question answering",
+  "executive_overview": "428 papers were announced across 38 primary categories, led by cs.LG (90), cs.CV (85) and cs.CL (56). The other concentrated groups today are medical image and clinical and imitation learning and robot learning. The closest match to the listed interests is “Qualified Cross-References as a Verification Method: The Normative Environment of the EU AI Act”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "African languages and question answering",
+      "summary": "63 papers. Distinctive terms: African languages, question answering, English, speech, scores. Closest to the center of the group: Assessing Quality of Experience in Natural Language Generation of German Text (2608.18888): “In this paper, we introduce TextQ-German, a novel dataset suite for human-centered evaluation of German NLG from a Quality of Experience (QoE) perspective, covering automatic text summarization and machine translation.” The Deontic Gap: Large Language Models and the Modal Language of Obligation (2608.18144): “We examine whether large language models (LLMs) reproduce contemporary human patterns of deontic modal usage.”",
+      "paper_ids": [
+        "2608.18888",
+        "2608.18144",
+        "2608.18795",
+        "2608.18131",
+        "2608.18361",
+        "2608.19003"
+      ],
+      "size": 63
+    },
+    {
+      "name": "Medical image and clinical",
+      "summary": "31 papers. Distinctive terms: medical image, clinical, clinically, disease, imaging. Closest to the center of the group: A Few Cases Are All You Need: An Empirical Study of Annotation-Efficient LoRA Fine-Tuning… (2608.18731): “While specialist tools like TotalSegmentator and MRSegmentator achieve strong performance, they require large annotated datasets for training.” When Two Tracers Disagree: An Investigation of Multimodal Fusion for Clinical PET/CT… (2608.19063): “We evaluated multimodal image-fusion strategies for automatic whole-body PET/CT lesion segmentation to estimate total tumour burden.”",
+      "paper_ids": [
+        "2608.18731",
+        "2608.19063",
+        "2608.18969",
+        "2608.18915",
+        "2608.18774",
+        "2608.18986"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Imitation learning and robot learning",
+      "summary": "27 papers. Distinctive terms: imitation learning, robot learning, robotic, manipulation, success. Closest to the center of the group: ADEPT: Accelerating Dexterity via Pre-Training and Post-Training using Reinforcement… (2608.19182): “We introduce Accelerating Dexterity via Pre-Training (ADEPT), a large-scale reinforcement learning (RL) framework for learning sim-to-real transferable dexterity across high degree-of-freedom (DoF) robot embodiments that can solve long-horizon tasks directly…” Dream2Reward: Transition-Alignment Reward Models from Positive Demonstrations for Robotic… (2608.18787): “We introduce Dream2Reward, which learns a language-conditioned successful latent transition field from positive demonstrations.”",
+      "paper_ids": [
+        "2608.19182",
+        "2608.18787",
+        "2608.18948",
+        "2608.18227",
+        "2608.18701",
+        "2608.18433"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Agentic systems and failure",
+      "summary": "28 papers. Distinctive terms: agentic systems, failure, execution, instances, multi-step. Closest to the center of the group: Looped Language Models Improve Compositional Tool Calling (2608.18171): “We study this question in compositional tool-calling settings, where models must coordinate multiple API calls, maintain intermediate state, and preserve dependencies across tool interactions.” Programmable Distributions of Semantics-Preserving Variants for Evaluating Code Agents (2608.18389): “We evaluate whether coding agents that repair repository-level issues remain reliable when the surrounding codebase is rewritten into a semantically equivalent form.”",
+      "paper_ids": [
+        "2608.18171",
+        "2608.18389",
+        "2608.19197",
+        "2608.16002",
+        "2608.18575",
+        "2608.18360"
+      ],
+      "size": 28
+    },
+    {
+      "name": "Energy consumption and workload",
+      "summary": "27 papers. Distinctive terms: energy consumption, workload, deployment, runtime, cloud. Closest to the center of the group: Balancing Workload Performance and Slurm Stress: Four Nextflow Deployment Strategies (2608.13824): “Deployment settings route them through individual jobs, arrays, or nested schedulers inside enclosing allocations.” FPGA Lifecycle Management for RISC-V Systems (2608.18156): “A host-agnostic control-plane architecture is presented that shifts lifecycle management to the operating-system layer by leveraging standard Linux capabilities, thereby decoupling deployment from specific ISAs and vendor stacks.”",
+      "paper_ids": [
+        "2608.13824",
+        "2608.18156",
+        "2608.18376",
+        "2608.18149",
+        "2608.19300",
+        "2608.18349"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.19194",
+      "title": "Qualified Cross-References as a Verification Method: The Normative Environment of the EU AI Act",
+      "plain_english": "This paper presents a provision-level model and a protocol for qualified cross-references, developed through a bilingual corpus of fourteen instruments surrounding Regulation (EU) 2024/1689 (the AI Act).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 428 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.19227",
+      "title": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
+      "plain_english": "We propose M3 (Market Microstructure Model), a state-event generative foundation model for market microstructure dynamics. Historical market data reveal only one realized trajectory, yet many important questions are counterfactual.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 428 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.18352",
+      "title": "AI in Search Reduces Publisher Referrals Without Improving User Experience: Experimental Evidence",
+      "plain_english": "We conduct a preregistered field experiment (N=1,100) on Google Search, the dominant online search platform, to estimate the causal effects of AI Overviews and AI Mode on user behavior, perceptions, and publisher traffic. We show that removing AI Overviews and AI Mode increases click-through rates to publishers, while an AI Mode-only experience reduces click-through rates and erodes user experience and trust in information found on Google.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 428 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.16895",
+      "title": "Orphan risks at the frontier of artificial intelligence: What diverging safety and compliance frameworks reveal about how AI companies choose the risks they prioritize",
+      "plain_english": "Yet the risk landscape that lies between emerging frontier models and their economically successful and societally beneficial deployment is becoming increasingly hard to navigate. This paper documents the divergence between these accounts by comparing safety and compliance documents published by Anthropic, OpenAI, Google DeepMind and Meta between 2023 and 2026, and considers what the resulting record reveals about how these companies select the risks they manage.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 428 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.19147",
+      "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
+      "plain_english": "We show that a handful of AIPCs, working together over an ordinary network, can serve models beyond the capability of any single one. Together, a two-node Llama 3.1 8B INT4 pipeline serves two concurrent users at 1.79x the single-user throughput of the unsplit model on the same hardware, and the gap widens under simulated wide-area latency.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 428 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.18369",
+      "title": "The Fabricated Front: Generative AI and the Opacity of Workplace Performance",
+      "plain_english": "Extending this account of effort opacity, we examine the interactional mechanics that produce opacity in everyday workplace encounters. We show that professionals defend the identity mechanisms while freely producing opacity around the labor mechanisms, and trace this asymmetry to the output-centered organization of contemporary work, where deliverables already stand in for the labor process that produced them.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 428 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.18195",
+      "title": "Multi-Level Market Making with Reinforcement Learning",
+      "plain_english": "We introduce a reinforcement learning framework for market making in a limit order book.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 428 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.18122",
+      "title": "Global Index on Responsible AI 2026 : Conceptual Framework and Methodology",
+      "plain_english": "This report presents the methodology of the Global Index on Responsible AI (GIRAI), 2nd Edition. The count, scope, enforceability, thematic coverage, and implementation levels of the data points are coded into numerical variables, normalised to a scale of 100, aggregated through pillar weights of 60% (AI policy), 10% (CSO Engagement), and 30% (Enabling conditions).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 428 papers that day for AI policy.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.18261",
+      "one_liner": "We build llama-moe-trace, a zero-surgery router-telemetry tool, and measure routing on Qwen3-30B: adjacent-token expert reuse is 2.0x chance, 95% of traffic uses 52.5% of experts, and an LRU cache of 13.4% of experts serves 66% of requests."
+    },
+    {
+      "arxiv_id": "2608.18086",
+      "one_liner": "To motivate this claim, we identify a safety gap left by existing regulatory approaches, including model heritage, alignment provenance, and empirically observed behaviors, through an analysis of model cards with safety-critical…"
+    },
+    {
+      "arxiv_id": "2608.18554",
+      "one_liner": "We introduce a unified framework that evaluates the capability of models to automate and augment another agent's performance."
+    },
+    {
+      "arxiv_id": "2608.16002",
+      "one_liner": "We propose RUPA (Relational Uncertainty Propagation for Agents), a trajectory-level UQ framework for LLM agents."
+    },
+    {
+      "arxiv_id": "2608.18787",
+      "one_liner": "We introduce Dream2Reward, which learns a language-conditioned successful latent transition field from positive demonstrations."
+    },
+    {
+      "arxiv_id": "2608.16603",
+      "one_liner": "Second, we evaluate what services are most exposed to flooding."
+    },
+    {
+      "arxiv_id": "2608.18534",
+      "one_liner": "We introduce FinRCA-Bench, a deterministic synthetic benchmark of 2,250 accounts-payable-to-bank reconciliation cases spanning 14 operational tables, including 1,500 injected failures across 15 causal categories and 750 legitimate or…"
+    },
+    {
+      "arxiv_id": "2608.18575",
+      "one_liner": "We introduce AFANet, a lightweight graph-based framework that models interaction trajectories through step-level semantic signals and agent-level relationships."
+    }
+  ],
+  "paper_index": {
+    "2608.18086": {
+      "title": "Position: Current Model Cards Are Insufficient for Downstream Governance of Open-Weight Foundation Models",
+      "authors": [
+        "Sungwon Chae",
+        "Keonwoo Kim",
+        "Hoki Kim",
+        "Jaeyeon Ju",
+        "Sangchul Park"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18086",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.18122": {
+      "title": "Global Index on Responsible AI 2026 : Conceptual Framework and Methodology",
+      "authors": [
+        "Fola Adeleke",
+        "Rachel Adams",
+        "Ayantola Alayande",
+        "Daniela Benavente",
+        "Ana Florido",
+        "Nicolás Grossman",
+        "Leah Junck"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18122",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.18131": {
+      "title": "Safety Alignment Illusion: The Cross-Lingual Safety Gap in LLMs",
+      "authors": [
+        "Namya Bhatnagar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18131",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2608.18144": {
+      "title": "The Deontic Gap: Large Language Models and the Modal Language of Obligation",
+      "authors": [
+        "Daniel Hart",
+        "Sarah Allred",
+        "Joseph Abbas",
+        "Morenike Alugo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18144",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.18149": {
+      "title": "TokenPowerSandbox: Evidence-Gated CPU-First Screening for Energy-Aware LLM Serving",
+      "authors": [
+        "Chenxu Niu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18149",
+      "categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2608.18433": {
+      "title": "The Embodiment Gap in Robot Foundation Models",
+      "authors": [
+        "Yukiyasu Domae",
+        "Keisuke Shirai",
+        "Hanbit Oh",
+        "Ryoichi Nakajo",
+        "Tomohiro Motoda",
+        "Koshi Makihara",
+        "Masaki Murooka",
+        "Takuma Yagi",
+        "Yoshiaki Bando",
+        "Ryo Hanai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18433",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.18774": {
+      "title": "MIFR: A Modality-Invariant and Fair Representation Framework for Skin Disease Classification",
+      "authors": [
+        "Asonyu Senge Njih",
+        "Yvan Guifo Fodjo",
+        "Vianney Kengne Tchendji",
+        "Jerry Lacmou Zeutouo",
+        "Kerol Djoumessi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18774",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.18969": {
+      "title": "Fuzzy Accuracy Compensates for Label Subjectivity in Classification of Skin Tone Using Wearable Photoplethysmography Signals",
+      "authors": [
+        "Padmini Krishnadas",
+        "Urs Hackstein",
+        "Alen Bosnjakovic",
+        "Philip J. Aston"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18969",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.16002": {
+      "title": "From Sequence to Structure: Relational Uncertainty Propagation for LLM Agents",
+      "authors": [
+        "Zhengzhao Ma",
+        "Boxi Cao",
+        "Yaojie Lu",
+        "Hongyu Lin",
+        "Xianpei Han",
+        "Le Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16002",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.18361": {
+      "title": "Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning",
+      "authors": [
+        "Mena Attia",
+        "Mona Diab",
+        "Thamar Solorio"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18361",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.18575": {
+      "title": "Beyond LLM-Based Reasoning: Lightweight GNNs for Agent Failure Attribution",
+      "authors": [
+        "Ting-Wei Li",
+        "Yuanchen Bei",
+        "Xiao Lin",
+        "Hanghang Tong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18575",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.18888": {
+      "title": "Assessing Quality of Experience in Natural Language Generation of German Text",
+      "authors": [
+        "Dinh Nam Pham",
+        "Shushen Manakhimova",
+        "Vivien Macketanz",
+        "Sebastian Möller"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18888",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.19003": {
+      "title": "Structure, Association, and Decision Value: Representation-Based Difficulty Estimation for Adaptive Inference in African-Language NLI",
+      "authors": [
+        "Toheeb Ogunade"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19003",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.18731": {
+      "title": "A Few Cases Are All You Need: An Empirical Study of Annotation-Efficient LoRA Fine-Tuning of MedSAM3",
+      "authors": [
+        "Sachin Dudda Nagaraju",
+        "Bendik Skarre Abrahamsen",
+        "Ashkan Moradi",
+        "Mattijs Elschot"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18731",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.18986": {
+      "title": "X-LMC: Cross-View Spatiotemporal Collateral Circulation Scoring from DSA",
+      "authors": [
+        "Maedeh Hafezi Moghadas",
+        "Hakim Baazaoui",
+        "Lukas Bastian Otto",
+        "Susanne Wegener",
+        "Björn Menze",
+        "Ezequiel De la Rosa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18986",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.19063": {
+      "title": "When Two Tracers Disagree: An Investigation of Multimodal Fusion for Clinical PET/CT Segmentation",
+      "authors": [
+        "Jack A. Johnson",
+        "Bartłomiej W. Papież"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19063",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.18156": {
+      "title": "FPGA Lifecycle Management for RISC-V Systems",
+      "authors": [
+        "Tianhai Liu",
+        "James J. Hunt"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18156",
+      "categories": [
+        "cs.AR",
+        "cs.SE"
+      ]
+    },
+    "2608.13824": {
+      "title": "Balancing Workload Performance and Slurm Stress: Four Nextflow Deployment Strategies",
+      "authors": [
+        "Nil Tianchen Mu",
+        "William Dizon",
+        "Glen Otero",
+        "Torey Battelle"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13824",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2608.18376": {
+      "title": "When Do Microservices Save Energy? Evidence from Environmental Simulation Workflows",
+      "authors": [
+        "Joshua Rowley",
+        "Abdessalam Elhabbash"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18376",
+      "categories": [
+        "cs.DC",
+        "cs.SE"
+      ]
+    },
+    "2608.19147": {
+      "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
+      "authors": [
+        "Tate Berenbaum",
+        "Muthaiah Venkatachalam"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19147",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.18227": {
+      "title": "Revisiting the \"Push-T\" Robot Manipulation Task with Agentic Robotics",
+      "authors": [
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Ken Goldberg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18227",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.18701": {
+      "title": "SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation",
+      "authors": [
+        "Bowen Jing",
+        "Mingxin Wang",
+        "Ruiyang Hao",
+        "Chenchen Ge",
+        "Hanwen Shen",
+        "Junjie He",
+        "Yang Cui",
+        "Yiming Hou",
+        "Weitao Zhou",
+        "Jiawei Wang",
+        "Minglei Li",
+        "Dandan Zhang",
+        "Ding Zhao",
+        "Houde Liu",
+        "Xiaofan Li",
+        "Si Liu",
+        "Ping Luo",
+        "Haibao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18701",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.18787": {
+      "title": "Dream2Reward: Transition-Alignment Reward Models from Positive Demonstrations for Robotic Manipulation",
+      "authors": [
+        "Haoyu Zhang",
+        "Zecui Zeng",
+        "Bin Wang",
+        "Lusong Li",
+        "Liang Lin",
+        "Long Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18787",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.18349": {
+      "title": "XNET: Intelligent Dynamic Sampling for High-Speed Network Security Monitoring",
+      "authors": [
+        "Thomas Papastergiou",
+        "Karthika Subramani",
+        "Joseph Reilly",
+        "Boladji Vinny Adjibi",
+        "Pierros-Christos Skafidas",
+        "Roberto Perdisci",
+        "Manos Antonakakis"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18349",
+      "categories": [
+        "cs.CR",
+        "cs.NI"
+      ]
+    },
+    "2608.18360": {
+      "title": "One Gate Is Not Enough: Composing Stateful Pre-Action Controls for Agentic AI",
+      "authors": [
+        "Gaston Besanson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18360",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.18352": {
+      "title": "AI in Search Reduces Publisher Referrals Without Improving User Experience: Experimental Evidence",
+      "authors": [
+        "Stephanie T. Wang",
+        "Jeffrey Gleason",
+        "Yakov Bart",
+        "Christo Wilson",
+        "Danaé Metaxa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18352",
+      "categories": [
+        "cs.IR",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.18534": {
+      "title": "FinRCA-Bench: Benchmarking Evidence Retrieval and Reasoning for Financial AI Systems",
+      "authors": [
+        "Pratik Ghawate"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18534",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2608.18554": {
+      "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
+      "authors": [
+        "Pattaraphon Kenny Wongchamcharoen",
+        "Kris Gulati",
+        "Min Min Fong",
+        "Abhishek Nagaraj"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18554",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.MA",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2608.16603": {
+      "title": "Characterizing Agentic Flooding of Government Services",
+      "authors": [
+        "Chris Schmitz",
+        "Lewis Hammond",
+        "Alan Chan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16603",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.16895": {
+      "title": "Orphan risks at the frontier of artificial intelligence: What diverging safety and compliance frameworks reveal about how AI companies choose the risks they prioritize",
+      "authors": [
+        "Andrew D. Maynard"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16895",
+      "categories": [
+        "cs.CY",
+        "physics.soc-ph"
+      ]
+    },
+    "2608.18369": {
+      "title": "The Fabricated Front: Generative AI and the Opacity of Workplace Performance",
+      "authors": [
+        "Tom van Nuenen",
+        "Pratik S. Sachdeva",
+        "Sahiba Chopra"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18369",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.18195": {
+      "title": "Multi-Level Market Making with Reinforcement Learning",
+      "authors": [
+        "Patrick Cheridito",
+        "Moritz Weiss"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18195",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2608.18795": {
+      "title": "Decomposing Wrong-Consensus Agreement in LLM Self-Consistency",
+      "authors": [
+        "Lizhuo Zhang",
+        "Mengmeng Tang",
+        "Chenfeng Long",
+        "Xiaoyong Tang",
+        "Xiang Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18795",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.19197": {
+      "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
+      "authors": [
+        "Bo Liu",
+        "Simon Yu",
+        "Yiding Jiang",
+        "Ao Qu",
+        "Andrew Zhao",
+        "Zichen Liu",
+        "Junsu Kim",
+        "Zijian Zhou",
+        "Seungone Kim",
+        "Tongzheng Ren",
+        "Mickel Liu",
+        "Hanfei Yu",
+        "Zhaorun Chen",
+        "Weiyan Shi",
+        "Paul Pu Liang",
+        "Luke Zettlemoyer",
+        "Yejin Choi",
+        "Natasha Jaques"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19197",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.19194": {
+      "title": "Qualified Cross-References as a Verification Method: The Normative Environment of the EU AI Act",
+      "authors": [
+        "Nicola Fabiano"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19194",
+      "categories": [
+        "cs.CY",
+        "cs.DL"
+      ]
+    },
+    "2608.18915": {
+      "title": "Simple, Safe, and Overlooked: Reclaiming Sustainable Domain Generalization with Statistical Color Matching",
+      "authors": [
+        "Sebastian Doerrich",
+        "Francesco Di Salvo",
+        "Shyam Nandan Rai",
+        "Marco Lents",
+        "Christian Ledig"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18915",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "eess.IV"
+      ]
+    },
+    "2608.19182": {
+      "title": "ADEPT: Accelerating Dexterity via Pre-Training and Post-Training using Reinforcement Learning",
+      "authors": [
+        "Jayjun Lee",
+        "Jessica Yin",
+        "Asif Rana",
+        "Nicholas Blauch",
+        "Octi Zhang",
+        "Sam Mady",
+        "Mohak Bhardwaj",
+        "Nima Fazeli",
+        "Nathan Ratliff",
+        "Karl Van Wyk",
+        "Ankur Handa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19182",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.19300": {
+      "title": "Performance Verification of the AmpereOne CPU Core",
+      "authors": [
+        "Doa'a Al-Otoom",
+        "Nicholas Kelly",
+        "Aaron Lindsay",
+        "Agreen Ahmadi",
+        "Ananth Kumar",
+        "Anthony Faubert",
+        "Benjamin Chaffin",
+        "Bret Toll",
+        "Eric Wallace",
+        "Lucas Crowthers",
+        "Mark Charney",
+        "Michael Chin",
+        "Michael Spradling",
+        "Scott Witscher",
+        "Sriyash Caculo",
+        "Syed Fakhri",
+        "Vivek Kothapalli",
+        "William Freelove",
+        "Mahesh Madhav"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19300",
+      "categories": [
+        "cs.AR",
+        "cs.PF"
+      ]
+    },
+    "2608.18389": {
+      "title": "Programmable Distributions of Semantics-Preserving Variants for Evaluating Code Agents",
+      "authors": [
+        "Hasan Najib Mahmud",
+        "Shreya Gupta",
+        "Isha Chaudhary",
+        "Nathaniel Enis",
+        "Ravi Mangal",
+        "Gagandeep Singh",
+        "Corina Pasareanu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18389",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.18948": {
+      "title": "RoboEdit: Turning Human Videos into Scalable Robot Training Data",
+      "authors": [
+        "Yaowei Guo",
+        "Zhiyang Dou",
+        "Zeng Tao",
+        "Yuxin Jiang",
+        "Yunuo Chen",
+        "Yuxiang Ma",
+        "Yin Yang",
+        "Demetri Terzopoulos",
+        "Ying Jiang",
+        "Chenfanfu Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18948",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.18171": {
+      "title": "Looped Language Models Improve Compositional Tool Calling",
+      "authors": [
+        "Andrei Cristian Popescu",
+        "Haitz Sáez de Ocáriz Borde",
+        "Pietro Liò"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18171",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.18261": {
+      "title": "Cacheable by Design? Training Mixture-of-Experts Routers for Locality Against the Edge Memory-Bandwidth Wall: A Pre-Registered Negative Result with a Systems Measurement Study",
+      "authors": [
+        "Shriniwas Ramesh Suram"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18261",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.19227": {
+      "title": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
+      "authors": [
+        "Yanzhi Zhang",
+        "Yu Ma",
+        "Yilin Cheng",
+        "Jian Li",
+        "Yitong Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19227",
+      "categories": [
+        "q-fin.CP",
+        "cs.LG"
+      ]
+    }
+  }
+}

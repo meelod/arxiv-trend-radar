@@ -1,6 +1,6 @@
 """Generate the daily briefing from embeddings and the abstracts themselves.
 
-No LLM. Papers are ranked by similarity to each line of INTERESTS, themes come
+No LLM. Papers are ranked by similarity to each line of interests.txt, themes come
 from clustering the day's papers, and all prose is either a count or a sentence
 quoted from an abstract. The same input always gives the same briefing.
 
@@ -17,19 +17,14 @@ import shutil
 import sys
 from collections import Counter
 from datetime import datetime, timedelta, timezone
-from typing import Dict, List
+from typing import Dict, List, Tuple
 
-import dotenv
 import numpy as np
 from sklearn.cluster import KMeans
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline import text as tx
-from pipeline.citations import enrich_paper_index
 from pipeline.embed import RETENTION_DAYS, VECTORS_DIR, date_from_path, embed_queries, load_vectors, read_papers
-
-if os.path.exists(".env"):
-    dotenv.load_dotenv()
 
 MODEL_NAME = "bge-small-en-v1.5 (no LLM)"
 N_PICKS = 8
@@ -39,9 +34,21 @@ MAX_PER_INTEREST = 3
 MIN_PAPERS = 20
 
 
-def parse_interests(raw: str) -> List[str]:
-    lines = [ln.strip().lstrip("-*•").strip() for ln in (raw or "").splitlines()]
-    return [ln for ln in lines if len(ln) > 3]
+def read_interests(path: str) -> List[Tuple[str, str]]:
+    """(short name, text to match) for each line of interests.txt."""
+    out = []
+    with open(path) as f:
+        for ln in f:
+            ln = ln.strip()
+            if not ln or ln.startswith("#"):
+                continue
+            name, sep, about = ln.partition(":")
+            if not sep or not name.strip() or not about.strip():
+                sys.exit(f"{path}: expected 'Short name: description', got: {ln}")
+            out.append((name.strip(), about.strip()))
+    if not out:
+        sys.exit(f"{path}: no interests listed")
+    return out
 
 
 def relevance(z: float) -> int:
@@ -63,12 +70,6 @@ def pick_diverse(order: List[int], best: np.ndarray, vecs: np.ndarray, n: int, t
         if len(out) == n:
             break
     return out
-
-
-def why(rank: int, n: int) -> str:
-    """Explain a pick. INTERESTS is a repository secret and briefings are public,
-    so this must not include any words from it, even ones the paper also uses."""
-    return f"Ranks #{rank} of {n:,} papers that day against one of the configured interests."
 
 
 def build_themes(papers: List[dict], vecs: np.ndarray) -> List[dict]:
@@ -119,7 +120,7 @@ def build_themes(papers: List[dict], vecs: np.ndarray) -> List[dict]:
     return out
 
 
-def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray], interests: List[str], queries: np.ndarray) -> dict:
+def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray], interests: List[Tuple[str, str]], queries: np.ndarray) -> dict:
     papers = [p for p in papers if p.get("id") in vectors and p.get("title")]
     vecs = np.stack([vectors[p["id"]] for p in papers])
     n = len(papers)
@@ -143,7 +144,8 @@ def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray]
             "arxiv_id": p["id"],
             "title": tx.clean(p["title"]),
             "plain_english": " ".join(x for x in (what, result) if x),
-            "why_it_matters": why(int(ranks[i, best[i]]), n),
+            "interest": interests[best[i]][0],
+            "why_it_matters": f"Ranks #{int(ranks[i, best[i]])} of {n:,} papers that day for {interests[best[i]][0]}.",
             "relevance_score": relevance(float(top_z[i])),
         })
     worth_noting = [
@@ -163,7 +165,7 @@ def build_briefing(date: str, papers: List[dict], vectors: Dict[str, np.ndarray]
     if len(names) > 1:
         overview += f" The other concentrated groups today are {tx.join_and(names[1:])}."
     if top_picks:
-        overview += f" The closest match to your interests is “{top_picks[0]['title']}”."
+        overview += f" The closest match to the listed interests is “{top_picks[0]['title']}”."
     strong = int((top_z >= 3).sum())
     overview += f" {strong} paper{'s' if strong != 1 else ''} stood out strongly against at least one interest."
 
@@ -199,7 +201,7 @@ def main() -> None:
     p.add_argument("--papers-dir", default="data/papers")
     p.add_argument("--vectors-dir", default=VECTORS_DIR)
     p.add_argument("--out-dir", default="data/briefings")
-    p.add_argument("--no-citations", action="store_true")
+    p.add_argument("--interests", default="interests.txt")
     args = p.parse_args()
 
     os.makedirs(args.out_dir, exist_ok=True)
@@ -211,11 +213,8 @@ def main() -> None:
                  if date_from_path(f) >= since
                  and not os.path.exists(os.path.join(args.out_dir, f"{date_from_path(f)}.json"))]
 
-    interests = parse_interests(os.environ.get("INTERESTS", ""))
-    if not interests:
-        print("ERROR: INTERESTS is not set", file=sys.stderr)
-        sys.exit(1)
-    queries = embed_queries(interests)
+    interests = read_interests(args.interests)
+    queries = embed_queries([about for _, about in interests])
 
     failed = []
     for path in paths:
@@ -230,11 +229,6 @@ def main() -> None:
             failed.append(date)
             continue
         briefing = build_briefing(date, papers, vectors, interests, queries)
-        if not args.no_citations:
-            try:
-                enrich_paper_index(briefing["paper_index"])
-            except Exception as e:  # citation counts are a bonus, not a requirement
-                print(f"  citations: skipped ({e})", file=sys.stderr)
         with open(os.path.join(args.out_dir, f"{date}.json"), "w") as f:
             json.dump(briefing, f, ensure_ascii=False, indent=2)
         print(f"{date}: {briefing['headline']}", file=sys.stderr, flush=True)

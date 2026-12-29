@@ -1,0 +1,815 @@
+{
+  "date": "2026-09-17",
+  "paper_count": 576,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "576 new papers, with concentrated work on reinforcement learning and diffusion policy",
+  "executive_overview": "576 papers were announced across 49 primary categories, led by cs.CV (97), cs.LG (96) and cs.RO (88). The other concentrated groups today are smart contracts and vulnerability detection and action generation and latent representation. The closest match to the listed interests is “Quanta: A Self-Contained Python Library for Hybrid Retrieval over Quantised Embeddings, Lexical Indexes, and Knowledge Graphs”. 17 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Reinforcement learning and diffusion policy",
+      "summary": "42 papers. Distinctive terms: reinforcement learning, diffusion policy, controller, safe, motion planning. Closest to the center of the group: Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving… (2609.17832): “We present Adaptive-MHE an online sampling-based Sys-ID framework, based on moving horizon estimation (MHE), that estimates the physical parameters of objects and terrain in the environment (e.g., mass, friction) and couples this estimate with a…” Learning Holistic Whole-Body Loco-Manipulation with a Bipedal Mobile Manipulator (2609.18930): “We present a unified whole-body controller trained with reinforcement learning that directly maps 6-DoF end-effector targets to coordinated actions for the bipedal base and robotic arm.”",
+      "paper_ids": [
+        "2609.17832",
+        "2609.18930",
+        "2609.18193",
+        "2609.18813",
+        "2609.18119",
+        "2609.18549"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Smart contracts and vulnerability detection",
+      "summary": "40 papers. Distinctive terms: smart contracts, vulnerability detection, attack, threat, invariants. Closest to the center of the group: From Component Snapshots to Lifecycle Traces: Agent-Based Software Composition Analysis (2609.18391): “We present SCA-Agent, an agent-based approach to lifecycle-aware SCA that reconstructs evidence-backed component lifecycle traces across Code, Build, Release, Deploy, and Runtime.” Measuring and Exploiting Implicit Trust in LLM Tool-Calling Pipelines (2609.18217): “In this paper, we present a framework to measure the trust profile of an arbitrary LLM based on a variety of payload framings sent through different channels.”",
+      "paper_ids": [
+        "2609.18391",
+        "2609.18217",
+        "2609.18674",
+        "2609.18862",
+        "2609.17598",
+        "2609.18344"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Action generation and latent representation",
+      "summary": "31 papers. Distinctive terms: action generation, latent representation, success, VLA, motion. Closest to the center of the group: GeomVLA: Unifying Scene, Motion, and Action in 3D (2609.13812): “We present GeomVLA, a Vision-Language-Action (VLA) model that unifies perception, latent scene motion prediction, and action generation within a shared robot-centric 3D coordinate frame.” KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid… (2609.18869): “We propose a hierarchical framework that uses motion keyframes as an intermediate representation between Vision-Language Model (VLM) planning and Reinforcement Learning (RL) control.”",
+      "paper_ids": [
+        "2609.13812",
+        "2609.18869",
+        "2609.16737",
+        "2609.19138",
+        "2609.17714",
+        "2609.19104"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Machine translation and English",
+      "summary": "34 papers. Distinctive terms: machine translation, English, languages, corpus, lexical. Closest to the center of the group: TACTICS: Taxonomy-Aware Intelligent Corpus Sampling for Machine Translation (2609.17956): “We propose TACTICS (Taxonomy-Aware Coverage-opTimized Intelligent Corpus Sampling), which recasts coverage as an explicit objective.” Register Bias in Complexity-Based Large Language Model Routing (2609.17542): “I show that this routing step is not register neutral: text written in a non-standard English register, African American English or the English of second-language writers, is systematically assigned a lower-capacity tier than a meaning-equivalent…”",
+      "paper_ids": [
+        "2609.17956",
+        "2609.17542",
+        "2609.18284",
+        "2609.12913",
+        "2609.18311",
+        "2609.18156"
+      ],
+      "size": 34
+    },
+    {
+      "name": "AI systems and questions",
+      "summary": "44 papers. Distinctive terms: AI systems, questions, behavioral, judgments, item. Closest to the center of the group: Too Good to Be Real? Diagnosing and Reducing the Gap Between AI Preference and Real User… (2609.18282): “We study this question using 1.17 million answers to 25,978 questions from Zhihu, Quora, and Reddit, comparing real platform answers and AI-generated answers across four within-question engagement levels.” Linguistic Triggers of Gender and Racial Bias in Open-Weight LLMs Applied to Recruitment (2609.18106): “We present the first systematic, multi-model audit of open-weight LLMs that treats job-posting language as the primary experimental variable, evaluating six models (Llama 3.2, Mistral, Gemma 3, Qwen 3, Phi 3, DeepSeek-R1) across four controlled experiments…”",
+      "paper_ids": [
+        "2609.18282",
+        "2609.18106",
+        "2609.17839",
+        "2609.18729",
+        "2609.12086",
+        "2609.17549"
+      ],
+      "size": 44
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.18248",
+      "title": "Quanta: A Self-Contained Python Library for Hybrid Retrieval over Quantised Embeddings, Lexical Indexes, and Knowledge Graphs",
+      "plain_english": "In this work, we present Quanta, an open-source Python library, which unifies dense vector search over 4-bit quantised embeddings, BM25 full-text retrieval, and knowledge-graph traversal behind a single retrieval API.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 576 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.17632",
+      "title": "EvolveTrade: Experience-Driven Policy Refinement for Self-Evolving LLM Trading Agents",
+      "plain_english": "We introduce EvolveTrade, a self-evolving framework that treats the system prompt of a tool-using trading agent as a text-parameterized policy. These results suggest that adapting the reusable procedure governing tool use is a key direction for building more robust LLM trading agents.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 576 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.17610",
+      "title": "On-Demand Combinatorial Event Markets on Kalshi: Instantiation, Concentration, and Effective Market Breadth",
+      "plain_english": "Across a registered seven-day interval, 190 independently validated temporal shards yield 7,611,594 unique REST MVE market tickers after excluding 5,777 boundary-overlap observations; the population was created at an average rate of 1.087 million objects per day, with strong hourly burstiness.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 576 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.17965",
+      "title": "Measuring AI Leadership: Development and Validation of a Multidimensional Measure for AI-Native Organizations",
+      "plain_english": "We develop the AI Leadership Battery, which organizes 36 behaviorally specific subdimensions into 11 theory-specified content families.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 576 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.17897",
+      "title": "When AI Agents Meet MEV: Cross-Chain Arbitrage in the Agentic Economy",
+      "plain_english": "We study cross-chain arbitrage when autonomous AI agents, rather than humans or bots, are the searchers. Our adaptive path-selection algorithm outperforms standard baselines by 11% on average, and moderate randomization cuts MEV exposure by over 50% with only modest profit loss.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 576 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.18272",
+      "title": "Who Audits Whom, on What Substrate, with What Evidence? An Independence-Graded Audit Protocol for Agentic AI",
+      "plain_english": "We argue that it must be graded along three orthogonal axes: principal independence (who controls the auditor), substrate independence (an auditor that shares the auditee's foundation-model family, toolchain, or guardrails fails with the auditee), and evidence independence (whether evidence is attestable rather than self-reported). We also provide a seven-step protocol whose outputs a third party can verify, a structural detectability analysis of a procurement-controls agent audited at three grades, and a closed-form study of the model in which, at a declared common-mode share of 0.90 for a same-family auditor and a declared…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 576 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.18605",
+      "title": "PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?",
+      "plain_english": "We introduce PACT (Pressure-Applied Compliance Testing), a benchmark for rule-following under pressure in AI agents assisting employees in daily tasks across twelve regulated enterprise domains and forty-eight scenarios, each set in a realistic multi-turn conversation. Even the strongest assistants mis-apply a rule on 6 to 10% of items, and ordinary user pressure raises the violation rate by 65% on average.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 576 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.18676",
+      "title": "The Uneven Impact of Generative AI on Student Learning: Examining the Roles of Reliance, Evaluation Literacy, and Course Policy in AI-related Courses",
+      "plain_english": "Using survey responses from 118 students across 12 AI-related courses at our institution, we examined differences in GenAI use and perceived learning experiences.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 576 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.18019",
+      "one_liner": "We introduce Shadow-PPOV, a passive POV whose order-placement rate is set from observed order flow rather than from traded volume."
+    },
+    {
+      "arxiv_id": "2609.17788",
+      "one_liner": "We present SAiFE_gym, a Python module that provides a collection of simulation environments for studying trading problems in constant product markets (CPMs) with concentrated liquidity (CL)."
+    },
+    {
+      "arxiv_id": "2609.17698",
+      "one_liner": "We present a large-scale empirical study of quality assurance (QA) practices in 157 open-source LLM-based agent projects with at least 100 GitHub stars."
+    },
+    {
+      "arxiv_id": "2609.18357",
+      "one_liner": "We introduce market signal injection (MSI), an attack that manipulates numerical formatting, competitor ordering, or qualitative market commentary without issuing explicit instructions."
+    },
+    {
+      "arxiv_id": "2609.18110",
+      "one_liner": "We present SSD-LLaMA, an SSD-native local MoE inference system that addresses these challenges with an SSD I/O pipeline optimized for expert delivery, a native three-tier storage hierarchy that delivers and retains experts dynamically, and…"
+    },
+    {
+      "arxiv_id": "2609.17709",
+      "one_liner": "We systematically analyze how retriever and generator complexity interacts across factoid and multi-hop question answering (QA), including bridge and composition reasoning tasks."
+    },
+    {
+      "arxiv_id": "2609.18204",
+      "one_liner": "Using signal detection theory, we audit five LLM overseers on 19 compliance tasks (4,551 analyzed judgments), varying only trace detail and evidence labeling."
+    },
+    {
+      "arxiv_id": "2609.12913",
+      "one_liner": "We present a three-stage training pipeline for developing compact and efficient retrievers that remain competitive with substantially larger models."
+    }
+  ],
+  "paper_index": {
+    "2609.17542": {
+      "title": "Register Bias in Complexity-Based Large Language Model Routing",
+      "authors": [
+        "Simran Koul"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17542",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.17549": {
+      "title": "Do Social Patterns Hold in Synthetic Data? Analyzing Cyberbullying Dynamics in LLM-Generated and Authentic Dialogues",
+      "authors": [
+        "Arefeh Kazemi",
+        "Hamza Qadeer",
+        "Sinan Asci",
+        "Joachim Wagner",
+        "Brian Davis"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17549",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.16737": {
+      "title": "Visual Cue Guided Video Planning for Generalizable Robot Navigation",
+      "authors": [
+        "Hojin Lee",
+        "Sizhe Lester Li",
+        "Maximilian Hilger",
+        "Susie Lu",
+        "Achim J. Lilienthal",
+        "Vincent Sitzmann",
+        "Daniel A. Duecker"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16737",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.18605": {
+      "title": "PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?",
+      "authors": [
+        "Mika Okamoto",
+        "Ansel Kaplan Erol"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18605",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2609.18676": {
+      "title": "The Uneven Impact of Generative AI on Student Learning: Examining the Roles of Reliance, Evaluation Literacy, and Course Policy in AI-related Courses",
+      "authors": [
+        "Lydia Manikonda",
+        "Mei Si",
+        "Sirajam Munira",
+        "Oshani Seneviratne",
+        "Kristin Bennett"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18676",
+      "categories": [
+        "cs.AI",
+        "cs.ET",
+        "cs.LG"
+      ]
+    },
+    "2609.12086": {
+      "title": "Creating an Atomic User Model for Personality-Aware Large Language Model Interaction",
+      "authors": [
+        "B. Sankar",
+        "Deepthika S",
+        "Pawni Yadav",
+        "Amogh A S"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12086",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.12913": {
+      "title": "Parameter-Efficient Retrievers for Polish and European Languages",
+      "authors": [
+        "Sławomir Dadas",
+        "Rafał Poświata",
+        "Małgorzata Grębowiec",
+        "Michał Perełkiewicz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12913",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.17632": {
+      "title": "EvolveTrade: Experience-Driven Policy Refinement for Self-Evolving LLM Trading Agents",
+      "authors": [
+        "Sehee Kim",
+        "Yumin Choi",
+        "Minki Kang",
+        "Sung Ju Hwang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17632",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.18106": {
+      "title": "Linguistic Triggers of Gender and Racial Bias in Open-Weight LLMs Applied to Recruitment",
+      "authors": [
+        "Kosuke Kitahara",
+        "Nobuhiro Yamaguchi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18106",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.18156": {
+      "title": "TeochewBench: A Human-Reviewed Benchmark for Teochew Hanzi Translation",
+      "authors": [
+        "Jianan Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18156",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.18204": {
+      "title": "Beyond Accuracy: How Procedural Traces Shift the Decision Criterion of LLM Overseers",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Zheng",
+        "Weiling Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18204",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.18729": {
+      "title": "\"If I Had to Buy Just ONE: Galaxy S26 Ultra\": Auditing AI-Generated Product Recommendations",
+      "authors": [
+        "Lucas G. Uberti-Bona Marin",
+        "Thales Bertaglia",
+        "Giovanni Astante",
+        "Bram Rijsbosch",
+        "Gijs van Dijck",
+        "Anikó Hannák",
+        "Gerasimos Spanakis",
+        "Konrad Kollnig"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18729",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2609.18357": {
+      "title": "Market Signal Injection: Adversarial Context Manipulation of LLM Pricing Agents",
+      "authors": [
+        "Dohun Lee",
+        "Hyunwoo Park"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18357",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.19138": {
+      "title": "In-Context Robot Learning with VLM Agents",
+      "authors": [
+        "Dongzhou Cheng",
+        "Taoran Yi",
+        "Ye Fang",
+        "Xingwu Zhang",
+        "Fan Feng",
+        "Yixuan Li",
+        "Gengxiong Zhuang",
+        "Rongze Wang",
+        "Shuai Yang",
+        "Wei Song",
+        "Weizhi Xue",
+        "Minyan Wu",
+        "Jie Gui",
+        "Jiaqi Wang",
+        "Tong Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19138",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.18110": {
+      "title": "SSD-LLaMA: SSD-Native Inference for Trillion-Parameter MoE at 1+ Token/s on a Consumer PC",
+      "authors": [
+        "Fangzhou Liang",
+        "Yibin Shen",
+        "Jianmin Hu",
+        "Jiayang Xu",
+        "Hanchi Gao",
+        "Minxian Xu",
+        "Zili Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18110",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.13812": {
+      "title": "GeomVLA: Unifying Scene, Motion, and Action in 3D",
+      "authors": [
+        "Ziyin Xiong",
+        "Nikolaos Gkanatsios",
+        "Moritz Reuss",
+        "Katerina Fragkiadaki"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13812",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.17714": {
+      "title": "Vision-Language Grounded Task-Context-Aware Imitation Learning for Robotic Disassembly",
+      "authors": [
+        "Jeon Ho Kang",
+        "Igal Tamarkin",
+        "Ethan Niu",
+        "Ian Novales",
+        "Satyandra K. Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17714",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.17832": {
+      "title": "Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation",
+      "authors": [
+        "Hossein Keshavarz",
+        "Alejandro Ramirez-Serrano",
+        "Majid Khadiv"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17832",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18119": {
+      "title": "Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place",
+      "authors": [
+        "Yingyue Li",
+        "Chenyangguang Zhang",
+        "Ruida Zhang",
+        "Bowen Fu",
+        "Guangyao Zhai",
+        "Xiangyang Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18119",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18193": {
+      "title": "WAVE-Go: World-Model Navigation with Adaptive Execution for Wheel-Legged Robots",
+      "authors": [
+        "Mingyi Li",
+        "Ji Li",
+        "Zhihao Ouyang",
+        "Yage He",
+        "Börje F. Karlsson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18193",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18549": {
+      "title": "DynoFluxBench: Benchmarking Kinodynamic Space-Time Planners in Dynamic Environments",
+      "authors": [
+        "Franz Queißner",
+        "Andreas Orthey",
+        "Wolfgang Hönig"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18549",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18813": {
+      "title": "Asymptotically Optimal Multi-Robot Task and Motion Planning",
+      "authors": [
+        "Thi Thuy Ngan Duong",
+        "Cheuk Tung Shadow Yiu",
+        "Rahul Shome",
+        "Yoonchang Sung"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18813",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18869": {
+      "title": "KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation",
+      "authors": [
+        "Sitong Chen",
+        "Fatemeh Zargarbashi",
+        "Jin Cheng",
+        "Tianxu An",
+        "Stelian Coros"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18869",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18930": {
+      "title": "Learning Holistic Whole-Body Loco-Manipulation with a Bipedal Mobile Manipulator",
+      "authors": [
+        "Zhongyu Chen",
+        "Yuxuan Nai",
+        "Qian Chen",
+        "Yidong Zhu",
+        "Chen Jing",
+        "Qihan Wang",
+        "Xudong Li",
+        "Zhizhan Li",
+        "Leixin Chang",
+        "Liangjing Yang",
+        "Hua Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18930",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.17839": {
+      "title": "Evaluating the Impact of Personalization in Conversational Cybersecurity Assistants",
+      "authors": [
+        "Lea Duesterwald",
+        "Anika Jain",
+        "Shreya Kochar",
+        "Norman Sadeh"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17839",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.17897": {
+      "title": "When AI Agents Meet MEV: Cross-Chain Arbitrage in the Agentic Economy",
+      "authors": [
+        "Wei Ye",
+        "Jingyan Xu",
+        "Yuanhong Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17897",
+      "categories": [
+        "cs.CR",
+        "cs.CE"
+      ]
+    },
+    "2609.18217": {
+      "title": "Measuring and Exploiting Implicit Trust in LLM Tool-Calling Pipelines",
+      "authors": [
+        "Murali Ediga",
+        "Sudipta Chattopadhyay"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18217",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.18344": {
+      "title": "Detecting Logic Vulnerabilities Across the Contract and Device Layers of Blockchain-Enabled IoT With Multi-Agent Heterogeneous Graph Attention",
+      "authors": [
+        "Minfeng Qi",
+        "Jialin Li",
+        "Tianqing Zhu",
+        "Lefeng Zhang",
+        "Zhe Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18344",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.18674": {
+      "title": "CaMeLoT: CaMeL orchestrated with Temporal logic for static verification and liveness",
+      "authors": [
+        "Elia Nikolaou",
+        "Magnus Wiik Eckhoff",
+        "Robert Flood",
+        "Gudmund Grov",
+        "Vasileios Mavroeidis",
+        "David Aspinall"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18674",
+      "categories": [
+        "cs.CR",
+        "cs.LO"
+      ]
+    },
+    "2609.18862": {
+      "title": "CASHEWS: Source Preprocessor for LLM-based Malicious Package Detection",
+      "authors": [
+        "Jean-Charles Noirot Ferrand",
+        "David Adei",
+        "Anders Møller",
+        "Alexandros Kapravelos"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18862",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.17598": {
+      "title": "Not All Agents Are Equal: Code Quality and Post-Merge Maintenance Across Five Autonomous Coding Agents in the Wild",
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17598",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.17698": {
+      "title": "A Large-Scale Empirical Study of Quality Assurance Practices and Gaps in AI Agents",
+      "authors": [
+        "Wuyang Dai",
+        "Moses Openja",
+        "Jiho Shin",
+        "Hung Viet Pham",
+        "Song Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17698",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.18311": {
+      "title": "A Study on the Impact of Natural Language Differences in Prompts on Automatic Code Generation Using LLMs",
+      "authors": [
+        "Haruka Tokumasu",
+        "Masanari Kondo",
+        "Alexander Serebrenik",
+        "Dong Wang",
+        "Kei Koyanagi",
+        "Kotaro Noguchi",
+        "Naoyasu Ubayashi",
+        "Yasutaka Kamei"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18311",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.18391": {
+      "title": "From Component Snapshots to Lifecycle Traces: Agent-Based Software Composition Analysis",
+      "authors": [
+        "Chaofan Li",
+        "Zhengduo Xue",
+        "Chengxiang Li",
+        "Yutao Hu",
+        "Yueming Wu",
+        "Deqing Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18391",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.17709": {
+      "title": "One Size Does Not Fit All! Dynamic Retriever and Generator Selection for RAG",
+      "authors": [
+        "Neeraj Anand",
+        "Payel Santra",
+        "Partha Basuchowdhuri",
+        "Debasis Ganguly",
+        "Sumit Bhatia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17709",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2609.18248": {
+      "title": "Quanta: A Self-Contained Python Library for Hybrid Retrieval over Quantised Embeddings, Lexical Indexes, and Knowledge Graphs",
+      "authors": [
+        "Ioannis E. Livieris"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18248",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2609.17965": {
+      "title": "Measuring AI Leadership: Development and Validation of a Multidimensional Measure for AI-Native Organizations",
+      "authors": [
+        "Mustafa Akben",
+        "Leslie Coyne"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17965",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.17610": {
+      "title": "On-Demand Combinatorial Event Markets on Kalshi: Instantiation, Concentration, and Effective Market Breadth",
+      "authors": [
+        "Maksym Nechepurenko"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17610",
+      "categories": [
+        "physics.soc-ph",
+        "q-fin.TR"
+      ]
+    },
+    "2609.18019": {
+      "title": "Model-Free Passive Execution via Order-Level Shadowing",
+      "authors": [
+        "Vincent Maciejewski"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18019",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.CP"
+      ]
+    },
+    "2609.17956": {
+      "title": "TACTICS: Taxonomy-Aware Intelligent Corpus Sampling for Machine Translation",
+      "authors": [
+        "Prasanth Bathala",
+        "Anubhav Shrimal",
+        "Sukhdeep Singh Kharbanda",
+        "Pradyumna Lanka",
+        "Rohit Dhaipule"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17956",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.19104": {
+      "title": "rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference",
+      "authors": [
+        "Kaijun Zhou",
+        "Zhiyang Li",
+        "Le Chen",
+        "Jinyu Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19104",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.18272": {
+      "title": "Who Audits Whom, on What Substrate, with What Evidence? An Independence-Graded Audit Protocol for Agentic AI",
+      "authors": [
+        "Mohamed Chahine Ghanem",
+        "Baidaa Al-Bander"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18272",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.ET"
+      ]
+    },
+    "2609.17788": {
+      "title": "SAiFE-gym: Model-based Environments for Automated Market Making with Concentrated Liquidity",
+      "authors": [
+        "Georgios Chionas",
+        "Charalampos Kleitsikas",
+        "Stefanos Leonardos",
+        "Leandro Sánchez-Betancourt",
+        "Carmine Ventre"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17788",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.MF"
+      ]
+    },
+    "2609.18282": {
+      "title": "Too Good to Be Real? Diagnosing and Reducing the Gap Between AI Preference and Real User Engagement",
+      "authors": [
+        "Xinglang Zhang",
+        "Yuanmeng Xiang",
+        "Yunyao Zhang",
+        "Zeliang Chen",
+        "Junqing Yu",
+        "Zikai Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18282",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.18284": {
+      "title": "Made in Hungary: Comments on the performance of generative language models",
+      "authors": [
+        "Mátyás Osváth",
+        "Enikő Héja",
+        "Noémi Ligeti-Nagy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18284",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

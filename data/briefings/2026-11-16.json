@@ -1,0 +1,798 @@
+{
+  "date": "2026-11-16",
+  "paper_count": 391,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "391 new papers, with concentrated work on scene geometry and monocular depth",
+  "executive_overview": "391 papers were announced across 39 primary categories, led by cs.LG (84), cs.CV (73) and cs.CL (37). The other concentrated groups today are robotic systems and robot manipulation and coding agents and reinforcement learning. The closest match to the listed interests is “Between Obligations and Evidence: A Participatory Study of Translating the EU AI Act into Technical Requirements”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Scene geometry and monocular depth",
+      "summary": "35 papers. Distinctive terms: scene geometry, monocular depth, pixel, reconstruction, camera poses. Closest to the center of the group: Open-World Scene Deocclusion (2611.17695): “We introduce a training-free, open-world scene deocclusion framework that recovers the full amodal appearance of detected or user-selected objects from a single RGB image, decomposing the scene into depth-ordered RGBA layers that are geometrically plausible…” Training-Free Acceleration of Multi-View 3D Transformers via Regime-Aware Attention… (2611.17629): “We study the global attention of three multi-view transform- ers on seven datasets and find that every layer plays one of three roles: it averages over the whole scene, matches points across many images, or anchors on the first image, whose coordinates the…”",
+      "paper_ids": [
+        "2611.17695",
+        "2611.17629",
+        "2611.17957",
+        "2611.18549",
+        "2611.17707",
+        "2611.18340"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Robotic systems and robot manipulation",
+      "summary": "34 papers. Distinctive terms: robotic systems, robot manipulation, navigation, simulation, closed-loop. Closest to the center of the group: PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots (2611.18110): “We present a kinodynamic rapidly-exploring random tree (RRT) planner that uses physics simulation to exploit skills encoded in the control policy, which allows it to find a path in the scene with respect to the robot's capabilities.” Envisioning Agentic Robotics: A New Era of Robotic Systems (2611.18359): “We argue that Embodied System 2, realized by a foundation model together with an embodied harness, forms the decision-making core of agentic robotics.”",
+      "paper_ids": [
+        "2611.18110",
+        "2611.18359",
+        "2611.18372",
+        "2611.18003",
+        "2611.18562",
+        "2611.18346"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Coding agents and reinforcement learning",
+      "summary": "36 papers. Distinctive terms: coding agents, reinforcement learning, agentic, produce, rules. Closest to the center of the group: Agent-as-a-Judge (2611.18067): “We organize the design space by multi-agent collaboration, tool integration, memory, and planning, and show how these mechanisms supply the checks and evidence on which a verdict rests.” Interpreting Coding Agents Through Their Behavioral Trajectories (2611.17440): “We analyze a large corpus of 143,209 execution trajectories from 125 agent configurations spanning 117 unique models.”",
+      "paper_ids": [
+        "2611.18067",
+        "2611.17440",
+        "2611.17460",
+        "2611.18471",
+        "2611.17520",
+        "2611.18443"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Vision-language models and question answering",
+      "summary": "33 papers. Distinctive terms: vision-language models, question answering, retrieval, annotations, visual evidence. Closest to the center of the group: In the Eye of the Beholder: Human Label Variation in Textual and Visual Entailment (2611.17954): “We introduce VariNLI-VE, a dataset for studying how HLV changes between paired NLI and VE instances.” AmbiSteer: Selectively Eliciting Ambiguity-Aware Responses in Vision-Language Models (2611.17900): “To investigate whether activation steering can serve as an inference-time mechanism to elicit such behaviors, we introduce AmbiSteer, a lightweight framework to selectively elicit ambiguity-aware behavior.”",
+      "paper_ids": [
+        "2611.17954",
+        "2611.17900",
+        "2611.18096",
+        "2611.17836",
+        "2611.17671",
+        "2611.17686"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Speculative Decoding and forward pass",
+      "summary": "31 papers. Distinctive terms: Speculative Decoding, forward pass, workloads, GPU, computation. Closest to the center of the group: Zero-SM NCCL: A Systematic Guide to Designing and Deploying SM-Free GPU Communication (2611.18075): “We present Zero-SM NCCL, which communicates within and across scale-up domains without launching any SM kernel.” Obaleth: Build Your Own GPU Communication Stack (2611.18145): “We present Obaleth, a compiler that makes GPU-initiated communication part of a kernel's intermediate representation, co-optimizes it alongside computation, and lowers it to specialized transport code.”",
+      "paper_ids": [
+        "2611.18075",
+        "2611.18145",
+        "2611.17798",
+        "2611.17785",
+        "2611.17827",
+        "2611.17824"
+      ],
+      "size": 31
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.18439",
+      "title": "Between Obligations and Evidence: A Participatory Study of Translating the EU AI Act into Technical Requirements",
+      "plain_english": "We investigate these challenges through a participatory workshop involving 32 researchers, policymakers, and practitioners from different disciplines, using realistic scenarios in healthcare, recruitment, and public transport to examine how regulatory obligations are interpreted, translated into technical requirements, and evaluated in…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 391 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.17564",
+      "title": "AI-Voyager: A Public-Interest System for Human-AI Civic Reasoning to Contest and Shape the Rules That Govern AI",
+      "plain_english": "We introduce AI-Voyager, a public-interest system for human-AI civic reasoning, in which people and AI work together to understand, contest and shape the rules that govern AI. On 360 new questions that require finding the relevant documents, it reached 83.0% macro recall, against 80.5% for the strongest baseline, 73.7% without iterative search and 99.1% on a benchmark with fixed documents.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 391 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.18493",
+      "title": "TradeGauntlet: Evaluating Compliance Controls for Autonomous Trading Agents",
+      "plain_english": "We study this aspect of agentic compliance with TradeGauntlet, a replayable limit-order-book simulator that separates detection, prevention, and execution cost. The searches find split-order schedules that evade the implemented conduct rules; a learned baseline catches all 2,400 tested searched episodes but also flags 15% of a large maker's sessions.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 391 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.17914",
+      "title": "DOCKET: A Pluralistic Benchmark for Evaluating AI-Assisted Policy Feedback in U.S. Rulemaking",
+      "plain_english": "DOCKET consists of 42.3M public comments on 22,400 regulations across 44 government agencies between 2016 and 2026 and contains millions of policy debates; we link public comments to particular policy items proposed by regulators to track the public's attention and the responsiveness of regulators to public input. (ii) Next, we… LLMs critique proposals broadly but generally, lacking the specific grounding, citations, and lived-experience arguments that humans bring to bear; in addition, most models we test systematically agree with government perspectives (overlapping with up to 68% of their claims) and agree least with…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 391 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.18168",
+      "title": "Who Counts as Exposed? Measurement Choices in an Open, Re-estimable Index of Occupational AI Exposure",
+      "plain_english": "We build an open, re-estimable task-level index and vary its two main design decisions, context and calibration, to show how much the answer depends on them.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 391 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.17785",
+      "title": "CHARMING: Parallel Edge AI Acceleration Across Tensor Processing and In-Memory Computation",
+      "plain_english": "We present CHARMING, a heterogeneous edge AI architecture that uses accuracy- and quantization-aware partitioning to distribute and concurrently execute inference workloads across tensor processing and in-memory computation. With int4 x int4 fixed-point in-memory computation, CHARMING reduces per-layer energy by up to 7.6 percent and improves energy-delay product by up to 24.7 percent, while maintaining accuracy similar to a 32-bit floating-point baseline.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 391 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.17857",
+      "title": "Fuse-All MoE Inference Kernel with Load Balancing on TPUs",
+      "plain_english": "To address these bottlenecks, we introduce Fuse-All MoE, a TPU kernel design that jointly optimizes expert computation, output communication, and load balancing. With accompanying serving stack optimizations, the integrated system improves serving throughput by up to 34.5% over the Megablox EP16 baseline.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 391 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.18003",
+      "title": "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints",
+      "plain_english": "We introduce a body-aligned virtual joint space upstream of this mapping: policy actions and observations follow a common anatomical convention, and a deterministic kinematic layer maps virtual targets to native ones, leaving the existing transmission and low-level control stack unchanged.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 391 papers that day for Robotics.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.17622",
+      "one_liner": "We argue that this boundary is being redrawn, not by courts or bar authorities, but by frontier AI companies."
+    },
+    {
+      "arxiv_id": "2611.18372",
+      "one_liner": "We compare 22 models on these axes, with their training data, model size, inference speed and hardware."
+    },
+    {
+      "arxiv_id": "2611.18523",
+      "one_liner": "Inference-time learning (ITL) offers another approach."
+    },
+    {
+      "arxiv_id": "2611.17726",
+      "one_liner": "We explore the benefit of discovery through texts that have been converted to numerical vectors."
+    },
+    {
+      "arxiv_id": "2611.18067",
+      "one_liner": "We organize the design space by multi-agent collaboration, tool integration, memory, and planning, and show how these mechanisms supply the checks and evidence on which a verdict rests."
+    },
+    {
+      "arxiv_id": "2611.18150",
+      "one_liner": "We study task-conditioned persona selection, composing the group from the characteristics of the task it will face, and instantiate it with FinPanel, an LLM multi-agent trading system in which a recruiter selects a panel of named trader…"
+    },
+    {
+      "arxiv_id": "2611.16931",
+      "one_liner": "We compare an exploratory-disposition account with one centered on reported use and habit."
+    },
+    {
+      "arxiv_id": "2611.18562",
+      "one_liner": "We show that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations."
+    }
+  ],
+  "paper_index": {
+    "2611.17440": {
+      "title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
+      "authors": [
+        "Ibragim Badertdinov",
+        "Alexander Golubev"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17440",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.17460": {
+      "title": "Unfinished-Bench: Measuring Rule Violations by Persistent Agents in Realistic Work Environments",
+      "authors": [
+        "Seunghyun Lee",
+        "Jaehui Hwang",
+        "Dongyoon Han",
+        "Sangdoo Yun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17460",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2611.17671": {
+      "title": "Provable Cross-Modal Transfer of Hierarchical Concept Structure in CLIP Embeddings",
+      "authors": [
+        "Nghia Nguyen",
+        "Tianjiao Ding",
+        "Lachlan Ewen MacDonald",
+        "René Vidal"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17671",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.17707": {
+      "title": "RaFL: An Empirical Study of Random Filter Losses for Image Reconstruction",
+      "authors": [
+        "Ruibo Wang",
+        "Fengbei Liu",
+        "Aleksei Tiulpin",
+        "Mert R. Sabuncu",
+        "Heejong Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17707",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.17857": {
+      "title": "Fuse-All MoE Inference Kernel with Load Balancing on TPUs",
+      "authors": [
+        "Rupeng Liu",
+        "Bangsheng Tang",
+        "Zongwei Zhou",
+        "Chengji Yao",
+        "Yejin Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17857",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.17564": {
+      "title": "AI-Voyager: A Public-Interest System for Human-AI Civic Reasoning to Contest and Shape the Rules That Govern AI",
+      "authors": [
+        "Snehalkumar `Neil' S. Gaikwad",
+        "Dhruv Dixit",
+        "Bryen Alvarez",
+        "Pratik Patekar",
+        "Anika Sharma",
+        "Akshara Kolipaka",
+        "Paritosh Pandey"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17564",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.17836": {
+      "title": "BLiMP-RO: A Benchmark of Linguistic Minimal Pairs for Romanian",
+      "authors": [
+        "Radu-Stefan Popa",
+        "Valentin Feroiu",
+        "Adina Camelia Bleotu",
+        "Sergiu Nisioi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17836",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.17900": {
+      "title": "AmbiSteer: Selectively Eliciting Ambiguity-Aware Responses in Vision-Language Models",
+      "authors": [
+        "Monica Riedler",
+        "Samuele Antonelli",
+        "Barbara Plank",
+        "Raffaella Bernardi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17900",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2611.17954": {
+      "title": "In the Eye of the Beholder: Human Label Variation in Textual and Visual Entailment",
+      "authors": [
+        "Monica Riedler",
+        "Jasmin Orth",
+        "Raffaella Bernardi",
+        "Barbara Plank"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17954",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.18067": {
+      "title": "Agent-as-a-Judge",
+      "authors": [
+        "Runyang You",
+        "Hongru Cai",
+        "Caiqi Zhang",
+        "Qiancheng Xu",
+        "Meng Liu",
+        "Tiezheng Yu",
+        "Yongqi Li",
+        "Wenjie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18067",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.18096": {
+      "title": "VEPO: Mitigating Multilingual Hallucinations in LVLMs via Visual Evidence-guided Preference Optimization",
+      "authors": [
+        "Chengpeng Fu",
+        "Xiaocheng Feng",
+        "Wenshuai Huo",
+        "Yichong Huang",
+        "Baohang Li",
+        "Duyu Tang",
+        "Ting Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18096",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.18471": {
+      "title": "Do Verifier Judgments Survive Abstraction? Measuring Verification Transport for LLM Agent Evaluation",
+      "authors": [
+        "Disha Sheshanarayana",
+        "Sai Linisha Reddy Goli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18471",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.17629": {
+      "title": "Training-Free Acceleration of Multi-View 3D Transformers via Regime-Aware Attention Approximation",
+      "authors": [
+        "Muhammed Izzet Sezer",
+        "Sevval Belkis Dikkaya"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17629",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.17695": {
+      "title": "Open-World Scene Deocclusion",
+      "authors": [
+        "K. M. S. J. Kumarasinghe",
+        "Neil A. Dodgson",
+        "Fang-Lue Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17695",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.17957": {
+      "title": "MacroGS: Macro-Pixel Shared Gaussian Primitives for Arbitrary-Scale Light Field Super-Resolutio",
+      "authors": [
+        "Zeqiang Wei",
+        "Angulia Yang",
+        "Min Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17957",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.18340": {
+      "title": "DIRT: Depth-completed Image-based Rendering using Two-band Blending for Live Novel-view Synthesis",
+      "authors": [
+        "Mathias Harrer",
+        "Laura Fink",
+        "Noah Lewis",
+        "Paul Himmler",
+        "Tim Weyrich"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18340",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.18346": {
+      "title": "VLAN: Vision-Language Accessible Navigation",
+      "authors": [
+        "Jie Hu",
+        "Yu Zheng",
+        "Wenzhi Wu",
+        "Weixing Feng",
+        "Cunlei Cheng",
+        "Jiaming Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18346",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.18549": {
+      "title": "JVT: Just Video Transformer makes pixel-space video diffusion simple",
+      "authors": [
+        "Jianjun Zhou",
+        "Hua Geng",
+        "Haoyu Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18549",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.17785": {
+      "title": "CHARMING: Parallel Edge AI Acceleration Across Tensor Processing and In-Memory Computation",
+      "authors": [
+        "Md Omar Faruque",
+        "Jingang Jin",
+        "João Paulo C. de Lima",
+        "Shouzhi Fang",
+        "William C. Tegge",
+        "Peipei Zhou",
+        "Qinru Qiu",
+        "Alex K. Jones"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17785",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.17798": {
+      "title": "Elasticy: A Runtime-Reconfigurable Architecture for Dynamic Streams",
+      "authors": [
+        "Konstantin J Hossfeld",
+        "Nathan Sobotka",
+        "Gina Sohn",
+        "Tun-Yu Chang",
+        "Kunle Olukotun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17798",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.17827": {
+      "title": "SIMTurn: Lightweight Divergent Subgroup Scheduling for Intra-Warp Synchronization",
+      "authors": [
+        "Nikhil Rout",
+        "Joe Samuel Rosh",
+        "Blaise Tine"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17827",
+      "categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.PL"
+      ]
+    },
+    "2611.18523": {
+      "title": "Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning",
+      "authors": [
+        "Yimin Gao",
+        "Liangtao Dai",
+        "Melika Morsali",
+        "Junting Huo",
+        "Mircea Stan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18523",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.17824": {
+      "title": "TailGuard-GDS: Tail-Safe Control of GPU Storage Data Movement",
+      "authors": [
+        "Jiaqi Liu",
+        "Fan Yang",
+        "Xiaohang Shi",
+        "Xianzhe Zhang",
+        "Tao Jiang",
+        "Guojun Yuan",
+        "Zhan Wang",
+        "Guangming Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17824",
+      "categories": [
+        "cs.DC",
+        "cs.OS"
+      ]
+    },
+    "2611.18075": {
+      "title": "Zero-SM NCCL: A Systematic Guide to Designing and Deploying SM-Free GPU Communication",
+      "authors": [
+        "Zhenhao He",
+        "Siyuan Shen",
+        "Ke Wen",
+        "Prajwal Singhania",
+        "Shiqing Fan",
+        "Youngeun Kwon",
+        "Sangkug Lym",
+        "Vasudevan Rengasamy",
+        "Vishnuswaroop Ramesh",
+        "Yicheng Qiang",
+        "Craig Belusar",
+        "Jeff Hammond",
+        "Torsten Hoefler"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18075",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.18003": {
+      "title": "Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints",
+      "authors": [
+        "Sol Choi",
+        "Mingon Kim",
+        "Seokin Seo",
+        "Jongeun Choi",
+        "Donghyeon Kim",
+        "Yisoo Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18003",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.18110": {
+      "title": "PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots",
+      "authors": [
+        "Yael Fassbind",
+        "Valentin N. Hartmann",
+        "Huang Su",
+        "Yijiang Huang",
+        "Stelian Coros"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18110",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.18439": {
+      "title": "Between Obligations and Evidence: A Participatory Study of Translating the EU AI Act into Technical Requirements",
+      "authors": [
+        "Helma Torkamaan",
+        "Masoud Mansoury",
+        "Yanan Xin",
+        "Oscar Oviedo Trespalacios",
+        "Roberta Savella",
+        "Andrej Zwitter",
+        "Maria Heuss",
+        "Huy Son Nguyen",
+        "Marie-Therese Sekwenz",
+        "Moyi Li",
+        "Roberta Tamponi",
+        "Megha Khosla"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18439",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ]
+    },
+    "2611.18443": {
+      "title": "HerAgent: A Block-Level Checkpointing Harness for Coding-Agent Environment Setup",
+      "authors": [
+        "Xiang Li",
+        "Siyu Lu",
+        "Federica Sarro",
+        "Claire Le Goues",
+        "He Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18443",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.18168": {
+      "title": "Who Counts as Exposed? Measurement Choices in an Open, Re-estimable Index of Occupational AI Exposure",
+      "authors": [
+        "Luca Mouchel",
+        "Pierre Bouquet",
+        "Yossi Sheffi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18168",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.17520": {
+      "title": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
+      "authors": [
+        "Keegan Wang",
+        "Anantika Mannby"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17520",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2611.18493": {
+      "title": "TradeGauntlet: Evaluating Compliance Controls for Autonomous Trading Agents",
+      "authors": [
+        "Sandip Nandi",
+        "Aishwarya Bose",
+        "Apurba Bose",
+        "Soovadeep Bakshi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18493",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CE"
+      ]
+    },
+    "2611.16931": {
+      "title": "Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI",
+      "authors": [
+        "Nolan Lovett",
+        "Mohan Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16931",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.17622": {
+      "title": "Auditing Chatbots for Incursion into Professional Legal Practice",
+      "authors": [
+        "Nel Escher",
+        "Megan Elliott",
+        "Isabelle Qian",
+        "Yana Sharifullina",
+        "Svenja Guhr",
+        "Deja Davis",
+        "Deirdre Mulligan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17622",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.17914": {
+      "title": "DOCKET: A Pluralistic Benchmark for Evaluating AI-Assisted Policy Feedback in U.S. Rulemaking",
+      "authors": [
+        "Alexander Spangher",
+        "Charlotte Peale",
+        "Sílvia Casacuberta",
+        "Victor Y. Wu",
+        "Mirac Suzgun",
+        "Olivia H. Martin",
+        "Dan Bateyko",
+        "Cassandra Handan-Nader",
+        "Diyi Yang",
+        "Sanmi Koyejo",
+        "Daniel E. Ho"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17914",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.18150": {
+      "title": "Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents",
+      "authors": [
+        "Boming Yang",
+        "Yuquan Wang",
+        "Jiaxian Guo",
+        "Yusuke Iwasawa",
+        "Yutaka Matsuo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18150",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI"
+      ]
+    },
+    "2611.18562": {
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "authors": [
+        "Jiaming Tang",
+        "Zhuoyang Zhang",
+        "Junxian Guo",
+        "Fangzhou Zhao",
+        "Yilong Zhao",
+        "Zekai Li",
+        "Xingyang Li",
+        "Yuyang Zhao",
+        "Song Bian",
+        "Zhijian Liu",
+        "Song Han"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18562",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2611.18145": {
+      "title": "Obaleth: Build Your Own GPU Communication Stack",
+      "authors": [
+        "Javid Baydamirli",
+        "Ismayil Ismayilov",
+        "Kaan Oktay",
+        "Didem Unat"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18145",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PL"
+      ]
+    },
+    "2611.17686": {
+      "title": "What Do Multilingual Self-Supervised Speech Encoders Know About Sentence Meaning?",
+      "authors": [
+        "Kevin Krahn",
+        "Eric Fosler-Lussier"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17686",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.18359": {
+      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+      "authors": [
+        "Grid Robotics",
+        ":",
+        "Qingfeng Lan",
+        "Duo Li",
+        "Siyao Li",
+        "Yiheng Lyu",
+        "Shijian Lu",
+        "Zhenghao Qi",
+        "Shizun Wang",
+        "Xinchao Wang",
+        "Ming Yang",
+        "Zhiqin Yang",
+        "Zuhao Yang",
+        "Tao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18359",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2611.18372": {
+      "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
+      "authors": [
+        "Suvarna Kadam",
+        "Soran Parsa"
+      ],
+      "abs": "https://arxiv.org/abs/2611.18372",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.ET",
+        "cs.LG"
+      ]
+    },
+    "2611.17726": {
+      "title": "Towards High-Performance Multimodal Discovery: Evaluating Retrieval Efficacy and Operational Scalability in Digital Libraries",
+      "authors": [
+        "Krishna Priya",
+        "Sai Navya Jyesta",
+        "Sachith Withana",
+        "Neelesh Karthikeyan",
+        "Beth Plale"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17726",
+      "categories": [
+        "cs.IR"
+      ]
+    }
+  }
+}

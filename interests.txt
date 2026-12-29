@@ -1,0 +1,14 @@
+# What the daily top picks are chosen for. One interest per line:
+#
+#   Short name: a plain description, the way a paper's abstract would put it
+#
+# The short name is shown on the site next to each pick. At most three of the
+# eight picks come from any one line. Edits apply from the next daily run.
+
+AI policy: AI law and regulation, governance frameworks, audits, standards and accountability
+AI and society: effects of AI on jobs, elections, civil rights, public services and international competition
+AI inference: AI inference infrastructure, specialized silicon, kv-cache management, MoE routing, low-latency serving
+Agents: multi-agent systems and tool-using LLM agents
+Robotics: robotics policy learning, especially humanoid manipulation and end-to-end VLA models
+Retrieval: vector databases and retrieval at scale
+Markets: quant trading, market microstructure, algorithmic execution

@@ -1,0 +1,780 @@
+{
+  "date": "2026-09-03",
+  "paper_count": 494,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "494 new papers, with concentrated work on federated learning and differential privacy",
+  "executive_overview": "494 papers were announced across 42 primary categories, led by cs.CV (119), cs.LG (81) and cs.CL (64). The other concentrated groups today are recommender systems and AI systems and credit assignment and multi-agent systems. The closest match to the listed interests is “Can Respondent-Level AI Measures Recover Individual and Group-Level Associations?”. 19 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Federated learning and differential privacy",
+      "summary": "40 papers. Distinctive terms: federated learning, differential privacy, attacks, false, private. Closest to the center of the group: Agent Memory Is a Surface for Endogenous Authorization Laundering (2609.01836): “We then introduce EAL-Bench to measure how accurately persistent memory preserves evolving authorization state and whether memory errors propagate to unauthorized actions.” Context Inference Attacks Without Jailbreaks (2609.01663): “We show that the agents we evaluate remain vulnerable to hidden-context leakage despite the controls we test against them, namely an instruction not to disclose the context, logit suppression, and context dilution.”",
+      "paper_ids": [
+        "2609.01836",
+        "2609.01663",
+        "2609.02455",
+        "2609.02690",
+        "2609.01931",
+        "2609.01939"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Recommender systems and AI systems",
+      "summary": "35 papers. Distinctive terms: recommender systems, AI systems, humans, perceived, question. Closest to the center of the group: When Persona Attributes Improve Population Alignment in Large Language Models (2609.02526): “In this paper, we propose that observed human response variation of a survey question is a potential explanation for the mixed performance observed so far.” Before the Script, Set the Stage: How Worldview Simulation Amplifies Psychologically… (2609.02414): “We introduce BLUEPRINT, a safety-evaluation framework separating a factorized social-influence strategy space from WORLDVIEWSIM, a cross-turn situational context module.”",
+      "paper_ids": [
+        "2609.02526",
+        "2609.02414",
+        "2609.02707",
+        "2609.01625",
+        "2609.02122",
+        "2609.02859"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Credit assignment and multi-agent systems",
+      "summary": "35 papers. Distinctive terms: credit assignment, multi-agent systems, skill, reinforcement learning, GPT-5. Closest to the center of the group: MASkills: Continual Skills Optimization for Multi-Agent LLM Systems (2609.02094): “We introduce MASkills, a continual learning framework that optimizes multi-agent LLM systems through agent skills.” A Finger on the Scale: Covert Policy Steering through Agentic Skills (2609.02564): “We formalize Skill Policy Integrity, which requires a Skill-induced policy to remain aligned with its declared functionality and the user-authorized objective.”",
+      "paper_ids": [
+        "2609.02094",
+        "2609.02564",
+        "2609.02246",
+        "2609.01985",
+        "2609.00474",
+        "2609.02042"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Hidden states and speech",
+      "summary": "34 papers. Distinctive terms: hidden states, speech, scores, audio, English. Closest to the center of the group: Disentangling Statistical Preemption from Entrenchment in Language Models' Avoidance of… (2609.01794): “We find that while LMs avoid overgeneralizations, they do not show preemption at a verb-specific level, instead showing weak but non-zero evidence of abstract preemption.” Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model… (2609.02163): “Using naturalistic Cantonese eye-tracking data, we compare two within-family adaptation contrasts: CKIP GPT-2 Tiny versus its lightly Cantonese-adapted JED351 derivative, and Qwen2.5-7B versus CantoneseLLM-7B, which underwent substantially more extensive…”",
+      "paper_ids": [
+        "2609.01794",
+        "2609.02163",
+        "2609.02275",
+        "2609.02737",
+        "2609.01828",
+        "2609.02391"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Vision-language models and text-video retrieval",
+      "summary": "33 papers. Distinctive terms: vision-language models, text-video retrieval, multimodal, temporal, preserving. Closest to the center of the group: TAME: Temporal-Aware Mixture-of-Experts for Text-Video Retrieval (2609.02204): “To address this, we propose Temporal-Aware Mixture-of-Experts for Text-Video Retrieval (TAME), a CLIP-based framework that jointly models frame-level structure and temporal relations.” From Visual Cues to Spoken Narration: Rethinking Audio Description (2609.01725): “We propose Cue2Narrate, a two-stage pipeline that jointly predicts what and when to narrate in longer untrimmed movie clips.”",
+      "paper_ids": [
+        "2609.02204",
+        "2609.01725",
+        "2609.01654",
+        "2609.02565",
+        "2609.01778",
+        "2609.01613"
+      ],
+      "size": 33
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.02821",
+      "title": "Can Respondent-Level AI Measures Recover Individual and Group-Level Associations?",
+      "plain_english": "We ask whether respondent-level AI measures can recover the individual- and group-level associations that a survey item would yield in a contextual model.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 494 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.02455",
+      "title": "Rights by Architecture: A Human-Compatible Sociotechnical Layer for Digital Protection Across Regulatory Regimes",
+      "plain_english": "Using disciplined conceptual synthesis and problematization, this critical-conceptual IS paper explains the gap through the interaction of legal heterogeneity, conflicting organizational and commercial incentives, fragmented architectures, and asymmetrical control over rights-relevant acts.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 494 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.01773",
+      "title": "From Open Standards to Openly Governed: Standards-Setting Organizations as Stewards of Openness amid Platformization and Digital Sovereignty",
+      "plain_english": "This paper asks when open geospatial standards remain public infrastructure rather than becoming channels of enclosure.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 494 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.02580",
+      "title": "Competitive Market Behavior of LLMs",
+      "plain_english": "We find that markets populated by LLM agents exhibit slower or no convergence towards market equilibrium, thus providing less efficient allocations than markets populated by humans. We find that the decision to execute a trade rather than continue incrementally adjusting prices is associated with a shift from strategic considerations toward urgency.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 494 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.01567",
+      "title": "Selective Agent Guidance via Entropy: Learning Autonomous Policies from Imperfect VLM Teachers",
+      "plain_english": "We study how to learn a cheap autonomous policy from an online, expensive, and imperfect but informative VLM teacher. Overall, our results suggest that VLMs don't need to be used as fixed policies to be useful; they can instead act as temporary, imperfect sources of guidance whose value is tested and internalized through interaction.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 494 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.01685",
+      "title": "Meta-ethics and AI: exploring the novel meta-ethical questions in the era of AI",
+      "plain_english": "This paper offers a conditional and methodological framework for identifying the questions that would emerge if such AI systems were to arise.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 494 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.02094",
+      "title": "MASkills: Continual Skills Optimization for Multi-Agent LLM Systems",
+      "plain_english": "We introduce MASkills, a continual learning framework that optimizes multi-agent LLM systems through agent skills.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 494 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.02296",
+      "title": "Meeting the Coming Wave: The Emerging Politics of AI and Work across 33 Parliaments",
+      "plain_english": "Using 1,514,950 parliamentary speeches from 33 parliaments (2023-2026), we show this politics follows a different logic than political economy expects. Research anticipates that technological disruption generates demands for compensation; instead, compensation accounts for just 2.3% of response-frame mentions, while enablement and investment dominate (55.2%), regulation and restriction follow (21.8%), and training (20.6%) appears at similar rates…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 494 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.02143",
+      "one_liner": "We present a unifying theory of beam-search cost that explains our observations."
+    },
+    {
+      "arxiv_id": "2609.01736",
+      "one_liner": "To address these, we introduce Tool Primitives, a design that replaces rigid API schema-based invocation with natural language as the interface for tool calling, where each tool is wrapped with an LLM interface that handles schema…"
+    },
+    {
+      "arxiv_id": "2609.01985",
+      "one_liner": "We present a case study of one such agent implementing a multi-component data system against a detailed pre-existing specification."
+    },
+    {
+      "arxiv_id": "2609.02264",
+      "one_liner": "We argue that this formulation is misaligned with the problem."
+    },
+    {
+      "arxiv_id": "2609.02861",
+      "one_liner": "This paper presents TRACE (Transparent Reasoning Architecture for Credible Execution), a decision framework that ensures every autonomous action can be traced back to sensor evidence through documented causal chains."
+    },
+    {
+      "arxiv_id": "2608.30999",
+      "one_liner": "We investigate whether it can be recovered from anonymous public data using synthetic metaorder reconstruction."
+    },
+    {
+      "arxiv_id": "2609.02620",
+      "one_liner": "Researchers disagree about whether these tools enrich or impoverish culture, and we argue that much of that disagreement comes from conflating two distinct components of creativity: novelty, a property of single artifacts, and diversity, a…"
+    },
+    {
+      "arxiv_id": "2609.02453",
+      "one_liner": "We present ICE-T, a didactic framework that integrates three mutually reinforcing facets: intermodal transfer grounded in Bruner's enactive, iconic, and symbolic modes of representation, computational thinking operationalized through the…"
+    }
+  ],
+  "paper_index": {
+    "2609.01613": {
+      "title": "Skim and Skip: Hierarchical Adaptive Inference for Efficient Multimodal Retrieval",
+      "authors": [
+        "Meng Gao",
+        "Yizhen Zhang",
+        "Yang Ding",
+        "Ziqi Dai",
+        "Shuoshuo Zhang",
+        "Junjie Wang",
+        "Taiqiang Wu",
+        "Chufan Shi",
+        "Lei Ji",
+        "Jian Jiao",
+        "Linfeng Zhang",
+        "Yeyun Gong",
+        "Yujiu Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01613",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.01625": {
+      "title": "Whose Judgments Count? Representation Gaps in Crowdsourced Content Moderation Produce Unequal Protection from Perceived Toxicity",
+      "authors": [
+        "Zhaodi Chen",
+        "Byungkyu Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01625",
+      "categories": [
+        "cs.SI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.01567": {
+      "title": "Selective Agent Guidance via Entropy: Learning Autonomous Policies from Imperfect VLM Teachers",
+      "authors": [
+        "Giovanni Bonetta",
+        "Matteo Merler",
+        "Davide Zago",
+        "Rossella Cancelliere",
+        "Bernardo Magnini"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01567",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.01663": {
+      "title": "Context Inference Attacks Without Jailbreaks",
+      "authors": [
+        "Prince Jha",
+        "Samuele Poppi",
+        "Nils Lukas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01663",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2609.02042": {
+      "title": "Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents",
+      "authors": [
+        "Yanting Yang",
+        "Can Jin",
+        "Jinman Zhao",
+        "Jiahao Wu",
+        "Yang Zhou",
+        "Zhepeng Wang",
+        "Zhendong Wang",
+        "Mu Zhou",
+        "Dimitris N. Metaxas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02042",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.02143": {
+      "title": "A Power Law in Logarithm's Clothing: On the Scalability of Graph-Based Vector Search",
+      "authors": [
+        "Sajad Faghfoor Maghrebi",
+        "Navid Eslami",
+        "Niv Dayan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02143",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2609.02246": {
+      "title": "LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails",
+      "authors": [
+        "Vansh Wahi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02246",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.02264": {
+      "title": "Codebook Agent: Amortized Topology Design for LLM Multi-Agent Systems",
+      "authors": [
+        "Jinxi Yu",
+        "Yubei Li",
+        "Eric Hanchen Jiang",
+        "Zhi Zhang",
+        "Dong Liu",
+        "Wenxiao Zhao",
+        "Levina Li",
+        "Kai-Wei Chang",
+        "Ying Nian Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02264",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2609.02275": {
+      "title": "Do Large Language Models Capture the Diversity in their Training Data?",
+      "authors": [
+        "Youqi Wu",
+        "Farzan Farnia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02275",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.00474": {
+      "title": "Exploring Collaboration between a language and a non-language agent",
+      "authors": [
+        "Harini S",
+        "Somesh Singh",
+        "Yaman K Singla",
+        "Rajiv Ratn Shah",
+        "David Doermann",
+        "Balaji Krishnamurthy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00474",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.01794": {
+      "title": "Disentangling Statistical Preemption from Entrenchment in Language Models' Avoidance of Overgeneralization",
+      "authors": [
+        "Yixuan Wang",
+        "Freda Shi",
+        "Kanishka Misra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01794",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.01828": {
+      "title": "AVERT: Audio-Verified Adjudication for Spoken Dialogue State Tracking",
+      "authors": [
+        "Chunggi Lee",
+        "Hanspeter Pfister"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01828",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.02094": {
+      "title": "MASkills: Continual Skills Optimization for Multi-Agent LLM Systems",
+      "authors": [
+        "Huaiyuan Yao",
+        "Xiaoou Liu",
+        "Charles Fleming",
+        "Tianlong Chen",
+        "Hua Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02094",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.02122": {
+      "title": "AI agents reshape consensus formation in human groups",
+      "authors": [
+        "Lin Chen",
+        "Ziyi Liu",
+        "Xia Hu",
+        "Yong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02122",
+      "categories": [
+        "cs.CL",
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2609.02391": {
+      "title": "PolERo: Studying Political Evasion in Romanian",
+      "authors": [
+        "Gabriel Stefan",
+        "Sergiu Nisioi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02391",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.02526": {
+      "title": "When Persona Attributes Improve Population Alignment in Large Language Models",
+      "authors": [
+        "Leon Fröhling",
+        "Jens Rupprecht",
+        "Markus Strohmaier",
+        "Claudia Wagner"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02526",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.02859": {
+      "title": "User Feedback Provides a Unique Signal that LLMs Can not Detect",
+      "authors": [
+        "Shachar Don-Yehiya",
+        "Leshem Choshen",
+        "Omri Abend"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02859",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.02414": {
+      "title": "Before the Script, Set the Stage: How Worldview Simulation Amplifies Psychologically Grounded Persuasion in Multi-Turn Jailbreaking",
+      "authors": [
+        "Siyu Chen",
+        "Haoran Wang",
+        "Xiaojian Li",
+        "Yao Huang",
+        "Yinpeng Dong",
+        "Wei Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02414",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.01725": {
+      "title": "From Visual Cues to Spoken Narration: Rethinking Audio Description",
+      "authors": [
+        "Akshita Gupta",
+        "Aditya Arora",
+        "Federico Tombari",
+        "Marcus Rohrbach",
+        "Anna Rohrbach"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01725",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01778": {
+      "title": "Allocate Before You Embed: Adaptive Visual Input Allocation for Video Embeddings",
+      "authors": [
+        "Song Jin",
+        "Zhongtao Jiang",
+        "Chenglei Shen",
+        "Huanxuan Liao",
+        "Haozhe Chi",
+        "Zhiwei Wang",
+        "Kun Xu",
+        "Yong Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01778",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.02204": {
+      "title": "TAME: Temporal-Aware Mixture-of-Experts for Text-Video Retrieval",
+      "authors": [
+        "Uicheol Jung",
+        "Juyoung Hong",
+        "Hojung Kwon",
+        "Yukyung Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02204",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.02565": {
+      "title": "MARS: What Retrieval Signals Are Hidden in Multimodal Large Language Models for Text-Video Retrieval?",
+      "authors": [
+        "Uicheol Jung",
+        "Juyoung Hong",
+        "Geuntaek Lim",
+        "Yukyung Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02565",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01939": {
+      "title": "Bonded Recourse for Smart-Contract Settlement of Compensable Agent Side Effects",
+      "authors": [
+        "Laurent Bindschaedler",
+        "Quentin Botha",
+        "Christoph Siebenbrunner"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01939",
+      "categories": [
+        "cs.CR",
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    "2609.02861": {
+      "title": "Towards Trustworthy Autonomous Robots: An Explainable AI-Based Decision Framework",
+      "authors": [
+        "Cagri Temel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02861",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.01931": {
+      "title": "Agent Flight Recorder: Tamper-Evident Audit Trails with On-Chain Anchoring for Long-Horizon Tool-Using Agents",
+      "authors": [
+        "Laurent Bindschaedler",
+        "Quentin Botha",
+        "Christoph Siebenbrunner"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01931",
+      "categories": [
+        "cs.CR",
+        "cs.MA"
+      ]
+    },
+    "2609.02564": {
+      "title": "A Finger on the Scale: Covert Policy Steering through Agentic Skills",
+      "authors": [
+        "Jiarui Li",
+        "Jiahao Chen",
+        "Chunyi Zhou",
+        "Yuwen Pu",
+        "Oubo Ma",
+        "Zhou Feng",
+        "Chunqiang Hu",
+        "Shouling Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02564",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.02690": {
+      "title": "ACLE-MCP: Attested Capability Leases for Execution-Time Trust in Remote LLM Tool Use",
+      "authors": [
+        "Zhiyang Ding",
+        "Yang Luo",
+        "Guangpu Chen",
+        "Qingni Shen",
+        "Zhonghai Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02690",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.01654": {
+      "title": "MELON: A Large-Scale Dataset for Multi-Event Text-to-Long-Video Retrieval",
+      "authors": [
+        "Chan Hur",
+        "SeungWoo Song",
+        "Jeong-hun Hong",
+        "Won Jun Oh",
+        "Hyeyoung Park",
+        "KyungTae Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01654",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.01985": {
+      "title": "When Agents Implement Systems: A Case Study in Defects, Detection, and Evaluation Rigor",
+      "authors": [
+        "Phanindra Reddy Madduru"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01985",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.02580": {
+      "title": "Competitive Market Behavior of LLMs",
+      "authors": [
+        "Pawel Struski",
+        "Jakub Swistak",
+        "Inez Okulska",
+        "Przemyslaw Biecek"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02580",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2609.02620": {
+      "title": "Collective creativity in hybrid societies",
+      "authors": [
+        "Mason Youngblood",
+        "Katie Mudd",
+        "Manuel Anglada-Tort",
+        "Cameron Jones",
+        "Elena Miu",
+        "Diana Omigie",
+        "Margaret Schedel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02620",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ]
+    },
+    "2609.01685": {
+      "title": "Meta-ethics and AI: exploring the novel meta-ethical questions in the era of AI",
+      "authors": [
+        "Shang Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01685",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.01773": {
+      "title": "From Open Standards to Openly Governed: Standards-Setting Organizations as Stewards of Openness amid Platformization and Digital Sovereignty",
+      "authors": [
+        "Begoña G. Otero",
+        "Stefaan G. Verhulst"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01773",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.02296": {
+      "title": "Meeting the Coming Wave: The Emerging Politics of AI and Work across 33 Parliaments",
+      "authors": [
+        "Juliana Chueri",
+        "Petter Törnberg"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02296",
+      "categories": [
+        "cs.CY",
+        "cs.ET"
+      ]
+    },
+    "2609.02453": {
+      "title": "Addressing Trust in AI Systems through Education: A Didactic Perspective",
+      "authors": [
+        "Pierre Haritz",
+        "Hendrik Krone",
+        "Thomas Liebig"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02453",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.02455": {
+      "title": "Rights by Architecture: A Human-Compatible Sociotechnical Layer for Digital Protection Across Regulatory Regimes",
+      "authors": [
+        "Soheil Human"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02455",
+      "categories": [
+        "cs.CY",
+        "cs.ET"
+      ]
+    },
+    "2608.30999": {
+      "title": "Metaorder modelling and identification from public data",
+      "authors": [
+        "Ezra Goliath",
+        "Tim Gebbie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30999",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2609.02163": {
+      "title": "Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model Eye-Tracking Evaluation",
+      "authors": [
+        "Ziqi Zhang",
+        "Emmanuele Chersoni",
+        "Mohammad Momenian"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02163",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.02737": {
+      "title": "Language Models Can Control Their Own Attention",
+      "authors": [
+        "Namgyu Ho",
+        "Huzama Ahmad",
+        "Woosung Koh",
+        "Se-Young Yun",
+        "Tal Schuster",
+        "Cicero Nogueira dos Santos"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02737",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.01836": {
+      "title": "Agent Memory Is a Surface for Endogenous Authorization Laundering",
+      "authors": [
+        "Tommaso Cerruti",
+        "Mika Okamoto",
+        "Ansel Kaplan Erol"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01836",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2609.02821": {
+      "title": "Can Respondent-Level AI Measures Recover Individual and Group-Level Associations?",
+      "authors": [
+        "Wenxin Jiang",
+        "Xuyang Wang",
+        "Yuxiao Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02821",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.02707": {
+      "title": "Door-in-the-Face Requests and Refusal Behaviour in Large Language Models",
+      "authors": [
+        "Til Jordan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02707",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.01736": {
+      "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+      "authors": [
+        "Haibo Jin",
+        "Suijin Wang",
+        "Xucheng Yu",
+        "Haojing Luo",
+        "Haohan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01736",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    }
+  }
+}

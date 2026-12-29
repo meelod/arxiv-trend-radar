@@ -1,0 +1,792 @@
+{
+  "date": "2026-08-05",
+  "paper_count": 596,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "596 new papers, with concentrated work on software engineering and LLM backbones",
+  "executive_overview": "596 papers were announced across 36 primary categories, led by cs.CV (131), cs.LG (104) and cs.CL (78). The other concentrated groups today are machine translation and multilingual and multi-agent systems and social dynamics. The closest match to the listed interests is “Explainable AI for the EU Right to Explanation: A Systematic Review of the Law-XAI Translation Gap”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Software engineering and LLM backbones",
+      "summary": "37 papers. Distinctive terms: software engineering, LLM backbones, executable, execution, tests. Closest to the center of the group: Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures (2608.02645): “Existing agent frameworks typically assume that tool calls are atomic and return binary success or failure signals.” From Bug Reports to Browser-Executable Procedures: An LLM-Driven Agent for Web GUI Bug… (2608.03598): “We present ReBug, a context-aware agent system that reconstructs, executes, and validates browser-level reproduction procedures from web GUI bug reports by driving a real browser.”",
+      "paper_ids": [
+        "2608.02645",
+        "2608.03598",
+        "2608.02680",
+        "2608.03535",
+        "2608.03392",
+        "2608.02974"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Machine translation and multilingual",
+      "summary": "41 papers. Distinctive terms: machine translation, multilingual, English, lexical, languages. Closest to the center of the group: Cross-Lingual Bias in Large Language Models: A Comparative Analysis of English and Swahili (2608.03532): “We investigate whether social biases generalise across languages by submitting 4,900 symmetric English--Swahili prompt pairs to GPT-5.2 and Gemini 2.5 Flash across nine demographic bias axes, yielding 19,600 completions evaluated for stereotype prevalence…” M-GATE: Multilingual Grammar, Accuracy in Translation, and Efficiency Benchmark for Large… (2608.03803): “We introduce M-GATE (Multilingual Grammar, Accuracy in Translation, and Efficiency), a benchmark of linguistic proficiency spanning 30 typologically diverse languages from high- to low-resource.”",
+      "paper_ids": [
+        "2608.03532",
+        "2608.03803",
+        "2608.03446",
+        "2608.03095",
+        "2608.03507",
+        "2608.03577"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Multi-agent systems and social dynamics",
+      "summary": "31 papers. Distinctive terms: multi-agent systems, social dynamics, skills, interaction, collaboration. Closest to the center of the group: Socially Grounded Agentic AI: Coordinating Plural Perspectives through Social Theory (2608.03910): “In this paper, we argue that social theory provides essential conceptual and design resources for addressing these challenges.” Quo Vadis, World Modeling? (2608.02713): “We further analyze how these proxies empower agents across three progressive levels: L.1 Inference-Time Guidance, where proxy outputs enrich in-context information for superior decisions; L.2 Training-Time Optimization, where proxy outputs yield rewards…”",
+      "paper_ids": [
+        "2608.03910",
+        "2608.02713",
+        "2608.03874",
+        "2608.02636",
+        "2608.04003",
+        "2608.03648"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Vision-language models and visual grounding",
+      "summary": "31 papers. Distinctive terms: vision-language models, visual grounding, geometric, multimodal, VLMs. Closest to the center of the group: Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding (2608.02980): “We argue that a key limitation is geometry-aware decoding: existing methods communicate 3D predictions through language tokens, proposal selection, or lightweight grounding queries, creating a bottleneck between language reasoning and dense geometric…” TDVR: Joint Text Disambiguation and Viewpoint Reasoning for Zero-Shot 3D Visual Grounding (2608.03763): “To address these issues, we propose TDVR, a training-free reasoning framework that disambiguates the input text and infers accurate viewpoints for zero-shot 3D visual grounding.”",
+      "paper_ids": [
+        "2608.02980",
+        "2608.03763",
+        "2608.02711",
+        "2608.03064",
+        "2608.03971",
+        "2608.02437"
+      ],
+      "size": 31
+    },
+    {
+      "name": "AI Systems and software development",
+      "summary": "27 papers. Distinctive terms: AI Systems, software development, governance, adoption, infrastructure. Closest to the center of the group: Making AI Visible, Not Vanished: How AI Policies Reshape Developer Experience on GitHub (2608.03329): “We present the first large-scale empirical study of AI governance policies in OSS.” Integration Barriers in Open-Source SSI Frameworks: An Exploratory Developer Experience… (2608.03039): “This paper investigates the Developer Experience (DX) of open-source SSI tooling through an exploratory probe study.”",
+      "paper_ids": [
+        "2608.03329",
+        "2608.03039",
+        "2608.03670",
+        "2608.02679",
+        "2608.02764",
+        "2608.02699"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.02699",
+      "title": "Explainable AI for the EU Right to Explanation: A Systematic Review of the Law-XAI Translation Gap",
+      "plain_english": "This paper presents a systematic literature review of XAI in the context of the EU Right to Explanation, with particular focus on Art.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 596 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.03670",
+      "title": "Accountability Asymmetry and Structural Trust in Autonomous AI Systems",
+      "plain_english": "Their assignments may begin with preparing an input or routing an alert and extend to changing a configuration or submitting a job.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 596 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.02650",
+      "title": "HyperAgent: Planning and Acting over Tool-Schema Hypergraphs for Tool-Use LLM Agents",
+      "plain_english": "Furthermore, we propose HyperAgent, a Tool--Schema Hypergraph-guided framework for dynamic planning and execution.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 596 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.00151",
+      "title": "Optimising for Flourishing: Flourishing Metrics and Return on Flourishing as Success Criteria for Artificial Intelligence and Post-AGI Economic Systems",
+      "plain_english": "Through an integrative conceptual synthesis, we argue that human flourishing should serve as a primary success criterion for artificial intelligence, the global race to develop increasingly capable AI systems, and prospective post-AGI economic systems.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 596 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.02679",
+      "title": "AI Sandbox: Technical Report",
+      "plain_english": "This work presents the design and implementation of a governance-aware, multi-tenant AI sandbox for structured experimentation and the generation of reusable evaluation evidence across projects and stakeholder groups.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 596 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.02645",
+      "title": "Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures",
+      "plain_english": "Existing agent frameworks typically assume that tool calls are atomic and return binary success or failure signals.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #2 of 596 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.03860",
+      "title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG",
+      "plain_english": "We introduce SciRet, a compute-aware empirical study of retrieval-augmented generation for scientific question answering over CORD-19.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 596 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.02969",
+      "title": "Coverage Matters: MarginMerge for Compressing Multi-Vector Visual Document Retrievers",
+      "plain_english": "We argue that effective compression should preserve query-relevant coverage, meaning the diverse document regions that may become the strongest MaxSim match across queries, rather than selecting patches independently by salience. At 5% retention, it also reduces ranking flips relative to geometric merging on all six ColQwen2.5 datasets by approximately 41% on average.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 596 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.03329",
+      "one_liner": "We present the first large-scale empirical study of AI governance policies in OSS."
+    },
+    {
+      "arxiv_id": "2608.03234",
+      "one_liner": "We present Context-Aware Motion Priors (CMP), a framework that adapts a general motion prior to the current task context without manual skill labels, dataset partitioning, or a separate skill discovery stage."
+    },
+    {
+      "arxiv_id": "2608.03520",
+      "one_liner": "This paper argues that investigator access is a useful starting point for organizing the field."
+    },
+    {
+      "arxiv_id": "2608.03973",
+      "one_liner": "In this research, we conduct a multipronged analysis, including a review of marketing course syllabi, a survey of marketing educators, and follow-up qualitative interviews."
+    },
+    {
+      "arxiv_id": "2608.03462",
+      "one_liner": "Contributions: We provide an empirically validated, TMS-grounded model showing that the AIcommunity-smell relationship is contingent on the type of collaboration, with a reusable instrument and evidence-based implications for research and…"
+    },
+    {
+      "arxiv_id": "2608.02917",
+      "one_liner": "We introduce a multi-asset fee structure to the G3M under which competitive arbitrage implements a band-rebalancing strategy with mis-weighting bounded ex ante, allowing compliance with the mandate to be verified directly from the pool's…"
+    },
+    {
+      "arxiv_id": "2608.03904",
+      "one_liner": "In particular, these scenarios lack a reflexive perspective, retain a largely technologically deterministic structure, and underestimate the role of collective agency and other social processes."
+    },
+    {
+      "arxiv_id": "2608.03563",
+      "one_liner": "We ask whether changing what the policy is trained to predict, rather than how it is architecturally designed, can yield better and more efficiently trained policies."
+    }
+  ],
+  "paper_index": {
+    "2608.02680": {
+      "title": "TraceCompiler: Skill-Guided Mining and Compilation of LLM Agent Traces into Mostly Deterministic Workflows",
+      "authors": [
+        "Salma El Yadouni",
+        "Guanyi Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02680",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.02699": {
+      "title": "Explainable AI for the EU Right to Explanation: A Systematic Review of the Law-XAI Translation Gap",
+      "authors": [
+        "Benjamin Fresz",
+        "Elena Dubovitskaya",
+        "Marco F. Huber"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02699",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2608.03095": {
+      "title": "VIVID: A Culturally Grounded Benchmark Exposing the Figurative Language Gap in Vietnamese NLP",
+      "authors": [
+        "Tu Tran Do",
+        "Nhat Ngoc Nguyen",
+        "Khanh-Tung Tran",
+        "Hoang D. Nguyen",
+        "Tu Minh Phuong",
+        "Long Hoang Dang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03095",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.03803": {
+      "title": "M-GATE: Multilingual Grammar, Accuracy in Translation, and Efficiency Benchmark for Large Language Models",
+      "authors": [
+        "Tomáš Burkert",
+        "Angelika Peljak-Łapińska",
+        "David Zelený"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03803",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.03910": {
+      "title": "Socially Grounded Agentic AI: Coordinating Plural Perspectives through Social Theory",
+      "authors": [
+        "Matt Ratto",
+        "Abhishek Moturu",
+        "Daniel Silver"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03910",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2608.03532": {
+      "title": "Cross-Lingual Bias in Large Language Models: A Comparative Analysis of English and Swahili",
+      "authors": [
+        "Ruolei Zhang",
+        "Teddy Njuguna",
+        "Yue Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03532",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.03577": {
+      "title": "Looking under the Wrong Lamppost: On the Limitations of Automated Translation Quality Estimation",
+      "authors": [
+        "Serge Gladkoff",
+        "Angelika Vaasa",
+        "Sue Ellen Wright",
+        "Ingemar Strandvik",
+        "Lifeng Han"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03577",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.03860": {
+      "title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG",
+      "authors": [
+        "Kaysarul Anas Apurba",
+        "Md. Hasibul Hasan",
+        "Rofiqul Alam Shehab",
+        "Asab Azad"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03860",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.PF"
+      ]
+    },
+    "2608.04003": {
+      "title": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+      "authors": [
+        "Shuhan Xue",
+        "Zixin Ding",
+        "Yichen Shen",
+        "Yinjie Wang",
+        "Zhenfei Yin",
+        "Yingcheng Wu",
+        "Yuxin Chen",
+        "Mengdi Wang",
+        "Ling Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04003",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.02437": {
+      "title": "InfiniSplat: Implicit Gaussian Decoding for Large-Baseline Monocular View Synthesis",
+      "authors": [
+        "Jiawei Wang",
+        "Hao Yu",
+        "Yongzhen Hu",
+        "Xinyi Yang",
+        "Tao Ni",
+        "Xin Zhan",
+        "Junbo Chen",
+        "Xiaowei Zhou",
+        "Ruizhen Hu",
+        "Sida Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02437",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.02713": {
+      "title": "Quo Vadis, World Modeling?",
+      "authors": [
+        "Yu Yang",
+        "Xuemeng Yang",
+        "Licheng Wen",
+        "Lingdong Kong",
+        "Xiaobin Hu",
+        "Dongyue Lu",
+        "Wei Chow",
+        "Xiyan Huang",
+        "Yuxiang Feng",
+        "Yue Liao",
+        "Jianbiao Mei",
+        "Daocheng Fu",
+        "Rong Wu",
+        "Pinlong Cai",
+        "Ran Yi",
+        "Ying Tai",
+        "Jiangning Zhang",
+        "Botian Shi",
+        "Yong Liu",
+        "Shuicheng Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02713",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2608.03064": {
+      "title": "Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation",
+      "authors": [
+        "Jialu Huang",
+        "Yingxuan You",
+        "Fei Wang",
+        "Zheng Dang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03064",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03763": {
+      "title": "TDVR: Joint Text Disambiguation and Viewpoint Reasoning for Zero-Shot 3D Visual Grounding",
+      "authors": [
+        "Qingxi Du",
+        "Junbo Wang",
+        "Yuke Li",
+        "Yining Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03763",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03971": {
+      "title": "UniWorld-Design: From Pixel Generation to Layer-Native Design",
+      "authors": [
+        "Zongjian Li",
+        "Zhiyuan Yan",
+        "Chenxu Bai",
+        "Chen Chen",
+        "Haoxiang Sun",
+        "Shaodong Wang",
+        "Feize Wu",
+        "Shenghai Yuan",
+        "Bin Lin",
+        "Zheyuan Liu",
+        "Yuwei Niu",
+        "Li Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03971",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03234": {
+      "title": "Learning Context-Aware Motion Priors for Humanoid Control",
+      "authors": [
+        "Yunyang Mo",
+        "Yi Gu",
+        "Yangchen Zhou",
+        "Hanyang Cao",
+        "Renjing Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03234",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.03563": {
+      "title": "Unified Visuomotor Targets: Supervising VLAs Beyond Physical Actions",
+      "authors": [
+        "Zhenyang Feng",
+        "Unnat Jain"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03563",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.03520": {
+      "title": "AI Forensics Across White-, Grey-, and Black-Box Access: A Process Model and Research Agenda for Post-Incident Investigation of AI Systems",
+      "authors": [
+        "Ali Dehghantanha",
+        "Sajad Homayoun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03520",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.02636": {
+      "title": "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
+      "authors": [
+        "Yuxuan Liu",
+        "Zhaochen Su",
+        "Yuhao Zhang",
+        "Jiahe Guo",
+        "Zhongwei Xie",
+        "Huihao Jing",
+        "Lingyun Xie",
+        "Qing Zong",
+        "Yauwai Yim",
+        "Zhixiong Zhang",
+        "Haoran Li",
+        "Yangqiu Song"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02636",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.02645": {
+      "title": "Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures",
+      "authors": [
+        "Isham Kalappurackal Mansoor",
+        "Abhishek Phadke",
+        "Pratip Rana"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02645",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.02650": {
+      "title": "HyperAgent: Planning and Acting over Tool-Schema Hypergraphs for Tool-Use LLM Agents",
+      "authors": [
+        "Zian Zhai",
+        "Xingyu Tan",
+        "Gaowang Zou",
+        "Xiaoyang Wang",
+        "Wenjie Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02650",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.02679": {
+      "title": "AI Sandbox: Technical Report",
+      "authors": [
+        "Muhammad Waseem",
+        "Md Aidul Islam",
+        "Md Nasir Uddin Shuvo",
+        "Md Mahade Hasan",
+        "Kai-Kristian Kemell",
+        "Jussi Rasku",
+        "Mika Saari",
+        "Vilma Saari",
+        "Roope Pajasmaa",
+        "Markku Oivo",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02679",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.02974": {
+      "title": "ConFL: Explainable Concurrent Fault Localization via Hierarchy-Guided LLM Reasoning",
+      "authors": [
+        "Shuai Shao",
+        "Dingbang Wang",
+        "Yiming Zeng",
+        "Tingting Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02974",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.03039": {
+      "title": "Integration Barriers in Open-Source SSI Frameworks: An Exploratory Developer Experience Probe",
+      "authors": [
+        "Breno Cerqueira Reis Nakamura",
+        "Arlindo Flavio da Conceição"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03039",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2608.03329": {
+      "title": "Making AI Visible, Not Vanished: How AI Policies Reshape Developer Experience on GitHub",
+      "authors": [
+        "Yunqi Chen",
+        "Thomas Zimmermann",
+        "Bianca Trinkenreich"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03329",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.03598": {
+      "title": "From Bug Reports to Browser-Executable Procedures: An LLM-Driven Agent for Web GUI Bug Reproduction",
+      "authors": [
+        "Cunming Zhang",
+        "Yu Pei",
+        "Michail Papadakis"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03598",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.02969": {
+      "title": "Coverage Matters: MarginMerge for Compressing Multi-Vector Visual Document Retrievers",
+      "authors": [
+        "Ailar Mahdizadeh",
+        "Aria Salari",
+        "Sohail Rajabi",
+        "Shahriar Mirabbasi",
+        "Panos Nasiopoulos",
+        "Alireza Morsali"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02969",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.00151": {
+      "title": "Optimising for Flourishing: Flourishing Metrics and Return on Flourishing as Success Criteria for Artificial Intelligence and Post-AGI Economic Systems",
+      "authors": [
+        "Keyun Ruan",
+        "Jonathan D. Teubner",
+        "John M. Bremen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00151",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "econ.TH"
+      ]
+    },
+    "2608.03670": {
+      "title": "Accountability Asymmetry and Structural Trust in Autonomous AI Systems",
+      "authors": [
+        "Nathan DeBardeleben"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03670",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.03904": {
+      "title": "Why do we need social singularity? A mechanism-based critique of gradual scenarios in AI existential-risk discourse",
+      "authors": [
+        "Petr O. Jedlicka"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03904",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.03973": {
+      "title": "When AI Wears Many Hats: The Role of Generative Artificial Intelligence in Marketing Education",
+      "authors": [
+        "Unnati Narang",
+        "Vishal Sachdev",
+        "Ruichun Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03973",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.02917": {
+      "title": "Mandate without Managers: Automated Market Makers as Verifiable Portfolio Products",
+      "authors": [
+        "Zachary Feinstein",
+        "Ionut Florescu",
+        "Sean O'Leary"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02917",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF",
+        "q-fin.PM"
+      ]
+    },
+    "2608.02764": {
+      "title": "Stateful Governance for Concurrent Agentic Systems",
+      "authors": [
+        "Yuxiang Peng",
+        "Xiaodi Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02764",
+      "categories": [
+        "cs.MA",
+        "cs.DB"
+      ]
+    },
+    "2608.02711": {
+      "title": "Hunyuan3D-Buffalo 1.0: A Unified Multimodal Model for Scalable 3D Generation, Understanding, and Editing",
+      "authors": [
+        "Junliang Ye",
+        "Kenkun Liu",
+        "Guocun Wang",
+        "Yang Li",
+        "Yansong Qu",
+        "Chunshi Wang",
+        "Jingwei Xu",
+        "Yunhan Yang",
+        "Zibo Zhao",
+        "Jiachen Xu",
+        "Jiaao Yu",
+        "Lifu Wang",
+        "Zhihao Liang",
+        "Xin Huang",
+        "Zhuo Chen",
+        "Chunchao Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02711",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03446": {
+      "title": "Predicting Multilingual Classification and Translation Performance of LLMs with Cross-Lingual Alignment -- Is English Enough?",
+      "authors": [
+        "Adnan Al Ali",
+        "Kathy Hämmerl",
+        "Jindřich Libovický",
+        "Alexander Fraser"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03446",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.03535": {
+      "title": "CodeAssay: A Multi-Metric Benchmark with Audited Ground Truth for LLM Code Generation",
+      "authors": [
+        "Shahbaz Siddeeq",
+        "Muhammad Waseem",
+        "Umar Subhan Malhi",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03535",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.03392": {
+      "title": "Self-Evolving Coding Agents",
+      "authors": [
+        "Hao Zhou",
+        "Haichuan Hu",
+        "Tianyu Luo",
+        "Ye Shang",
+        "Chunrong Fang",
+        "Zhenyu Chen",
+        "Liang Xiao",
+        "Quanjun Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03392",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.02980": {
+      "title": "Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding",
+      "authors": [
+        "Lucy Lin",
+        "Ayush Jain",
+        "Yifan Liu",
+        "Katerina Fragkiadaki"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02980",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03874": {
+      "title": "ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?",
+      "authors": [
+        "Tianyi Guan",
+        "Yiding Wang",
+        "Haotong Yang",
+        "Siyuan Cao",
+        "Shirui Liu",
+        "Yi Hu",
+        "Jiaqi Li",
+        "Muhan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03874",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.03648": {
+      "title": "Group Perspective Matters: Regulating Debate Relationships Can Mitigate Blind Conformity in Multi-Agent Debate",
+      "authors": [
+        "Hao Wu",
+        "Shoucheng Song",
+        "Chang Yao",
+        "Huaiyu Wan",
+        "Youfang Lin",
+        "Kai Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03648",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2608.03462": {
+      "title": "When AI Joins the Team! A Model of How AI Adoption Relates To Social Patterns in Software Engineering Teams",
+      "authors": [
+        "Giusy Annunziata",
+        "Rudrajit Choudhuri",
+        "Anita Sarma",
+        "Gemma Catolino",
+        "Filomena Ferrucci"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03462",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2608.03507": {
+      "title": "ChronoLens: Measuring Language Change Across Time, Languages, and Linguistic Levels",
+      "authors": [
+        "Gagan Bhatia",
+        "Julian Schlenker",
+        "Simone Paolo Ponzetto",
+        "Steffen Eger"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03507",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    }
+  }
+}

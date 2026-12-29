@@ -1,0 +1,889 @@
+{
+  "date": "2026-12-02",
+  "paper_count": 1018,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,018 new papers, with concentrated work on dexterous manipulation and object motion",
+  "executive_overview": "1,018 papers were announced across 53 primary categories, led by cs.CV (302), cs.LG (195) and cs.RO (115). The other concentrated groups today are moral foundations and answers and Gaussian Splatting and monocular video. The closest match to the listed interests is “AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Dexterous manipulation and object motion",
+      "summary": "40 papers. Distinctive terms: dexterous manipulation, object motion, demonstrations, success, contact. Closest to the center of the group: Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor… (2612.00432): “Although significant advances in visual perception and robot learning have improved manipulation capabilities, vision alone cannot reliably characterize local contact conditions, friction, compliance, incipient slip, internal object dynamics, or physical…” RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement (2611.41908): “We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting.”",
+      "paper_ids": [
+        "2612.00432",
+        "2611.41908",
+        "2612.00636",
+        "2612.00125",
+        "2612.01123",
+        "2612.01057"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Moral foundations and answers",
+      "summary": "50 papers. Distinctive terms: moral foundations, answers, differences, questions, English. Closest to the center of the group: Measuring Argument Salience in LLM Responses (2611.39363): “We introduce a measurement framework with three salience lenses (coverage, priority, elaboration) and two further cues (position and assertion asymmetry), using a balanced argument taxonomy as reference.” Human-Centered Evaluation of Large Language Models: Multi-Problem Reasoning, Writing… (2612.01089): “This dissertation advances human-centered evaluation through six studies of everyday yet foundational capabilities in human language use.”",
+      "paper_ids": [
+        "2611.39363",
+        "2612.01089",
+        "2612.00597",
+        "2612.02065",
+        "2612.02158",
+        "2612.01248"
+      ],
+      "size": 50
+    },
+    {
+      "name": "Gaussian Splatting and monocular video",
+      "summary": "34 papers. Distinctive terms: Gaussian Splatting, monocular video, scene, geometric, depth. Closest to the center of the group: TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks (2612.00210): “We present TracksTo4DGS, an architecture that closes this gap by decoupling scene geometry and motion from appearance.” Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video… (2612.01487): “We present the Unified 4D Reconstructor (U4DR), a feed-forward network that reads a video clip and predicts, in one pass and in a shared world frame, everything a 4D reconstruction needs: metric depth, per-pixel viewing rays from which camera intrinsics and…”",
+      "paper_ids": [
+        "2612.00210",
+        "2612.01487",
+        "2612.01299",
+        "2612.00753",
+        "2612.01512",
+        "2612.01792"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Speech recognition and word error",
+      "summary": "56 papers. Distinctive terms: speech recognition, word error, video understanding, training-free, token compression. Closest to the center of the group: Xing-Audio4.0-ASR Technical Report (2612.01575): “We introduce Generative Speech Recognition (GSR), an instruction-following, audio-grounded paradigm with four progressive levels: Verbatim Transcription, Normalized Reformulation, Semantic Reformulation, and Speech-Grounded Structuring.” Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering (2612.02017): “We decompose paired-speech alignment into two complementary likelihood-based criteria over discrete target units.”",
+      "paper_ids": [
+        "2612.01575",
+        "2612.02017",
+        "2612.01115",
+        "2612.01164",
+        "2612.00731",
+        "2612.02269"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Medical image and segmentation models",
+      "summary": "37 papers. Distinctive terms: medical image, segmentation models, Dice, CT, anatomical. Closest to the center of the group: UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image… (2612.01001): “We introduce UniMedMICS, a training-free framework for universal multimodal in-context 3D medical image segmentation.” ClassTell: Universal Text-Promptable Finding Classification in 3D Medical Images (2612.01524): “We introduce ClassTell, a universal text-promptable classifier for 3D medical images that reads each finding in its own window.”",
+      "paper_ids": [
+        "2612.01001",
+        "2612.01524",
+        "2612.01945",
+        "2612.01606",
+        "2612.02207",
+        "2612.02171"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.02268",
+      "title": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
+      "plain_english": "Rather than dismissing these concerns, we present a balanced analysis of the opportunities and challenges posed by AI-enhanced judicial decision-making.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,018 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.01969",
+      "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
+      "plain_english": "Existing governance approaches frequently treat these technologies as a unified category of AI-enabled cyber defence, a framing that obscures substantive differences in decisional authority, operational consequence and accountability structure.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,018 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.01403",
+      "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+      "plain_english": "We study critical quadratic transaction costs in discrete-time market impact games with transient price impact.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,018 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.00670",
+      "title": "Workers shift their views and pay more when AI chatbots pander to their values",
+      "plain_english": "Across an exploratory study and two pre-registered experiments grounded in moral foundations theory, we find that they can, by speaking to users' moral values.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,018 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.00706",
+      "title": "SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval",
+      "plain_english": "We present SiftMax, a progressive MaxSim reranking framework that uses quantization bounds to prune uncompetitive candidates and selectively refine token-level similarities. On Science, at a MaxSim-ranking recall of 0.90, a pipeline with dense retrieval and SiftMax achieves 9.1x and 10.1x the QPS of PLAID and LEMUR, respectively.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,018 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.40712",
+      "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
+      "plain_english": "In this paper, we propose Matrix, a graph-based index that calibrates construction distances by matching the second moments of distance differences induced by base vectors and OOD queries. With only 1/40 as many historical queries, Matrix outperforms all evaluated baselines on LAION.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 1,018 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.00247",
+      "title": "Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search",
+      "plain_english": "Motivated by these gaps, we conduct an empirical study of representative ANNS methods on 20 real-world datasets that reveals substantial behavioral differences between methods and complementarity between their results.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 1,018 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.00376",
+      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
+      "plain_english": "This study presents a trustworthy AI framework for aviation safety analysis integrating ontology-defined semantic prediction, graph learning, probability calibration, and selective decision-making. A confidence-based accept-verify-abstain policy separated narratives into groups with progressively higher prediction error, with external abstention rates ranging from 42% to 48%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,018 papers that day for AI policy.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.00507",
+      "one_liner": "We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight."
+    },
+    {
+      "arxiv_id": "2611.37302",
+      "one_liner": "To address these challenges, we propose TabDivER, a plug-and-play diversity-enhanced retrieval framework."
+    },
+    {
+      "arxiv_id": "2612.00121",
+      "one_liner": "In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting personhood to frontier AI systems would be both unjustified and disastrous."
+    },
+    {
+      "arxiv_id": "2612.00434",
+      "one_liner": "We compare seven transformation strategies and the frameworks used to implement them, then formulate a Generalised Transformation Model (GTM) combining capability maturity, scenario requirements, regulatory risk and investment priorities."
+    },
+    {
+      "arxiv_id": "2612.02302",
+      "one_liner": "Testing each script would test its author."
+    },
+    {
+      "arxiv_id": "2612.01746",
+      "one_liner": "This paper analyses twenty-one such agentic robot frameworks and classifies them along five design dimensions: planning structure, feedback loop, grounding, memory persistence and agent topology."
+    },
+    {
+      "arxiv_id": "2612.02208",
+      "one_liner": "We evaluated GovernRAG in a pilot comprising a ten-query poisoned-knowledge experiment and forty live requests across four retrieval configurations."
+    },
+    {
+      "arxiv_id": "2611.41455",
+      "one_liner": "We propose Zetta-RSR, which bootstraps multiple rounds of autonomous data collection and training through Real--Sim--Real from a small set of human demonstrations."
+    }
+  ],
+  "paper_index": {
+    "2611.37302": {
+      "title": "TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models",
+      "authors": [
+        "Haotian Gu",
+        "Hao Liu",
+        "Jiaying Ma",
+        "Jingjun Wang",
+        "Hanqing Zhang",
+        "Haolong Xiang",
+        "Wei Wang",
+        "Wenwen Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37302",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.01606": {
+      "title": "E-NeuroNet: An Efficient 3D Convolutional Neural Network for Fast and Accurate Segmentation of Neuroimages",
+      "authors": [
+        "Gaurav Oberoi",
+        "Uma S. Ranjan",
+        "Phaneendra K. Yalavarthy",
+        "Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01606",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.02171": {
+      "title": "Level-Set-Guided CNN-Based Segmentation of CTPA Scans for Pulmonary Emboli Extraction",
+      "authors": [
+        "Dimitra-Christina Koutsiou",
+        "Michalis Savelonas",
+        "Foteini Malli",
+        "Dimitris Iakovidis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02171",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.39363": {
+      "title": "Measuring Argument Salience in LLM Responses",
+      "authors": [
+        "Ane Zuñiga",
+        "Elinor Poole-Dayan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.39363",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2612.00376": {
+      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
+      "authors": [
+        "Aziida Nanyonga",
+        "Mustafa Tahsin Yilmaz",
+        "Ugur Turhan",
+        "Graham Wild",
+        "Amir Hussain"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00376",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.00434": {
+      "title": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data",
+      "authors": [
+        "Vasyl Lyashkevych",
+        "Oleg Illiashenko",
+        "Larysa Zomchak",
+        "Maksym Azarov",
+        "Mariia Lyashkevych"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00434",
+      "categories": [
+        "cs.LO",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.00597": {
+      "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+      "authors": [
+        "Alexander Spangher",
+        "Daniel E. Ho",
+        "Sanmi Koyejo",
+        "Diyi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00597",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.00731": {
+      "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+      "authors": [
+        "Liuyuan Jiang",
+        "Xiaodong Cui",
+        "Brian Kingsbury",
+        "Tianyi Chen",
+        "Lisha Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00731",
+      "categories": [
+        "eess.AS",
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2612.01115": {
+      "title": "Do Better Syllable Boundaries Improve Pure Spoken Language Models?",
+      "authors": [
+        "Nicol Visser",
+        "Herman Kamper"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01115",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2612.01164": {
+      "title": "Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models",
+      "authors": [
+        "Sneha Ray Barman",
+        "Neeraj Kumar Sharma",
+        "Shakuntala Mahanta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01164",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.01575": {
+      "title": "Xing-Audio4.0-ASR Technical Report",
+      "authors": [
+        "Bing Ma",
+        "Boqing Liu",
+        "Changhao Shan",
+        "Chao Wang",
+        "Guangmin Xia",
+        "Hang Lv",
+        "Hongjie Chen",
+        "Hui Zhang",
+        "Jian Kang",
+        "Jie Li",
+        "Jing Zhou",
+        "Kelan Kuang",
+        "Mengjie Du",
+        "Miao Liu",
+        "Pengyu Xu",
+        "Qihan Hu",
+        "Qing Wang",
+        "Wenxin Duo",
+        "Xuechao Zhu",
+        "Yan Yang",
+        "Yanbing Yang",
+        "Yi Liu",
+        "Yiming Zhou",
+        "Yongxiang Li",
+        "Yu Chen",
+        "Zhongjiang He"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01575",
+      "categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ]
+    },
+    "2612.02017": {
+      "title": "Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering",
+      "authors": [
+        "Qixu Chen",
+        "Satoshi Nakamura"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02017",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.02065": {
+      "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
+      "authors": [
+        "Sercan Karakaş",
+        "Yusuf Şimşek"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02065",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.02158": {
+      "title": "The semantics of grammatical features as an indicator of students' performance in Critical Online Reasoning tasks in economics",
+      "authors": [
+        "Walter Bisang",
+        "Alexander Mehler",
+        "Patryk Czerwinski",
+        "Maxim Konca",
+        "Jeremias Graf"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02158",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.41908": {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41908",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.00210": {
+      "title": "TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks",
+      "authors": [
+        "Leo Segre",
+        "Yoad Tewel",
+        "Gal Chechik",
+        "Yuval Atzmon",
+        "Yoni Kasten"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00210",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.00753": {
+      "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+      "authors": [
+        "Wesley Khademi",
+        "Li Fuxin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00753",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01001": {
+      "title": "UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation",
+      "authors": [
+        "Soumitri Chattopadhyay",
+        "Yinzhu Jin",
+        "Basar Demir",
+        "Marc Niethammer"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01001",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01299": {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "authors": [
+        "Weiyi Xue",
+        "Jialiang Chen",
+        "Jiahao Lu",
+        "Yuanhao Su",
+        "Siqi Li",
+        "Yulou Liu",
+        "Yiheng Zhang",
+        "Wenhao Hong",
+        "Yi Wei",
+        "Siwei Liu",
+        "Sirui Han",
+        "Haiping Wang",
+        "Yuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01299",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01487": {
+      "title": "Unified 4D Reconstructor: Feed-Forward Dynamic Scene Reconstruction from Monocular Video with State Space Models",
+      "authors": [
+        "Masahiro Ogawa",
+        "Qi An",
+        "Atsushi Yamashita"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01487",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01512": {
+      "title": "Splatialize: Lifting Monocular Video to Real-Time Spatial Video in Minutes",
+      "authors": [
+        "Jiahao Liu",
+        "Yihao Chen",
+        "Guo Wang",
+        "Lu Qi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01512",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01524": {
+      "title": "ClassTell: Universal Text-Promptable Finding Classification in 3D Medical Images",
+      "authors": [
+        "Moritz Langenberg",
+        "Raphael Stock",
+        "Jonathan Suprijadi",
+        "Yannick Kirchhoff",
+        "Maximilian Rokuss",
+        "Tassilo Wald",
+        "Benjamin Hamm",
+        "David Zimmerer",
+        "Aditya Rastogi",
+        "Kai Schlamp",
+        "Philipp Vollmuth",
+        "Fabian Isensee",
+        "Constantin Ulrich Harsy",
+        "Klaus H. Maier-Hein"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01524",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.01792": {
+      "title": "TransLayers: Video Layered Depth Recovery in Transparent Scenes",
+      "authors": [
+        "Jiyuan Hu",
+        "Mingwei Li",
+        "Zongxin Yang",
+        "Yi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01792",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.01945": {
+      "title": "Same Patient, Same Disease: One Anatomy-Aware Embedding for 2D-3D Brain MRI Retrieval",
+      "authors": [
+        "Anxin Guo",
+        "Bohan Zhan",
+        "Yu Fang",
+        "Minhui Yu",
+        "Yixin Wang",
+        "Joseph Dehoney",
+        "Mingjie Li",
+        "Kilian M. Pohl",
+        "Hesheng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01945",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.02207": {
+      "title": "A generalizable vision-language CT foundation model for real-world clinical utility",
+      "authors": [
+        "Jiaxin Zhuang",
+        "Tao Li",
+        "Linshan Wu",
+        "Zhengrui Guo",
+        "Zelin Qiu",
+        "Qiang Ye",
+        "Qinmei Yang",
+        "Weihong Huang",
+        "Zhiruo Zhang",
+        "Yang Zhao",
+        "Zanmei Fu",
+        "Yipan Li",
+        "Huifang Sun",
+        "Wendian Zhang",
+        "Yang Huang",
+        "Yanbin Shi",
+        "Zhengpeng Hou",
+        "Yang Guo",
+        "Kanrong Yang",
+        "Haimei Chen",
+        "Yuankang Liu",
+        "Zhixuan Chen",
+        "Haibo Jin",
+        "Xuefeng Ni",
+        "Yuntian Chen",
+        "Xingming Zhang",
+        "Xiangpeng Zou",
+        "Zhiling Zhang",
+        "Yingcong Chen",
+        "Qiong Wang",
+        "Ying Hu",
+        "Varut Vardhanabhuti",
+        "Keith Wan-Hang Chiu",
+        "Neeraj Ramesh Mahboobani",
+        "Lin Wu",
+        "Xi Wang",
+        "Mingxiang Wu",
+        "Xiaohui Duan",
+        "Lihai Zhang",
+        "Yinghua Zhao",
+        "Hao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02207",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.02269": {
+      "title": "Minimum-Sufficient Decoding for Hallucination Mitigation in Audio-Visual LLMs",
+      "authors": [
+        "Fuyao Zhang",
+        "Wei Yang Bryan Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02269",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.40712": {
+      "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
+      "authors": [
+        "Zekai Wu",
+        "Rong-Hua Li",
+        "Junjie Yao",
+        "Qiangqiang Dai",
+        "Guoren Wang",
+        "Xiaowei Zhu",
+        "Kai Zeng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.40712",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2612.00247": {
+      "title": "Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search",
+      "authors": [
+        "Ahmed Samin Yeaser Kabir",
+        "Xiao Luo",
+        "Dimitris Dimitropoulos",
+        "Nikos Mamoulis",
+        "John Paparrizos"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00247",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.00507": {
+      "title": "Beyond Global Top-k: Certified Soft Aggregation over Semantic Facets",
+      "authors": [
+        "Jiacheng Ding",
+        "Xiaofei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00507",
+      "categories": [
+        "cs.IR",
+        "cs.DB"
+      ]
+    },
+    "2612.00706": {
+      "title": "SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval",
+      "authors": [
+        "Ximu Zeng",
+        "Yutong Gou",
+        "Boyuan Wu",
+        "Alexandr Guzhva",
+        "Li Liu",
+        "Themis Palpanas",
+        "Kai Zheng",
+        "Cheng Long"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00706",
+      "categories": [
+        "cs.IR",
+        "cs.DB"
+      ]
+    },
+    "2611.41455": {
+      "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+      "authors": [
+        "Yikai Zheng",
+        "Fu Chen",
+        "Xin Ding",
+        "Kejun Gao",
+        "Xuanyi Xie",
+        "Xiangyu Li",
+        "Bingjia Huang",
+        "Kun Li",
+        "Hao Wu",
+        "Yunxin Liu",
+        "Ting Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.41455",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.00125": {
+      "title": "SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors",
+      "authors": [
+        "Yunchu Zhang",
+        "Yuchen Yang",
+        "Ryan Ruihan Gao",
+        "Yuxuan Miao",
+        "Junhan Jiao",
+        "Yiyue Luo",
+        "Siddhartha Srinivasa"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00125",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.00432": {
+      "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence",
+      "authors": [
+        "Mohsen Kaboli"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00432",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.00636": {
+      "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
+      "authors": [
+        "Mohsen Kaboli"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00636",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.01057": {
+      "title": "3D Manipulation Sketches Make Robot Data Generation Controllable",
+      "authors": [
+        "Yangtao Chen",
+        "Chuan Mao",
+        "Zijun Pan",
+        "Hongyu Duan",
+        "Ziheng Xi",
+        "Sipeng Zheng",
+        "Haiweng Xu",
+        "Chaoyi Xu",
+        "Yanwei Fu",
+        "Yong-Lu Li",
+        "Zongqing Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01057",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.01123": {
+      "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
+      "authors": [
+        "Dongting Li",
+        "Shilong Tao",
+        "Tianyi Zhang",
+        "Jie Hu",
+        "Zipeng Ye",
+        "Yuchen Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01123",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.01746": {
+      "title": "Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches",
+      "authors": [
+        "Michal Johnson",
+        "Charith Munasinghe",
+        "Lei Fu",
+        "Jorge Peña Queralta",
+        "Thomas Michael Bohnert",
+        "Giovanni Toffetti"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01746",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.01969": {
+      "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
+      "authors": [
+        "Ugbede Ibrahim",
+        "Yan Lin Aung",
+        "Hong Qing Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01969",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.02208": {
+      "title": "GovernRAG: Governance of Retrieval and Response Generation",
+      "authors": [
+        "Madhav Sunil",
+        "Tasneem AS"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02208",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.00121": {
+      "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+      "authors": [
+        "Erik Hoel",
+        "Anthony Aguirre"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00121",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.00670": {
+      "title": "Workers shift their views and pay more when AI chatbots pander to their values",
+      "authors": [
+        "Giles Hirst",
+        "Wayne Johnson",
+        "April J. Li",
+        "Andreas W. Richter"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00670",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.02268": {
+      "title": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
+      "authors": [
+        "Vytautas Mizaras",
+        "Paulius Jurcys",
+        "Mark Fenwick",
+        "Brian D. Earp",
+        "Souichirou Kozuka",
+        "Sebastian Porsdam Mann",
+        "Yogesh K. Dwivedi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02268",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.01403": {
+      "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+      "authors": [
+        "Akash Deep",
+        "Svetlozar T. Rachev"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01403",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ]
+    },
+    "2612.02302": {
+      "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02302",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ]
+    },
+    "2612.01089": {
+      "title": "Human-Centered Evaluation of Large Language Models: Multi-Problem Reasoning, Writing Competence, and Visual Referential Communication",
+      "authors": [
+        "Zhengxiang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01089",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.01248": {
+      "title": "Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention",
+      "authors": [
+        "Keito Uehara",
+        "Taichi Murayama"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01248",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

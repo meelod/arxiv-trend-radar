@@ -1,0 +1,872 @@
+{
+  "date": "2026-11-10",
+  "paper_count": 1237,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,237 new papers, with concentrated work on robot manipulation and Unitree G1",
+  "executive_overview": "1,237 papers were announced across 55 primary categories, led by cs.LG (292), cs.CV (251) and cs.RO (121). The other concentrated groups today are Gaussian Splatting and depth estimation and prompt injection and LLM agents. The closest match to the listed interests is “M3FT: Micro-Macro-Micro Reasoning for Multi-Agent Cryptocurrency Perpetual Futures Trading”. 29 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot manipulation and Unitree G1",
+      "summary": "68 papers. Distinctive terms: robot manipulation, Unitree G1, success, simulation, robotic. Closest to the center of the group: Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation (2611.11554): “We introduce Kinematic Action Models (KAMs), a paradigm that treats whole-body motion as a direct pretraining target and uses a pretrained motion generator as the primary action-generation backbone.” World In-Context Learning for Agentic Robot Manipulation (2611.12885): “Based on this insight, we propose World In-Context Learning (WICL), a paradigm in which a frozen model starts from a demonstration, rehearses the task in a world such as a simulator, and writes the feedback into its context rather than its weights.”",
+      "paper_ids": [
+        "2611.11554",
+        "2611.12885",
+        "2611.10148",
+        "2611.11123",
+        "2611.10994",
+        "2611.12409"
+      ],
+      "size": 68
+    },
+    {
+      "name": "Gaussian Splatting and depth estimation",
+      "summary": "66 papers. Distinctive terms: Gaussian Splatting, depth estimation, camera, geometry, reconstruction. Closest to the center of the group: Martine: Benchmarking Multi-View 3D Surface Reconstruction Across Viewpoint Coverage… (2611.11602): “We introduce Martine, a benchmark for controlled 3D object surface reconstruction.” TransArt3D: From Two States to Articulated 3D Reconstruction with Video Transition Priors (2611.11304): “To this end, we present TransArt3D, an optimization-based framework that reconstructs an articulated 3D asset from two endpoint images by translating this video transition prior into explicit part structure and joint kinematics.”",
+      "paper_ids": [
+        "2611.11602",
+        "2611.11304",
+        "2611.10241",
+        "2611.11934",
+        "2611.10518",
+        "2611.11607"
+      ],
+      "size": 66
+    },
+    {
+      "name": "Prompt injection and LLM agents",
+      "summary": "63 papers. Distinctive terms: prompt injection, LLM agents, attack, agentic, tools. Closest to the center of the group: Detecting Shadow AI: Unsanctioned LLM Agents on Enterprise Endpoints: A Taxonomy, an Open… (2611.12377): “We argue that autonomous AI agents can make it grow much faster: agents make building tools nearly free, act with their user's privileges, and leave behind scripts, automations and MCP servers that are themselves unsanctioned.” Agents of Chaos: A Systematization of Knowledge (SoK) on Malicious Attacks on Agentic AI… (2611.10843): “In this paper, we present a systematic review of malicious attacks targeting agentic AI systems.”",
+      "paper_ids": [
+        "2611.12377",
+        "2611.10843",
+        "2611.10830",
+        "2611.11455",
+        "2611.11305",
+        "2611.11971"
+      ],
+      "size": 63
+    },
+    {
+      "name": "Communication systems and integrated sensing",
+      "summary": "44 papers. Distinctive terms: communication systems, integrated sensing, channel, wireless, signal-to-interference-plus-noise ratio. Closest to the center of the group: Two-Timescale Receive Combining for Fronthaul-Constrained Uplink XL-MIMO with Visibility… (2611.10195): “We propose a two-timescale receiver that allocates the per-user combining ranks under the fronthaul stream budget from the channel statistics.” Joint Power and Adaptive-Constellation Optimization for OFDM-ISAC Systems (2611.12166): “However, sensing imposes different requirements on the power allocation (PA) and the modulation format than communications, leading to a fundamental trade-off in frequency-selective channels.”",
+      "paper_ids": [
+        "2611.10195",
+        "2611.12166",
+        "2611.12457",
+        "2611.12021",
+        "2611.12223",
+        "2611.10589"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Reinforcement learning and verifiable rewards",
+      "summary": "51 papers. Distinctive terms: reinforcement learning, verifiable rewards, RL, on-policy distillation, value function. Closest to the center of the group: Uncertainty-Guided Reward Labeling for Reinforcement Learning under Limited Feedback (2611.11091): “We instead study the retained-label setting, where queried rewards can be stored and used to fit a reward model before policy learning.” Safe Offline Reinforcement Learning using Behavior Regularisation and Latent Feasibility… (2611.10677): “We propose Feasibility-Optimized Conditional Actor Learning (FOCAL), a method that incorporates behavior-regularized policy gradients into a conditional variational autoencoder (CVAE) actor.”",
+      "paper_ids": [
+        "2611.11091",
+        "2611.10677",
+        "2611.12799",
+        "2611.07130",
+        "2611.12053",
+        "2611.10430"
+      ],
+      "size": 51
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.10586",
+      "title": "M3FT: Micro-Macro-Micro Reasoning for Multi-Agent Cryptocurrency Perpetual Futures Trading",
+      "plain_english": "We propose M3FT, a micro-macro-micro framework for multi-agent perpetual futures trading. Experiments on real cryptocurrency perpetual futures data, including comparisons across language models and policy-learning algorithms and component ablations, show that the best-performing M3FT configuration achieves a higher mean test return than the evaluated direct LLM, numerical RL, and…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,237 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.12539",
+      "title": "Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search",
+      "plain_english": "To address these challenges, we propose DYLAN, a dynamic composite index for label-filtered ANNS supporting containment, overlap, and their conjunctions and disjunctions.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,237 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.12106",
+      "title": "Perils and opportunities of AI for public climate services",
+      "plain_english": "Using a consensus-based elicitation method coupled with the PESTLE framework, we analyse the political, economic, social, technological, legal, and environmental risks and opportunities shaping the co-production value chain of AI-enabled climate services.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,237 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.12269",
+      "title": "Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading",
+      "plain_english": "In this paper, we propose Agent4Crypto, a dual-reflective and market-feedback-aligned multi-agent system.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,237 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.12286",
+      "title": "VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation",
+      "plain_english": "We introduce VLA Multi-teacher On-Policy Distillation (VLA-MOPD), a protocol for consolidating flow-matching VLA specialists. It improves mean RoboTwin 2.0 success from 73.0% to 89.3%; on a Piper robot, two consolidation rounds improve average success from 70.0% to 90.0%.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,237 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.10469",
+      "title": "Hibana: Fast Agentic Inference on Unified-Memory Devices",
+      "plain_english": "We present Hibana, an inference engine for unified-memory devices that co-optimizes model representation, memory management, and decoding strategy. On a single DGX Spark serving Qwen and Nemotron models of up to 125B parameters, Hibana completes up to 3.4× more agentic tasks per hour and delivers up to 3.9× higher decoding throughput than other established frameworks such as vLLM, NVIDIA Flare, llama.cpp, and TensorFold.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,237 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.10058",
+      "title": "From Delegation to Action Approval: An Exploratory Study of Developers' Practices in Collaborating with AI Coding Agents",
+      "plain_english": "To better understand this collaboration, we surveyed 203 developers who use AI coding agents. We found that careful code review does not necessarily extend to action approval: 61% of developers who carefully reviewed most or all generated code still often approved at least one type of agent action without close review.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,237 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.10254",
+      "title": "FirstSwap: Pre-Consensus Trade Approvals for Decentralized Market Design",
+      "plain_english": "We introduce FirstSwap, a DEX built on a constant-function market maker pricing curve that gives traders an early pre-approval before consensus, guaranteeing inclusion and execution within their submitted price limit, with final ordering determined by limit prices rather than by a block producer. Somewhat surprisingly, despite Byzantine validators who may approve trades arbitrarily, we show that all quorum-certified trades are jointly admissible and execute within their limits.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 1,237 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.10804",
+      "one_liner": "This paper develops a research framework for DICOMPUTE, a heterogeneous distributed inference architecture in which policy-constrained scheduling can allocate suitable requests across privately controlled, regional, and independently…"
+    },
+    {
+      "arxiv_id": "2611.11031",
+      "one_liner": "We show that search applications can be hosted directly on the data lake, with the lakehouse table as the single system of record."
+    },
+    {
+      "arxiv_id": "2611.11197",
+      "one_liner": "We present Dhara, a retrieval engine combining hybrid search, chapter- and book-level Entity Notes (EN), Fuzzy Verse Retrieval (FVR), and neural reranking."
+    },
+    {
+      "arxiv_id": "2611.10872",
+      "one_liner": "To address this, we propose DreamVLA, which uses generated motion trajectories to guide reinforcement learning (RL) in simulation, converting them into reliable task execution trajectories."
+    },
+    {
+      "arxiv_id": "2611.12019",
+      "one_liner": "This study investigates how access to generative AI affects developers' real-time cognitive workload, code comprehension performance, and self-perceived code comprehension strategies."
+    },
+    {
+      "arxiv_id": "2611.10405",
+      "one_liner": "We present Yuanbao-Reranker, a family of general-purpose dense rerankers spanning 0.6B, 4B, and 8B parameter scales built upon the Qwen3 backbone."
+    },
+    {
+      "arxiv_id": "2611.10047",
+      "one_liner": "We deploy this tool, along with a novel survey, in a study with 72 participants in Ann Arbor, Michigan, and Seattle, Washington, in order to understand people's perceptions of public commenters."
+    },
+    {
+      "arxiv_id": "2611.10894",
+      "one_liner": "To achieve this, we introduce RAGu, which overcomes robotics-specific challenges for RAG: (1) It incorporates simple geometric calibration to transform source demonstrations into the target setup and reduce cross-domain differences."
+    }
+  ],
+  "paper_index": {
+    "2611.07130": {
+      "title": "Teaching Agents the \"Principle\", Not the \"Reward\": Prescriptive Policy Learning",
+      "authors": [
+        "Shan Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07130",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.10677": {
+      "title": "Safe Offline Reinforcement Learning using Behavior Regularisation and Latent Feasibility Guidance",
+      "authors": [
+        "Mahesh Keswani",
+        "Parth Bhardwaj",
+        "Ankur Kumar",
+        "Raunak P. Bhattacharyya"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10677",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.10894": {
+      "title": "Zero-Shot VLA Adaptation with Retrieved Guidance",
+      "authors": [
+        "Subin Kim",
+        "Anh-Quan Pham",
+        "Dinesh Jayaraman"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10894",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.11031": {
+      "title": "Hybrid Product Search Without the Copy: Lexical, Semantic and Filtered Retrieval Served Directly from a Data Lake",
+      "authors": [
+        "Raghvendra Yadav",
+        "Xiang Fu",
+        "Chinmay Soman"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11031",
+      "categories": [
+        "cs.LG",
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2611.11091": {
+      "title": "Uncertainty-Guided Reward Labeling for Reinforcement Learning under Limited Feedback",
+      "authors": [
+        "Renhao Zhang",
+        "Shreyas Chaudhari",
+        "Bruno Castro da Silva"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11091",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.12053": {
+      "title": "BECON: Belief-Conditioned Constrained Multi-Objective Reinforcement Learning under Drifting Preferences and Budgets",
+      "authors": [
+        "Bui Trong Duc",
+        "Huynh Thi Thanh Binh"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12053",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.10469": {
+      "title": "Hibana: Fast Agentic Inference on Unified-Memory Devices",
+      "authors": [
+        "Yahya Emara",
+        "Chi-Chih Chang",
+        "Anthony Fei",
+        "Ahmed F. AbouElhamayed",
+        "Chong-Yan Chen",
+        "Hung-Yueh Chiang",
+        "Kai-Chiang Wu",
+        "Mohamed S. Abdelfattah"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10469",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.11197": {
+      "title": "Dhara: Evidence-Oriented Retrieval for Indian Knowledge Systems",
+      "authors": [
+        "Avinash Holenarasipur Nagendra",
+        "Anand Kaniyaar Sriranga Prasad",
+        "Rahul Vishwakarma",
+        "Trupti Gavit",
+        "Anish Amol Tipnis",
+        "Yashaswini Mandayam Rangayyan",
+        "Vinod Appajanna",
+        "Kousik Sarathy Sridharan",
+        "Mohan Raghavan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11197",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2611.12269": {
+      "title": "Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading",
+      "authors": [
+        "Guangyan Gan",
+        "Jiahao Li",
+        "Jiashun Wang",
+        "Lin William Cong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12269",
+      "categories": [
+        "cs.MA",
+        "cs.CL"
+      ]
+    },
+    "2611.10148": {
+      "title": "BATCH: Behavior Alignment for Cross-Embodiment Learning from Humans",
+      "authors": [
+        "Zeyi Liu",
+        "Shuran Song"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10148",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.10518": {
+      "title": "Beyond Row Alignment: Virtual-Camera-Aware Online Stereo Rectification",
+      "authors": [
+        "Yizhao Peng",
+        "Rui Gong",
+        "Zaiwang Gu",
+        "Xudong Jiang",
+        "Jun Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10518",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.11123": {
+      "title": "HARP-Bench: Benchmarking Robot Manipulation Around Active Humans",
+      "authors": [
+        "Qinhong Zhou",
+        "Riley Zong",
+        "Chunru Lin",
+        "Diyi Hu",
+        "Shivraj Singh Bhatti",
+        "Hongxin Zhang",
+        "Lin Qiu",
+        "Hanqing Zeng",
+        "Chuang Gan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11123",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.11304": {
+      "title": "TransArt3D: From Two States to Articulated 3D Reconstruction with Video Transition Priors",
+      "authors": [
+        "Chenhao Guan",
+        "Liying Yang",
+        "Xinxing Yu",
+        "Hao Mo",
+        "Tianshun Han",
+        "Renjun Gao",
+        "Yanyan Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11304",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.11554": {
+      "title": "Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation",
+      "authors": [
+        "Yunheng Wang",
+        "Jiaxi Zhang",
+        "Wei Lu",
+        "Yuetong Fang",
+        "Taowen Wang",
+        "Yixiao Feng",
+        "Shuning Zhang",
+        "Junzhe Xu",
+        "Yichi Wang",
+        "Zizhao Yuan",
+        "Kailun Huang",
+        "Lusong Li",
+        "Mingqian Zhou",
+        "Zecui Zeng",
+        "Renjing Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11554",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.11934": {
+      "title": "Scale-Consistent Monocular Fisheye Visual Odometry via Spherical Bundle Adjustment-Guided Unsupervised Depth Learning",
+      "authors": [
+        "Wanhui Luo",
+        "Hongbo Zhao",
+        "Yi Zhou",
+        "Qijun Chen",
+        "Yiming Nie",
+        "Rui Fan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11934",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.12286": {
+      "title": "VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation",
+      "authors": [
+        "Yongxuan Lv",
+        "Zhen Fang",
+        "Lichen Man",
+        "Hao Li",
+        "Pu Li",
+        "Hengyi Wang",
+        "Langfeng Cao",
+        "Lin Chen",
+        "Jie Huang",
+        "Xiu Su",
+        "Shan You",
+        "Fei Wang",
+        "Feng Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12286",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.12885": {
+      "title": "World In-Context Learning for Agentic Robot Manipulation",
+      "authors": [
+        "Heng Fang",
+        "Zehui Guo",
+        "Yuehan Zhang",
+        "Mingyang Du",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12885",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.10254": {
+      "title": "FirstSwap: Pre-Consensus Trade Approvals for Decentralized Market Design",
+      "authors": [
+        "William Diamond",
+        "Fatima Elsheimy",
+        "Dahlia Malkhi",
+        "Geoff Ramseyer",
+        "Srivatsan Sridhar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10254",
+      "categories": [
+        "cs.DC",
+        "cs.CR",
+        "cs.GT"
+      ]
+    },
+    "2611.10804": {
+      "title": "DICOMPUTE: An Economic and Privacy-Aware Framework for Distributed Artificial Intelligence Inference",
+      "authors": [
+        "Atul Khekade",
+        "Ritesh Kakkad",
+        "Anil Chinchawale",
+        "Omkar Mestry",
+        "Behnam Mohammadkhani"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10804",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.12539": {
+      "title": "Dynamic Graph Indexing for Label-Filtered Approximate Nearest Neighbor Search",
+      "authors": [
+        "Mengxu Jiang",
+        "Zhi Yang",
+        "Fangyuan Zhang",
+        "Yin Yang",
+        "Sibo Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12539",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.10430": {
+      "title": "Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners",
+      "authors": [
+        "Phillip J. K. Christoffersen",
+        "Rachel Ma",
+        "Patrick Barragán",
+        "Dylan Hadfield-Menell"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10430",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.10872": {
+      "title": "DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies",
+      "authors": [
+        "Kevin Park",
+        "Izat Rasyad",
+        "Dvij Kalaria",
+        "Shankar Sastry"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10872",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.10994": {
+      "title": "RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning",
+      "authors": [
+        "Mayur Deshmukh",
+        "Aaron Tung",
+        "Junyi Li",
+        "Nikash Bhardwaj",
+        "Ademi Adeniji",
+        "Vincent Liu",
+        "Michael Cho",
+        "Jiafei Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10994",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.12409": {
+      "title": "Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation",
+      "authors": [
+        "Emanuele Cuzzocrea",
+        "Giuseppina Iannotti",
+        "Luca Rossini",
+        "Arturo Laurenzi",
+        "Nikos Tsagarakis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12409",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.10830": {
+      "title": "The Devil Wears Markdown: Detecting Malicious Intent Hidden in AI Agent Skill Instructions through Hybrid Static, Dynamic, and Agentic Analysis",
+      "authors": [
+        "Thanh M. Truong-Le",
+        "Amber Bennoui",
+        "Hoang-Ly Nguyen",
+        "Gia-Thang Ho",
+        "Thai-Minh Truong",
+        "Duc-Ly Vu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10830",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.10843": {
+      "title": "Agents of Chaos: A Systematization of Knowledge (SoK) on Malicious Attacks on Agentic AI Systems",
+      "authors": [
+        "Thanh M. Truong-Le",
+        "Amber Bennoui",
+        "Hoang-Ly Nguyen",
+        "Gia-Thang Ho",
+        "Thai-Minh Truong",
+        "Duc-Ly Vu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10843",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.11305": {
+      "title": "Least-Privilege Auditing of Agent Tool Calls with Intent Graphs and Reasoning-Guided Escalation",
+      "authors": [
+        "Doron Shavit"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11305",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.11455": {
+      "title": "Coding Agents Propagate Vulnerabilities in Code Bases",
+      "authors": [
+        "Chenhao Sun",
+        "Niels Mündler-Sasahara",
+        "Mark Vero",
+        "Martin Vechev"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11455",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.11971": {
+      "title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
+      "authors": [
+        "Xinyi Wu",
+        "Jiagui Chen",
+        "JiaYi Dong",
+        "Geng Hong",
+        "Xudong Pan",
+        "Jiarun Dai",
+        "Mingxuan Liu",
+        "Min Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11971",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.12377": {
+      "title": "Detecting Shadow AI: Unsanctioned LLM Agents on Enterprise Endpoints: A Taxonomy, an Open Detector and a Controlled Evaluation",
+      "authors": [
+        "Jeremy Canale",
+        "Fabien Soulis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12377",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2611.10058": {
+      "title": "From Delegation to Action Approval: An Exploratory Study of Developers' Practices in Collaborating with AI Coding Agents",
+      "authors": [
+        "Yinan Wu",
+        "Dominik Wermke",
+        "Ze Shi Li",
+        "Kathryn Thomasset Stolee",
+        "Bowen Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10058",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.12019": {
+      "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
+      "authors": [
+        "Maryangela White",
+        "Maximilian Rose",
+        "Matthew Buckman",
+        "Amy McDonnell",
+        "Francisco Ortega",
+        "Bianca Trinkenreich"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12019",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.10405": {
+      "title": "Yuanbao-Reranker: Document-Grounded Synthesis and Preference Distillation for Text Reranking",
+      "authors": [
+        "Hongyuan Xu",
+        "Dezhi Ye",
+        "Jiahao Cao",
+        "Jie Liu",
+        "Haijin Liang",
+        "Haibo Shi",
+        "Jin Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10405",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.10586": {
+      "title": "M3FT: Micro-Macro-Micro Reasoning for Multi-Agent Cryptocurrency Perpetual Futures Trading",
+      "authors": [
+        "Jiashun Wang",
+        "Beile Wang",
+        "Guangyan Gan",
+        "Wentao Zhang",
+        "Siguang Li",
+        "Shuo Sun",
+        "Yunbo Lu",
+        "Lin William Cong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10586",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2611.10047": {
+      "title": "Public Perceptions of Public Participation in Local Government Mediated through a GenAI Tool",
+      "authors": [
+        "Jason Yan",
+        "Yanna Krupnikov",
+        "Nicholas Weber",
+        "Sabina Tomkins"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10047",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.12106": {
+      "title": "Perils and opportunities of AI for public climate services",
+      "authors": [
+        "Francesca Larosa",
+        "Sandro Calmanti",
+        "Matteo De Felice",
+        "Marcello Petitta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12106",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.10195": {
+      "title": "Two-Timescale Receive Combining for Fronthaul-Constrained Uplink XL-MIMO with Visibility Regions",
+      "authors": [
+        "Jaebum Park",
+        "Robert W. Heath"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10195",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.10589": {
+      "title": "Intelligent Reflecting Surface for ISAC: From Beamforming to Joint Design With Surface Orientation",
+      "authors": [
+        "Qiaoyan Peng",
+        "Qingqing Wu",
+        "Guangji Chen",
+        "Yong Zeng",
+        "Sai Huang",
+        "Zhiyong Feng",
+        "Shanpu Shen",
+        "Wen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10589",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.12021": {
+      "title": "Near-Field Channel Estimation via Deep Unfolding for Extremely Large-Scale Antenna Arrays",
+      "authors": [
+        "Nguyen The Khang",
+        "Do Hai Son",
+        "Tran Trong Duy",
+        "Trung Thanh Le",
+        "Viet-Dung Nguyen",
+        "Trong-Minh Hoang",
+        "Karim Abed-Meraim",
+        "Merouane Debbah",
+        "Nguyen Linh Trung"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12021",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.12166": {
+      "title": "Joint Power and Adaptive-Constellation Optimization for OFDM-ISAC Systems",
+      "authors": [
+        "Benedikt Geiger",
+        "Linus Hampel",
+        "Laurent Schmalen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12166",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.12223": {
+      "title": "Mitigating the BICM Loss in MIMO Receivers with Correlation-Informed Logits",
+      "authors": [
+        "Christoph Studer"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12223",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.12457": {
+      "title": "Grid Design for Near-Field Channel Estimation with Uniform Linear Arrays",
+      "authors": [
+        "Antonio Alberto D'Amico",
+        "Luca Antonelli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12457",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.12799": {
+      "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
+      "authors": [
+        "Tingcheng Bian",
+        "Kangye Gong",
+        "Jinchang Luo",
+        "MingQuan Cheng",
+        "Feiran Liu",
+        "Ni Li",
+        "Xiaoling Xia",
+        "Haiwei Wang",
+        "Hui Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12799",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.11607": {
+      "title": "Rethinking Geometric Depth in Monocular 3D Object Detection: A Projection-Consistent Reformulation",
+      "authors": [
+        "Zhihao Zhang",
+        "Abhinav Kumar",
+        "Huaizhi Qu",
+        "Tianlong Chen",
+        "Xiaoming Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11607",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.10241": {
+      "title": "OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception",
+      "authors": [
+        "Quanyun Wu",
+        "Kyle Gao",
+        "Daisy Li",
+        "Kshitij Goyal",
+        "Dayou Mao",
+        "David A. Clausi",
+        "Jonathan Li",
+        "Yuhao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10241",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.11602": {
+      "title": "Martine: Benchmarking Multi-View 3D Surface Reconstruction Across Viewpoint Coverage, Resolution, and Lighting",
+      "authors": [
+        "Robin Bruneau",
+        "Baptiste Brument",
+        "Frederic Giraud",
+        "Bastian Sigrist",
+        "Sascha Jecklin",
+        "Philipp Fürnstahl",
+        "Bjoern Menze",
+        "Lilian Calvet"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11602",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

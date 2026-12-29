@@ -1,0 +1,789 @@
+{
+  "date": "2026-09-18",
+  "paper_count": 602,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "602 new papers, with concentrated work on Gaussian Splatting and instance segmentation",
+  "executive_overview": "602 papers were announced across 47 primary categories, led by cs.RO (116), cs.LG (106) and cs.CV (99). The other concentrated groups today are robot manipulation and policy training and AI systems and public. The closest match to the listed interests is “Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems”. 13 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and instance segmentation",
+      "summary": "46 papers. Distinctive terms: Gaussian Splatting, instance segmentation, scene, spatial, reconstruction. Closest to the center of the group: RawSLAM: Online HDR Gaussian SLAM from Linear Radiance (2609.20589): “We present, to the best of our knowledge, the first online Gaussian SLAM framework that tracks and maps directly on single-exposure 16-bit linear HDR imagery.” EliGSiR: Continual RGB-D Mapping with Gaussian Splatting under Bounded Compute (2609.20348): “We present EliGSiR (Evidence-guided Load-adaptive Incremental Gaussian Splatting with Image Replay), a continual Gaussian mapper that controls how the available optimization budget is used as the reconstruction evolves.”",
+      "paper_ids": [
+        "2609.20589",
+        "2609.20348",
+        "2609.19907",
+        "2609.20012",
+        "2609.19628",
+        "2609.20623"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Robot manipulation and policy training",
+      "summary": "34 papers. Distinctive terms: robot manipulation, policy training, robotic, contact, physical. Closest to the center of the group: Grasping by interconnection: robust closing motions from coarse object templates (2609.19228): “To address this question, we designed a motion planner based on four principles: a coarse template of the object, human grasp types, an object-centric interaction, and compliant, sliding contacts instead of prescribed contact points.” A Morphing Aerial Robot With Thruster-Integrated Flexible Continuum Links for Shape… (2609.19328): “Therefore, in this paper, we propose a morphing rotor-distributed aerial robot with flexible continuum links that achieves both high shape adaptability and an expanded wrench space.”",
+      "paper_ids": [
+        "2609.19228",
+        "2609.19328",
+        "2609.19196",
+        "2609.18455",
+        "2609.19817",
+        "2609.19340"
+      ],
+      "size": 34
+    },
+    {
+      "name": "AI systems and public",
+      "summary": "46 papers. Distinctive terms: AI systems, public, people, evidence, content. Closest to the center of the group: Reproducibility is not construct validity: LLM measurement of institutionally situated… (2609.19866): “We test this distinction using a dataset from the European Commission's AI Act consultation, linking structured survey responses to free-text consultation submissions from the same stakeholders.” Unifying Models of Intergroup Hostility in Online Discourse (2609.20808): “Structurally, we find that boundary construction and threat construction anchor the system; temporally, we find that these mechanisms tend to follow a regular ordering: boundary construction, derogation, and action orientation tend to appear early…”",
+      "paper_ids": [
+        "2609.19866",
+        "2609.20808",
+        "2609.20541",
+        "2609.19581",
+        "2609.20779",
+        "2609.20712"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Autonomous driving and Simultaneous Localization",
+      "summary": "35 papers. Distinctive terms: autonomous driving, Simultaneous Localization, navigation, vehicles, planning. Closest to the center of the group: Implementation of Tightly-Coupled SLAM Fusion of GPS, IMU, and LiDAR for Autonomous… (2609.20321): “This paper presents the implementation of a tightly-coupled SLAM fusion architecture that integrates a Velodyne 3D LiDAR, a high-frequency IMU, and GPS to achieve continuous spatial awareness.” Integrated Guidance and Control of a Mother-Child UAV-UGV System for Cooperative Missions (2609.20540): “This paper presents a field-validated autonomy framework for a heterogeneous rover-mothership-child system executing rover supervision, mothership transit, child deployment and sortie, autonomous return, aerial recovery, and synchronized descent.”",
+      "paper_ids": [
+        "2609.20321",
+        "2609.20540",
+        "2609.20435",
+        "2609.19863",
+        "2609.19330",
+        "2609.20691"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Failure mode and final answer",
+      "summary": "43 papers. Distinctive terms: failure mode, final answer, provenance, behavior, coding agents. Closest to the center of the group: MAGS: Multi-agent Auto-formalization Guarantees Safety for Agentic Outputs (2609.19391): “We introduce a unified multi-agent framework, MAGS, that generates executable programs with formal safety guarantees, using Dafny as a verification-aware intermediate representation where safety properties can be mechanically checked.” Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines (2609.20211): “Across nine open-weight monitors and two hosted models, the action and authorization proposition remain fixed while we remove the unverified provenance framing around the claim.”",
+      "paper_ids": [
+        "2609.19391",
+        "2609.20211",
+        "2609.19844",
+        "2609.19199",
+        "2609.18820",
+        "2609.20261"
+      ],
+      "size": 43
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.20016",
+      "title": "Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems",
+      "plain_english": "We deliver Governance-as-Code (GaC), a framework of 43 machine-checkable acceptance criteria across six compliance modules that run in a CI/CD pipeline and emit Article-indexed audit evidence, and we show the actual Rego policy code rather than merely describing it. GaC reproduces all of the manual audit's findings, including three penalty-triggering violations, while cutting audit labor by roughly 75%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 602 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.19406",
+      "title": "From Digital Competence to Demonstrated Digital Capability: Positioning the International Digital Driving License Against DigComp and UNESCO Frameworks",
+      "plain_english": "The European Digital Competence Framework for Citizens (DigComp) and UNESCO digital literacy and artificial intelligence competency frameworks provide reference structures for policy, curriculum and competency development.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 602 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.19705",
+      "title": "Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes",
+      "plain_english": "We present FARSIGHT (Financial Agent Robustness and Security Investigation and Global Holistic Taxonomy), a systematization that rates trading agents on robustness to market stress and on security against source manipulation, agent compromise, and agents acting as attackers, and checks the ratings against released code.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 602 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.19233",
+      "title": "\"Bless his heart... he thought all we did was push a button\": Understanding Worker Challenges with U.S. Election Technology",
+      "plain_english": "This paper explores how the technologies U.S. election officials depend on also challenge their work. We show how election technology design can lead to harms for election officials and connect those harms to their negative effects on democracy.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 602 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.19199",
+      "title": "Code-as-Auditor: Executable Compliance Reasoning via Regulation-to-Code",
+      "plain_english": "We present Code-as-Auditor, an LLM-based framework that extends the model's reasoning capability toward structured and evidence-grounded compliance assessment.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 602 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.18949",
+      "title": "StableEval Arena: A Cost-Aware Agentic Benchmark for Stablecoin Price Stability Prediction",
+      "plain_english": "We introduce StableEval Arena, a cost-aware benchmark framework for evaluating agentic AI systems on stablecoin peg-risk prediction. The results show a gap between protocol-following reliability and financial-risk reliability: agents reliably produce valid structured outputs at modest measured cost, but still miss most rare severe-stress and sustained-depeg cases.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 602 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.19456",
+      "title": "Beyond Private Training: The New Landscape of AI Privacy",
+      "plain_english": "We formalize this distinction as output safety versus traversal safety, and introduce TSD-AUDIT, a framework for auditing and enforcing traversal-safe deletion in graph-based approximate nearest-neighbor retrieval. On Faiss IndexHNSWFlat, native filtering leaves the number of distance computations unchanged relative to unfiltered search; at a 70% deletion rate, trace-faithful replay detects deleted-vector scoring in all 100 audited queries.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 602 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.20059",
+      "title": "AI Should Facilitate Democratic Deliberation at Scale",
+      "plain_english": "Unlike proposals such as liquid democracy that restructure representation through vote delegation, in this position paper, we argue that AI-assisted deliberation offers a more promising path by lowering barriers to meaningful engagement without substituting machine judgment for human choice.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 602 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.19989",
+      "one_liner": "We design a novel framework to assess the compliance and refusal rates with 2303 questions spanning six distinct dimensions, including 203 self-constructed constitutional questions."
+    },
+    {
+      "arxiv_id": "2609.19169",
+      "one_liner": "We introduce SiliconBench, which evaluates nine Apple Silicon serving engines through three lenses: speed, memory, and fidelity."
+    },
+    {
+      "arxiv_id": "2609.19340",
+      "one_liner": "We present ViLoMan, a scalable framework for autonomous humanoid loco-manipulation."
+    },
+    {
+      "arxiv_id": "2609.19207",
+      "one_liner": "We present MeshKV, a KV cache fabric that moves blocks as packetized flows over a lightweight NoC."
+    },
+    {
+      "arxiv_id": "2609.20425",
+      "one_liner": "We study income taxation when an AI agent implements economically relevant choices through a rule hidden from the government."
+    },
+    {
+      "arxiv_id": "2609.19482",
+      "one_liner": "We evaluate execution parity, not agent behavior or retrieval quality."
+    },
+    {
+      "arxiv_id": "2609.20497",
+      "one_liner": "We introduce Adaptive Score-based Routing Balancer (ASRB), a dynamic, score-based request routing mechanism for Kubernetes-based service deployments over the computing continuum."
+    },
+    {
+      "arxiv_id": "2609.20659",
+      "one_liner": "We introduce HIL-UMI, a policy-guided Universal Manipulation Interface (UMI) framework for robot-free human-in-the-loop VLA post-training."
+    }
+  ],
+  "paper_index": {
+    "2609.20211": {
+      "title": "Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines",
+      "authors": [
+        "Yibo Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20211",
+      "categories": [
+        "cs.CR",
+        "cs.MA"
+      ]
+    },
+    "2609.20261": {
+      "title": "When AI Agents Commit: Cognitive Serializability Across Data, Evidence, Policy, and Authority",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20261",
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2609.20321": {
+      "title": "Implementation of Tightly-Coupled SLAM Fusion of GPS, IMU, and LiDAR for Autonomous Vehicles",
+      "authors": [
+        "Amr O. Elmehrath",
+        "Farah Khaled",
+        "Rana Nahas",
+        "Catherine M. Elias"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20321",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.18949": {
+      "title": "StableEval Arena: A Cost-Aware Agentic Benchmark for Stablecoin Price Stability Prediction",
+      "authors": [
+        "Sean Wan",
+        "Dongping Liu",
+        "Luyao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18949",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "econ.GN",
+        "q-fin.CP",
+        "q-fin.EC"
+      ]
+    },
+    "2609.19456": {
+      "title": "Beyond Private Training: The New Landscape of AI Privacy",
+      "authors": [
+        "Sean Culatana",
+        "Kang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19456",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2609.19866": {
+      "title": "Reproducibility is not construct validity: LLM measurement of institutionally situated communication",
+      "authors": [
+        "Veronika Batzdorfer",
+        "Carlo Romano Marcello Alessandro Santagiustina"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19866",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "q-fin.RM"
+      ]
+    },
+    "2609.19989": {
+      "title": "Benchmarking LLM Compliance with China AI Generated Content Regulations",
+      "authors": [
+        "Chenrui Cui",
+        "Hongye Fang",
+        "Lisha Song",
+        "Weichao Chen",
+        "Yue Zhu",
+        "Gang Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19989",
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2609.20059": {
+      "title": "AI Should Facilitate Democratic Deliberation at Scale",
+      "authors": [
+        "José Ramón Enríquez",
+        "Jiaxin Pei",
+        "Alex Pentland"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20059",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.20541": {
+      "title": "An Analysis of Training-Free Self-Reported Confidence in Language Models",
+      "authors": [
+        "Lukas Meyer",
+        "Sofia Rossi",
+        "Wei Chen",
+        "Thomas Laurent",
+        "Yiming Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20541",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.20712": {
+      "title": "Summarization Bias: The Directional Collapse of Objective Projection into Told-Mode Labels in Large Language Models --- A Conceptual Framework and Registered Test Protocol",
+      "authors": [
+        "Levent Bulut"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20712",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.20779": {
+      "title": "Harm Laundering in GPT Models: Evidence That Gender Discrimination Is Transformed Rather Than Reduced Across Safety-Trained Generations",
+      "authors": [
+        "Sarah Wyer",
+        "Sue Black",
+        "Noura Al Moubayed"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20779",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.20808": {
+      "title": "Unifying Models of Intergroup Hostility in Online Discourse",
+      "authors": [
+        "Patrick Gerard",
+        "Julia Mendelsohn",
+        "Kristina Lerman"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20808",
+      "categories": [
+        "cs.CL",
+        "cs.SI"
+      ]
+    },
+    "2609.19628": {
+      "title": "VGGT-GS SLAM: Uncalibrated Monocular Gaussian Splatting SLAM with Feed-Forward Priors",
+      "authors": [
+        "Yuhang Han",
+        "Hao Wang",
+        "Jiaxi Cao",
+        "Xingyu Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19628",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.19863": {
+      "title": "Feeling Terrain Before Crossing: World Models for Off-Road Navigation",
+      "authors": [
+        "E-In Son",
+        "Dong-Wook Kim",
+        "Ji-Hoon Hwang",
+        "Kangsun Lee",
+        "Jisung Bae",
+        "Jung-Taak Kim",
+        "Seung-Woo Seo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19863",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.19907": {
+      "title": "GS-PI: An Optimization-Decoupled Appearance Decomposition Approach for Generating PBR Gaussian Assets",
+      "authors": [
+        "Jieting Xu",
+        "Rengan Xie",
+        "Zijian Huang",
+        "Zehui Jin",
+        "Rui Wang",
+        "Yuchi Huo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19907",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2609.20012": {
+      "title": "GRF-Recon: Global Ray-Field Optimization for Long-Sequence Feed-forward Reconstruction",
+      "authors": [
+        "Enpeng Li",
+        "Yunzhou Zhang",
+        "Zhiyao Zhang",
+        "Dexuan Lyu",
+        "Chenyu Wang",
+        "Chiyuan Cui",
+        "Cheng Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20012",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.20348": {
+      "title": "EliGSiR: Continual RGB-D Mapping with Gaussian Splatting under Bounded Compute",
+      "authors": [
+        "Björn Ellensohn",
+        "Elmar Rueckert",
+        "Christian Rauch"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20348",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.20589": {
+      "title": "RawSLAM: Online HDR Gaussian SLAM from Linear Radiance",
+      "authors": [
+        "Marina Orozco González",
+        "Luis Merino"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20589",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.20623": {
+      "title": "PhGS: Post-Hoc Pruning and Refinement of Single-View Feed-Forward 3D Gaussian Reconstructions",
+      "authors": [
+        "Rinto Yagawa",
+        "Han Cheng",
+        "Dieter Schmalstieg",
+        "Hideo Saito",
+        "Shohei Mori"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20623",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.19169": {
+      "title": "SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops",
+      "authors": [
+        "Ranran Haoran Zhang",
+        "Aysa Xuemo Fan",
+        "David Munhá Correia",
+        "Alex Cheema",
+        "Rui Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19169",
+      "categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.19207": {
+      "title": "MeshKV: A Network-on-Chip KV Cache Fabric for Scalable Transformer Decoding Accelerators",
+      "authors": [
+        "Dong Liu",
+        "Yanxuan Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19207",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2609.18455": {
+      "title": "ForwardDLO: Model-Based Bimanual Shape Matching of Unconstrained Deformable Linear Objects",
+      "authors": [
+        "Tim Missal",
+        "Berk Guler",
+        "Lucas Domingues",
+        "Simon Manschitz",
+        "Jan Peters",
+        "Paula Dornhofer Paro Costa"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18455",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19196": {
+      "title": "DITTO: Dexterous Interface for Transparent TeleOperation",
+      "authors": [
+        "Joaquin Palacios",
+        "Katelyn Lee",
+        "Cheng Zhang",
+        "Zhanpeng He",
+        "Matei Ciocarlie"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19196",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19228": {
+      "title": "Grasping by interconnection: robust closing motions from coarse object templates",
+      "authors": [
+        "Julien Vanderheyden",
+        "Guillaume Drion",
+        "Fulvio Forni",
+        "Pierre Sacré"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19228",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19328": {
+      "title": "A Morphing Aerial Robot With Thruster-Integrated Flexible Continuum Links for Shape Adaptive Aerial Manipulation",
+      "authors": [
+        "Eri Sawada",
+        "Kazuki Sugihara",
+        "Ayano Miyamichi",
+        "Kunio Kojima",
+        "Kei Okada"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19328",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19330": {
+      "title": "SemSafe-3DGS: Semantic Risk-Aware Active Navigation in Uncertain 3D Gaussian Splatting Maps",
+      "authors": [
+        "Amirhossein Mollaei Khass",
+        "Athanasios Cosse",
+        "Nader Motee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19330",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19340": {
+      "title": "ViLoMan: Learning Visual-Proprioceptive Whole-Body Loco-Manipulation Skills for Humanoid Robots",
+      "authors": [
+        "Zejie Tian",
+        "Ruibing Hou",
+        "Bingpeng Ma",
+        "Börje F. Karlsson",
+        "Shiguang Shan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19340",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19817": {
+      "title": "RotateIt! Fast and Reliable Single-Arm Garment Unfolding via Online-Adaptive Dynamic Rotation",
+      "authors": [
+        "Zeqing Zhang",
+        "Zuokun Xie",
+        "Ao Fang",
+        "Bin Dai",
+        "Zhengjie Shu",
+        "Yifeng Tang",
+        "Ziwei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19817",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.20435": {
+      "title": "Time-Efficient Iterative Learning Planning for Safety-Critical Dynamic Obstacle Avoidance",
+      "authors": [
+        "Zhiyi Chen",
+        "Shuli Lv",
+        "Chen Min",
+        "Yong Xu",
+        "Jian Sun",
+        "Quan Quan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20435",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.20540": {
+      "title": "Integrated Guidance and Control of a Mother-Child UAV-UGV System for Cooperative Missions",
+      "authors": [
+        "Aashish Sahu",
+        "R. Prasanth Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20540",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.20691": {
+      "title": "Custom PX4 firmware for autonomous hybrid aerial-marine missions",
+      "authors": [
+        "Andrea Capuozzo",
+        "Fabio Ruggiero",
+        "Vincenzo Lippiello"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20691",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.19391": {
+      "title": "MAGS: Multi-agent Auto-formalization Guarantees Safety for Agentic Outputs",
+      "authors": [
+        "Albert Wu",
+        "Nicholas Roberts",
+        "Tzu-Heng Huang",
+        "Haoran Lin",
+        "Gil Friedman",
+        "Sungjun Cho",
+        "Gabriel Orlanski",
+        "Frederic Sala"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19391",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2609.19199": {
+      "title": "Code-as-Auditor: Executable Compliance Reasoning via Regulation-to-Code",
+      "authors": [
+        "Jisoo Kim",
+        "Taeyoon Kwack",
+        "Jinwoo Jang",
+        "Woo Kyung Kim",
+        "Honguk Woo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19199",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.19482": {
+      "title": "Algebraic Retrieval: Composable Search for Agents",
+      "authors": [
+        "Damian Delmas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19482",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.18820": {
+      "title": "Compositional Policy Violations: When Step-Level Compliance Fails In Agentic AI Workflows",
+      "authors": [
+        "Ashwini Kurady",
+        "Sri Sai Charith Grandhi",
+        "Rajesh Gupta",
+        "Sumit Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18820",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.19233": {
+      "title": "\"Bless his heart... he thought all we did was push a button\": Understanding Worker Challenges with U.S. Election Technology",
+      "authors": [
+        "Delaney Gomen",
+        "Josiah Hester",
+        "Naveena Karusala",
+        "Michael Specter"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19233",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.19406": {
+      "title": "From Digital Competence to Demonstrated Digital Capability: Positioning the International Digital Driving License Against DigComp and UNESCO Frameworks",
+      "authors": [
+        "Ahmad Ghandour"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19406",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.19581": {
+      "title": "Value Faces: Surfacing How Self-Presentation Shifts Across Relationships",
+      "authors": [
+        "Gabriel Koo",
+        "Rayhan Rashed",
+        "Farnaz Jahanbakhsh"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19581",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2609.20016": {
+      "title": "Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems",
+      "authors": [
+        "Rudrendu Kumar Paul",
+        "Sourav Nandy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20016",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.20425": {
+      "title": "Welfare-Opaque Income: Taxation under AI-Agent Delegation",
+      "authors": [
+        "Yukun Zhang",
+        "Kemu Xu",
+        "Yishen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20425",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.20497": {
+      "title": "A Kubernetes-Native Request Router for Quality-Aware Inference Serving in the Computing Continuum",
+      "authors": [
+        "Ignjat Karanovic",
+        "Pantelis A. Frangoudis",
+        "Ivan Čilić",
+        "Ivana Podnar Žarko",
+        "Schahram Dustdar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20497",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.20659": {
+      "title": "HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface",
+      "authors": [
+        "Zimu Han",
+        "Yiming Zeng",
+        "Jiyao Zhang",
+        "Zihao Zhao",
+        "Yuanfei Wang",
+        "Yixiang Jin",
+        "Shiqi Li",
+        "Shuangben Chen",
+        "Wei Huang",
+        "Ruodai Li",
+        "Hui Shen",
+        "Hao Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.20659",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.19844": {
+      "title": "Trust, but Validate the Instrument: Auditing AI-Generated RTL Verification Plans on Authored Security-Regression Proxies",
+      "authors": [
+        "Hang Xiao",
+        "Chuhong Xu",
+        "Kainan Zhou",
+        "Gangzhen Qian",
+        "Lu Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19844",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CE",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2609.19705": {
+      "title": "Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes",
+      "authors": [
+        "Mengxiao Wang",
+        "Nitesh Saxena"
+      ],
+      "abs": "https://arxiv.org/abs/2609.19705",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    }
+  }
+}

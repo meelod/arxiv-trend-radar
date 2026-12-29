@@ -1,0 +1,848 @@
+{
+  "date": "2026-11-25",
+  "paper_count": 830,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "830 new papers, with concentrated work on Gaussian Splatting and camera poses",
+  "executive_overview": "830 papers were announced across 44 primary categories, led by cs.CV (267), cs.LG (148) and cs.RO (89). The other concentrated groups today are pass rate and AI Agents and LLM Inference and design-space exploration. The closest match to the listed interests is “AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and camera poses",
+      "summary": "43 papers. Distinctive terms: Gaussian Splatting, camera poses, reconstruction, geometric, views. Closest to the center of the group: HiGS: A Hierarchical Architecture for Fast Differentiable 3D Gaussian Splatting (2611.31918): “We present Hierarchically Tiled Gaussian Splatting (HiGS), a unified architecture for rendering and reconstruction that gives each role its own granularity: Gaussians are partitioned over coarse macro-tiles, rasterized over the fine render tiles within them…” X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views (2611.32491): “We present X-3DComposer, a feed-forward model that predicts the layout separately from asset generation.”",
+      "paper_ids": [
+        "2611.31918",
+        "2611.32491",
+        "2611.32998",
+        "2611.32025",
+        "2611.32735",
+        "2611.32628"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Pass rate and AI Agents",
+      "summary": "43 papers. Distinctive terms: pass rate, AI Agents, requirements, review, repository. Closest to the center of the group: Evaluating LLM Security Review Agents with Operationally Sourced Ground Truth (2611.31606): “We present an evaluation framework grounded in an organisation's own vulnerabilities, with three contributions.” Scoring Recovery-Time Agent Security: Proposals, Effects, and Retry Instructions (2611.31318): “We introduce an executable evaluation that separately records tool proposals, runtime decisions, and committed effects.”",
+      "paper_ids": [
+        "2611.31606",
+        "2611.31318",
+        "2611.31554",
+        "2611.31744",
+        "2611.31929",
+        "2611.31993"
+      ],
+      "size": 43
+    },
+    {
+      "name": "LLM Inference and design-space exploration",
+      "summary": "36 papers. Distinctive terms: LLM Inference, design-space exploration, GPU, latency, throughput. Closest to the center of the group: Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall (2611.32440): “We introduce Joule, a framework that accounts for this energy-frequency coupling in tensor-kernel design and scheduling.” TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs (2611.31509): “We present TokenJoule, an open-source analytical tool that derives device kernel sequences, tiled compute, shared-memory staging, cache residency, and collective traffic, pricing activity directly with component energies.”",
+      "paper_ids": [
+        "2611.32440",
+        "2611.31509",
+        "2611.31556",
+        "2611.32405",
+        "2611.32039",
+        "2611.32975"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Latent diffusion and image reconstruction",
+      "summary": "45 papers. Distinctive terms: latent diffusion, image reconstruction, pretrained, spectral, decoder. Closest to the center of the group: Let The Pixels Through: Rethinking Long Skip Connections for Scalable Pixel Diffusion (2611.32151): “We show that strong denoisers can be built by refining existing pixel-native designs from the literature.” HyMTS: A Multiscale Tensor Factorization-Based Network for Hyperspectral Image Restoration (2611.31506): “In this work, we propose HyMTS, a hyperspectral restoration network with a backbone built on the Multi-scale Tensorial Summation (MTS) factorization operator.”",
+      "paper_ids": [
+        "2611.32151",
+        "2611.31506",
+        "2611.31428",
+        "2611.32501",
+        "2611.32175",
+        "2611.32632"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Robotic manipulation and fine-grained control",
+      "summary": "34 papers. Distinctive terms: robotic manipulation, fine-grained control, success, skills, execution. Closest to the center of the group: RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation (2611.30555): “We introduce RoboInF, a benchmark measuring how reliably manipulation policies adapt their behavior to changes in an instruction.” Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation (2611.32533): “Instead of relying on the agent for each decision, we present Next-Manip, an on-demand agent--policy collaboration framework that decouples executor allocation from costly agent inference.”",
+      "paper_ids": [
+        "2611.30555",
+        "2611.32533",
+        "2611.32813",
+        "2611.32238",
+        "2611.32016",
+        "2611.32233"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.32869",
+      "title": "AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence",
+      "plain_english": "This study argues that fairness in artificial intelligence systems cannot be achieved by focusing solely on their technical aspects, necessitating a holistic approach.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 830 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.31968",
+      "title": "Audits Need Access, Data, and Compute. But How Much?",
+      "plain_english": "In this work, we systematically investigate both questions. We find that (1) some model access is important, but there can be diminishing returns; (2) data and compute matter more for traditional fairness audits, but model access matters more for manipulation and lie detection; and (3) these three resources can be fungible (i.e., an exchange rate exists…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 830 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.32768",
+      "title": "Emerging International Best Practices for AI Model Specs",
+      "plain_english": "First, we outline the advantages of writing a model spec for AI developers and society at large.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 830 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.31866",
+      "title": "The Oracle Is Not Enough: Secure Settlement for Prediction Markets",
+      "plain_english": "In this paper, we ask how to settle heterogeneous markets correctly and efficiently at scale. We find that 99% of admitted markets can be settled with modest participation rewards even under high verification costs.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 830 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.31442",
+      "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
+      "plain_english": "First, a small learned projection W: R^1024 -> R^d (d in {11, 32}), trained by a deterministic recipe on a declared set of cases, that suppresses the trap: for the declared cases, HN@10 = 0.0000 (no trap in the top-10) in all twelve (domain, pool-size) settings across four independent domains (legal, medical, patent, financial) and pools… Because the lens's output is the stored representation (a few floats per document), a hardened, specialised index per domain or tenant is ~90x smaller and dimension-proportionally faster than the full embedding, making many small declared indexes a practical alternative to one large vector store.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 830 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.31509",
+      "title": "TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs",
+      "plain_english": "We present TokenJoule, an open-source analytical tool that derives device kernel sequences, tiled compute, shared-memory staging, cache residency, and collective traffic, pricing activity directly with component energies. With zero workload fitting, TokenJoule achieves 3.3-6.6% activity error (151 A100/H100 runs) and 3.0-6.8% A100 energy error, guiding parallelism, memory packaging, and 3D-DRAM chip co-design.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 830 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.32203",
+      "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+      "plain_english": "We present OmniEVIE, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever. Video is encoded directly from frames without a parsing model: on QVHighlights (1,083 queries), the peak falls inside the labeled segment for 78.0% of queries and the returned span (18% of video length) intersects it for 94.3% vs.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 830 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.31983",
+      "title": "Discovering Bandwidth-Efficient Prefetchers to Shrink the Cache Hierarchy",
+      "plain_english": "We introduce DuoArchitect, an autonomous agentic framework for multi-fidelity, multi-core co-discovery of prefetchers. When the LLC is halved, DuoArch-Nano erases the baseline's 8.6% overall slowdown and edges out the full-LLC baseline overall (+0.88%), showing that agentic frameworks can generate prefetchers that reclaim megabytes of LLC SRAM per core with zero overall IPC penalty.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 830 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.31800",
+      "one_liner": "We instead ask what information an agent actually needs to carry forward."
+    },
+    {
+      "arxiv_id": "2611.31470",
+      "one_liner": "This paper introduces CRAB H as a task-centric certification methodology for healthcare autonomous systems."
+    },
+    {
+      "arxiv_id": "2611.25738",
+      "one_liner": "We introduce CACO (Coverage-Aware Coordinated Optimization), a self-supervised post-training framework coordinating queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible latency…"
+    },
+    {
+      "arxiv_id": "2611.32464",
+      "one_liner": "To examine how players perceive these dynamics, we conducted a survey with 28 adult participants."
+    },
+    {
+      "arxiv_id": "2611.31986",
+      "one_liner": "To address this disconnect, we present NAMSI, an automated network-aware MAC synthesis framework tailored for neural inference."
+    },
+    {
+      "arxiv_id": "2611.31771",
+      "one_liner": "GraphRAG techniques expand semantic retrieval by connecting passages to graph nodes and performing one or more hops of expansion after initial retrieval."
+    },
+    {
+      "arxiv_id": "2611.32238",
+      "one_liner": "We propose Boundary-Aware Policy Learning, which explicitly shapes and then expands the handoff boundary of a visuomotor policy."
+    },
+    {
+      "arxiv_id": "2611.31693",
+      "one_liner": "We also present two illustrative case studies drawn from first-hand experiences within a programme of evidence reviews production to inform government policy in England."
+    }
+  ],
+  "paper_index": {
+    "2611.31442": {
+      "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
+      "authors": [
+        "Sayed Amir Karim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31442",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    "2611.31800": {
+      "title": "Learning Compact State Abstractions for LLM Agents",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Raghavendra Addanki",
+        "Anup Rao",
+        "Branislav Kveton",
+        "Scott Niekum"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31800",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.NE"
+      ]
+    },
+    "2611.32039": {
+      "title": "FlashQLA: Efficient Context Parallelism for Gated DeltaNet",
+      "authors": [
+        "Xi Lin",
+        "Chengruidong Zhang",
+        "Huiqiang Jiang",
+        "Xiao Li",
+        "Zekun Wang",
+        "Junda Feng",
+        "Yunfei Mao",
+        "Siqi Zhang",
+        "Siyu Wang",
+        "Man Yuan",
+        "Rui Men",
+        "Bo Zheng",
+        "Dayiheng Liu",
+        "Bohan Zhuang",
+        "Jianwei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32039",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2611.31771": {
+      "title": "SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering",
+      "authors": [
+        "Priyesh Vakharia",
+        "Masud Moshtaghi",
+        "Pratyay Banerjee",
+        "Nicholas Jedema",
+        "Amita Misra",
+        "Ankit Chadha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31771",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.31428": {
+      "title": "Enhancing Sparse-View Gaussian Splatting with Feed-Forward Priors via Spectral Fusion and Distillation",
+      "authors": [
+        "Weikai Lin",
+        "Jun Dai",
+        "Sheng Zhao",
+        "Junjie Zhao",
+        "Yuhao Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31428",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.31506": {
+      "title": "HyMTS: A Multiscale Tensor Factorization-Based Network for Hyperspectral Image Restoration",
+      "authors": [
+        "Lei Xu",
+        "Fahad Sohrab",
+        "Moncef Gabbouj",
+        "Mehmet Yamac"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31506",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.31918": {
+      "title": "HiGS: A Hierarchical Architecture for Fast Differentiable 3D Gaussian Splatting",
+      "authors": [
+        "Dawid Pająk",
+        "Martin Bisson",
+        "Rodolfo Lima",
+        "François Trudel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31918",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.32016": {
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "authors": [
+        "Liyang Li",
+        "Mingyu Liu",
+        "Xiaoman Li",
+        "Zhiyue Zhao",
+        "Jin-Chuan Shi",
+        "Canyu Zhao",
+        "Haokai Zhang",
+        "Jinyuan Tian",
+        "Linhao Zhong",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32016",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.32025": {
+      "title": "View Management with Gaussian Placement and Opacity Regularization for Online 3DGS",
+      "authors": [
+        "Dong Hwi Kim",
+        "Park Sangwon",
+        "Chaehyeon Song",
+        "Ayoung Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32025",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.32151": {
+      "title": "Let The Pixels Through: Rethinking Long Skip Connections for Scalable Pixel Diffusion",
+      "authors": [
+        "Jiachen Lei",
+        "Jiahong Wu",
+        "XiangXiang Chu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32151",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32175": {
+      "title": "LoopFit: Retrofitting Pretrained Diffusion Transformers with Recurrent Refinement",
+      "authors": [
+        "Xiaocheng Lu",
+        "Haoxi Li",
+        "Dazhao Du",
+        "Tao Han",
+        "Jian Liu",
+        "Hao Chen",
+        "Bohai Gu",
+        "Siyu Yan",
+        "Jingcai Guo",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32175",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32491": {
+      "title": "X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views",
+      "authors": [
+        "Zidian Qiu",
+        "Ancong Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32491",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32501": {
+      "title": "Déjà-VAE: Training-Free Consistent Editing with Pseudo-Invertible Encoders and Latent Back-Projection",
+      "authors": [
+        "Ron Libman",
+        "Yamit Ehrlich",
+        "Ohad Fried",
+        "Assaf Shocher"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32501",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32628": {
+      "title": "Completion-Aware Compression for Progressive 3D Gaussian Splatting",
+      "authors": [
+        "Reagan Koo",
+        "Yeong-Gyu Kim",
+        "Eun-Seok Ryu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32628",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32632": {
+      "title": "HazeFlux: Few-Step Generative Priors for Real-World Image Dehazing",
+      "authors": [
+        "Yunong Liu",
+        "Danna Xue",
+        "Javier Vazquez-Corral"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32632",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32735": {
+      "title": "AnyPrune: Optimization-Free Pruning for Any Feedforward 3D Gaussian Splatting Pipeline",
+      "authors": [
+        "Nicola Leonetti",
+        "Federico Stella",
+        "Aoxiang Fan",
+        "Saqib Javed",
+        "Pascal Fua",
+        "Luigi Di Stefano"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32735",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.32998": {
+      "title": "First-Hit Photoconsistency for Neural Surface Reconstruction",
+      "authors": [
+        "Gabriel Lenain",
+        "Edmond Boyer",
+        "Jean Ponce"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32998",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.31986": {
+      "title": "Network-Guided Automated Synthesis of MAC Units for Neural Network Inference",
+      "authors": [
+        "Zhouyang Wu",
+        "Hongyang Pan",
+        "Chuyu Wang",
+        "Ji Zhuang",
+        "Keren Zhu",
+        "Xin Zhao",
+        "Xuan Zeng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31986",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.32405": {
+      "title": "CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation",
+      "authors": [
+        "Yuisei Iwata",
+        "Yutaka Masuda",
+        "Tohru Ishihara"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32405",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2611.31509": {
+      "title": "TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs",
+      "authors": [
+        "George Karfakis",
+        "Lime Yao",
+        "Joyjit Kundu",
+        "Debjyoti Bhattacharjee",
+        "Puneet Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31509",
+      "categories": [
+        "cs.PF",
+        "cs.DC"
+      ]
+    },
+    "2611.31556": {
+      "title": "Real-Time AI Acceleration on a 2D Spatial Dataflow Architecture",
+      "authors": [
+        "Shriram Raja",
+        "Anton Njavro",
+        "Richard West"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31556",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.32440": {
+      "title": "Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall",
+      "authors": [
+        "Taowen Liu",
+        "Zhiwen Mo",
+        "Hongxiang Fan",
+        "Aaron Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32440",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.32975": {
+      "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
+      "authors": [
+        "Gregory Bolet",
+        "Giorgis Georgakoudis",
+        "Konstantinos Parasyris",
+        "Harshitha Menon",
+        "Niranjan Hasabnis",
+        "Kirk W. Cameron",
+        "Gal Oren"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32975",
+      "categories": [
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2611.31554": {
+      "title": "Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls",
+      "authors": [
+        "Artem Trofimov",
+        "Boris Novikov"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31554",
+      "categories": [
+        "cs.AI",
+        "cs.DB",
+        "cs.SE"
+      ]
+    },
+    "2611.30555": {
+      "title": "RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation",
+      "authors": [
+        "Jiawei Guo",
+        "Yu Huang",
+        "Dijiang Dong",
+        "Yue Liu",
+        "Peiran Ren",
+        "Wei Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.30555",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.31470": {
+      "title": "CRAB-H: Task-Centric Certification for Healthcare Autonomous Systems",
+      "authors": [
+        "Tord Johan Eide",
+        "Einar Holt"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31470",
+      "categories": [
+        "cs.RO",
+        "cs.HC",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2611.32233": {
+      "title": "Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence",
+      "authors": [
+        "Yujie Zhao",
+        "Anthony L. Hu",
+        "Zimeng Huang",
+        "Zhijing Wu",
+        "Luobin Wang",
+        "Richard Li",
+        "Shrivas Sudharsan",
+        "Henrik I. Christensen",
+        "Jishen Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32233",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.32238": {
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "authors": [
+        "Kaipeng Fang",
+        "Yuhao Wang",
+        "Ji Zhang",
+        "Yunsong Zhou",
+        "Jingkuan Song",
+        "Lianli Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32238",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.32533": {
+      "title": "Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation",
+      "authors": [
+        "Jiayi Liu",
+        "Ke Ye",
+        "Jiaming Zhou",
+        "Yufei Huang",
+        "Haotian Liang",
+        "Kun-Yu Lin",
+        "Junwei Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32533",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.32813": {
+      "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
+      "authors": [
+        "Kaidi Zhang",
+        "Pengyuan Guo",
+        "Zhengtong Xu",
+        "Caiyi Zhang",
+        "Huayi Gou",
+        "Guanlin Huang",
+        "Aaron Lim",
+        "Anas Rafei",
+        "Yu She"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32813",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.31318": {
+      "title": "Scoring Recovery-Time Agent Security: Proposals, Effects, and Retry Instructions",
+      "authors": [
+        "Paul Deepakraj Retinraj"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31318",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.31606": {
+      "title": "Evaluating LLM Security Review Agents with Operationally Sourced Ground Truth",
+      "authors": [
+        "Mudita Khurana",
+        "Karim Liman-Tinguiri"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31606",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.31866": {
+      "title": "The Oracle Is Not Enough: Secure Settlement for Prediction Markets",
+      "authors": [
+        "Jiayu Liu",
+        "Sen Yang",
+        "Xueyuan Zhao",
+        "Kartik Nayak",
+        "Fan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31866",
+      "categories": [
+        "cs.CR",
+        "cs.GT"
+      ]
+    },
+    "2611.31968": {
+      "title": "Audits Need Access, Data, and Compute. But How Much?",
+      "authors": [
+        "Salil Goyal",
+        "Sarah H. Cen",
+        "Daniel E. Ho"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31968",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2611.31993": {
+      "title": "Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair",
+      "authors": [
+        "Zichen Liu",
+        "Liangyi Huang",
+        "Stanley Nguyen",
+        "Kha Tu Nguyen",
+        "Xinda Wang",
+        "Xusheng Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31993",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2611.25738": {
+      "title": "CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval",
+      "authors": [
+        "Pan Zhang",
+        "Nan Zhuang",
+        "Yongkang Zhang",
+        "Kun Xú",
+        "Zhongtao Jiang",
+        "Zhiwei Wang",
+        "Kun Xǔ",
+        "Youhuan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.25738",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.32203": {
+      "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+      "authors": [
+        "Zifei Wang",
+        "Wei Wen",
+        "Qiang Ji",
+        "Qian-Wen Zhang",
+        "Ruizhi Qiao",
+        "He Liu",
+        "Xing Sun",
+        "Qiang Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32203",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2611.31693": {
+      "title": "Rapid Exploratory Maps and their potential role in supporting evidence-to-policy dialogues and processes",
+      "authors": [
+        "Gareth J. Hollands",
+        "Ian Shemilt",
+        "James Thomas"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31693",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2611.32464": {
+      "title": "Gamification in the age of AI: surveying player perceptions of motivation, manipulation, and data protection",
+      "authors": [
+        "Kurt Horvath",
+        "Tom Tucek"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32464",
+      "categories": [
+        "cs.NI",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.32768": {
+      "title": "Emerging International Best Practices for AI Model Specs",
+      "authors": [
+        "Edward Kembery",
+        "Nathan Lambert",
+        "Robert McCarthy",
+        "Jinge Wang",
+        "Peng Xu",
+        "Naying Hu",
+        "Clement Neo",
+        "Xu Jia",
+        "Miro Pluckebaum",
+        "Seán Ó hÉigeartaigh",
+        "Sören Mindermann",
+        "Christoph Winter",
+        "Lujain Ibrahim",
+        "Yawen Duan",
+        "Saad Siddiqui"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32768",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.32869": {
+      "title": "AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence",
+      "authors": [
+        "MD Junayed Talukdar",
+        "Khosro Salmani"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32869",
+      "categories": [
+        "cs.CY",
+        "cs.ET",
+        "cs.HC"
+      ]
+    },
+    "2611.31983": {
+      "title": "Discovering Bandwidth-Efficient Prefetchers to Shrink the Cache Hierarchy",
+      "authors": [
+        "Patrick Tser Jern Kon",
+        "Akanksha Jain",
+        "Abraham Gonzalez",
+        "Rui Meng",
+        "Dilara Soylu",
+        "Shubham Agarwal",
+        "Yawen Wang",
+        "Iman Hosseini",
+        "Hanna Alam",
+        "Jinsung Yoon",
+        "Tomas Pfister",
+        "Nanyun Peng",
+        "Chun-Liang Li",
+        "Parthasarathy Ranganathan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31983",
+      "categories": [
+        "cs.AI",
+        "cs.AR",
+        "cs.LG"
+      ]
+    },
+    "2611.31744": {
+      "title": "Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting",
+      "authors": [
+        "Yuhei Kawakoya",
+        "Eitaro Shioji",
+        "Yuto Otsuki",
+        "Makoto Iwamura"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31744",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.31929": {
+      "title": "Shuttle: Workflow Evolution for Smart Contract Auditing",
+      "authors": [
+        "Yue Xue",
+        "Yi Rong",
+        "Ziqiao Kong",
+        "Ronghui Gu",
+        "Dan She",
+        "Yuannan Yang",
+        "Zhiju Yang",
+        "Yuqiang Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31929",
+      "categories": [
+        "cs.SE"
+      ]
+    }
+  }
+}

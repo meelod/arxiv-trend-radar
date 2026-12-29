@@ -1,0 +1,846 @@
+{
+  "date": "2026-09-22",
+  "paper_count": 1195,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,195 new papers, with concentrated work on robot manipulation and tactile sensing",
+  "executive_overview": "1,195 papers were announced across 48 primary categories, led by cs.LG (238), cs.CV (213) and cs.RO (182). The other concentrated groups today are vision-language models and object detection and vision-language-action models and VLA policies. The closest match to the listed interests is “A Global Comparison of Schemas, Transparency, and Interoperability in Public-Sector AI Registers and Inventories”. 26 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot manipulation and tactile sensing",
+      "summary": "54 papers. Distinctive terms: robot manipulation, tactile sensing, contact, demonstrations, success. Closest to the center of the group: Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting… (2609.24093): “This paper builds on two observations.” DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation (2609.24976): “We present DexTacWAM, a visuo-tactile WAM that encodes each fingertip independently, aggregates the resulting features through a finger- and pose-aware tactile compressor, and injects the tactile latent into a video diffusion world model for joint…”",
+      "paper_ids": [
+        "2609.24093",
+        "2609.24976",
+        "2609.24180",
+        "2609.24896",
+        "2609.24507",
+        "2609.21449"
+      ],
+      "size": 54
+    },
+    {
+      "name": "Vision-language models and object detection",
+      "summary": "85 papers. Distinctive terms: vision-language models, object detection, encoder, spatial, embeddings. Closest to the center of the group: BindCLIP: One Balanced Coupling For Compositional Vision Language Scoring (2609.23717): “We argue that a frozen encoder retains this association structure, so the problem is to read it rather than to rebuild it beside the pretrained similarity.” DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding (2609.24409): “In this paper, we introduce DeCo, an efficient Decouple-to-Couple learning framework that resolves this dilemma through a two-stage paradigm: task-specific representation decoupling followed by complementary prior coupling.”",
+      "paper_ids": [
+        "2609.23717",
+        "2609.24409",
+        "2609.24276",
+        "2609.23248",
+        "2609.24981",
+        "2609.24564"
+      ],
+      "size": 85
+    },
+    {
+      "name": "Vision-language-action models and VLA policies",
+      "summary": "36 papers. Distinctive terms: vision-language-action models, VLA policies, manipulation, success, LIBERO. Closest to the center of the group: H-VLA: Hierarchical Vision-Language-Action Model with Key-Action Reasoning and Motion… (2609.22895): “To address these limitations, we propose H-VLA, a hierarchical VLA framework that decouples high-level key-action reasoning from low-level motion generation.” TaskAnchor: Grounding Task State in Reactive VLAs for Long-Horizon Manipulation (2609.23580): “In this paper, we propose TaskAnchor, a lightweight adapter that grounds task state by injecting execution context into the VLA's native input space.”",
+      "paper_ids": [
+        "2609.22895",
+        "2609.23580",
+        "2609.24033",
+        "2609.23275",
+        "2609.24682",
+        "2609.22879"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Integrated sensing and channel state information",
+      "summary": "46 papers. Distinctive terms: integrated sensing, channel state information, communication, transmission, unmanned aerial. Closest to the center of the group: Integrated Sensing and Communications: A Tutorial on Mathematical Foundations, Signal… (2609.22314): “Starting from complex-baseband signal models, we build the required foundations step by step, with self-contained derivations.” Full-Frame OFDM-ISAC: Joint Constellation, Pilot, and Receive-Filter Design (2609.22994): “To address this gap, we propose a joint design of the constellation, the pilot placement and power split, and the mismatched receive filter for full-frame OFDM-ISAC systems, which minimizes the residual interference inside declared regions of interest (ROIs)…”",
+      "paper_ids": [
+        "2609.22314",
+        "2609.22994",
+        "2609.23323",
+        "2609.18301",
+        "2609.22709",
+        "2609.22134"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Mechanistic interpretability and factual recall",
+      "summary": "53 papers. Distinctive terms: mechanistic interpretability, factual recall, does, dialogue, answers. Closest to the center of the group: Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves… (2609.25021): “We show that the most common self-report -- identifying as an AI and disclaiming inner states or abilities (\"As an AI, I don't have feelings\") -- depends on whether the input addresses the model as an AI.” Knowing, and Saying It Only When Asked: LLM Endognostics and the Schizognosis of… (2609.22219): “We introduce LLM endognostics, a white-box internal auditing framework designed to extract and causally manipulate latent knowledge within the residual stream.”",
+      "paper_ids": [
+        "2609.25021",
+        "2609.22219",
+        "2609.24238",
+        "2609.23065",
+        "2609.22362",
+        "2609.22163"
+      ],
+      "size": 53
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.24883",
+      "title": "A Global Comparison of Schemas, Transparency, and Interoperability in Public-Sector AI Registers and Inventories",
+      "plain_english": "We compare 8,368 records from country-specific and transnational inventories covering 72 countries.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,195 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.22869",
+      "title": "The Moral Check: Strategic AI Governance for the Pacing Problem",
+      "plain_english": "We deliver a dual contribution: a PRISMA 2020 review synthesizing 130 empirical studies (MMAT-appraised across 18 benchmarks; total corpus N = 130 empirical studies across 178 reference foundations), and the Strategic AI Governance Ex-Ante Framework (SAGE-X).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,195 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.24639",
+      "title": "Analytical Power-Aware Provisioning for Prefill-Decode Disaggregated AI Inference",
+      "plain_english": "This paper develops an analytical framework for power-aware provisioning of PD-disaggregated AI inference.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,195 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.23703",
+      "title": "Financial Language Models as Applied Artificial Intelligence Systems for News-Based Trading under Market Frictions",
+      "plain_english": "We introduce MFAST, a Market-Friction-Aware Sentiment-to-Trading framework that converts timestamped financial text into auditable, reproducible, and market-feasible trading decisions. Results show that decoder-only language models outperform encoder baselines and dictionary sentiment in classification, calibration, return prediction, and net portfolio performance, while operational diagnostics reveal trade-offs among accuracy, latency, memory, throughput, and inference cost.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,195 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.24242",
+      "title": "Anticipatory Human Oversight of Agentic AI: A Philosophical Account",
+      "plain_english": "This paper argues that reactive oversight must be complemented by an anticipatory mode: oversight exercised before the agent acts, by specifying the normative agenda that structures the space of permissible action and refining it iteratively through specification, runtime, and inspection.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,195 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.23036",
+      "title": "ResGraph: Cross-Model Graph-based Index Migration via Residual Reachability in ANN Search",
+      "plain_english": "Motivated by this observation, we develop ResGraph, an index-migration framework that exploits the residual reachability of the old graph index to construct the new graph index faster.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,195 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.24236",
+      "title": "Efficient Dense Vector Search within Knowledge Graph Content Embeddings",
+      "plain_english": "We present QLever-Unified Indexed Vector Embedding Retrieval (QUIVER), an extension to QLever that adds native support for dense vector retrieval within RDF knowledge graphs. Against the baselines, vocabulary-time parsing alone yields median speedups of up to 41.9x on BSBM and 20x on DBpedia for single-type ranking; adding an approximate nearest-neighbor index yields speedups of 355x on BSBM and 97.8x on DBpedia.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 1,195 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.23085",
+      "title": "Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving",
+      "plain_english": "In this paper, we investigate whether adaptive routing across a heterogeneous pool of LLMs can reduce this energy burden without substantially compromising task performance.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 1,195 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.24016",
+      "one_liner": "This paper reviews African fintech AI governance across global, continental, and Nigerian instruments, and shows that safety is affirmed as a principle while pre-deployment evaluation is operationally unspecified."
+    },
+    {
+      "arxiv_id": "2609.24784",
+      "one_liner": "Yet current regulation remains predominantly single-system-centric, acknowledging such multiplicity only sparsely without treating collections of related AI systems as governance objects."
+    },
+    {
+      "arxiv_id": "2609.22882",
+      "one_liner": "This Article argues that interruption is an institutional practice, not simply a technical artifact."
+    },
+    {
+      "arxiv_id": "2609.24464",
+      "one_liner": "We present RAILS, a retrieval-augmented incremental LLM clusterer that turns clustering into a simple loop over a growing label pool and scales through document batching with bounded concurrency."
+    },
+    {
+      "arxiv_id": "2609.22198",
+      "one_liner": "We introduce an empirical approach that leverages discrete LLM supply shocks - abrupt changes in model prices and capabilities, and contrasts verified with non-verified reviews to identify changes in platform activity associated with…"
+    },
+    {
+      "arxiv_id": "2609.24417",
+      "one_liner": "In this paper, we propose Attention with Routed Memory (ARM) a novel KV caching structure that introduces a fully differentiable, fixed-size memory system organized as a hierarchical router."
+    },
+    {
+      "arxiv_id": "2609.22879",
+      "one_liner": "In this paper, we show that policy uncertainty helps identify states with greater potential for policy improvement."
+    },
+    {
+      "arxiv_id": "2609.24161",
+      "one_liner": "We present MCP-GRANITE, an open-source extensible benchmark framework that treats tool-interface granularity as a controlled variable for MCP-based agents, evaluated under edge and IoT scenarios."
+    }
+  ],
+  "paper_index": {
+    "2609.22362": {
+      "title": "Functional Emotion Without Character: Large Language Models, Aristotelian Disposition, and the Limits of Behavioral Alignment",
+      "authors": [
+        "Marzieh Zare"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22362",
+      "categories": [
+        "cs.CL",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.22134": {
+      "title": "Experimental Evaluation of a Low-Power Ultra-Wideband Receiver for Spectrum Sensing",
+      "authors": [
+        "Panagiotis Vlachos",
+        "Ioannis A. Bartsiokas",
+        "Cedric Dehos",
+        "Francois Rivet",
+        "George Karachalios"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22134",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "cs.LG",
+        "math.IT"
+      ]
+    },
+    "2609.22163": {
+      "title": "MechaTerp-TRACE: A Novel Approach for Component Ablation Analysis in Language Models",
+      "authors": [
+        "Brandon Colelough",
+        "Davis Bartels",
+        "Madeline Bittner",
+        "Dina Demner-Fushman"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22163",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.22198": {
+      "title": "The Role of AI in Online Reviews",
+      "authors": [
+        "Valeria Lerman",
+        "Oren Rigbi",
+        "Yaniv Dover"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22198",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SI"
+      ]
+    },
+    "2609.22219": {
+      "title": "Knowing, and Saying It Only When Asked: LLM Endognostics and the Schizognosis of Minerva-7B",
+      "authors": [
+        "Fabrizio Davide",
+        "Francesco Collova"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22219",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.22879": {
+      "title": "Prioritized Rollouts for Efficient World Model-based Vision-Language-Action Policy Optimization",
+      "authors": [
+        "Yifei Sheng",
+        "Haoxiang Ren",
+        "Zhilong Zhang",
+        "Haonan Wang",
+        "Runjie Xu",
+        "Yihao Sun",
+        "Nan Tang",
+        "Zhichao Wu",
+        "Lei Yuan",
+        "Haoxin Lin",
+        "Yang Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22879",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.23085": {
+      "title": "Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving",
+      "authors": [
+        "Muhammad Abdur Rab Siddiqui",
+        "Daniela Rojas",
+        "Chen Yang",
+        "Wenqi Cui",
+        "Yuanyuan Shi",
+        "Yize Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23085",
+      "categories": [
+        "cs.PF",
+        "cs.DC",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.23703": {
+      "title": "Financial Language Models as Applied Artificial Intelligence Systems for News-Based Trading under Market Frictions",
+      "authors": [
+        "Kemal Kirtac"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23703",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "q-fin.TR"
+      ]
+    },
+    "2609.24161": {
+      "title": "MCP-GRANITE Benchmark: GRANularity Interface TEsting for MCP-Based LLM Agents",
+      "authors": [
+        "Demetris Paschalides",
+        "Moysis Symeonides",
+        "George Pallis",
+        "Marios D. Dikaiakos"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24161",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.24417": {
+      "title": "ARM: Attention with Routed-Memory for Learnable Sparse Control",
+      "authors": [
+        "Qiuhao Zeng",
+        "Jerry Huang",
+        "Peng Lu",
+        "Ruiyi Fang",
+        "Gezheng Xu",
+        "Zihao Jing",
+        "Yufei Cui",
+        "Charles Ling",
+        "Gang Niu",
+        "Boyu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24417",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2609.24464": {
+      "title": "RAILS: Retrieval-Augmented Incremental LLM Clustering at Scale",
+      "authors": [
+        "Armin Oliya",
+        "Aleksandra Sawczuk",
+        "Radosław Białobrzeski"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24464",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.24238": {
+      "title": "Memory vs. Context? Influential Factors of Factual Recall in Language Models",
+      "authors": [
+        "Guilhem Fouilhé",
+        "Nicholas Asher",
+        "Philippe Muller"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24238",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.21449": {
+      "title": "ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling",
+      "authors": [
+        "Xuancheng Zhang",
+        "Xuetao Liu",
+        "Qianying Tang",
+        "Jizhe Wang",
+        "Runsheng Wang",
+        "Zhijing Cheng",
+        "Bochen Lin",
+        "Haoran Wen",
+        "Ming Li",
+        "Kun Zhan",
+        "Yu Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.21449",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.23248": {
+      "title": "SPACE: Semantic Projection and Alignment of CLIP Embeddings for Domain Adaptation",
+      "authors": [
+        "João Renato Ribeiro Manesco",
+        "Danilo Samuel Jodas",
+        "Douglas Rodrigues",
+        "Leandro Aparecido Passos",
+        "João Paulo Papa"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23248",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.23717": {
+      "title": "BindCLIP: One Balanced Coupling For Compositional Vision Language Scoring",
+      "authors": [
+        "Liuyang Song",
+        "Yi Zhang",
+        "Zhongyi Deng",
+        "Daqian Yang",
+        "Hongbo Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23717",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.24276": {
+      "title": "Hierarchical Prompt Learning for Hyperbolic Vision-Language Models",
+      "authors": [
+        "Andro Erdelez",
+        "Pascal Mettes",
+        "Behzad Bozorgtabar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24276",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.24564": {
+      "title": "HyperCLIP++: Fine-tuning CLIP forOpen-vocabulary Semantic Segmentation in Hyperbolic Space",
+      "authors": [
+        "Zelin Peng",
+        "Zhengqin Xu",
+        "Changsong Wen",
+        "Yu Huang",
+        "Yaoming Wang",
+        "Xiaokang Yang",
+        "Wei Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24564",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.24976": {
+      "title": "DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation",
+      "authors": [
+        "Haoran Yuan",
+        "Zekai Wang",
+        "Boning Shao",
+        "Haoran Lu",
+        "Trevor Darrell",
+        "Ismini Lourentzou",
+        "Wei Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24976",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2609.24639": {
+      "title": "Analytical Power-Aware Provisioning for Prefill-Decode Disaggregated AI Inference",
+      "authors": [
+        "Mingyuan Yan",
+        "Haiyu Wang",
+        "Linxuan Biao",
+        "H. Jonathan Chao",
+        "Sai Qian Zhang",
+        "Wenqi Cui"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24639",
+      "categories": [
+        "cs.DC",
+        "cs.PF",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.24236": {
+      "title": "Efficient Dense Vector Search within Knowledge Graph Content Embeddings",
+      "authors": [
+        "Benedikt Kantz",
+        "Tobias Schreck",
+        "Gianmaria Silvello"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24236",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.22895": {
+      "title": "H-VLA: Hierarchical Vision-Language-Action Model with Key-Action Reasoning and Motion Planning in a Unified Action Space",
+      "authors": [
+        "Xiongfeng Peng",
+        "Lu Xu",
+        "Yandong Wang",
+        "Jiaqian Yu",
+        "Zirui Zheng",
+        "Yamin Mao",
+        "Weiming Li",
+        "Inseop Chung",
+        "Hyun-woong Cho",
+        "Jaewook Yoo",
+        "Dongwook Lee",
+        "Daehyun Ji",
+        "Chao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22895",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.23275": {
+      "title": "SCULPT-VLA: Learning Structured Control through Staged Action Grounding",
+      "authors": [
+        "Wenbo Li",
+        "Yiteng Chen",
+        "Wei Zhang",
+        "Wenhao Li",
+        "Jun Yang",
+        "Qingyao Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23275",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.24033": {
+      "title": "Imagine-RL: Residual-Confidence-Guided Cross-Attention for World-Model-Augmented VLA Reinforcement Learning",
+      "authors": [
+        "Kejia Hu",
+        "Wentong Zhai",
+        "Bo Zhao",
+        "Shuai Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24033",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.24180": {
+      "title": "GraspTune: Tactile-Driven Execution Refinement for Robust Grasping",
+      "authors": [
+        "Juntao Li",
+        "Xingke Xia",
+        "Sichao Liu",
+        "Daqiang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24180",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.24896": {
+      "title": "Steerable and Reactive Grasping Through Modular Design with a Three-Point Interface",
+      "authors": [
+        "Andrew Nguyen",
+        "Yonghyeon Lee",
+        "Sangbae Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24896",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.22869": {
+      "title": "The Moral Check: Strategic AI Governance for the Pacing Problem",
+      "authors": [
+        "Zaid Amin",
+        "Rahma Santhi Zinaida",
+        "Nazlena Mohamad Ali"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22869",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2609.24016": {
+      "title": "Context-Aware Pre-Deployment Evaluation of AI Systems: A Regulatory Framework for Nigerian Fintech",
+      "authors": [
+        "Andrew Anogie Uduimoh",
+        "Hadiza Umar Yusuf",
+        "Oluwafemi Osho"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24016",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.24242": {
+      "title": "Anticipatory Human Oversight of Agentic AI: A Philosophical Account",
+      "authors": [
+        "Kevin Baum",
+        "Maximilian Kiener",
+        "Markus Langer",
+        "Johann Laux"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24242",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.24784": {
+      "title": "Convex AI Compositionality and the Governance of AI System Populations",
+      "authors": [
+        "Andrea Ferrario"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24784",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.24883": {
+      "title": "A Global Comparison of Schemas, Transparency, and Interoperability in Public-Sector AI Registers and Inventories",
+      "authors": [
+        "Dipto Das",
+        "Shion Guha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24883",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.18301": {
+      "title": "Imaging-Communication Trade-off in VLEO ISAC-SAR Using CP-OFDM",
+      "authors": [
+        "In-Hyeok Lee",
+        "Kawon Han"
+      ],
+      "abs": "https://arxiv.org/abs/2609.18301",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.22709": {
+      "title": "TiamiTwin: A Digital Twin for Bistatic ISAC Drone Sensing, Validated Against Measurements",
+      "authors": [
+        "Mehdi Zafari",
+        "Saeede Enayati",
+        "A. Lee Swindlehurst",
+        "Amitav Mukherjee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22709",
+      "categories": [
+        "eess.SP",
+        "cs.NI"
+      ]
+    },
+    "2609.22994": {
+      "title": "Full-Frame OFDM-ISAC: Joint Constellation, Pilot, and Receive-Filter Design",
+      "authors": [
+        "Dongil Yang",
+        "Kaitao Meng",
+        "Fan Liu",
+        "Christos Masouros",
+        "Kawon Han"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22994",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.23323": {
+      "title": "Robust Beamforming and Antenna Position Optimization for MA-Assisted ISAC with Imperfectly Positioned MAs",
+      "authors": [
+        "Zeyuan Zhang",
+        "Ning Wei",
+        "Ahmad Bazzi",
+        "Boyang Jia",
+        "Huimin Tang",
+        "Huai Wang",
+        "Yue Xiu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23323",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.22314": {
+      "title": "Integrated Sensing and Communications: A Tutorial on Mathematical Foundations, Signal Processing and System Design for 6G",
+      "authors": [
+        "Sabit Ekin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22314",
+      "categories": [
+        "eess.SP",
+        "cs.NI"
+      ]
+    },
+    "2609.23065": {
+      "title": "From Concept Alignment to Causal Grounding: An Intervention Test of Chain-of-Thought Faithfulness",
+      "authors": [
+        "Qianli Wang",
+        "Yilong Wang",
+        "Dennis Wei",
+        "Jingyi Sun",
+        "Simon Ostermann",
+        "Isabelle Augenstein",
+        "Pepa Atanasova",
+        "Nils Feldhus"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23065",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.22882": {
+      "title": "The Law of Stop: Interruptibility, Injunctions, and the Governance of Agentic AI",
+      "authors": [
+        "Oren Perez"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22882",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.23580": {
+      "title": "TaskAnchor: Grounding Task State in Reactive VLAs for Long-Horizon Manipulation",
+      "authors": [
+        "Hengyan Liu",
+        "Wenlve Zhou",
+        "Bo Yue",
+        "Yongyi Su",
+        "Ruixiang Wang",
+        "Zhanqi Zhang",
+        "Dekun Lu",
+        "Wei Gao",
+        "Xiaofen Xing",
+        "Kui Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23580",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.24682": {
+      "title": "Think Like a World Model, Act Like a VLA: Distilling World-Model Representations into Compact Robot Policies",
+      "authors": [
+        "Trung Dao",
+        "Sankalp Yamsani",
+        "Jaden Park",
+        "Joohyung Kim",
+        "Yong Jae Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24682",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.24981": {
+      "title": "GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation",
+      "authors": [
+        "Jiahao Lu",
+        "Minghao Yin",
+        "Wenbo Hu",
+        "Hengyu Liu",
+        "Wang Zhao",
+        "Sai-Kit Yeung",
+        "Ying Shan",
+        "Yuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24981",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.24093": {
+      "title": "Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning",
+      "authors": [
+        "Zihao Yang",
+        "Chengyuan Liu",
+        "Yu Zhou",
+        "Runze Lv",
+        "Tianyu Cui",
+        "Sheng Yi",
+        "Haohua Zhu",
+        "Irvine Lu",
+        "JieQ Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24093",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.23036": {
+      "title": "ResGraph: Cross-Model Graph-based Index Migration via Residual Reachability in ANN Search",
+      "authors": [
+        "Baoyuan Gu",
+        "Xiaoyao Zhong",
+        "Jiabao Jin",
+        "Peng Cheng",
+        "Wangze Ni",
+        "Haoyang Li",
+        "Haotian Li",
+        "Jingkuan Song",
+        "Heng Tao Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23036",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.24409": {
+      "title": "DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding",
+      "authors": [
+        "Xiaoqiang Lu",
+        "Licheng Jiao",
+        "Long Sun",
+        "Yuting Yang",
+        "Xu Liu",
+        "Lingling Li",
+        "Wenping Ma",
+        "Fang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24409",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.24507": {
+      "title": "TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation",
+      "authors": [
+        "Yanhou Lai",
+        "Fucai Zhu",
+        "Ruiqiang Wang",
+        "Koichi Hashimoto"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24507",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.25021": {
+      "title": "Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI",
+      "authors": [
+        "Jędrzej Maczan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.25021",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    }
+  }
+}

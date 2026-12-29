@@ -1,0 +1,862 @@
+{
+  "date": "2026-11-03",
+  "paper_count": 1481,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,481 new papers, with concentrated work on coding agents and software engineering",
+  "executive_overview": "1,481 papers were announced across 64 primary categories, led by cs.LG (327), cs.CV (322) and cs.CL (151). The other concentrated groups today are robotic manipulation and tactile sensing and robot policies and action model. The closest match to the listed interests is “Federated Vector Retrieval across Heterogeneous VectorDBs”. 34 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "87 papers. Distinctive terms: coding agents, software engineering, workflows, tool, agentic. Closest to the center of the group: AgentPRO: Coordinating Compiler Optimizations for LLM Agent Workflows (2611.00628): “We present AgentPRO, a compiler framework for optimizing agent workflows as execution information becomes available.” Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary… (2611.01265): “We explore Boundary Contracts, a machine-readable abstraction that makes task-specific artifact roles (editable, inspect-only, required, and protected) explicit before repository modification begins.”",
+      "paper_ids": [
+        "2611.00628",
+        "2611.01265",
+        "2611.01181",
+        "2611.00314",
+        "2611.02383",
+        "2611.02285"
+      ],
+      "size": 87
+    },
+    {
+      "name": "Robotic manipulation and tactile sensing",
+      "summary": "58 papers. Distinctive terms: robotic manipulation, tactile sensing, contact, motion, demonstrations. Closest to the center of the group: CompliantBot: Learning Whole-Body Compliance across Task Interfaces for Humanoid Control (2611.01748): “We introduce CompliantBot, a compliance-training framework for motion tracking and velocity-command locomotion.” Visuo-tactile Diffusion Policy for Robotic Manipulation with Auxiliary Tactile Dynamics… (2611.02677): “We present a visuotactile diffusion policy that combines four-step histories from two camera views and two fingertip tactile images to condition action-sequence generation.”",
+      "paper_ids": [
+        "2611.01748",
+        "2611.02677",
+        "2611.03647",
+        "2611.03648",
+        "2611.00193",
+        "2611.00455"
+      ],
+      "size": 58
+    },
+    {
+      "name": "Robot policies and action model",
+      "summary": "71 papers. Distinctive terms: robot policies, action model, success, VLA, planning. Closest to the center of the group: WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation (2611.00513): “In this paper, we propose WorldSketch, a new paradigm for agentic robotics in which a VLM constructs a world model rather than generating robot actions.” RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild (2611.02497): “We introduce RoboColosseum, a distributed evaluation framework that combines unified policy serving and standardized protocols across a network of locally operated robots in diverse environments.”",
+      "paper_ids": [
+        "2611.00513",
+        "2611.02497",
+        "2611.00158",
+        "2611.01390",
+        "2611.00734",
+        "2611.02510"
+      ],
+      "size": 71
+    },
+    {
+      "name": "Pinching-antenna systems and integrated sensing",
+      "summary": "46 papers. Distinctive terms: pinching-antenna systems, integrated sensing, channel, power, wireless. Closest to the center of the group: Distributed Pinching-Antenna Architecture for Communication and Target Positioning (2611.01382): “We propose a pinching-antenna system (PASS)-assisted integrated sensing and communication (ISAC) framework for joint downlink communication and target positioning.” Localization MSE Analysis for Cooperative OFDM-ISAC (2611.02783): “This paper develops a receiver-specific mean-squared-error (MSE) framework for cooperative integrated sensing and communication (ISAC) localization using random orthogonal frequency-division multiplexing (OFDM) payloads.”",
+      "paper_ids": [
+        "2611.01382",
+        "2611.02783",
+        "2611.00867",
+        "2611.02687",
+        "2611.00847",
+        "2611.01324"
+      ],
+      "size": 46
+    },
+    {
+      "name": "LLM judges and judgments",
+      "summary": "83 papers. Distinctive terms: LLM judges, judgments, research, evidence, review. Closest to the center of the group: Large language models underrepresent malice and overreport virtue (2611.01332): “Here we compare linear-probe readouts of LLMs' internal states with their own ratings at the same prompt position for four motives, in two preregistered studies.” Social Influence Pressure on LLM Agents in Delegated Audit Judgment (2611.00508): “This paper tests whether social influence pressure from humans moves large language model (LLM) agents performing a delegated audit task, and whether a career inducement changes their response.”",
+      "paper_ids": [
+        "2611.01332",
+        "2611.00508",
+        "2610.38691",
+        "2611.02273",
+        "2611.02692",
+        "2611.02407"
+      ],
+      "size": 83
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.01514",
+      "title": "Federated Vector Retrieval across Heterogeneous VectorDBs",
+      "plain_english": "We present HVMap, a lightweight compatibility layer for federated retrieval across heterogeneous vectorDBs. Across these settings, HVMap consistently achieves a better quality--cost--throughput trade-off than baselines, achieving up to 3.59X higher nDCG@10, up to 2.01X higher query throughput, and construction time as low as 0.3% of baseline methods.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,481 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.00380",
+      "title": "Where Intention Goes, Responsibility Flows: Grounding AI Accountability in the Machine Learning Paradigm",
+      "plain_english": "This Perspective points out that these converging paths share a unifying principle, built on the very engineering architecture of machine learning (ML) itself.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,481 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.00465",
+      "title": "The Promises and Limitations of Evaluation-Based AI Governance: Evidence from Expert Interviews",
+      "plain_english": "We conducted 37 semi-structured expert interviews to examine how frontier AI evaluations reduce societal-level AI risks.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,481 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.01799",
+      "title": "Learning AI Agents, Market Makers, and Stress in Automated Markets",
+      "plain_english": "We model trader archetypes as AI agents defined by their reward functions and analyze the feedback they create on a constant-product AMM.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,481 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.03494",
+      "title": "Harder Than the Task: From Technical to Organizational Difficulty in AI Benchmarking",
+      "plain_english": "Accordingly, we argue that organizational task difficulty constitutes a distinct and insufficiently recognized dimension of AI capability, and that existing approaches to benchmarking provide an incomplete basis for assessing how effectively AI agents can perform real-world organizational work. Applying this taxonomy to analyze existing benchmarks, we find limited and uneven coverage of organizational dimensions, with fewer than one quarter of prominent benchmarks claiming any of them.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,481 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.00515",
+      "title": "AStockArena: Beyond Returns, Can We Entrust Real Capital to the Decisions of Financial Agents?",
+      "plain_english": "We introduce AStockArena, a real-time decision-auditing benchmark for continuous trading in China's A-share market. Of 1,070 trading points, 72.99% exhibit at least one audit gap; model-level rates range from52.2% to 91.2%, with evidence gaps most prevalent.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,481 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.02391",
+      "title": "Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse",
+      "plain_english": "In this work, which we call Late Autumn, we explore whether LLM coding agents running autonomous research can specialize a general planner for one site, trading generality for throughput, much as post-training adapts a pretrained LLM to one task. We find that (1) the agents raise throughput by 22--60%, and the gains hold on unseen seeds; (2) they rediscover known MAPF mechanisms, such as corridor-exit priorities, local guidance, and rollouts, and independent campaigns find the same bottleneck; (3) the gains largely carry over to another…",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,481 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.02765",
+      "title": "Recast: Refinement-Centered Approximate Nearest Neighbor Search Optimized for Storage",
+      "plain_english": "In this paper, we introduce a refinement-centered paradigm for storage-optimized ANNS systems. For static queries at 0.99 recall, Recast achieves 1.56-2.01x the QPS of the strongest baseline with the matched memory budget on each data set, while requiring 1.22-6.75x less external storage than the evaluated systems.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 1,481 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.01067",
+      "one_liner": "We present Ripple, a CPU-GPU co-scheduler that combines model-derived GPU memory volumes with CPU completion feedback to regulate interference."
+    },
+    {
+      "arxiv_id": "2611.00508",
+      "one_liner": "This paper tests whether social influence pressure from humans moves large language model (LLM) agents performing a delegated audit task, and whether a career inducement changes their response."
+    },
+    {
+      "arxiv_id": "2611.02497",
+      "one_liner": "We introduce RoboColosseum, a distributed evaluation framework that combines unified policy serving and standardized protocols across a network of locally operated robots in diverse environments."
+    },
+    {
+      "arxiv_id": "2611.02777",
+      "one_liner": "We study how to transfer their capabilities into a single flow-matching VLA."
+    },
+    {
+      "arxiv_id": "2611.03330",
+      "one_liner": "Each token enters the KV-cache and raises the cost of those that follow, so energy grows non-linearly along a sequence whose tokens look identical."
+    },
+    {
+      "arxiv_id": "2611.01926",
+      "one_liner": "We propose TAC-CoT, a tool-empowered adaptive implicit CoT framework that replaces explicit reasoning traces with compact latent reasoning segments while retaining textual tokens only for tool calls, observations, and final answers."
+    },
+    {
+      "arxiv_id": "2611.00530",
+      "one_liner": "We present WeSearch, a unified, model-centric retrieval framework for large-scale, continuously evolving content search."
+    },
+    {
+      "arxiv_id": "2611.00412",
+      "one_liner": "In this work, we focus on the instructions used to conduct red-teaming exercises and hypothesize that they can significantly affect outcomes in a manner analogous to the framing effect in psychology, where the format in which information…"
+    }
+  ],
+  "paper_index": {
+    "2611.00412": {
+      "title": "On the Framing Effect of AI Red-Teaming Instructions: Evidence from Prior Exercises and Controlled Simulations",
+      "authors": [
+        "Michael Feffer",
+        "Alice Qian",
+        "Anusha Sinha",
+        "Muye Zhang",
+        "Shalini Ghosh",
+        "Rachel Phinnemore",
+        "Bart Stawicki",
+        "Hong Shen",
+        "Hoda Heidari"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00412",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.01390": {
+      "title": "Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency",
+      "authors": [
+        "Fuyi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01390",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2611.01799": {
+      "title": "Learning AI Agents, Market Makers, and Stress in Automated Markets",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01799",
+      "categories": [
+        "econ.EM",
+        "cs.LG",
+        "econ.TH",
+        "q-fin.TR"
+      ]
+    },
+    "2611.03647": {
+      "title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations",
+      "authors": [
+        "Jason Jingzhou Liu",
+        "Tony Tao",
+        "Deepak Pathak",
+        "Ruslan Salakhutdinov"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03647",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2611.03648": {
+      "title": "Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation",
+      "authors": [
+        "Tony Tao",
+        "Jason Jingzhou Liu",
+        "Ruslan Salakhutdinov",
+        "Deepak Pathak"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03648",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.38691": {
+      "title": "Beyond fabrication: Misattributed numbers in papers written by AI research agents",
+      "authors": [
+        "Mosab Alfaqeeh",
+        "Omar Mohammed Horani",
+        "Mou'th Hourani",
+        "Hashem Alfaqeeh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38691",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DL"
+      ]
+    },
+    "2611.00314": {
+      "title": "Decentralized Multi-Agent Coordination and Communication in Shared Codebases",
+      "authors": [
+        "Rishabh Mediratta",
+        "Lingyun Xiao",
+        "Peter Stone",
+        "Joydeep Biswas",
+        "Elias Stengel-Eskin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00314",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2611.00530": {
+      "title": "WeSearch: A Unified Model-Centric Retrieval Framework for WeChat Search",
+      "authors": [
+        "Kepu Zhang",
+        "Yuzhe Cai",
+        "Yue Shu",
+        "Dawei Chen",
+        "Jinhai Zhu",
+        "Yuan Xu",
+        "Zehua Dai",
+        "Tongke Ni",
+        "Ziyao Chen",
+        "Chen Fu",
+        "Jie Shao",
+        "Chao Wang",
+        "Xiangmin Wang",
+        "Ruifeng Zhao",
+        "Rongchun Yao",
+        "Jie Yin",
+        "Weixin Qiu",
+        "Nan Song",
+        "Junyang Li",
+        "Fan Li",
+        "Quanchao Hui",
+        "Yulong Ou",
+        "Qiang Chen",
+        "Hao Cao",
+        "Sen Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00530",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2611.01926": {
+      "title": "TAC-CoT: Tool-Empowered Implicit Chain-of-Thought via Interleaving Explicit Tokens",
+      "authors": [
+        "Juseon Do",
+        "Sangmin Bae",
+        "Jeesu Jung",
+        "Hwanjun Song"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01926",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.02273": {
+      "title": "When the Text Is Silent: Memory Shortcuts and the Validity of LLM Annotation under Evidence Insufficiency",
+      "authors": [
+        "Wenchang Wang",
+        "Yue Song"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02273",
+      "categories": [
+        "cs.HC",
+        "cs.CL"
+      ]
+    },
+    "2611.02692": {
+      "title": "LLMs Cannot Be Neutral: Gender Sensitivity Across Candidates, Evaluators, and Models",
+      "authors": [
+        "Danial Amin",
+        "Joni Salminen",
+        "Bernard J. Jansen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02692",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.01067": {
+      "title": "Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference",
+      "authors": [
+        "Jiadong Zhang",
+        "Xiaosong Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01067",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.OS",
+        "cs.PF"
+      ]
+    },
+    "2611.02765": {
+      "title": "Recast: Refinement-Centered Approximate Nearest Neighbor Search Optimized for Storage",
+      "authors": [
+        "Zehai Yang",
+        "Fengyi Tao",
+        "Wenzhuo Dong",
+        "Shimin Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02765",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.00158": {
+      "title": "Scaling Trusted Autonomy: Towards Generally Capable Verifiable Robots",
+      "authors": [
+        "Benedict Quartey"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00158",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.00193": {
+      "title": "Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation",
+      "authors": [
+        "Archon Robotics",
+        ":",
+        "Caojun Wang",
+        "Checheng Yu",
+        "Gangcheng Jiang",
+        "Guangjun Zeng",
+        "Haoran Jiang",
+        "Hongyang Li",
+        "Huibin Yan",
+        "Huijie Wang",
+        "Jialong Zeng",
+        "Jin Yang",
+        "Kai Cheng",
+        "Li Chen",
+        "Liang Chen",
+        "Lirui Zhao",
+        "Modi Shi",
+        "Penglin Fu",
+        "Shijia Peng",
+        "Tianyu Li",
+        "Wencong Zhang",
+        "Xuechong Lv",
+        "Yixuan Pan",
+        "Yong Zhang",
+        "Yu Qiao",
+        "Yu Zhang",
+        "Ziyan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00193",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.00513": {
+      "title": "WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation",
+      "authors": [
+        "Jiaming Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00513",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.00734": {
+      "title": "MOST: Memory of Object States and Task Progress for Long-Horizon Mobile Manipulation",
+      "authors": [
+        "Diqi He",
+        "Jinbang Guo",
+        "Yijun Shen",
+        "Zhiwei Yu",
+        "Huan Yang",
+        "Dingwen Zhang",
+        "Junwei Han",
+        "Zhongyuan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00734",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.01748": {
+      "title": "CompliantBot: Learning Whole-Body Compliance across Task Interfaces for Humanoid Control",
+      "authors": [
+        "Haoyang Li",
+        "Keqi Zhu",
+        "Zhanxiang Cao",
+        "Yang Zhang",
+        "Yizhi Chen",
+        "Xuekang Yang",
+        "Yue Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01748",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.02391": {
+      "title": "Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse",
+      "authors": [
+        "Yimin Tang",
+        "Han Zhang",
+        "Shao-Hung Chan",
+        "Erdem Bıyık",
+        "Sven Koenig",
+        "Jingkai Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02391",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.02497": {
+      "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
+      "authors": [
+        "Tan Sang Nguyen",
+        "Yi Ru Wang",
+        "Shailesh Shailesh",
+        "Gang Yang",
+        "Jiamo Hu",
+        "Jianuo Jiang",
+        "Haoquan Fang",
+        "Zhongzheng Ren",
+        "Zhongyi Luo",
+        "Ian Chong",
+        "Aaron Tung",
+        "Santiago Pravisani",
+        "Minghui Lin",
+        "Yao Mo",
+        "Ishneet Singh",
+        "Benjamin Tee",
+        "Harold Soh",
+        "Siddhartha Srinivasa",
+        "Dieter Fox",
+        "David Hsu",
+        "Haoming Song",
+        "Maxime Ellerbach",
+        "Thomas Wolf",
+        "Pepijn Kooijmans",
+        "Ruijie He",
+        "Michael Cho",
+        "Jiafei Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02497",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.02510": {
+      "title": "Neuro Inspired Robotics: What Robot Learning Can Borrow from the Sensorimotor Brain",
+      "authors": [
+        "Ruihan Zhang",
+        "Davy Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02510",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.02677": {
+      "title": "Visuo-tactile Diffusion Policy for Robotic Manipulation with Auxiliary Tactile Dynamics Prediction",
+      "authors": [
+        "Kaihong Ouyang",
+        "Zihao Su",
+        "Chengxuan Zheng",
+        "Weiyi Lai",
+        "Dong Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02677",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.02777": {
+      "title": "Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies",
+      "authors": [
+        "Zhennan Jiang",
+        "Tingying Xie",
+        "Shilong Ji",
+        "Shu'ang Yu",
+        "Tianxing Zhou",
+        "Yuhui Chen",
+        "Jiahuan Gao",
+        "Kaizhi Xie",
+        "Yuanfan Xu",
+        "Feng Gao",
+        "Yu Wang",
+        "Haoran Li",
+        "Dongbin Zhao",
+        "Chao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02777",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.02407": {
+      "title": "Networked Synthetic Social Engineering on the Web",
+      "authors": [
+        "Bryan C. Boots"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02407",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.00628": {
+      "title": "AgentPRO: Coordinating Compiler Optimizations for LLM Agent Workflows",
+      "authors": [
+        "Jie Ren",
+        "Zheng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00628",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.01181": {
+      "title": "Do Coding Agents Catch Their Own Bugs? (They Don't.)",
+      "authors": [
+        "Shaswat Patel",
+        "Michel Liao",
+        "Peter Henderson",
+        "He He",
+        "Valerie Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01181",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.01265": {
+      "title": "Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts",
+      "authors": [
+        "Heeyong Eun",
+        "Seungyeon Chung",
+        "Hyejee Park",
+        "Youngeun Lee",
+        "Sukhyun Hong",
+        "Hyewon Jung"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01265",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.02285": {
+      "title": "Modern Software Engineering with Verification Agents: A Spec-First Architecture for Autonomous Synthesis, Verification IRs, and Organizational Scale",
+      "authors": [
+        "Jason Hickey"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02285",
+      "categories": [
+        "cs.SE",
+        "cs.LO"
+      ]
+    },
+    "2611.00380": {
+      "title": "Where Intention Goes, Responsibility Flows: Grounding AI Accountability in the Machine Learning Paradigm",
+      "authors": [
+        "Martin Hilbert"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00380",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.00465": {
+      "title": "The Promises and Limitations of Evaluation-Based AI Governance: Evidence from Expert Interviews",
+      "authors": [
+        "Lily Stelling",
+        "Jacob Charnock",
+        "Kevin L. Wei",
+        "David Krueger"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00465",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.01332": {
+      "title": "Large language models underrepresent malice and overreport virtue",
+      "authors": [
+        "Xiaoyan Wu",
+        "Fan Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01332",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.03494": {
+      "title": "Harder Than the Task: From Technical to Organizational Difficulty in AI Benchmarking",
+      "authors": [
+        "Victor Barres",
+        "Aden Barton",
+        "Nicolai J. Foss",
+        "Henrik M. Nielsen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03494",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.00847": {
+      "title": "Service-Area Robust NOMA for Pinching Antennas Systems",
+      "authors": [
+        "Zoran Hadzi-Velkov",
+        "Slavche Pejoski",
+        "Jia Guo",
+        "Marija Poposka",
+        "Arumugam Nallanathan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00847",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2611.00867": {
+      "title": "Harnessing Inter-Waveguide Evanescent Coupling in Pinching-Antenna Systems",
+      "authors": [
+        "Dengke Wei",
+        "Runxin Zhang",
+        "Yulin Shao",
+        "Shaodan Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00867",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.01324": {
+      "title": "Trajectory Design and User Scheduling for Pinching-Antenna Systems",
+      "authors": [
+        "Kaidi Wang",
+        "Daniel K. C. So",
+        "Zhiguo Ding"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01324",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.01382": {
+      "title": "Distributed Pinching-Antenna Architecture for Communication and Target Positioning",
+      "authors": [
+        "Haoran Ni",
+        "Jiajun He",
+        "Mohammadali Mohammadi",
+        "Hien Quoc Ngo",
+        "Michail Matthaiou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01382",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.02687": {
+      "title": "Design and Analysis of Pinching-Antenna Systems With Radially Deployed Waveguides (X-PASS)",
+      "authors": [
+        "Wei Jiang",
+        "Hans D. Schotten"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02687",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.02783": {
+      "title": "Localization MSE Analysis for Cooperative OFDM-ISAC",
+      "authors": [
+        "Kaitao Meng",
+        "Kawon Han",
+        "Christos Masouros"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02783",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.02383": {
+      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
+      "authors": [
+        "Mehedi Hasan Shanto",
+        "Md. Anaytul Islam",
+        "Muhammad Asaduzzaman",
+        "Alioune Ngom"
+      ],
+      "abs": "https://arxiv.org/abs/2611.02383",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.01514": {
+      "title": "Federated Vector Retrieval across Heterogeneous VectorDBs",
+      "authors": [
+        "Mintaek Lim",
+        "Sieun Hyeon",
+        "Geon Choi",
+        "Jaeyoung Do"
+      ],
+      "abs": "https://arxiv.org/abs/2611.01514",
+      "categories": [
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2611.03330": {
+      "title": "The SIMPLE Law for Energy Cost of LLM Inference",
+      "authors": [
+        "Hiari Pizzini Cavagna",
+        "Andrea Proia",
+        "Daniele Cesarini",
+        "Zeynep Kiziltan",
+        "Andrea Bartolini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03330",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2611.00515": {
+      "title": "AStockArena: Beyond Returns, Can We Entrust Real Capital to the Decisions of Financial Agents?",
+      "authors": [
+        "Zeyu Liu",
+        "Sing Kwong Lai",
+        "Xuanzhi Feng",
+        "HaoYang Shang",
+        "Yang Li",
+        "Zihao Fang",
+        "Xuan Liu",
+        "Song Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00515",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.00455": {
+      "title": "TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation",
+      "authors": [
+        "Jiaxin Shi",
+        "Zibin Wu",
+        "Yichi Zhang",
+        "Jianghua Duan",
+        "Siyu Zhu",
+        "Weihao Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00455",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.00508": {
+      "title": "Social Influence Pressure on LLM Agents in Delegated Audit Judgment",
+      "authors": [
+        "Richard Zhe Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.00508",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    }
+  }
+}

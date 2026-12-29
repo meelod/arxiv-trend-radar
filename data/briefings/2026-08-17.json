@@ -1,0 +1,866 @@
+{
+  "date": "2026-08-17",
+  "paper_count": 351,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "351 new papers, with concentrated work on AI Agents and wrong answer",
+  "executive_overview": "351 papers were announced across 37 primary categories, led by cs.CV (68), cs.LG (67) and cs.AI (37). The other concentrated groups today are reinforcement learning and policy learning and software systems and attack. The closest match to the listed interests is “Implementing Computational Law in Wolfram Language for the Governance of Artificial Intelligence”. 5 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "AI Agents and wrong answer",
+      "summary": "46 papers. Distinctive terms: AI Agents, wrong answer, agentic, evidence, open-weight models. Closest to the center of the group: Never the Number: Structural Abstention for AI Systems Whose Answers Are Consumed as Fact (2608.13926): “We propose an architectural pattern for such systems, a trusted kernel with a generative shell, resting on one invariant: a component that can fabricate may influence which question the system answers, never which value it returns.” Cross-Disciplinary Taxonomy and Modeling of Misunderstanding Generation, Amplification… (2608.13604): “In this paper we analyse misunderstanding as a layered process in which a divergence is generated, may then be amplified, and is either detected and repaired or left to persist unnoticed.”",
+      "paper_ids": [
+        "2608.13926",
+        "2608.13604",
+        "2608.14375",
+        "2608.13787",
+        "2608.13760",
+        "2608.13900"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Reinforcement learning and policy learning",
+      "summary": "32 papers. Distinctive terms: reinforcement learning, policy learning, autonomous, constraints, vehicle. Closest to the center of the group: CORAL: Curriculum-Optimized Reward Adaptation for LiDAR-Based Goal-Directed Urban Driving (2608.14332): “This paper presents CORAL, which advances two schedules together: a five-stage curriculum that progressively lengthens routes and tightens behavioral constraints, and a stage-aware reward whose component weights shift emphasis from mission progress toward…” OGR-MARL: Option-Guided Residual Multi-Agent Reinforcement Learning for Heterogeneous USV… (2608.12995): “This paper proposes OGR-MARL, an option-guided residual multi-agent reinforcement learning framework that is decoupled from a specific MARL algorithm.”",
+      "paper_ids": [
+        "2608.14332",
+        "2608.12995",
+        "2608.14448",
+        "2608.14239",
+        "2608.14082",
+        "2608.13878"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Software systems and attack",
+      "summary": "29 papers. Distinctive terms: software systems, attack, cryptographic, secure, vulnerabilities. Closest to the center of the group: Weird Machines in Transport Layer Security (2608.13685): “We show that legitimate TLS primitives, including session cache entries, renegotiation logic, extension parsing, and certificate verification steps, compose into Turing-complete systems whose computation is coupled to authentication and trust decisions rather…” Vaulted Passkeys: A Device-Bound Proposal for Authenticated Credential Export and Import (2608.13806): “We propose Vaulted Passkeys, a device-bound architecture in which a random 256-bit Kvault protects authenticated PKV1 credential envelopes through HKDF-separated keys and four explicit AEAD profiles.”",
+      "paper_ids": [
+        "2608.13685",
+        "2608.13806",
+        "2608.14533",
+        "2608.13930",
+        "2608.13905",
+        "2608.14532"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Content and speech",
+      "summary": "35 papers. Distinctive terms: content, speech, recommendation, survey, characteristics. Closest to the center of the group: Information Satisfaction: A Reader-Centered Axis for Summarization Evaluation (2608.14457): “We additionally conduct an expert human evaluation, measuring summary preferences based on information satisfaction given a specific person's background and use case.” Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents (2608.14606): “We ask a stricter, psychometric question: do LLMs preserve the joint distribution, latent structure, reliability, mediation pathways, and demographic effects of real human survey data?”",
+      "paper_ids": [
+        "2608.14457",
+        "2608.14606",
+        "2608.13786",
+        "2608.13835",
+        "2608.13624",
+        "2608.13947"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Diffusion transformer and visual evidence",
+      "summary": "31 papers. Distinctive terms: diffusion transformer, visual evidence, prompt, alignment, spatial. Closest to the center of the group: Beyond Text Conditioning: A Systematic Study of MLLM-DiT Fusion for Video Generation (2608.14043): “To fill this gap, we systematically study how an MLLM should be integrated with a DiT for video generation by answering three questions: what intermediate representation should bridge the MLLM and DiT, how the MLLM should generate it, and how the DiT should…” RankT2I: A Submodular Framework for Discovering Interpretable and Diverse Semantics in… (2608.14226): “In this paper, we present RankT2I, a novel, training-free, and model-agnostic framework that automates the discovery of editable semantics in diffusion and FLUX-based models.”",
+      "paper_ids": [
+        "2608.14043",
+        "2608.14226",
+        "2608.14403",
+        "2608.13037",
+        "2608.13929",
+        "2608.14543"
+      ],
+      "size": 31
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.13958",
+      "title": "Implementing Computational Law in Wolfram Language for the Governance of Artificial Intelligence",
+      "plain_english": "Governance does not require understanding a system's reasoning.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 351 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.14356",
+      "title": "Designing Inclusive Crypto-Asset Dispute Resolution A Hybrid AI and Smart Contract Online Dispute Resolution Framework for Vulnerable Users",
+      "plain_english": "This paper examines whether a hybrid Online Dispute Resolution framework combining artificial intelligence and blockchain-based smart contracts could mitigate these barriers.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 351 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.14329",
+      "title": "A Four-Axis Trustworthiness Benchmark for LLM-as-Judge in Principle-Based Regulation",
+      "plain_english": "We release Principle-Bench, 168 cryptoasset financial-promotion scenarios mapped to two UK FCA principles, with paraphrase, adversarial keyword-stuffing, and boundary perturbations authored under a pre-registered rubric; the first benchmark covering all four axes for principle-based regulation.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 351 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.13884",
+      "title": "Engineering Signals of Human-AI Collaboration in the Agentic Coding Era: A Longitudinal Analysis of 33,228 Pull Requests from vLLM and SGLang with Implications for Biomedical AI Agents and Bioinformatics Pipeline Developmen",
+      "plain_english": "We present a descriptive longitudinal analysis of seven engineering metrics: pull request (PR) throughput, cycle time, contributor diversity, PR comment density, merge rate, new-author participation, and PR size. PR comment density increased 4.2x in vLLM and 3.8x in SGLang, with bot comments contributing an estimated 15-20% of the increase.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 351 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.13962",
+      "title": "MoE Expert Execution in Disaggregated LLM Serving with a High-Bandwidth ReRAM Near-Memory Architecture",
+      "plain_english": "We present a ReRAM near-memory architecture that keeps expert weights resident behind high-bandwidth local reads. A measured + modeled study on Qwen3.5-35B-A3B, Qwen3.5-397B-A17B, and GLM-5.2 shows that side-4 pooling raises occupancy from 0.328 to 0.519 and, at iso-peak compute, lowers per-token FFN-pool latency by 9.5x versus H20 with 20x lower weight-movement energy; an H20-attention + ReRAM-FFN system…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 351 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.14379",
+      "title": "Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation",
+      "plain_english": "To address this gap, we present ReflexBench, a benchmark for reaction-critical manipulation.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 351 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.13924",
+      "title": "FluentAct: Efficient Action Continuations for Asynchronous Vision-Language-Action Control",
+      "plain_english": "To address this problem, we introduce FluentAct, a framework for efficient action continuation that improves command continuity at handoff. In a separate timing study in unpaced LIBERO simulation on an RTX 4090, its median request-to-handoff latency is 153 ms, 32.5% lower than native π_{0.5}.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 351 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.14333",
+      "title": "Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths",
+      "plain_english": "We explore an HBF organization that simultaneously exploits two independent expert-delivery routes: a direct path that transfers expert weights from HBF to the GPU and a relay path that transfers them from HBF through the HBM base die to the GPU. For a representative workload, the proposed architecture can achieve 1.94× higher throughput and 1.90× end-to-end speedup over a design that delivers all HBF-resident expert weights to the GPU through the HBM base die.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 351 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.14352",
+      "one_liner": "We present ATLAS (Automata Learning for Agent Trajectory Analysis and Strategy Discovery), an approach for recovering interpretable behavioral models from agent trajectories."
+    },
+    {
+      "arxiv_id": "2608.13840",
+      "one_liner": "We introduce ASSERT, a specification-driven measurement pipeline for GenAI audits that ties each reported rate to a written specification of the measurement choices used to produce it."
+    },
+    {
+      "arxiv_id": "2608.14028",
+      "one_liner": "We present AdvDex, a unified Vision-Language-Action framework for learning dexterous manipulation from human and robot demonstrations."
+    },
+    {
+      "arxiv_id": "2608.13706",
+      "one_liner": "To close this gap, we present CLAIR-Fin, a nine-agent framework that decomposes each question into atomic claims maintained in a typed Financial Claim Ledger."
+    },
+    {
+      "arxiv_id": "2608.13867",
+      "one_liner": "Their reliability depends not only on model capability, but on the harness, execution state, retrieval, memory and state management, permissions, review interfaces, and resource allocation."
+    },
+    {
+      "arxiv_id": "2608.13866",
+      "one_liner": "We propose a geometric filtering framework that evaluates each LLM-generated sample by its Euclidean distance to real class examples in a sentence embedding space, selecting only geometrically consistent candidates."
+    },
+    {
+      "arxiv_id": "2608.14399",
+      "one_liner": "We report a prespecified randomized algorithm audit of what causally moves those recommendations."
+    },
+    {
+      "arxiv_id": "2608.13712",
+      "one_liner": "We introduce WitnessSim, a deposition simulator driven by controllable legal personas."
+    }
+  ],
+  "paper_index": {
+    "2608.13760": {
+      "title": "Amplified Does Not Mean Predictive: Reasoning Behaviors in Thinking Models",
+      "authors": [
+        "Jean de Dieu Nyandwi",
+        "Leena Mathur",
+        "Yonatan Bisk",
+        "Robert Hawkins",
+        "Graham Neubig"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13760",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.13787": {
+      "title": "From Passive Delegates to Strategic Negotiators: Reinforcing Social Reasoning in Small Language Models with SocialRL",
+      "authors": [
+        "Wenyue Hua",
+        "Zachary Huang",
+        "Tyler Payne",
+        "Safoora Yousefi",
+        "Saleema Amershi",
+        "Asli Celikyilmaz"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13787",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2608.13866": {
+      "title": "Geometric Filtering of LLM-Generated Samples for Few-Shot Text Classification",
+      "authors": [
+        "Benjamín Schindler",
+        "Gonzalo A. Ruz"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13866",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2608.13884": {
+      "title": "Engineering Signals of Human-AI Collaboration in the Agentic Coding Era: A Longitudinal Analysis of 33,228 Pull Requests from vLLM and SGLang with Implications for Biomedical AI Agents and Bioinformatics Pipeline Developmen",
+      "authors": [
+        "Jiada Li",
+        "Xuesong Ye",
+        "Olamide Olowoniyi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13884",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.ET",
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2608.13900": {
+      "title": "Agentic Transaction: Towards ACID-Compliant Agent Systems",
+      "authors": [
+        "Zhaoyan Sun",
+        "Xiaoxiao Wang",
+        "Guoliang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13900",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.14329": {
+      "title": "A Four-Axis Trustworthiness Benchmark for LLM-as-Judge in Principle-Based Regulation",
+      "authors": [
+        "Dipankar Sarkar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14329",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2608.14332": {
+      "title": "CORAL: Curriculum-Optimized Reward Adaptation for LiDAR-Based Goal-Directed Urban Driving",
+      "authors": [
+        "Anisa Saleem",
+        "Duksu Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14332",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.14352": {
+      "title": "ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning",
+      "authors": [
+        "Ignacio D. Lopez-Miguel",
+        "Andreas Happe",
+        "Jürgen Cito",
+        "Ezio Bartocci",
+        "Bettina Könighofer",
+        "Martin Tappler"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14352",
+      "categories": [
+        "cs.SE",
+        "cs.LG"
+      ]
+    },
+    "2608.13604": {
+      "title": "Cross-Disciplinary Taxonomy and Modeling of Misunderstanding Generation, Amplification, and Detection, from Pragmatics to AI Agents",
+      "authors": [
+        "Babak Abbaschian"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13604",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.MA"
+      ]
+    },
+    "2608.13624": {
+      "title": "Measuring Fairness in Large Audio Language Models via Semantic-Aware Bias Estimation",
+      "authors": [
+        "Zhe Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13624",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ]
+    },
+    "2608.13712": {
+      "title": "Reading Between The Lines: Modeling and Evaluating Behavioral Realism in Legal Simulation",
+      "authors": [
+        "Divya Vetticaden",
+        "Arya Gupta",
+        "Julian Nyarko",
+        "Megan Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13712",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.13835": {
+      "title": "When Lexical Change Misleads: Rethinking Dynamic Topic Model Evaluation with Traditional and LLM-Based Metrics",
+      "authors": [
+        "Charu Karakkaparambil James"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13835",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.13840": {
+      "title": "ASSERT: A Measurement Pipeline for GenAI Audits",
+      "authors": [
+        "Riccardo Fogliato",
+        "Abhinav Palia",
+        "Xiawei Wang",
+        "Emily Sheng",
+        "Chad Atalla",
+        "Jean Garcia-Gathright",
+        "Nicholas Pangakis",
+        "Sharman Tan",
+        "Dan Vann",
+        "Hannah Washington",
+        "P. Alex Dow",
+        "Heba Elfardy",
+        "Hanna Wallach",
+        "Sandeep Atluri"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13840",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.13926": {
+      "title": "Never the Number: Structural Abstention for AI Systems Whose Answers Are Consumed as Fact",
+      "authors": [
+        "Zhelun",
+        "Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13926",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DB"
+      ]
+    },
+    "2608.14399": {
+      "title": "Whose doctor does the AI recommend? An algorithm audit of reputation and demographic signals in large language model-assisted physician choice",
+      "authors": [
+        "Syeda Anshrah Gillani",
+        "Mirza Samad Ahmed Baig"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14399",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.14457": {
+      "title": "Information Satisfaction: A Reader-Centered Axis for Summarization Evaluation",
+      "authors": [
+        "Isabel Cachola",
+        "William Walden",
+        "Reno Kriz",
+        "Mark Dredze"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14457",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.13037": {
+      "title": "Spatially-Grounded Text-to-Video Generation via Inference-Time Gradient-Free Optimization",
+      "authors": [
+        "Guillaume Jeanneret",
+        "Mathis Koroglu",
+        "Hugo Caselles-Dupré",
+        "Arnaud Dapogny",
+        "Matthieu Cord"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13037",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.13929": {
+      "title": "RGBX-Next: Towards Realistic Generative Rendering from G-Buffers",
+      "authors": [
+        "Zheng Zeng",
+        "Marco Salvi",
+        "Lifan Wu",
+        "Jan Novák",
+        "Daqi Lin",
+        "Saeed Hadadan",
+        "Yichen Sheng",
+        "Robert Pottorff",
+        "Shiqiu Liu",
+        "Ravi Ramamoorthi",
+        "Ling-Qi Yan",
+        "Miloš Hašan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13929",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2608.14043": {
+      "title": "Beyond Text Conditioning: A Systematic Study of MLLM-DiT Fusion for Video Generation",
+      "authors": [
+        "Yanbo Ding",
+        "Yijia Fan",
+        "Caihua Shan",
+        "Yifan Yang",
+        "Yifei Shen",
+        "Weijie Wang",
+        "Xirui Hu",
+        "Dongsheng Li",
+        "Lili Qiu",
+        "Yuqing Yang",
+        "Yali Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14043",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.14226": {
+      "title": "RankT2I: A Submodular Framework for Discovering Interpretable and Diverse Semantics in Text-to-Image Models",
+      "authors": [
+        "Ritika Allada",
+        "Pinar Yanardag"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14226",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.14403": {
+      "title": "CRAFT: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets",
+      "authors": [
+        "Jihun Park",
+        "Kyoungmin Lee",
+        "Jongmin Gim",
+        "Hyeonseo Jo",
+        "Jaeyeul Kim",
+        "Han Zou",
+        "Zhenpeng Zhan",
+        "Yan Zhang",
+        "Sunghoon Im"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14403",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.14543": {
+      "title": "MagnifiQ: Patch-aware Text Guided Progressive Upscaling for High-Resolution Image Restoration",
+      "authors": [
+        "Mahesh Reddy",
+        "Yashesh Savani",
+        "Antoine Mercier",
+        "Hong Cai",
+        "Fatih Porikli",
+        "Guillaume Berger"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14543",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.13962": {
+      "title": "MoE Expert Execution in Disaggregated LLM Serving with a High-Bandwidth ReRAM Near-Memory Architecture",
+      "authors": [
+        "Kunming Shao",
+        "Ming Zeng",
+        "Xin Yuan",
+        "Binbin Liao",
+        "Yangming Zhang",
+        "Wei Wang",
+        "Tim Kwang-Ting Cheng",
+        "Chi-Ying Tsui"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13962",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2608.14333": {
+      "title": "Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths",
+      "authors": [
+        "Seeyeon Kim",
+        "Juhyeong Jin",
+        "Joo-Young Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14333",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2608.13878": {
+      "title": "Knowledge-Data-Dual-Driven Reinforcement Learning for Autonomous Vehicle Control in Mixed Traffic",
+      "authors": [
+        "Jie Fang",
+        "Wei Zheng",
+        "Mengyun Xu",
+        "Eui-Jin Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13878",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2608.14028": {
+      "title": "AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning",
+      "authors": [
+        "Zhiyue Zhao",
+        "Jingyi Wu",
+        "Hairuo Liu",
+        "Mingyu Liu",
+        "Liyang Li",
+        "Hengdi Zhang",
+        "Tong He",
+        "Zhengxue Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14028",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.14082": {
+      "title": "PILOT: Privileged Imitation Learning for End-to-End Motion Planning of Autonomous UAVs under Partial Observability",
+      "authors": [
+        "Qingrui Zhang",
+        "Feng Xue",
+        "Xiang Zhou",
+        "Chenghao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14082",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.14239": {
+      "title": "A Temporal Barrier Framework for Collision Avoidance in Multi-Agent Autonomous Aerial Vehicles",
+      "authors": [
+        "Benedikt Barthel Sorensen",
+        "Mitchell Black",
+        "Erfaun Noorani",
+        "Themistoklis Sapsis"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14239",
+      "categories": [
+        "eess.SY",
+        "cs.RO",
+        "cs.SY",
+        "math.OC"
+      ]
+    },
+    "2608.14379": {
+      "title": "Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation",
+      "authors": [
+        "Yuxuan Chen",
+        "Wanruo Zhang",
+        "Xiao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14379",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.14448": {
+      "title": "Control-Informed Constraint Adaptation in Minimum-Time Trajectory Planning for Autonomous Racing",
+      "authors": [
+        "Ann-Kathrin Schwehn",
+        "Alexander Langmann",
+        "Mattia Piccinini",
+        "Johannes Betz"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14448",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.13685": {
+      "title": "Weird Machines in Transport Layer Security",
+      "authors": [
+        "Michael Collins",
+        "Jada Cumberland",
+        "Brianne Dunn",
+        "Ross Gore",
+        "Samuel Jackson",
+        "Sachin Shetty",
+        "Jonathan Takeshita"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13685",
+      "categories": [
+        "cs.CR",
+        "cs.NI"
+      ]
+    },
+    "2608.13806": {
+      "title": "Vaulted Passkeys: A Device-Bound Proposal for Authenticated Credential Export and Import",
+      "authors": [
+        "Pol Henarejos"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13806",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.13905": {
+      "title": "CipherSight: Robust Website Fingerprinting via Record-Resource Semantic Supervision under Distribution Shifts",
+      "authors": [
+        "Runhan Song",
+        "Qiqi Liu",
+        "Chuanzhou Pan",
+        "Zhenquan Ding",
+        "Youquan Xian",
+        "Chongru Fan",
+        "Lei Cui",
+        "Wei Wang",
+        "Zhiyu Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13905",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.NI"
+      ]
+    },
+    "2608.13930": {
+      "title": "Extracting and Verifying Illicit Bitcoin Addresses from Underground Forum Discussions",
+      "authors": [
+        "Abdoul Nasser Hassane Amadou",
+        "Arnaud Legout",
+        "Imane Fouad",
+        "Konstantin Avrachenkov",
+        "Anas Motii"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13930",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.14356": {
+      "title": "Designing Inclusive Crypto-Asset Dispute Resolution A Hybrid AI and Smart Contract Online Dispute Resolution Framework for Vulnerable Users",
+      "authors": [
+        "Gioia Arnone",
+        "Marco Giacalone"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14356",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2608.14532": {
+      "title": "Trust Without Boundaries: An Architectural Analysis of Satellite Flight Software",
+      "authors": [
+        "Jack Vanlyssel",
+        "Gruia-Catalin Roman",
+        "Kendra Cook",
+        "Sazzadur Rahaman",
+        "Afsah Anwar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14532",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.14533": {
+      "title": "Finding Vulnerabilities via LLM-Augmented Semantics-Aware Type-Checking",
+      "authors": [
+        "Ruizhe Wang",
+        "Meng Xu",
+        "N. Asokan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14533",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.13867": {
+      "title": "Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model",
+      "authors": [
+        "Stephanie Jarmak"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13867",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.12995": {
+      "title": "OGR-MARL: Option-Guided Residual Multi-Agent Reinforcement Learning for Heterogeneous USV Cooperative Pursuit in Constrained Port Waterways",
+      "authors": [
+        "Jiayang Mao",
+        "Lanfeng Wang",
+        "Zhao-Han Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12995",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.13958": {
+      "title": "Implementing Computational Law in Wolfram Language for the Governance of Artificial Intelligence",
+      "authors": [
+        "James K. Wiles"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13958",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LO"
+      ]
+    },
+    "2608.13706": {
+      "title": "CLAIR-Fin: An Adversarial Multi-Agent Framework for Claim-Level Verification and Adaptive Debate in Cross-Modal Financial QA",
+      "authors": [
+        "Fatema Tuj Johora Faria",
+        "Mukaffi Bin Moin",
+        "Jubayer Al Mahmud",
+        "M. F. Mridha",
+        "Md. Alam Hossain"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13706",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.13786": {
+      "title": "Do AI chatbots find what experts would? Effects of model, user role, and sample size on study retrieval for medical questions",
+      "authors": [
+        "Qingfang Liu",
+        "Qiao Jin",
+        "Joe D. Menke",
+        "Thorsten Kahnt",
+        "Zhiyong Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13786",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.13947": {
+      "title": "Scaling Creative Writing Beyond Story-Centric Data with Attribute-Guided Genre Expansion",
+      "authors": [
+        "Hwan Chang",
+        "Yongil Kim",
+        "Heuiyeen Yeen",
+        "Yireun Kim",
+        "Jinsik Lee",
+        "Hwanhee Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13947",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.14606": {
+      "title": "Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents",
+      "authors": [
+        "Mantas Lukauskas",
+        "Viktorija Šarkauskaitė"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14606",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "stat.AP"
+      ]
+    },
+    "2608.14375": {
+      "title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages",
+      "authors": [
+        "Chih-Hsuan Yang",
+        "Anjir Ahmed Chowdhury",
+        "Cheng-Hau Yang",
+        "Weijian Zheng",
+        "Fernando Llorente",
+        "Xiaolong Ma",
+        "Xinyang Li",
+        "Eliu A. Huerta",
+        "Feng Yan",
+        "Ian T. Foster",
+        "Rajeev Thakur"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14375",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.13924": {
+      "title": "FluentAct: Efficient Action Continuations for Asynchronous Vision-Language-Action Control",
+      "authors": [
+        "Shuo Bao",
+        "Ming Shang",
+        "Yuchen Huang",
+        "Hongjin Niu",
+        "Han Yu",
+        "Yilong Qiu",
+        "Yifan Wang",
+        "Shuo Tian",
+        "Jiangtao Wang",
+        "Hongyu Wang",
+        "Xinzhou Wang",
+        "Fuchun Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13924",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

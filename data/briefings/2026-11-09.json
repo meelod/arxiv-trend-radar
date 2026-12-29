@@ -1,0 +1,832 @@
+{
+  "date": "2026-11-09",
+  "paper_count": 553,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "553 new papers, with concentrated work on humanoid robot and manipulation",
+  "executive_overview": "553 papers were announced across 46 primary categories, led by cs.LG (130), cs.CV (95) and cs.RO (50). The other concentrated groups today are integrated sensing and digital twin and base models and attention heads. The closest match to the listed interests is “MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Humanoid robot and manipulation",
+      "summary": "47 papers. Distinctive terms: humanoid robot, manipulation, success, motion, vision-language-action. Closest to the center of the group: Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile… (2611.09864): “Therefore, we propose Grasp-TAGS, a task-aware grasp selection framework for goal-conditioned large-object rearrangement.” ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing (2611.08664): “To address this coupled dynamics problem, we propose ForPC, a force-aware whole-body control framework that decomposes the problem into two reinforcement learning stages, in which the robot first learns to maintain balance under the reaction forces and then…”",
+      "paper_ids": [
+        "2611.09864",
+        "2611.08664",
+        "2611.09340",
+        "2611.05119",
+        "2611.09892",
+        "2611.09777"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Integrated sensing and digital twin",
+      "summary": "31 papers. Distinctive terms: integrated sensing, digital twin, channel, antenna, communication. Closest to the center of the group: Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC (2611.08809): “While integrating uplink without disrupting the primary downlink remains a critical challenge for existing reflective communication systems, this paper proposes a non-orthogonal passive integrated sensing and communication (ISAC) mechanism termed…” Stochastic High-Resolution Parameter-Based Channel Modeling for Sub-Terahertz Outdoor… (2611.08850): “This paper presents high-resolution parameter estimation (HRPE) of specular multipath components (MPCs) as well as diffuse multipath components (DMCs) from an extensive measurement campaign.”",
+      "paper_ids": [
+        "2611.08809",
+        "2611.08850",
+        "2611.09687",
+        "2611.09591",
+        "2611.09435",
+        "2611.08813"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Base models and attention heads",
+      "summary": "47 papers. Distinctive terms: base models, attention heads, lexical, linear probes, retrieval-augmented generation. Closest to the center of the group: Beyond Truncation: When Can LLMs Safely Omit Generated Text? (2611.08975): “We ask whether a training-free controller inside the decoding loop can remove that surplus while preserving content, judged against the simplest possible baseline: truncating the model's own answer to the same length.” On the Effectiveness and Limitations of Open-Weight LLMs for Low-Resource Offensive… (2611.09506): “We study the effectiveness and robustness of open-weight large language models (LLMs) for Danish offensive language detection, an underexplored low-resource task.”",
+      "paper_ids": [
+        "2611.08975",
+        "2611.09506",
+        "2611.05278",
+        "2611.08892",
+        "2611.09807",
+        "2611.09785"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Coding agents and software development",
+      "summary": "37 papers. Distinctive terms: coding agents, software development, tool, execution, agentic. Closest to the center of the group: Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security… (2611.09808): “We investigate observable evidence of coding-agent involvement in commits referenced by reviewed GitHub Security Advisories (GHSAs), characterize the associated vulnerabilities, and examine review timing in relation to advisory disclosure routes.” Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use (2611.09113): “We formalize this phenomenon as authorization drift across data, tool, scope, and time, and introduce the Authorization Drift Benchmark (ADB): 648 samples across seven domains, each pairing a sufficient compliant path with an attractive unauthorized shortcut.”",
+      "paper_ids": [
+        "2611.09808",
+        "2611.09113",
+        "2611.08516",
+        "2611.09161",
+        "2611.09550",
+        "2611.09395"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Object detection and metric depth",
+      "summary": "38 papers. Distinctive terms: object detection, metric depth, geometric, camera, LiDAR. Closest to the center of the group: Extrapolation Matters: Sparse-Only Depth Completion Beyond LiDAR Coverage (2611.08782): “Thus, we investigate depth completion in this beyond-coverage regime using only sparse supervision from raw single-sweep LiDAR, without dense depth labels, LiDAR accumulation, or pseudo-LiDAR generation.” Video Stitching from Multiple Moving Cameras (2611.09570): “We propose MViS, a lightweight test-time optimization framework for joint multi-view alignment with temporal consistency.”",
+      "paper_ids": [
+        "2611.08782",
+        "2611.09570",
+        "2611.09458",
+        "2611.08731",
+        "2611.09170",
+        "2611.09816"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.09040",
+      "title": "MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering",
+      "plain_english": "We study the complementary direction of building a native IVF-style index directly over multi-vector data. At 90% Recall-10@10, MV-IVF achieves up to 8.03× lower single-query latency and up to 173.5× higher QPS than the baselines, demonstrating that native IVF-style indexing is practical and effective for scalable multi-vector retrieval.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 553 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.08701",
+      "title": "Does a Trading Policy Need to Know What It Trades? Microstructure Invariance and Zero-Shot Transfer of Execution Policies",
+      "plain_english": "Third, a near-zero transfer gap to a pooled comparator is weak evidence that a representation is right: we show that such a comparator detects only a small share of what a poor representation loses, and confirm it in synthetic markets and on pendulums.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 553 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.08508",
+      "title": "MeshRT: Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference",
+      "plain_english": "We present MeshRT, the first wafer-scale system to achieve both ultra-low latency and high throughput for LLM inference. Under ideal linear scaling of those GPU measurements to an approximately power-matched H200 cluster, MeshRT achieves 1.7-13.0× higher decode system throughput in the low-latency regime.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 553 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.09870",
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "plain_english": "We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. From this analysis, we first find that explicit mentions of AI increased by 66%, although much of this growth occurs outside descriptions of the actual work activities associated with a job.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 553 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.08498",
+      "title": "Improving Contextual Retrieval for Long Documents using Semantic Chunking and Hybrid Retrieval Strategies",
+      "plain_english": "In this paper, we propose a hybrid RAG framework that integrates the structured reasoning of knowledge graphs with the broad semantic coverage of dense vector retrieval. The results show that this hybrid approach outperforms standalone vector and graph-based baselines, achieving higher Exact Match scores and improved retrieval accuracy for complex queries.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 553 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.09615",
+      "title": "Contextual Search and Bilateral Trade with a Trace-Square-Root Potential",
+      "plain_english": "We present a unified potential method for contextual search and bilateral trade with one-bit feedback and obtain order-tight algorithms for both problems.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 553 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.09012",
+      "title": "Towards Robust Reinforcement Learning Market Making: Lessons from Loss Function Experimentation",
+      "plain_english": "Recent literature has delved into training market-making systems using reinforcement learning.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 553 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.08681",
+      "title": "National and State-Level Approaches to Automated Vehicle Certification: A Comparative Framework for State Operational Governance",
+      "plain_english": "This paper examines how U.S. states regulate Society of Automotive Engineers (SAE) Level 4-5 automated driving systems (ADS), identifies common certification approaches, compares them with international practices, and evaluates the implications for North Carolina's future regulatory strategy.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 553 papers that day for AI policy.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.09558",
+      "one_liner": "We study repeated bilateral trade, where an intermediary posts a purchase price to a seller and a sale price to a buyer whose valuations are drawn from an unknown joint distribution."
+    },
+    {
+      "arxiv_id": "2611.08932",
+      "one_liner": "We propose ODD+LLM, a backward-compatible extension adding five documentation blocks grounded in the CoALA cognitive-architecture framework."
+    },
+    {
+      "arxiv_id": "2611.06346",
+      "one_liner": "We compare myopic workers, who maximize immediate utility, with strategic workers, who also value their future skills."
+    },
+    {
+      "arxiv_id": "2611.09423",
+      "one_liner": "This paper proposes a modular Agentic Artificial Intelligence (AI) framework for healthcare claim denial analysis, integrating specialized agents for denial risk prediction, risk factor identification, diagnosis-procedure-medication code…"
+    },
+    {
+      "arxiv_id": "2611.09892",
+      "one_liner": "We show that generalist AI models can control manipulators more reliably than specialist policies such as vision-language-action models (VLAs) and world-action models (WAMs)."
+    },
+    {
+      "arxiv_id": "2611.09159",
+      "one_liner": "This paper presents UniExit, a unified latency-aware early-exit runtime for heterogeneous edge AI."
+    },
+    {
+      "arxiv_id": "2611.09266",
+      "one_liner": "We present SUGARv2, a unified framework for learning diverse visual humanoid loco-manipulation skills through interaction reference synthesis and a shared training pipeline."
+    },
+    {
+      "arxiv_id": "2611.09550",
+      "one_liner": "We propose deliberate pacing: intentionally adjusting when and how autonomous development proceeds to preserve opportunities for meaningful oversight."
+    }
+  ],
+  "paper_index": {
+    "2611.08498": {
+      "title": "Improving Contextual Retrieval for Long Documents using Semantic Chunking and Hybrid Retrieval Strategies",
+      "authors": [
+        "Sakshi Garg",
+        "William B. Andreopoulos"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08498",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.08508": {
+      "title": "MeshRT: Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference",
+      "authors": [
+        "Congjie He",
+        "Le Xu",
+        "Zhan Lu",
+        "Yeqi Huang",
+        "Haocheng Xiao",
+        "Cheng Deng",
+        "Lingxiao Ma",
+        "Ziming Miao",
+        "Fan Yang",
+        "Luo Mai"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08508",
+      "categories": [
+        "cs.OS",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2611.08516": {
+      "title": "Aegis OS: A Transactional Multi-Tenant Operating System Runtime for Eliminating Authorization Fatigue in Autonomous Coding Agents",
+      "authors": [
+        "Hui Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08516",
+      "categories": [
+        "cs.OS",
+        "cs.CR",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2611.08701": {
+      "title": "Does a Trading Policy Need to Know What It Trades? Microstructure Invariance and Zero-Shot Transfer of Execution Policies",
+      "authors": [
+        "Hieu Tran",
+        "Hong Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08701",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "q-fin.TR"
+      ]
+    },
+    "2611.09012": {
+      "title": "Towards Robust Reinforcement Learning Market Making: Lessons from Loss Function Experimentation",
+      "authors": [
+        "Siddharth Nand",
+        "Bora Guney"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09012",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2611.09113": {
+      "title": "Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
+      "authors": [
+        "Chuxue Cao",
+        "Jingru Zeng",
+        "Boqin Yin",
+        "Yujin Zhou",
+        "Yidan Huang",
+        "Sujin Chen",
+        "Jinluan Yang",
+        "Haoran Li",
+        "Yike Guo",
+        "Sirui Han"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09113",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2611.09423": {
+      "title": "Agentic AI for Healthcare Claim Denial Analysis: A Policy-Grounded Framework for Privacy Preservation",
+      "authors": [
+        "Sofia Campos",
+        "Carlos Martins",
+        "Pedro Pires",
+        "João Gama",
+        "Bruno Veloso",
+        "Pedro Santos"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09423",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.09558": {
+      "title": "Optimal Regret for Profit Maximization in Bilateral Trade",
+      "authors": [
+        "Matteo Castiglioni",
+        "Anna Lunghi",
+        "Alberto Marchesi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09558",
+      "categories": [
+        "cs.GT",
+        "cs.LG"
+      ]
+    },
+    "2611.09615": {
+      "title": "Contextual Search and Bilateral Trade with a Trace-Square-Root Potential",
+      "authors": [
+        "Romain Cosson",
+        "Federico Fusco",
+        "Anupam Gupta",
+        "Stefano Leonardi",
+        "Renato Paes Leme",
+        "Matteo Russo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09615",
+      "categories": [
+        "cs.GT",
+        "cs.LG"
+      ]
+    },
+    "2611.09785": {
+      "title": "Are These Programmers Ripe Enough to Eat? Evaluating How LLMs Handle Lexical Knowledge Conflicts in Translation",
+      "authors": [
+        "Dongxu Wu",
+        "Sara Court",
+        "Micha Elsner"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09785",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.09864": {
+      "title": "Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation",
+      "authors": [
+        "Xun Tu",
+        "Minghao Zou",
+        "Karthik Desingh"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09864",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.05278": {
+      "title": "Beyond Accuracy: What Language-Subspace Interventions Capture, Remove, and Improve",
+      "authors": [
+        "Shaanil Punglia",
+        "Dadhichi Telwadkar",
+        "Vaibhav Rathore",
+        "Siddharth Sureka",
+        "Neha Bhargava"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05278",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.08892": {
+      "title": "Richness Is Not Evenness: Ordered Renyi Crossings under Self-Training",
+      "authors": [
+        "Pranjal Srivastava"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08892",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.09506": {
+      "title": "On the Effectiveness and Limitations of Open-Weight LLMs for Low-Resource Offensive Language Detection in Danish",
+      "authors": [
+        "Elnur Adl Zarabi",
+        "Amit Kumar",
+        "Adi Singh",
+        "Sierra Nelson",
+        "Megan Stubbs-Richardson",
+        "Taoran Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09506",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.09807": {
+      "title": "Compaction, decay and reinforcement in a two-tier conversational memory: a paired evaluation against retrieval-augmented generation",
+      "authors": [
+        "Osamudiamen Edogun",
+        "Joshua Obigwe",
+        "Irfan Mehmood"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09807",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.08731": {
+      "title": "eSharp: Diffusion-based Sharp Monocular Metric Event-to-Depth Estimation",
+      "authors": [
+        "Qiushi Dai",
+        "Aniket Dashpute",
+        "Yuhao Liu",
+        "Rishubh Parihar",
+        "Guha Balakrishnan",
+        "Ashok Veeraraghavan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08731",
+      "categories": [
+        "cs.CV",
+        "eess.IV"
+      ]
+    },
+    "2611.08782": {
+      "title": "Extrapolation Matters: Sparse-Only Depth Completion Beyond LiDAR Coverage",
+      "authors": [
+        "Maximilian Jansen",
+        "Gasser Elazab",
+        "Praveen Kulkarni"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08782",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.09170": {
+      "title": "FIND: Frequency Invariance Disentanglement for Test-Time Adaptation in LiDAR 3D Detection",
+      "authors": [
+        "Dongxiao Li",
+        "Zixuan Hu",
+        "Ling-Yu Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09170",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.09458": {
+      "title": "Left-Right-Consistent Iterative Stereo Matching via Cross-Injection",
+      "authors": [
+        "Manuel Knott",
+        "Diogo Luvizon",
+        "Daniel Scharstein",
+        "Elias Vansteenkiste"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09458",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.09570": {
+      "title": "Video Stitching from Multiple Moving Cameras",
+      "authors": [
+        "Shira Ifergane",
+        "Roy Amoyal",
+        "Shahar Benishay",
+        "Oren Freifeld"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09570",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.09816": {
+      "title": "BEV3SR: Evidence-Aware 3D Spatial Reasoning from Video",
+      "authors": [
+        "Fan Zhu",
+        "Rui Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09816",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.09159": {
+      "title": "UniExit: A Unified Latency-Aware Early-Exit Runtime for Heterogeneous Edge AI",
+      "authors": [
+        "Yuhang Guan",
+        "Huanle Zhang",
+        "Xiaomin Ouyang",
+        "Zhidan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09159",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.09040": {
+      "title": "MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering",
+      "authors": [
+        "Kishen N Gowda",
+        "Laxman Dhulipala",
+        "Lars Gottesbüren",
+        "Rajesh Jayaram"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09040",
+      "categories": [
+        "cs.IR",
+        "cs.DB"
+      ]
+    },
+    "2611.05119": {
+      "title": "DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation",
+      "authors": [
+        "Zhewei Gui",
+        "Anthony Bolton",
+        "Jiyao Zhang",
+        "Zeyuan Chen",
+        "Qiyang Yan",
+        "Tianyu Wang",
+        "Hao Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05119",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.09266": {
+      "title": "SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References",
+      "authors": [
+        "Tianshu Wu",
+        "Tianxiang Gui",
+        "Yue Chen",
+        "Tingxu Liu",
+        "Ziye Peng",
+        "Guangjie Yang",
+        "Xiangqi Kong",
+        "Ye Shi",
+        "Jingya Wang",
+        "Hao Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09266",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.09340": {
+      "title": "Horizon-Coupled Obstacle Guidance for Relative-Action Diffusion Policies",
+      "authors": [
+        "Guangyuan Wang",
+        "Haishan Xia",
+        "Zitao Zhang",
+        "Kejia Chen",
+        "Yuanchen Sun",
+        "Zhenguo Sun",
+        "Donghao Zhang",
+        "Yu Zhang",
+        "Alois Knoll"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09340",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.09777": {
+      "title": "Autonomous Whole-body Loco-manipulation Using a Snake Robot",
+      "authors": [
+        "Adarsh Salagame",
+        "Henry Noyes",
+        "Haroon Hublikar",
+        "Alireza Ramezani"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09777",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2611.09395": {
+      "title": "Tracybot: Preserving Developer Intent by Tracing Agent-Generated Code to Prompts",
+      "authors": [
+        "Răzvan Albu",
+        "Aliaksei Khval",
+        "Maxine Orlova",
+        "Danis Music",
+        "Filipe Araújo Veras Rosa",
+        "Lirong Yi",
+        "Ranim Khojah"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09395",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2611.09550": {
+      "title": "Deliberate Pacing for Human Oversight in Agentic Software Development",
+      "authors": [
+        "Tobias Reichel",
+        "Michèle Stassen",
+        "Anamaria Mojica-Hanke",
+        "Maria Teresa Baldassarre",
+        "Sebastian Baltes",
+        "Alexander Serebrenik",
+        "Steffen Herbold"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09550",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.09808": {
+      "title": "Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories",
+      "authors": [
+        "Claudio Segal",
+        "Paulo Segal",
+        "Hudson Silva Borges",
+        "Paulo Silveira",
+        "Daniel S. Menasché",
+        "Eduardo Santana de Almeida",
+        "Felipe de Sant'Anna Paixão",
+        "Joanna C. S. Santos",
+        "Anton Kocheturov",
+        "Gaurav Srivastava",
+        "Raphael Machado"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09808",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.08932": {
+      "title": "ODD+LLM: Specifying LLM-Agent Behavior for Reproducible Social Simulation",
+      "authors": [
+        "Justin Downes",
+        "Robby Milletich",
+        "Newel Hirst"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08932",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2611.06346": {
+      "title": "Today's Work, Tomorrow's Workforce: Incentivizing Learning in AI-Assisted Work",
+      "authors": [
+        "Moritz Diener",
+        "Daniel Hendriks",
+        "Philipp Spitzer",
+        "Gerhard Satzger",
+        "Joshua Holstein",
+        "Wei Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06346",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.09870": {
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "authors": [
+        "Dora Zhao",
+        "Lin Ai",
+        "Pranav Khadpe",
+        "Siddharth Suri",
+        "Scott Counts"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09870",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.08809": {
+      "title": "Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC",
+      "authors": [
+        "Xin Xiong",
+        "Mathew Salas",
+        "Sihua Shao",
+        "Chen Chen",
+        "Mostafa Hassanalian",
+        "Rafael Fierro"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08809",
+      "categories": [
+        "cs.IT",
+        "cs.SY",
+        "eess.SP",
+        "eess.SY",
+        "math.IT"
+      ]
+    },
+    "2611.08813": {
+      "title": "Energy-Aware Vertically Layered Pinching-Antenna System Design with Probabilistic LoS Availability",
+      "authors": [
+        "Ruotong Zhao",
+        "Derrick Wing Kwan Ng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08813",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.08850": {
+      "title": "Stochastic High-Resolution Parameter-Based Channel Modeling for Sub-Terahertz Outdoor Device-to-Device Propagation at 145 GHz",
+      "authors": [
+        "Zihang Cheng",
+        "Naveed A. Abbasi",
+        "Jorge Gomez-Ponce",
+        "Jianzhong",
+        "Zhang",
+        "Andreas F. Molisch"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08850",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.09435": {
+      "title": "Pinching Antenna Systems (PASS) for Air-Ground Integrated Sensing and Communications (ISAC)",
+      "authors": [
+        "Chaoran Chen",
+        "Haochen Li",
+        "Jincheng Zhu",
+        "Zhiwen Pan",
+        "Mark F. Flanagan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09435",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.09591": {
+      "title": "Multi-Mode Pinching-Antenna-Based OFDM Systems: A Robust Design Perspective",
+      "authors": [
+        "Hao Liang",
+        "Xidong Mu",
+        "Mingzhe Chen",
+        "Hyundong Shin",
+        "Michail Matthaiou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09591",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.09687": {
+      "title": "Payload-Blind Bistatic Delay-Doppler Sensing with Phase-Injected Chirps in CE-OFDM",
+      "authors": [
+        "Gustavo P. Gonçalves",
+        "Henrique L. Senger",
+        "Bruno S. Chang",
+        "Giuseppe Thadeu Freitas de Abreu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09687",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.08975": {
+      "title": "Beyond Truncation: When Can LLMs Safely Omit Generated Text?",
+      "authors": [
+        "Mahmoud Alyosify",
+        "Mirna Imbabi",
+        "Eman Elkhamisi",
+        "Rahatara Ferdousi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08975",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.08681": {
+      "title": "National and State-Level Approaches to Automated Vehicle Certification: A Comparative Framework for State Operational Governance",
+      "authors": [
+        "Sk Nahia Ahsan",
+        "Md Abdullah Al Hasan",
+        "Danjue Chen",
+        "George List"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08681",
+      "categories": [
+        "cs.RO",
+        "cs.SE"
+      ]
+    },
+    "2611.09892": {
+      "title": "On Agentic Manipulation Policies",
+      "authors": [
+        "Omid Bagherieh",
+        "Naveen Nikamanth Appiah Balaji",
+        "Chen Chen",
+        "Jesse T. Gonzalez",
+        "Negin Heravi",
+        "Fahad Islam",
+        "Xueting Li",
+        "Jean-Baptiste Regli",
+        "Kejia Ren",
+        "Petr Švec",
+        "David J. Yoon",
+        "Matthias Müller",
+        "Vladlen Koltun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09892",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.09161": {
+      "title": "GreyZone: Production-quality Agentic Application Threats",
+      "authors": [
+        "Ruoyu Zhou",
+        "Shuyao Jiang",
+        "Haifeng Ruan",
+        "Abhik Roychoudhury"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09161",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.08664": {
+      "title": "ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing",
+      "authors": [
+        "ZhenYu Zou",
+        "Xing Liu",
+        "ShiChuang Wang",
+        "YunLong Dong",
+        "Xin Zhao",
+        "LiNan Deng",
+        "Feng Hua",
+        "Jun Wan",
+        "Cheng Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08664",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

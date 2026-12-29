@@ -1,0 +1,847 @@
+{
+  "date": "2026-11-13",
+  "paper_count": 919,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "919 new papers, with concentrated work on channel state information and integrated sensing",
+  "executive_overview": "919 papers were announced across 50 primary categories, led by cs.LG (186), cs.CV (164) and cs.CL (96). The other concentrated groups today are coding agents and software development and vision-language models and visual question answering. The closest match to the listed interests is “Between Niti and Nyaya: A Society-Centered Framework for AI Governance”. 19 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Channel state information and integrated sensing",
+      "summary": "35 papers. Distinctive terms: channel state information, integrated sensing, antenna, power, frequency. Closest to the center of the group: Physics-Aware Transformer-Based Beamforming Optimization for Near-Field E-MIMO ISAC… (2611.16305): “This paper proposes a physics-aware Transformer-based beamforming optimization (PATBO) framework for near-field extreme massive multiple-input multiple-output integrated sensing and communication (E-MIMO-ISAC) systems.” Multi-Band Indoor MIMO Channel Measurements Across Sub-6 GHz, Mid-Band and mmWave… (2611.15285): “In this work, we conduct double-directional multiple-input multiple-output (MIMO) channel measurements in an indoor environment to enable a consistent comparison across three frequency bands.”",
+      "paper_ids": [
+        "2611.16305",
+        "2611.15285",
+        "2611.15054",
+        "2611.14882",
+        "2611.16643",
+        "2611.16851"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Coding agents and software development",
+      "summary": "45 papers. Distinctive terms: coding agents, software development, executable, requests, API. Closest to the center of the group: GHAgentCI: A Dataset of Coding-Agent Invocations in CI Workflow Histories (2611.15522): “We present GHAgentCI, a dataset of 15K+ workflow histories from 6K+ of 196K+ mined GitHub repositories, comprising 159K+ revisions and 205K+ agent-evidence records linked to workflow triggers and declared execution constraints.” GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub… (2611.14963): “We present GHA-SmellFix, an agentic LLM pipeline for detecting and refactoring GitHub Actions workflow smells.”",
+      "paper_ids": [
+        "2611.15522",
+        "2611.14963",
+        "2611.16114",
+        "2611.17304",
+        "2611.15207",
+        "2611.15596"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Vision-language models and visual question answering",
+      "summary": "49 papers. Distinctive terms: vision-language models, visual question answering, multimodal, content, text-to-image. Closest to the center of the group: HumanSightBench: A Benchmark for Human Visual Perception in MLLMs (2611.12305): “Evaluating the differences between MLLMs and human-level visual perception is challenging due to end-to-end evaluation which combines various skills, or because we are uncertain if individual items are valid.” UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation (2611.16517): “We present UniSpark-9B, a unified multimodal model that investigates hybrid attention for visual understanding and generation.”",
+      "paper_ids": [
+        "2611.12305",
+        "2611.16517",
+        "2611.17334",
+        "2611.15448",
+        "2611.15161",
+        "2611.15195"
+      ],
+      "size": 49
+    },
+    {
+      "name": "AI Agents and tool execution",
+      "summary": "48 papers. Distinctive terms: AI Agents, tool execution, authority, agentic, disclosure. Closest to the center of the group: Scaling public input on AI policy with pluralistic agents (2611.16028): “We develop and test pluralistic agents, AI agent representatives that deliberate on behalf of individuals to align AI systems with diverse human perspectives.” Beyond Named Mechanisms: Economic Institutions as a Design Space for Artificial Agents (2611.15017): “We show what the shift in perspective buys with a simulation in which one technical act, copying an agent's competence, is institutionalized as a new independent supplier, as licensed capacity that creates no new participant, and as the splitting of one…”",
+      "paper_ids": [
+        "2611.16028",
+        "2611.15017",
+        "2611.11306",
+        "2611.16378",
+        "2611.15515",
+        "2611.14846"
+      ],
+      "size": 48
+    },
+    {
+      "name": "GPU Kernels and memory bandwidth",
+      "summary": "39 papers. Distinctive terms: GPU Kernels, memory bandwidth, CUDA, throughput, execution. Closest to the center of the group: SubGPU Pipelining: Intra-GPU Fine-Grained Spatial Parallelism for LLM Inference (2611.14904): “This paper introduces SubGPU Pipelining, a fine-grained, intra-GPU spatial execution model that cuts an operator graph into ordered contiguous segments, binds those segments to spatial stages backed by disjoint streaming-multiprocessor (SM) pools, and streams…” PACER: GPU Excursion Management for ML Workloads (2611.17206): “To address this, we design and leverage hardware and firmware mechanisms to provide consistent power management behavior that reduces intra-GPU variability due to EDP_{p} and improves overall performance.”",
+      "paper_ids": [
+        "2611.14904",
+        "2611.17206",
+        "2611.17294",
+        "2611.16248",
+        "2611.14776",
+        "2611.15441"
+      ],
+      "size": 39
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.16173",
+      "title": "Between Niti and Nyaya: A Society-Centered Framework for AI Governance",
+      "plain_english": "We introduce the Society-Centered AI Governance Framework, which gives policymakers, researchers, and the public a way to assess instruments in any jurisdiction by whether a person can get notice, challenge a decision, and see it corrected. For the state's own AI systems, we find visibility-first governance: visibility duties are in effect, notice exists as an agency duty with no right a person can invoke, and AI-specific challenge and correction remain advisory.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 919 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.15105",
+      "title": "VecDBLens: An Evaluatology-Based Framework for Vector Database Diagnosis",
+      "plain_english": "To address the above limitation, we introduce VecDBLens, an Evaluatology-based framework that treats the function under diagnosis as an evaluated object and all remaining dataset, workload, parameter, and runtime factors as matched evaluation conditions. First, retrieval performance is fundamentally upper-bounded by embedding quality, revealing that many apparent indexing failures are therefore representation-side limitations.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 919 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.14244",
+      "title": "An AI Assistant for Automating Anti-Corruption Expertise of Draft Legislation Based on the TRACE Framework",
+      "plain_english": "We present an AI assistant for automating anti-corruption expertise of draft legislation based on the TRACE architecture, designed to screen bills for corruption risks: pinpoint provisions an expert would criticise and name the regulatory defect in each. On 21 acts held out from tuning, the pipeline outperforms a monolithic prompt containing the full methodology under the strict measure, though not under the lenient one, and Opus 5.5 adds nothing over Sonnet.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 919 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.16060",
+      "title": "REWEAVE: Online Learning for Workload-Adaptive HNSW Indexes",
+      "plain_english": "We present REWEAVE (Reward-Guided Rewiring of Vector Graphs), an online index-maintenance method that learns edge utility from query feedback and periodically rewires the bottom layer within the original per-node degree cap. On Amazon-ESCI with query drift, it increases stream recall@100 from 0.745 to 0.979 with 34% fewer search distance computations than frozen HNSW.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 919 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.13525",
+      "title": "EJAI: Judgment-Preserving Civic AI for Data Center Environmental Justice",
+      "plain_english": "Here we present EJAI, a source-grounded system that links an interactive map, retrieved evidence, missing-data statements, and two stakeholder personas that allow people to inspect evidence and form their own policy recommendations. In a small functional benchmark of 21 queries, retrieved evidence supported 98.4% of factual claims and the system acknowledged missing evidence in 32 of 33 cases.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 919 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.16028",
+      "title": "Scaling public input on AI policy with pluralistic agents",
+      "plain_english": "We develop and test pluralistic agents, AI agent representatives that deliberate on behalf of individuals to align AI systems with diverse human perspectives. Most participants preferred participating themselves over either pluralistic agents or the baseline, but pluralistic agents recovered 68% of the baseline-direct gap in reported satisfaction and 82% in fairness.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 919 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.16488",
+      "title": "Active Learning of Approximate LLM Ranking for Energy-Efficient Retrieval of Long Queries",
+      "plain_english": "We propose the LLM Active Approximation Model (LAAM), a hybrid retrieval framework that introduces a lightweight learned predictor which serves as an intermediary between semantic retrieval and LLM retrieval. 0.526), while requiring only 3.3% of the per-query energy consumption.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 919 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.17042",
+      "title": "Infrastructure for Verifiable AI: Where Proof Costs Go and How Hardware Can Help",
+      "plain_english": "We introduce a four-layer framework linking verifiable AI workloads, proof systems, cryptographic kernels and hardware platforms, use it to review the literature, and add original measurements of six provers and seven kernels to identify which costs matter in practice.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 919 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.12737",
+      "one_liner": "We describe Runway, an internal validation harness built at MasterControl that builds a governed decision pipeline around NVIDIA AIPerf."
+    },
+    {
+      "arxiv_id": "2611.11306",
+      "one_liner": "In this paper, we introduce ScrapeBench, the first agentic benchmark for empirically evaluating the legal compliance of AI agents with website scraping policies, namely terms of service (ToS) and robots.txt directives."
+    },
+    {
+      "arxiv_id": "2611.14697",
+      "one_liner": "We introduce a benchmark that evaluates table-level embeddings through four desiderata: consistency under partial views, discriminability across label granularities, robustness to benign perturbations, and efficiency."
+    },
+    {
+      "arxiv_id": "2611.16495",
+      "one_liner": "The proposed protocol operator collects individual electricity positions off-chain and publishes aggregate supply and demand on the blockchain, where smart contracts compute market prices every fifteen minutes."
+    },
+    {
+      "arxiv_id": "2611.16148",
+      "one_liner": "We study early termination for such constrained k-nearest-neighbor (k-NN) queries, with plain k-NN as a special case, and seek the cheapest stopping rule whose answer is exact with probability at least 1-\\varepsilon."
+    },
+    {
+      "arxiv_id": "2611.14699",
+      "one_liner": "Regulators increasingly expect automated portfolio systems to provide exactly this kind of pre-trade audit trail, interpretable risk limit, and human-oversight mechanism."
+    },
+    {
+      "arxiv_id": "2611.14708",
+      "one_liner": "This paper examines how freelance work is changing in the AI era."
+    },
+    {
+      "arxiv_id": "2611.12304",
+      "one_liner": "We present Evolving Infra, an agent-adaptive serving framework that adapts compute allocation to agent workloads and KV cache management to agent context management at runtime."
+    }
+  ],
+  "paper_index": {
+    "2611.12737": {
+      "title": "Inference Validation for Regulated AI: A Governed Decision Pipeline for LLM Serving",
+      "authors": [
+        "Dev Akre",
+        "Roman Bobalo",
+        "Manoj Dobbali"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12737",
+      "categories": [
+        "cs.SE",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2611.14697": {
+      "title": "Beyond Row-Level Prediction: Evaluating and Learning Composition for Reusable Table Representations",
+      "authors": [
+        "Ali Younes",
+        "Saeed Ghoorchian",
+        "Maximilian Schambach",
+        "Georgia Chalvatzaki",
+        "Johannes Höhne"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14697",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.14699": {
+      "title": "Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach",
+      "authors": [
+        "Mohammad Zarei",
+        "Amirhossein MohammadpourAzari",
+        "Moslem Habibi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14699",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "math.OC",
+        "q-fin.RM"
+      ]
+    },
+    "2611.14776": {
+      "title": "SlipStream: Enabling HBF for GPU Systems by Mitigating the Latency and SRAM Overheads",
+      "authors": [
+        "Anish Saxena",
+        "Hritvik Taneja",
+        "Christos Kozyrakis",
+        "Aamer Jaleel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14776",
+      "categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2611.16028": {
+      "title": "Scaling public input on AI policy with pluralistic agents",
+      "authors": [
+        "Jacy Reese Anthis",
+        "Ken Burke",
+        "David Madras",
+        "Crystal Qian",
+        "Meredith Ringel Morris",
+        "Logan Cross",
+        "Caroline Pantofaru",
+        "Utsav Prabhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16028",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.16060": {
+      "title": "REWEAVE: Online Learning for Workload-Adaptive HNSW Indexes",
+      "authors": [
+        "Minghao Li",
+        "Nick Koudas",
+        "Raghav Mittal"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16060",
+      "categories": [
+        "cs.DB",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2611.16148": {
+      "title": "Calibrated Early Termination with Bounded Optimality Gaps for Constrained Vector Search",
+      "authors": [
+        "Xinyu Zhang",
+        "Jingze Li",
+        "Baihua Zheng",
+        "Weiwei Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16148",
+      "categories": [
+        "cs.DB",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2611.17042": {
+      "title": "Infrastructure for Verifiable AI: Where Proof Costs Go and How Hardware Can Help",
+      "authors": [
+        "Yihan Xia",
+        "Wenxin Xu",
+        "Taotao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17042",
+      "categories": [
+        "cs.AR",
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2611.17294": {
+      "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
+      "authors": [
+        "Haozhe Wang",
+        "Lina Chen",
+        "Fanqi Wan",
+        "Qi Han",
+        "Yinmin Zhang",
+        "Zheng Ge",
+        "Daxin Jiang",
+        "Junchi Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17294",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.DC"
+      ]
+    },
+    "2611.17334": {
+      "title": "Unbundling Multimodal Vision Encoding",
+      "authors": [
+        "Ellis Brown",
+        "Chris Hoang",
+        "Shengyi Qian",
+        "Shang-Wen Li",
+        "Mike Lewis",
+        "Marjan Ghazvininejad",
+        "Luke Zettlemoyer",
+        "Lucas Beyer",
+        "Mengye Ren",
+        "Jakob Verbeek",
+        "Saining Xie",
+        "Hu Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17334",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.11306": {
+      "title": "ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping",
+      "authors": [
+        "Joseph Marvin Imperial",
+        "Daniel Slate",
+        "Noam Kolt"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11306",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.12305": {
+      "title": "HumanSightBench: A Benchmark for Human Visual Perception in MLLMs",
+      "authors": [
+        "Zixin Su",
+        "Yangguang Lin",
+        "Zegang Peng",
+        "Yuntong Sun",
+        "Xuanyi Wang",
+        "Jiahao Wang",
+        "Qiankai Xu",
+        "Bing Yuan",
+        "Jingjia Huang",
+        "Ruyang Liu",
+        "Yanxu Hu",
+        "Yufeng Zhou",
+        "Yi Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12305",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.13525": {
+      "title": "EJAI: Judgment-Preserving Civic AI for Data Center Environmental Justice",
+      "authors": [
+        "Evan Pačes-Wiles",
+        "Bryen Alvarez",
+        "Sara Gulabani",
+        "Akshara Kolipaka",
+        "Snehalkumar 'Neil' S. Gaikwad"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13525",
+      "categories": [
+        "cs.HC",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.14244": {
+      "title": "An AI Assistant for Automating Anti-Corruption Expertise of Draft Legislation Based on the TRACE Framework",
+      "authors": [
+        "Serhii Zabolotnii",
+        "Alina Tarasova"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14244",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.15161": {
+      "title": "CineMME: From Dialogue Grounding to Narrative Reasoning in Multimodal Video Understanding",
+      "authors": [
+        "Jin Liu",
+        "Dawei Du",
+        "Yexiang Liu",
+        "Sijie Zhu",
+        "Fan Chen",
+        "Junxian Duan",
+        "Huaibo Huang",
+        "Ran He",
+        "Longyin Wen",
+        "Zhenfang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15161",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.15195": {
+      "title": "A General Concept-based Decomposition for Vision-Language Embeddings",
+      "authors": [
+        "Simone Alberto Peirone",
+        "Ortal Senouf",
+        "Francesca Pistilli",
+        "Giuseppe Averta",
+        "Pascal Frossard"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15195",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.15448": {
+      "title": "Semantic Consistency of Vision Tokens: A Vision-Centric Perspective on Multimodal Large Language Models",
+      "authors": [
+        "Nikola Đukić",
+        "Tim Lebailly",
+        "Tinne Tuytelaars"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15448",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.16517": {
+      "title": "UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation",
+      "authors": [
+        "Jiancheng Pan",
+        "Yuzheng Liu",
+        "Hengyuan Cao",
+        "Qiyuan Zhang",
+        "Yangyan Li",
+        "Biao Gong",
+        "Zheng Zhang",
+        "Ka Long Cheng",
+        "Xinyang Wang",
+        "Yujun Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16517",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.12304": {
+      "title": "Evolving Infra: Agent-Adaptive LLM Serving at Scale",
+      "authors": [
+        "Hao Kang",
+        "Weili Xu",
+        "Ziyang Li",
+        "Zheng Du",
+        "Hanchen Li",
+        "Tian Xia",
+        "Song Bian",
+        "Tushar Krishna",
+        "Huizi Mao",
+        "Ion Stoica",
+        "Song Han"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12304",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.14904": {
+      "title": "SubGPU Pipelining: Intra-GPU Fine-Grained Spatial Parallelism for LLM Inference",
+      "authors": [
+        "Muralidhar Andoorveedu",
+        "Marius Juston",
+        "Tingkai Liu",
+        "Sanjay Patel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14904",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.16248": {
+      "title": "MegaOps: A Kernel Overlapping Framework with PyTorch-like Modularity and Megakernel Performance",
+      "authors": [
+        "Jinkun Lin",
+        "Byungsoo Oh",
+        "Rachee Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16248",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2611.15105": {
+      "title": "VecDBLens: An Evaluatology-Based Framework for Vector Database Diagnosis",
+      "authors": [
+        "Yutong Zhou",
+        "Guoxin Kang",
+        "Wenxin Zhou",
+        "Haoyu He",
+        "Yuedong Zhu",
+        "Lei Wang",
+        "Wanling Gao",
+        "Fanda Fan",
+        "Jianfeng Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15105",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.16495": {
+      "title": "Verifiable Settlement and Pricing for Local Energy Markets: Architecture and Deployment on Hyperledger Besu",
+      "authors": [
+        "Michele Fabi",
+        "Baptiste Leloup"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16495",
+      "categories": [
+        "cs.CR",
+        "cs.GT",
+        "q-fin.TR"
+      ]
+    },
+    "2611.14963": {
+      "title": "GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells",
+      "authors": [
+        "Anderson Uchôa",
+        "Jhefferson Souza",
+        "Emanuel Ávila",
+        "Gabriel Silva",
+        "Kevin Lira",
+        "Hui Sun",
+        "Nelson Araújo",
+        "Arthur Cordeiro",
+        "Rohit Gheyi",
+        "Wesley Assunção"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14963",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2611.15207": {
+      "title": "Pre-QED: Environment Specifications for Agentic Verification",
+      "authors": [
+        "Tristan Lim",
+        "Haoxin Tu",
+        "Mehtab Zafar",
+        "Zhengxiong Luo",
+        "Abhik Roychoudhury"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15207",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.15441": {
+      "title": "KernelMutate: Mutation-Guided Validation of Generated GPU Kernels",
+      "authors": [
+        "Ziyuan Li",
+        "Zihe Song",
+        "Shuxiao Xie",
+        "Mingfang Ji",
+        "Xiaofang Qi",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15441",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.15522": {
+      "title": "GHAgentCI: A Dataset of Coding-Agent Invocations in CI Workflow Histories",
+      "authors": [
+        "Daniel Ogenrwot",
+        "Jorge Gonzalo Delgado Cervantes",
+        "Woojoong Kim",
+        "John Businge"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15522",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.15596": {
+      "title": "Bug Finding With Agentic Symbolic Execution",
+      "authors": [
+        "George Granberry",
+        "Wolfgang Ahrendt",
+        "Andy Gordon",
+        "Moa Johansson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15596",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LO",
+        "cs.SC"
+      ]
+    },
+    "2611.16114": {
+      "title": "ADAPT: Agentic Diff-Aware Patch Testing for Pull Requests",
+      "authors": [
+        "Vahid Haratian",
+        "Atakan Akar",
+        "Eray Tüzün"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16114",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.17304": {
+      "title": "Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning",
+      "authors": [
+        "Gustavo Pinto"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17304",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.16488": {
+      "title": "Active Learning of Approximate LLM Ranking for Energy-Efficient Retrieval of Long Queries",
+      "authors": [
+        "Ohad Porat",
+        "Elad Yom-Tov"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16488",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.14846": {
+      "title": "Open Challenges and Opportunities in Human-Agent Systems",
+      "authors": [
+        "Reuth Mirsky",
+        "Sarath Sreedharan",
+        "Nitay Alon",
+        "Stefan Sarkadi",
+        "Munindar P. Singh",
+        "Liz Sonenberg",
+        "Peter Stone",
+        "Silvia Tulli",
+        "Stylianos Loukas Vasileiou",
+        "Shlomo Zilberstein"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14846",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.15017": {
+      "title": "Beyond Named Mechanisms: Economic Institutions as a Design Space for Artificial Agents",
+      "authors": [
+        "Nikolos Gurney",
+        "Fred Morstatter"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15017",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.GT",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2611.15515": {
+      "title": "Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture for Long-Lived Personal AI Agents",
+      "authors": [
+        "Jipu Su"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15515",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.16378": {
+      "title": "Evidence-Governed Adoption of Self-Generated Updates in Autonomous AI Agents",
+      "authors": [
+        "Subodh Lonkar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16378",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.14708": {
+      "title": "The Rebundling of Freelance Work in the AI Age",
+      "authors": [
+        "Caroline Chin",
+        "Shagun Kala",
+        "Nadav Kunievsky",
+        "Teng Liu",
+        "Alex Martin Richmond",
+        "Carl Shan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14708",
+      "categories": [
+        "econ.GN",
+        "cs.AI",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2611.16173": {
+      "title": "Between Niti and Nyaya: A Society-Centered Framework for AI Governance",
+      "authors": [
+        "Snehalkumar `Neil' S. Gaikwad",
+        "Punya Aragula",
+        "Shiva Kruthi Palpanoori",
+        "Pratik Patekar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16173",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.14882": {
+      "title": "Full-Duplex Communication for Pinching Antenna Systems",
+      "authors": [
+        "Shaokang Hu",
+        "Ruotong Zhao",
+        "Derrick Wing Kwan Ng",
+        "Jinhong Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14882",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.15054": {
+      "title": "Reduced-Complexity WMMSE Approach for Cell-Free Massive MIMO Systems With Finite-Capacity Fronthaul Links",
+      "authors": [
+        "Wonsik Yoo",
+        "Hoon Lee",
+        "Seok-Hwan Park"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15054",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.15285": {
+      "title": "Multi-Band Indoor MIMO Channel Measurements Across Sub-6 GHz, Mid-Band and mmWave: Comparing 2.55 GHz, 12.75 GHz and 25.5 GHz",
+      "authors": [
+        "Faruk Pasic",
+        "Florian Kiss",
+        "Florian Asperger",
+        "Diego Dupleich",
+        "Stefan Schwarz",
+        "Markus Rupp"
+      ],
+      "abs": "https://arxiv.org/abs/2611.15285",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.16305": {
+      "title": "Physics-Aware Transformer-Based Beamforming Optimization for Near-Field E-MIMO ISAC Systems",
+      "authors": [
+        "Mohsin Ali",
+        "Abdulahi Abiodun Badrudeen",
+        "Azharul Islam",
+        "Sunwoo Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16305",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.16643": {
+      "title": "Optimized Mirabbasi-Martin Pulse Shaping Filter for Higher-Order Modulation in Zak-OTFS",
+      "authors": [
+        "Naveed Bin Nazir",
+        "Ananthanarayanan Chockalingam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16643",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.16851": {
+      "title": "Asymptotic SINR Analysis of Linear Detectors in Uplink Massive NTN MIMO Transmissions",
+      "authors": [
+        "Xue Zhang",
+        "Abla Kammoun",
+        "Mohamed-Slim Alouini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.16851",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.17206": {
+      "title": "PACER: GPU Excursion Management for ML Workloads",
+      "authors": [
+        "Rutwik Jain",
+        "Nathaniel Morris",
+        "Yiwei Jiang",
+        "Shidhartha Das",
+        "Gary Kao",
+        "Indrani Paul",
+        "Shivaram Venkataraman",
+        "Srilatha Manne",
+        "Matthew D. Sinclair"
+      ],
+      "abs": "https://arxiv.org/abs/2611.17206",
+      "categories": [
+        "cs.DC"
+      ]
+    }
+  }
+}

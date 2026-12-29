@@ -1,0 +1,867 @@
+{
+  "date": "2026-10-20",
+  "paper_count": 1311,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,311 new papers, with concentrated work on vision-language models and visual evidence",
+  "executive_overview": "1,311 papers were announced across 50 primary categories, led by cs.LG (299), cs.CV (278) and cs.CL (173). The other concentrated groups today are robotic manipulation and human activity and LLM Agents and attack success rate. The closest match to the listed interests is “Can AI agents make law? Evaluating AI legal relevance and creativity”. 27 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Vision-language models and visual evidence",
+      "summary": "64 papers. Distinctive terms: vision-language models, visual evidence, multimodal, VLMs, MLLMs. Closest to the center of the group: A failure of Imagination: VLMs fail to use visual representations for text, but… (2610.25470): “We ask whether this alignment changes how language models represent text---especially on tasks where visualization would help, like geometry questions posed in words.” Hierarchical and Query-Aware Visual Token Pruning for High-Resolution LVLMs (2610.24102): “To address this, we propose a training-free, hierarchical token pruning framework that utilizes query guidance prior to executing any LLM blocks.”",
+      "paper_ids": [
+        "2610.25470",
+        "2610.24102",
+        "2610.25352",
+        "2610.25418",
+        "2610.26046",
+        "2610.25005"
+      ],
+      "size": 64
+    },
+    {
+      "name": "Robotic manipulation and human activity",
+      "summary": "48 papers. Distinctive terms: robotic manipulation, human activity, contact, dexterous, objects. Closest to the center of the group: HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation (2610.26765): “We introduce HandsOn, a composable simulation platform and benchmark for cross-embodiment dexterous manipulation.” ACTS: Learning Visuo-Tactile World Models from Human Physical Interaction (2610.24285): “We ask whether these dynamics can instead be learned from human physical interaction and transferred to a robot.”",
+      "paper_ids": [
+        "2610.26765",
+        "2610.24285",
+        "2610.24512",
+        "2610.26759",
+        "2610.26846",
+        "2610.23913"
+      ],
+      "size": 48
+    },
+    {
+      "name": "LLM Agents and attack success rate",
+      "summary": "61 papers. Distinctive terms: LLM Agents, attack success rate, prompt injection, AI systems, auditing. Closest to the center of the group: Accountable partial understanding: securing the epistemic attack surface of agentic… (2610.26799): “This paper characterizes the resulting epistemic attack surface and presents a taxonomy of four interacting attack categories, which target the interpretation of intent, the production and consumption of evidence, the scope of delegated authority, and the…” Don't Judge an Agent by Its Messages: Private-State Leakage under Passive Monitoring of… (2610.25032): “We ask what a passive audit can certify when the auditor knows the authorised sender and the exact observable law but has no trusted pairing of messages with the private states behind them.”",
+      "paper_ids": [
+        "2610.26799",
+        "2610.25032",
+        "2610.24048",
+        "2610.24052",
+        "2610.25241",
+        "2610.25372"
+      ],
+      "size": 61
+    },
+    {
+      "name": "Gaussian Splatting and novel-view synthesis",
+      "summary": "55 papers. Distinctive terms: Gaussian Splatting, novel-view synthesis, geometry, scene, reconstruction. Closest to the center of the group: GeoForward: Geometry-Guided Cross-View Alignment for Feedforward 3D Gaussian Splatting (2610.23895): “We propose a novel paradigm, Geometry-Conditioned Feedforward Reconstruction, in which metric geometry establishes cross-view correspondence before the 3D representation is formed, while learned visual features refine rather than discover this correspondence.” MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting… (2610.25345): “To address these issues, we present MCSplat, a multi-view consistent feed-forward Gaussian splatting framework for driving scenes.”",
+      "paper_ids": [
+        "2610.23895",
+        "2610.25345",
+        "2610.25517",
+        "2610.25681",
+        "2610.25395",
+        "2610.25887"
+      ],
+      "size": 55
+    },
+    {
+      "name": "Software engineering and generated program",
+      "summary": "42 papers. Distinctive terms: software engineering, generated program, Java, vulnerabilities, contract. Closest to the center of the group: Combining LLM and Dynamic Analysis for Universal Testing of Static Application Security… (2610.21309): “We present LLM4SAST, the first universal framework detecting faults in SAST tools using large language models and dynamic feedback.” Agentic Interpretation: Harness-Governed Evidence Construction for Software Agents (2610.23996): “We present Agentic Interpretation (AgInt), a framework for harness-governed evidence construction.”",
+      "paper_ids": [
+        "2610.21309",
+        "2610.23996",
+        "2610.24790",
+        "2610.25826",
+        "2610.25308",
+        "2610.26464"
+      ],
+      "size": 42
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.24661",
+      "title": "Can AI agents make law? Evaluating AI legal relevance and creativity",
+      "plain_english": "In this study, we analyse AI agents' ability to draft a hypothetical \"Constitution\" for a \"community of AI agents\". This study reveals a ceiling on AI creativity: the agents extend familiar legal ideas to new situations, but they do not work through what those situations would change.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,311 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.25548",
+      "title": "AI-Mediated Employee Voice and Performance: Disentangling Informational and Affective Pathways",
+      "plain_english": "We propose a randomized field intervention at a global strategy consulting firm, covering approximately 2,000 client-facing consultants, that varies the form of listening across three conditions -- no structured voice, human-led survey-based voice, and AI-enabled conversational voice -- and links weekly team survey data to longitudinal…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,311 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.24035",
+      "title": "TRACE: Governing AI-Assisted Research with Principles from Computer Science",
+      "plain_english": "We also introduce TRACE-OS, an operating system for AI-assisted research projects.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,311 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.26423",
+      "title": "Governing the Rule Space. Ruliology, Computational Irreducibility and Anticipatory Governance of Quantum Technologies",
+      "plain_english": "Taking this premise as its starting point, this article proposes to understand regulation as an exploration of the transformations that may occur.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,311 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.26036",
+      "title": "FinHopper: A Progressive Multi-Hop Benchmark for Complex Financial Agents with Step-wise Evaluation",
+      "plain_english": "We introduce FinHopper, a benchmark for complex financial agents with controlled reasoning depth from 1 to 6 hops, covering stocks, funds, and macroeconomic facts, with gold intermediate answers for process-level evaluation. Experiments with 20 LLM-agent configurations show that public search tools are necessary but insufficient: performance drops sharply as hop depth increases, the best model remains far below human experts, and process-aware scoring reveals partial reasoning progress hidden by final-answer-only…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,311 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.24033",
+      "title": "LLM Evolution in a Simple Simulated Market",
+      "plain_english": "We provide a concrete empirical example. Two market conditions select for opposite phenotypes: a market that rewards accuracy produces agents with high accuracy (94%) and high token use; a market that charges per token produces agents with low accuracy (10%) and low token use.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,311 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.25431",
+      "title": "MOSAIC: Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers",
+      "plain_english": "We present MOSAIC, a multi-objective neural architecture search that learns per-layer KV-cache budgets for any eviction method. Against EvolKV, MOSAIC explores a ~10^40 x larger search space with 4x fewer evaluations and 18% fewer GPU-hours per budget, and scores higher in 5 of 6 settings.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,311 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.24179",
+      "title": "KVCompass: A Discovery Plane for Internet-Scale Prefix Cache Sharing in LLM Serving",
+      "plain_english": "We show that this KV cache discovery problem is structurally harder than conventional object lookup. Evaluation shows that KVCompass achieves 1.3-14× lower P99 TTFT than the baselines, up to 3.7× lower P99 end-to-end latency, up to 4.7× the throughput, and a peak load factor within 2% of the Oracle floor.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 1,311 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.25709",
+      "one_liner": "We introduce causal humility as a governance framework for managing the relationship between epistemic uncertainty and causal authority."
+    },
+    {
+      "arxiv_id": "2610.25847",
+      "one_liner": "In this work, we propose ACE-Trader, an adversarial co-evolution trading framework."
+    },
+    {
+      "arxiv_id": "2610.26524",
+      "one_liner": "We investigate this question in a longitudinal paper-trading study with 80 participants."
+    },
+    {
+      "arxiv_id": "2610.24499",
+      "one_liner": "We present TideKV, an on-GPU cache-construction architecture using layer-major delayed eviction."
+    },
+    {
+      "arxiv_id": "2610.24782",
+      "one_liner": "In this paper, we argue from a legal perspective that AI rights are fully compatible with an off-switch."
+    },
+    {
+      "arxiv_id": "2610.24845",
+      "one_liner": "We introduce AgentSoV, a virtual-sensing framework that models MAS execution as a stochastic dynamic system through Stream of Variation (SoV)."
+    },
+    {
+      "arxiv_id": "2610.24289",
+      "one_liner": "We present the first measurement of the options agents that brokers and developers ship, scored by the safeguards they enforce and by the worst loss their documented order paths can reach."
+    },
+    {
+      "arxiv_id": "2610.25241",
+      "one_liner": "We evaluate 19 recent empirical studies across eight properties identified from threat models (such as strategic deception, situational awareness, and autonomous replication), assessing the quality of evidence across three dimensions…"
+    }
+  ],
+  "paper_index": {
+    "2610.23895": {
+      "title": "GeoForward: Geometry-Guided Cross-View Alignment for Feedforward 3D Gaussian Splatting",
+      "authors": [
+        "Yiming Shu",
+        "Peng Sun",
+        "Lang Zhang",
+        "Mingyue Feng",
+        "Yaonong Wang",
+        "Pei Liu",
+        "Chen Sun",
+        "Jun Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.23895",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.23913": {
+      "title": "UMI-WM: Interactive World Modeling for Bimanual Manipulation from Wrist Cameras",
+      "authors": [
+        "Jingxiang Guo",
+        "Haoyu Zhao",
+        "Xidong Zhang",
+        "Yuhang Zheng",
+        "Hao Wu",
+        "Chen Gao",
+        "Jianshu Zhou",
+        "Shuicheng Yan",
+        "Weihao Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.23913",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.24499": {
+      "title": "TideKV: Delayed KV Eviction via Layer-Wise Chunked Prefill for Memory-Efficient Long-Context LLM Inference",
+      "authors": [
+        "Yu Wang",
+        "Zhu Wang",
+        "Ning Hu",
+        "Yifan Guo",
+        "Xiu Ma",
+        "Bin Guo",
+        "Zhiwen Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24499",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2610.24661": {
+      "title": "Can AI agents make law? Evaluating AI legal relevance and creativity",
+      "authors": [
+        "Benjamin Ricaud",
+        "Artem Galushko"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24661",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2610.25241": {
+      "title": "Assessing the Empirical Evidence for Loss of Control from Agentic General-Purpose AI",
+      "authors": [
+        "Risto Uuk",
+        "Santeri Koivula",
+        "Lorenzo Pacchiardi",
+        "Rokas Gipiškis",
+        "Laura Caroli",
+        "Kamaria Horton"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25241",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.25431": {
+      "title": "MOSAIC: Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers",
+      "authors": [
+        "Sravanth Kodavanti",
+        "Manjunath Arveti"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25431",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2610.25847": {
+      "title": "ACE-Trader: Adversarial Co-Evolution for Generator-Critic Trading Systems",
+      "authors": [
+        "Chang Zhou",
+        "Jiarun Zhou",
+        "Xingtong Yu",
+        "Hong Cheng",
+        "Hui Zhang",
+        "Xinming Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25847",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.26036": {
+      "title": "FinHopper: A Progressive Multi-Hop Benchmark for Complex Financial Agents with Step-wise Evaluation",
+      "authors": [
+        "Yuxuan Wu",
+        "Miaopei Lin",
+        "Qiufang Ying",
+        "Lin Dan",
+        "Hao Zhao",
+        "Qirui Liu",
+        "Yuteng Shen",
+        "Shaohui Wu",
+        "Weihong Luo",
+        "Xiku Du",
+        "Xing Tang",
+        "Hao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26036",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.24033": {
+      "title": "LLM Evolution in a Simple Simulated Market",
+      "authors": [
+        "Charlie Pilgrim",
+        "Christopher Krupenye",
+        "Dora Biro",
+        "Richard P. Mann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24033",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL",
+        "q-bio.PE"
+      ]
+    },
+    "2610.24048": {
+      "title": "The Window Is in the Reasoning: When LLM Agents Decide to Follow Prompt Injections",
+      "authors": [
+        "Haoxuan Jia",
+        "Yang Liu",
+        "Bin Chong",
+        "Yingguang Yang",
+        "Yancheng Chen",
+        "Jiayu Liang",
+        "Qian Li",
+        "Hanning Lu",
+        "Kefu Xu",
+        "Hao Zheng",
+        "Chongyang Zhang",
+        "Yulin Huang",
+        "Jianshen Zhang",
+        "Yongzhi Qi",
+        "Yunuo Lin",
+        "Hao Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24048",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2610.25470": {
+      "title": "A failure of Imagination: VLMs fail to use visual representations for text, but self-distillation can help",
+      "authors": [
+        "Shashwat Singh",
+        "He He",
+        "Tal Linzen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25470",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2610.26423": {
+      "title": "Governing the Rule Space. Ruliology, Computational Irreducibility and Anticipatory Governance of Quantum Technologies",
+      "authors": [
+        "Antonio Felice Uricchio",
+        "Francesco Scagliola"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26423",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2610.24102": {
+      "title": "Hierarchical and Query-Aware Visual Token Pruning for High-Resolution LVLMs",
+      "authors": [
+        "Luther Wei",
+        "Ling Zou",
+        "Kang-Yang Huang",
+        "Yu-Syuan Xu",
+        "Wen-Huang Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24102",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.25005": {
+      "title": "ReTrace: Visual Backtracking for Efficient Multimodal Large Language Models",
+      "authors": [
+        "Guangzong Si",
+        "Dong Wang",
+        "Yifan Yu",
+        "Miao Liu",
+        "Panwang Pan",
+        "Wentao Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25005",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.25345": {
+      "title": "MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes",
+      "authors": [
+        "Yifei Wang",
+        "Wei Tian",
+        "Wenhua Bao",
+        "Jia Zhou",
+        "Hanshi Wang",
+        "Fudong Ge",
+        "Jianhua Wu",
+        "Shuai Yuan",
+        "Zhipeng Zhang",
+        "Xingliang Liu",
+        "Xianming Zeng",
+        "Jianyun Xu",
+        "Bingzhao Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25345",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.25352": {
+      "title": "Local Evidence, Global Failure: Diagnosing Speech-Vision Temporal Composition in Audio-Visual Language Models",
+      "authors": [
+        "Jaehong Myung",
+        "Seunghun Oh",
+        "Unsang Park"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25352",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.MM"
+      ]
+    },
+    "2610.25517": {
+      "title": "ReDT: Resolution-Decoupled Visual Geometry Transformer",
+      "authors": [
+        "Abteen Arab",
+        "Guile Wu",
+        "Dongfeng Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25517",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.25681": {
+      "title": "RxGS: Relightable Gaussian Stylization via BRDF Decomposition",
+      "authors": [
+        "Wanrong Hong",
+        "Liu Jiang",
+        "Mukesh Prasad",
+        "Jun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25681",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.25887": {
+      "title": "Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention",
+      "authors": [
+        "Lejia Ye",
+        "Bin Wu",
+        "Jingjing Gao",
+        "Yiyang Wu",
+        "Xiaohu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25887",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.26046": {
+      "title": "AVTime: Reinforcing Dense Audio-Visual Captions with Bidirectional Alignment",
+      "authors": [
+        "Mingyang Wu",
+        "Kaituo Feng",
+        "Bohao Li",
+        "Kaixiong Gong",
+        "Zihao Yin",
+        "Xiangyu Yue"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26046",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.24179": {
+      "title": "KVCompass: A Discovery Plane for Internet-Scale Prefix Cache Sharing in LLM Serving",
+      "authors": [
+        "Shiyi Ling",
+        "Fei Fang",
+        "Chen Qian"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24179",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.24285": {
+      "title": "ACTS: Learning Visuo-Tactile World Models from Human Physical Interaction",
+      "authors": [
+        "Yuxiang Ma",
+        "Weihan Xu",
+        "Pengfei Ye",
+        "Anna Mei",
+        "Yuxin Ray Song",
+        "Tingle Li",
+        "Haonan Chen",
+        "Edward H. Adelson"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24285",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.26759": {
+      "title": "Tactile In-Hand Object Rotation: A Comparative Study of Hand Morphology in Simulation and Hardware",
+      "authors": [
+        "Wenhao He",
+        "Max Yang",
+        "Chenghua Lu",
+        "Yijiong Lin",
+        "David A. W. Barton",
+        "Nathan F. Lepora"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26759",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.26765": {
+      "title": "HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation",
+      "authors": [
+        "Tianwei Luo",
+        "Yiming He",
+        "Hongjin Wu",
+        "Ting Pan",
+        "Debin Ren",
+        "Haorui Guo",
+        "Junlin Yang",
+        "Yuxin Zuo",
+        "Zhehao Kou",
+        "Kaisen Yang",
+        "Zhuoqun Lai",
+        "Yi Ding",
+        "Jiale Yu",
+        "Yuchen Zhang",
+        "Zijie Qiu",
+        "Haozhan Li",
+        "Ning Ding"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26765",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.26846": {
+      "title": "GPT-6 Astra Is a Native Visuo-Tactile Policy for Contact-Rich Manipulation",
+      "authors": [
+        "Chen Yang",
+        "Linzhe Shi",
+        "Hang Zhang",
+        "Mu Xu",
+        "Jiansheng Fan",
+        "Chen Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26846",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.21309": {
+      "title": "Combining LLM and Dynamic Analysis for Universal Testing of Static Application Security Testing Tools",
+      "authors": [
+        "Huaien Zhang",
+        "Yu Pei",
+        "Hao Chen",
+        "Shin Hwei Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.21309",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2610.24289": {
+      "title": "Unbounded Losses, Unchecked Inputs: Measuring the Safeguards of LLM Options-Trading Agents",
+      "authors": [
+        "Mengxiao Wang",
+        "Nitesh Saxena"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24289",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2610.25032": {
+      "title": "Don't Judge an Agent by Its Messages: Private-State Leakage under Passive Monitoring of Agent Communication",
+      "authors": [
+        "Daksh Pandey",
+        "Sayon Duttagupta",
+        "Xinhai Zou",
+        "Amit Singh Bhati"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25032",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.25372": {
+      "title": "SEAL: Towards Persistent Tool Poisoning Attack against LLM Agents via Prefix-Eliciting Trigger",
+      "authors": [
+        "Nanjun Zhou",
+        "Yiming Li",
+        "Yukun Chen",
+        "Ting Qiao",
+        "Enhao Huang",
+        "Zhan Qin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25372",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.26799": {
+      "title": "Accountable partial understanding: securing the epistemic attack surface of agentic systems",
+      "authors": [
+        "Josiah Dykstra"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26799",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.23996": {
+      "title": "Agentic Interpretation: Harness-Governed Evidence Construction for Software Agents",
+      "authors": [
+        "Yifeng He",
+        "Yanjun Wang",
+        "Siwei Cui",
+        "Aritra Sengupta",
+        "Murali Krishna Ramanathan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.23996",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.24790": {
+      "title": "When LLM-Generated Refactorings Ripple: An Empirical Study of Repository Adoption Readiness",
+      "authors": [
+        "Muhammad Waseem",
+        "Aakash Ahmad",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24790",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.25308": {
+      "title": "From Software History to Executable Regression Tasks: A System for Evaluating Software Agents",
+      "authors": [
+        "Ruikai Shi",
+        "Zhengran Zeng",
+        "Rui Xie",
+        "Shikun Zhang",
+        "Wei Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25308",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.25826": {
+      "title": "From Finding to Fixing: How Useful is Fault Localization for Agentic Program Repair?",
+      "authors": [
+        "Xinyu Shi",
+        "Zhou Yang",
+        "An Ran Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25826",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.26464": {
+      "title": "VerusEval: Evaluating LLM-Generated Verus Specifications Beyond Verifier Acceptance",
+      "authors": [
+        "Ding Wang",
+        "Chao Jiang",
+        "Dugang Liu",
+        "Zhiwu Xu",
+        "Cheng Wen",
+        "Zhong Ming",
+        "Yuwei Liu",
+        "Xinyi Wan",
+        "Lin Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26464",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.24845": {
+      "title": "AgentSoV: Virtual Sensing for LLM Multi-Agent Systems via Stream of Variation",
+      "authors": [
+        "Congjing Zhang",
+        "Siyuan Xu",
+        "Yunfei Bai",
+        "Ke Ren",
+        "Xiaoning Qian",
+        "Shuai Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24845",
+      "categories": [
+        "cs.MA",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.25548": {
+      "title": "AI-Mediated Employee Voice and Performance: Disentangling Informational and Affective Pathways",
+      "authors": [
+        "Thilo Tamme",
+        "Andrej Levin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25548",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2610.25709": {
+      "title": "Causal Humility: Governing the Authority of Fairness Claims Under Causal Uncertainty",
+      "authors": [
+        "Khadija Zanna",
+        "Rodrigo Ferreira",
+        "Frederick L. Oswald",
+        "Akane Sano"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25709",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2610.24512": {
+      "title": "ContactBench 1.0: A Benchmark for Everyday Contact-Rich Robotic Manipulation",
+      "authors": [
+        "Jingyi Xiang",
+        "Yixuan Wang",
+        "Jeannette Bohg",
+        "Wenzhen Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24512",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.24035": {
+      "title": "TRACE: Governing AI-Assisted Research with Principles from Computer Science",
+      "authors": [
+        "Amirhossein Zohrehvand",
+        "Aldona Kapacinskaite"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24035",
+      "categories": [
+        "econ.GN",
+        "cs.CY",
+        "cs.HC",
+        "q-fin.EC"
+      ]
+    },
+    "2610.25418": {
+      "title": "From Label Priors to Task Evidence: Efficient Long-Video Frame Selection via Bayesian GRPO",
+      "authors": [
+        "Shuochen Chang",
+        "Bingjie Gao",
+        "Qingyang Liu",
+        "Qianli Ma",
+        "Yibo Miao",
+        "Haonan Zhao",
+        "Zhaohe Liao",
+        "Xiaofeng Zhang",
+        "Jiangtong Li",
+        "Li Niu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25418",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.24052": {
+      "title": "Red-Teaming Multi-Agent Attacks for Loss-of-Control Risks",
+      "authors": [
+        "John Kitaoka",
+        "Thao Amelia Pham",
+        "Carlos Rafael Giudice",
+        "Jacob Merizian"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24052",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.24782": {
+      "title": "AI Rights with an Off-Switch: Rights-Balancing and Due Process Harmonize AI Rights with AI Safety",
+      "authors": [
+        "Heather Alexander",
+        "Jonathan Simon"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24782",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2610.26524": {
+      "title": "Beyond Behavioral Accuracy: Evaluating Individual-Level Fidelity in LLM Investor Simulation",
+      "authors": [
+        "Jiajie He",
+        "Xintong Chen",
+        "Wenjin Liu",
+        "Yuanhong Jiang",
+        "Keke Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26524",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.IR"
+      ]
+    },
+    "2610.25395": {
+      "title": "A 3D-Driven Framework for Moving-Camera Perspective-to-360° Video Generation",
+      "authors": [
+        "Michael Wakeham",
+        "Mrinmoy Kumar Das",
+        "Wenqi Wang",
+        "Ayush Tewari",
+        "Boqing Gong",
+        "Deepti Ghadiyaram"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25395",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

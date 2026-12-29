@@ -1,0 +1,875 @@
+{
+  "date": "2026-11-26",
+  "paper_count": 778,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "778 new papers, with concentrated work on Gaussian Splatting and pose estimation",
+  "executive_overview": "778 papers were announced across 49 primary categories, led by cs.CV (246), cs.LG (144) and cs.RO (93). The other concentrated groups today are mathematical reasoning and catastrophic forgetting and coding agents and SWE-bench Verified. The closest match to the listed interests is “How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and pose estimation",
+      "summary": "54 papers. Distinctive terms: Gaussian Splatting, pose estimation, camera, reconstruction, motion. Closest to the center of the group: Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface… (2611.33824): “To bridge this gap, we introduce ToysRUs, a high-quality dataset featuring diverse figurines captured by 4K Ultra High-Definition (UHD) monocular videos.” AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models (2611.34223): “We present AnyCam4D, which trains native 4D Gaussians on original footage by ray-based rasterization, preserving field of view and resolution at about the per-step cost of standard projection.”",
+      "paper_ids": [
+        "2611.33824",
+        "2611.34223",
+        "2611.34810",
+        "2611.34128",
+        "2611.34931",
+        "2611.34939"
+      ],
+      "size": 54
+    },
+    {
+      "name": "Mathematical reasoning and catastrophic forgetting",
+      "summary": "47 papers. Distinctive terms: mathematical reasoning, catastrophic forgetting, English, languages, linguistic. Closest to the center of the group: Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual… (2611.33307): “We evaluate 25 top-ranked open-weight decision models on 17 tasks in 14 languages, comparing each language with English on parallel items.” The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of… (2611.34823): “To test this, we present the Linguistic Knowledge Benchmark and the reproducible, largely automated pipeline that turns curriculum documents, teacher guides and pupil books into a vetted question set organised on a fixed grid of nine linguistic domains and…”",
+      "paper_ids": [
+        "2611.33307",
+        "2611.34823",
+        "2611.34016",
+        "2611.34831",
+        "2611.33428",
+        "2611.26809"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Coding agents and SWE-bench Verified",
+      "summary": "41 papers. Distinctive terms: coding agents, SWE-bench Verified, execution, agentic, tools. Closest to the center of the group: PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles (2611.33519): “We show that these failures persist.” AgentLens: Graph-guided Security Auditing for LLM-based Agents (2611.34380): “In this paper, we propose AgentLens, a systematic auditing framework for LLM-based agents.”",
+      "paper_ids": [
+        "2611.33519",
+        "2611.34380",
+        "2611.34377",
+        "2611.33893",
+        "2611.33605",
+        "2611.33739"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Action models and robot control",
+      "summary": "34 papers. Distinctive terms: action models, robot control, success, observations, video generators. Closest to the center of the group: Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model (2611.34435): “As video priors grow stronger, we ask how little adaptation is truly needed to bridge this gap.” G0.7: Scaling Up a Fast World Action Model with Long Context (2611.31822): “Building on Fast-WAM, which showed that video prediction shapes policy representations during training so that future frame synthesis can be skipped at deployment, we present G0.7, a generalist world action model scaled along two axes: extending the context…”",
+      "paper_ids": [
+        "2611.34435",
+        "2611.31822",
+        "2611.34302",
+        "2611.33914",
+        "2611.33917",
+        "2611.33710"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Generative AI and social",
+      "summary": "38 papers. Distinctive terms: Generative AI, social, collective, research, evidence. Closest to the center of the group: Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant… (2611.33327): “We study how users attribute minds using a minimal framework: a simulated user with an assigned characteristic chats with assistants that differ in social style (neutral, prosocial, or sycophantic) and memory.” The cost of being seen as AI in group bargaining (2611.34322): “We studied this in a repeated three-player majoritarian bargaining game with 2,234 participants.”",
+      "paper_ids": [
+        "2611.33327",
+        "2611.34322",
+        "2611.33690",
+        "2611.33851",
+        "2611.34709",
+        "2611.28854"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.34065",
+      "title": "How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs",
+      "plain_english": "This paper argues that the accurate picture is a taxonomy rather than a binary. Drawing on Indian evidence from business process outsourcing, manufacturing, MSMEs, sanitation, financial services, law, and software engineering, we show that every job in our sample has had to be reimagined, through task-level augmentation, task reallocation, or a genuinely new role built around…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 778 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.34322",
+      "title": "The cost of being seen as AI in group bargaining",
+      "plain_english": "We studied this in a repeated three-player majoritarian bargaining game with 2,234 participants. In mixed groups, players presented as AI received fewer points in opening offers, were included in fewer final agreements and earned about 18% less per round than those presented as Human.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 778 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.34120",
+      "title": "From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence",
+      "plain_english": "We present LEXI (Legal Extraction and Intelligence), a work-in-progress system that demonstrates how large language models can support this process from document ingestion to report preparation.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 778 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.34094",
+      "title": "Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities",
+      "plain_english": "Using a 27-item codebook spanning governance, integrity and assessment, data and legal issues, values, AI literacy, and a computing lens, we find that both sectors leave course-level decisions to instructors, although polytechnics more often prohibit use unless the instructor permits it (8 of 13 vs.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 778 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.34068",
+      "title": "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding",
+      "plain_english": "We give six open reasoning models of 4B to 14B parameters such landscapes, with win curves from eBay closing prices and from a simulated advertising market (AuctionNet), and score their bids on held-out auctions against an exact calculator. Finally, an audit that flags bids disagreeing with the trace's own numbers, and overrides them with the calculator's bid, raises the share of the calculator's lead recovered at 768 forced tokens from 42-85% to 84-100% on eBay under nested cross-validation, and the same reader settings transfer from…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 778 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.33652",
+      "title": "Self-supervised Clipped-objective Reinforcement Leaning Framework for Risk-aware Portfolio Management",
+      "plain_english": "This paper presents a Self-supervised Clipped-objective Portfolio management framework (SCP), which addresses these limitations through a two-phase architecture.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 778 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.33847",
+      "title": "Beyond Disclosure: Compositional Privacy Harm in AI Systems",
+      "plain_english": "We examine how legally cognisable privacy harm emerges across this full lifecycle rather than at any single one of these points.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #4 of 778 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.34858",
+      "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
+      "plain_english": "We ask whether fine-tuning the model to the decision objective can do better.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 778 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.34366",
+      "one_liner": "We introduce ConTra (Context That Travels), a reinforcement learning framework that trains lightweight language models to generate one concise prefix per chunk during index construction."
+    },
+    {
+      "arxiv_id": "2611.33201",
+      "one_liner": "SEC filings from 2017 to 2025, AI-related passage intensity increased 6.3-fold between 2017-2022 and 2023-2025, whereas corrected operational-disclosure intensity increased 3.3-fold."
+    },
+    {
+      "arxiv_id": "2611.33859",
+      "one_liner": "To address these challenges, we propose GPS, a data-driven framework for prefetcher selection that leverages comprehensive profiling and offline learning."
+    },
+    {
+      "arxiv_id": "2611.34222",
+      "one_liner": "Using Einstein's sketch of scientific discovery as a lens, we argue that AI has accelerated discovery far more than justification."
+    },
+    {
+      "arxiv_id": "2611.33192",
+      "one_liner": "In this work, we conduct a large-scale crowdsourcing study to understand and model the dynamics of collective diversity, quality, and effort in human-AI co-creation across two creative domains: Creative Hypothesis Generation and Creative…"
+    },
+    {
+      "arxiv_id": "2611.33254",
+      "one_liner": "In this paper, we present the first measurement study of online conflict over generative AI, from toxic discourse to anti-AI actions."
+    },
+    {
+      "arxiv_id": "2611.34750",
+      "one_liner": "We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end-effector keyposes per call, observes the result, and writes the next, while a motion planner…"
+    },
+    {
+      "arxiv_id": "2611.34383",
+      "one_liner": "Based on a workshop with academic infrastructure, research-support, education, and policy-adjacent stakeholders, this paper synthesizes current practices and open questions around institutionally governed LLM services for Dutch academia."
+    }
+  ],
+  "paper_index": {
+    "2611.33192": {
+      "title": "Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks",
+      "authors": [
+        "Manh Hung Nguyen",
+        "Chao Wen",
+        "Sebastian Tschiatschek",
+        "Adish Singla"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33192",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.33201": {
+      "title": "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives",
+      "authors": [
+        "Abdullah Karasan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33201",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.26809": {
+      "title": "Search From the Start: Search-Native Pretraining for Language Models",
+      "authors": [
+        "Kaustubh Ponkshe",
+        "Gyung Hyun Je",
+        "Stefan Taga",
+        "Colin Raffel",
+        "Martin Jaggi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.26809",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.33652": {
+      "title": "Self-supervised Clipped-objective Reinforcement Leaning Framework for Risk-aware Portfolio Management",
+      "authors": [
+        "Zongshen Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33652",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.34222": {
+      "title": "The Socratic PAUSE: safeguarding scientific judgement at AI speed",
+      "authors": [
+        "Abdulkadir Celik",
+        "Sir Bashir M. Al-Hashimi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34222",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2611.34858": {
+      "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
+      "authors": [
+        "Ashkan Golgoon",
+        "Giacomo Domeniconi",
+        "Samuel Atkins",
+        "Sergio Servantez",
+        "Zain Khandwala"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34858",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.28854": {
+      "title": "Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation",
+      "authors": [
+        "Pujun Zheng",
+        "Chengmu Wang",
+        "Wanying Ren",
+        "Jiacheng Yao",
+        "Peizhou Yu",
+        "Xiaoqian Zhang",
+        "Xiongyao Zha",
+        "Guoxiu He"
+      ],
+      "abs": "https://arxiv.org/abs/2611.28854",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2611.33307": {
+      "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+      "authors": [
+        "Mingzhe Du",
+        "Thong Thanh Nguyen",
+        "Nguyen Tran Cong Duy",
+        "See-Kiong Ng",
+        "Luu Anh Tuan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33307",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.33690": {
+      "title": "Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation",
+      "authors": [
+        "Afifah Kashif",
+        "Malak Sadek",
+        "Jin Huang",
+        "Hatice Gunes"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33690",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.34016": {
+      "title": "Evaluating Ukrainian Grammatical Competence in Language Models: Probability Versus Prompting",
+      "authors": [
+        "Dmytro Babarytskyi",
+        "Oleksandr Babarytskyi",
+        "Vadym Savanevych"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34016",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.34068": {
+      "title": "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding",
+      "authors": [
+        "Mahbod Khaleti",
+        "Seyed Reza Tavakoli",
+        "Baran Hoseini",
+        "Alireza Noori",
+        "Amir Amini",
+        "Koorosh Aslansefat",
+        "Marjan Alirezaie",
+        "Ali Habibnia"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34068",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2611.34120": {
+      "title": "From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence",
+      "authors": [
+        "Johannes R. Hübers",
+        "Daniel Uedelhoven",
+        "Manuela Bergau",
+        "Markus Beyer",
+        "Lars Weber",
+        "Tobias Riethmüller",
+        "Arkadiusz Rzepka",
+        "Tobias Schuh",
+        "Maximilian Glaß",
+        "Omer Faruk Aydin",
+        "Jens Henneberg",
+        "Thiago Bell Felix de Oliveira",
+        "Lars Hillebrand",
+        "Rafet Sifa"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34120",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.34823": {
+      "title": "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?",
+      "authors": [
+        "Maxime Lelièvre",
+        "Alasdair Mackintosh",
+        "Dominic Andrews",
+        "Tobias Murray",
+        "Moritz Boos",
+        "Oliver G. B. Garrod"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34823",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.34831": {
+      "title": "Repairing the Trustworthiness of Distilled Language Models",
+      "authors": [
+        "Kumar Shubham",
+        "Devendra Vyas",
+        "Vidushi Agarwal",
+        "Jayin Khanna",
+        "Prathosh AP"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34831",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.31822": {
+      "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
+      "authors": [
+        "Tianyuan Yuan",
+        "Baijun Ye",
+        "Shicheng Cao",
+        "Xing Nie",
+        "Xiaopeng Yu",
+        "Ke Dong",
+        "Zijie Zhao",
+        "Shenling Qiu",
+        "Yizhao Xu",
+        "Feiyang Xue",
+        "Haonan Liu",
+        "Haoyu Zhang",
+        "Haobo Jia",
+        "Zheng Liu",
+        "Bowen Zhang",
+        "Haodong Yang",
+        "Anqi Yang",
+        "Jiahui Niu",
+        "Yue Sun",
+        "Tailai Cheng",
+        "Jianpeng Yu",
+        "Yang Wen",
+        "Longhao Wei",
+        "Zibin Dong",
+        "Shiduo Zhang",
+        "Yicheng Liu",
+        "Hang Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31822",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.33824": {
+      "title": "Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction",
+      "authors": [
+        "Di Wu",
+        "Jeeeun Kim",
+        "Shu Kong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33824",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.33917": {
+      "title": "Event-WAM: Learning to Act with Event-Derived Futures",
+      "authors": [
+        "Jongseong Bae",
+        "Hyunwoo Kim",
+        "Yeongin Lee",
+        "Eubin So",
+        "Ha Young Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33917",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.34223": {
+      "title": "AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models",
+      "authors": [
+        "Sascha Kirch",
+        "Rafael Pagés",
+        "Jan Ondřej",
+        "Clara Pérez-Molina",
+        "Sergio Martin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34223",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.34435": {
+      "title": "Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model",
+      "authors": [
+        "Zanyi Wang",
+        "Xia Chen",
+        "Liu Liu",
+        "Xianglong Guo",
+        "Dengyang Jiang",
+        "Haodong Li",
+        "Tingyang Xiao",
+        "Wenhao Hu",
+        "Zhizhong Su"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34435",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.34750": {
+      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
+      "authors": [
+        "Xiang Li",
+        "Hongyu Zhou",
+        "Ya-Li Li",
+        "Tao Li",
+        "Rui Zhang",
+        "Junjie Lai",
+        "Weihua Zhang",
+        "Shengjin Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34750",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.34810": {
+      "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+      "authors": [
+        "Yuyang Yin",
+        "Chenjie Cao",
+        "Xuhui Zuo",
+        "Yuning Gong",
+        "Pengfei Wang",
+        "Junta Wu",
+        "Zhenwei Wang",
+        "Yao Zhao",
+        "Tengfei Wang",
+        "Yunchao Wei",
+        "Chunchao Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34810",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.34931": {
+      "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
+      "authors": [
+        "Agelos Kratimenos",
+        "Yile Hua",
+        "Kostas Daniilidis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34931",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.34939": {
+      "title": "A Mesh for Every Moment",
+      "authors": [
+        "Roy Or-El",
+        "Jeong Joon Park",
+        "Ira Kemelmacher-Shlizerman"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34939",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.33859": {
+      "title": "GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method",
+      "authors": [
+        "Buqing Xu",
+        "Mengming Li",
+        "Qijun Zhang",
+        "Ziyan Guo",
+        "Zhiyao Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33859",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.33739": {
+      "title": "RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
+      "authors": [
+        "Shengming Liu",
+        "Yunyi Gao",
+        "Xinyi Wang",
+        "Jianyong Sun",
+        "Shuai Wang",
+        "Yi Deng",
+        "Li Chenye",
+        "Mingcai Zhou",
+        "Sim Kuan Goh"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33739",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.33914": {
+      "title": "X-World: Transferring Video Priors to Cross-Embodiment Robot Control",
+      "authors": [
+        "Chun Gu",
+        "Xiaofei Wei",
+        "Yiming Chen",
+        "Juntong Zhang",
+        "Li Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33914",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.34302": {
+      "title": "Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics",
+      "authors": [
+        "Xuetao Li",
+        "Xuan Jiang",
+        "Chen Liu",
+        "Zhongrui Rao",
+        "Yu Ling",
+        "Hui Wang",
+        "Sheng Liu",
+        "Miao Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34302",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.33254": {
+      "title": "Anti-AI in the Wild: From Toxic Discourse to Action",
+      "authors": [
+        "Yage Zhang",
+        "Yukun Jiang",
+        "Ziqing Yang",
+        "Yihan Ma",
+        "Xinyue Shen",
+        "Yang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33254",
+      "categories": [
+        "cs.SI",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2611.33519": {
+      "title": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
+      "authors": [
+        "Keyan Guo",
+        "Rupam Patir",
+        "Haipeng Cai",
+        "Hongxin Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33519",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.34380": {
+      "title": "AgentLens: Graph-guided Security Auditing for LLM-based Agents",
+      "authors": [
+        "Peizhuo Lv",
+        "Tao Chen",
+        "Mengya Shi",
+        "Ziyu Lin",
+        "Yuxuan Chen",
+        "Ruigang Liang",
+        "Tianwei Zhang",
+        "Wei Dong",
+        "XiaoFeng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34380",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.34377": {
+      "title": "SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals in the IDE",
+      "authors": [
+        "Vahid Etemadi",
+        "Gregorio Robles"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34377",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.33893": {
+      "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
+      "authors": [
+        "Zhiheng Lyu",
+        "Chengyu Yin",
+        "Lingming Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33893",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2611.33847": {
+      "title": "Beyond Disclosure: Compositional Privacy Harm in AI Systems",
+      "authors": [
+        "Didhiti KC",
+        "Aritra Das",
+        "Bhavesh Neekhra",
+        "Debayan Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33847",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.33851": {
+      "title": "Language models call themselves AI but do not favor AI over people",
+      "authors": [
+        "Messi H. J. Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33851",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.34065": {
+      "title": "How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs",
+      "authors": [
+        "Balaraman Ravindran",
+        "V. S. Srividhya",
+        "K. S. Venkatraghavan",
+        "Gokul S Krishnan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34065",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.34094": {
+      "title": "Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities",
+      "authors": [
+        "Marco Ho",
+        "Michael Pin-Chuan Lin",
+        "Rishva Riteshkumar Amin",
+        "Daniel Chang",
+        "Jeeho Ryoo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34094",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.34322": {
+      "title": "The cost of being seen as AI in group bargaining",
+      "authors": [
+        "Tahmineh Godazgar",
+        "Nico Mutzner",
+        "Taha Yasseri"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34322",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.34383": {
+      "title": "Towards Democratized Academic LLM Hosting: Practical insights from needs, implementations, and governance across Dutch institutions",
+      "authors": [
+        "Azza Ahmed",
+        "Sreeparna Deb",
+        "Taylor Stone",
+        "Sven Warris",
+        "Aaron Ding",
+        "Joost Bengsch",
+        "Margriet Cox",
+        "Julio Alexandrino de Oliveira Filho",
+        "Alexandre Strube",
+        "Avishek Anand",
+        "Thomas Abeel",
+        "the Towards Democratized Academic LLM Hosting Workshop Consortium"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34383",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.34709": {
+      "title": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+      "authors": [
+        "Tingyu Dai",
+        "Xuanyou Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34709",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.33327": {
+      "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+      "authors": [
+        "Mingxi Yan",
+        "Vasudha Varadarajan",
+        "Qiaosi Wang",
+        "Qing Xiao",
+        "Hong Shen",
+        "Jodi Forlizzi",
+        "Maarten Sap"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33327",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.34366": {
+      "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
+      "authors": [
+        "Jiajun Hou",
+        "Jingbang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34366",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2611.33605": {
+      "title": "The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery",
+      "authors": [
+        "Boyang Ma",
+        "Jinku Li",
+        "Hao Wu",
+        "Sheng Gao",
+        "Man Zhou",
+        "Minghui Xu",
+        "Yue Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33605",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.34128": {
+      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "authors": [
+        "Shenxing Wei",
+        "Jinxi Li",
+        "Zihui Zhang",
+        "Ajay Kumar",
+        "Wei Wang",
+        "Bo Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.34128",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CG",
+        "cs.GR",
+        "cs.RO"
+      ]
+    },
+    "2611.33710": {
+      "title": "M^{2}-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models",
+      "authors": [
+        "Xiaopeng Zhang",
+        "Weiqi Yuan",
+        "Xin Zhu",
+        "Jiaxi Huang",
+        "Yueqi Hu",
+        "Yin Zhang",
+        "Jian Yao",
+        "Yanjie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33710",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.33428": {
+      "title": "When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions",
+      "authors": [
+        "Vahid Mohammadi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.33428",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    }
+  }
+}

@@ -1,0 +1,853 @@
+{
+  "date": "2026-09-24",
+  "paper_count": 622,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "622 new papers, with concentrated work on robotic manipulation and locomotion",
+  "executive_overview": "622 papers were announced across 44 primary categories, led by cs.LG (111), cs.CV (106) and cs.RO (89). The other concentrated groups today are multi-agent systems and control flow and channel state information and beam selection. The closest match to the listed interests is “Compliant with Local Controls, Collectively Discriminatory. A Governance Architecture for Multi-Agent AI in Regulated Finance”. 17 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and locomotion",
+      "summary": "36 papers. Distinctive terms: robotic manipulation, locomotion, motion, actuation, contact. Closest to the center of the group: Embodied Snap: Octopus-Inspired Distributed Reach-and-Attach with a Speed-Limited Soft Arm (2609.22926): “This paper proposes an embodied snap controller that separates slow servo-driven preloading from rapid elastic release, enabling a compliant arm to move beyond its direct tendon-driven speed limit.” AeRSoM: An Aerial Rigid-Soft Integrated Manipulator for Contact-Rich Manipulation (2609.28044): “To this end, this article presents an aerial rigid-soft integrated manipulator (AeRSoM) robot that realizes embodied compliance for aerial manipulation.”",
+      "paper_ids": [
+        "2609.22926",
+        "2609.28044",
+        "2609.27381",
+        "2609.28393",
+        "2609.26989",
+        "2609.26872"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Multi-agent systems and control flow",
+      "summary": "51 papers. Distinctive terms: multi-agent systems, control flow, repair, runtime, execution. Closest to the center of the group: From Agent Output to Authorized Transition (2609.28216): “This paper presents the Agile-V Assurance Spine, a cross-domain transition contract for software, firmware, and PCB engineering.” Bounded Loops: Pre-Run Spend Bounds, Proved Termination, and Verified Completion for… (2609.27871): “We state what an agent harness must guarantee, prove it, and build the instrument that measures whether a harness delivers it.”",
+      "paper_ids": [
+        "2609.28216",
+        "2609.27871",
+        "2609.27263",
+        "2609.27162",
+        "2609.28559",
+        "2609.26835"
+      ],
+      "size": 51
+    },
+    {
+      "name": "Channel state information and beam selection",
+      "summary": "27 papers. Distinctive terms: channel state information, beam selection, propagation, wireless, power. Closest to the center of the group: Analytical Framework of Radial Resolution for Near-Field Communications (2609.27733): “This capability is pivotal for emerging applications requiring precise spatial isolation, such as Space Division Multiple Access (SDMA), hierarchical localization and advanced sensing.” Benchmarking Curvature-Domain Signaling for Continuous-Aperture Wireless Communications… (2609.28353): “We prove the SVD upper-bound relation for the discretized phase-control tangent space, derive pairwise-error and perturbation bounds, and report capacity, retained modes, symbol error, robustness, quantization, sampling, regularization, conditioning and cost…”",
+      "paper_ids": [
+        "2609.27733",
+        "2609.28353",
+        "2609.28363",
+        "2609.27083",
+        "2609.27894",
+        "2609.26960"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Audio Understanding and automatic speech recognition",
+      "summary": "38 papers. Distinctive terms: Audio Understanding, automatic speech recognition, decoding, KV, Qwen2. Closest to the center of the group: Brain-to-Language Decoding: Paradigms, Signals, Methods, Evaluation, Practical Use and… (2609.27650): “This survey synthesises these developments across invasive and non-invasive measurements.” A Native-Reference Coordinate Geometry for L2 Pronunciation Deviation Using… (2609.28060): “We propose a native-reference coordinate geometry in which phone-class averages from native speech define a low-dimensional reference subspace, and L2 speech is evaluated by its distance to matching native phone-class coordinates.”",
+      "paper_ids": [
+        "2609.27650",
+        "2609.28060",
+        "2609.23462",
+        "2609.26780",
+        "2609.27980",
+        "2609.27205"
+      ],
+      "size": 38
+    },
+    {
+      "name": "Robot control and Vision-Language-Action Policies",
+      "summary": "29 papers. Distinctive terms: robot control, Vision-Language-Action Policies, manipulation, success, VLA. Closest to the center of the group: AWM-VLA: AlignedWorld Modeling for Efficient and Explainable Vision-Language-Action… (2609.27753): “We present AWM-VLA, a unified framework that embeds aligned world modeling directly inside a diffusion-transformer policy.” MemBodied: Recurrent Associative Memory for Vision-Language-Action Models (2609.28256): “We thus introduce MemBodied, a fixed-size episodic memory with two complementary components: an associative state that records interactions across policy calls and an episode anchor that preserves a compact representation of the initial scene as a reference.”",
+      "paper_ids": [
+        "2609.27753",
+        "2609.28256",
+        "2609.28429",
+        "2609.28431",
+        "2609.28314",
+        "2609.24124"
+      ],
+      "size": 29
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.27994",
+      "title": "Compliant with Local Controls, Collectively Discriminatory. A Governance Architecture for Multi-Agent AI in Regulated Finance",
+      "plain_english": "We propose ARIA as a finance-specific reference architecture and falsifiable research agenda for agent-population governance.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 622 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.27636",
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "plain_english": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 622 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.27213",
+      "title": "BoundaryMORPH: Budgeted Reranking via Active Set Selection for Diffuse Retrieval",
+      "plain_english": "To address this, we introduce BoundaryMORPH, a novel algorithm that allocates CE budget specifically for the LLM's context capacity k. We demonstrate that BoundaryMORPH achieves state-of-the-art set retrieval quality across multiple models and datasets with open-ended queries (+5.4 nCG@100 over the strongest baseline).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 622 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.28137",
+      "title": "\"We'll Fix It Later\": Education, AI, and the Deferral of Privacy in EdTech",
+      "plain_english": "We present a mixed-methods study combining 12 semi-structured interviews with EdTech professionals and a privacy policy audit of 48 platforms coded across five dimensions, with strong inter-rater reliability (mean Cohen's Kappa = 0.781). Thirty-three percent make no meaningful Artificial Intelligence (AI) disclosure despite visible AI features, and 73% provide only generic accountability and breach-response language.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 622 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.27937",
+      "title": "Trade-Size-Aware Dynamic Fees for Impermanent Loss Mitigation in AMMs",
+      "plain_english": "To address this limitation, we propose a novel fee formation framework built on three core innovations. Performance profile analysis confirms that ILT-enhanced algorithms dominate baseline counterparts across 60--75% of test scenarios.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 622 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.27746",
+      "title": "The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems",
+      "plain_english": "We present KVSET, an online analyzer that estimates the KV cache working set of LLM serving workloads. KVSET further determines the minimum cache capacity based on the maximum LRU depth among the prefix pages required to achieve the target hit rate.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 622 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.27753",
+      "title": "AWM-VLA: AlignedWorld Modeling for Efficient and Explainable Vision-Language-Action Policies",
+      "plain_english": "We present AWM-VLA, a unified framework that embeds aligned world modeling directly inside a diffusion-transformer policy. On RoboCasa and humanoid tabletop manipulation benchmarks, AWM-VLA outperforms prior VLA and world-model baselines by up to 21% in success rate, improves generalization to novel objects and instructions, and produces object-centric rationales that are preferred by human raters in 83 of cases.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 622 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.27688",
+      "title": "Test-Time Adaptation with Query-Dependent Residuals for Visual Document Retrieval",
+      "plain_english": "We introduce Q-REACT, a query-side test-time adaptation method that converts limited reranker feedback into reusable retrieval improvements. The results show that finite reranker feedback can be amortized across a query collection without retraining or rebuilding the retriever.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 622 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.27184",
+      "one_liner": "This study examines how scholars distribute such responsibility across 366 English-language titles and abstracts published between November 2022 and 14 August 2026."
+    },
+    {
+      "arxiv_id": "2609.27770",
+      "one_liner": "We then propose two retrieval strategies to filter out irrelevant context for LLM agents."
+    },
+    {
+      "arxiv_id": "2609.27824",
+      "one_liner": "We examined AI-related discourse on r/teenagers from January 2023 to July 2026 using validated keyword-based retrieval and a human-in-the-loop, LLM-assisted thematic analysis."
+    },
+    {
+      "arxiv_id": "2609.28416",
+      "one_liner": "We propose the Agent-Editing World Model (AEWM), which models how reasoning and actions shape future task progress rather than simulating tool responses."
+    },
+    {
+      "arxiv_id": "2609.27450",
+      "one_liner": "Building on this, we introduce BEE, an intervention-adaptive framework for real-world RL on a frozen VLA that lets the policy go BEyond Expert imitation."
+    },
+    {
+      "arxiv_id": "2609.26829",
+      "one_liner": "This survey classifies industrial AI accelerators into four architectural categories and compares their compute and memory organizations."
+    },
+    {
+      "arxiv_id": "2609.27764",
+      "one_liner": "We compare three regimes: learned abstract embeddings (Kernel PCA), preserved domain structure (tree-based ensembles), and neural network validation."
+    },
+    {
+      "arxiv_id": "2609.28161",
+      "one_liner": "We develop stage-specific offline evaluation methods to screen alternative choices efficiently, without requiring extensive real-robot policy evaluations for every possible combination."
+    }
+  ],
+  "paper_index": {
+    "2609.27770": {
+      "title": "Improving LLM-based Autonomous Web Agents with Filtering",
+      "authors": [
+        "Zhitong Guo",
+        "Jing Yu Koh",
+        "Ruiyu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27770",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.27753": {
+      "title": "AWM-VLA: AlignedWorld Modeling for Efficient and Explainable Vision-Language-Action Policies",
+      "authors": [
+        "An Lanji",
+        "Dawei Liu",
+        "Jin Li",
+        "Haoran Xu",
+        "Mei Chen",
+        "Yu Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27753",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.27824": {
+      "title": "\"AI Is Turning Too Human\": How Teenagers Experience and Negotiate AI in Everyday Life",
+      "authors": [
+        "Jianfeng Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27824",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.27871": {
+      "title": "Bounded Loops: Pre-Run Spend Bounds, Proved Termination, and Verified Completion for Agent Harnesses",
+      "authors": [
+        "Varun Pratap Bhardwaj",
+        "Garima Singh",
+        "Arun Pratap Bhardwaj"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27871",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.27894": {
+      "title": "Electromagnetic-Twin Channel Estimation: From Sparse Pilots to Persistent CSI",
+      "authors": [
+        "Tuo Wu",
+        "K. C. Ho"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27894",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.27764": {
+      "title": "Learning to Detect Symbolic Failure: Machine Learning and the Limits of Black-Scholes",
+      "authors": [
+        "Juli Huang",
+        "Jake Cheng",
+        "Rupert Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27764",
+      "categories": [
+        "cs.LG",
+        "cs.CE"
+      ]
+    },
+    "2609.27937": {
+      "title": "Trade-Size-Aware Dynamic Fees for Impermanent Loss Mitigation in AMMs",
+      "authors": [
+        "Anton Ledrov",
+        "Ignat Melnikov",
+        "Irina Lebedeva",
+        "Dmitrii Umnov",
+        "George Ovchinnikov",
+        "Yury Yanovich"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27937",
+      "categories": [
+        "cs.CE",
+        "cs.DC"
+      ]
+    },
+    "2609.26780": {
+      "title": "SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue",
+      "authors": [
+        "Haobo Zheng",
+        "Tan Tang",
+        "Yan Chen",
+        "Weijie Wang",
+        "Yingcai Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26780",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2609.26960": {
+      "title": "Untangling the Geometry and Speed for RF Sensing Spectrograms",
+      "authors": [
+        "Mert Torun",
+        "Darius Cuenca",
+        "Yasamin Mostofi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26960",
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ]
+    },
+    "2609.27980": {
+      "title": "Six Layers Less: Encoder Pruning for Whisper with Label-Free Recovery",
+      "authors": [
+        "Rasmus Aagaard",
+        "Nicki Skafte Detlefsen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27980",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.28416": {
+      "title": "Agent-Editing World Model: Rethinking World Modeling for LLM Agents",
+      "authors": [
+        "Shuang Sun",
+        "Guoxin Chen",
+        "Fanzhe Meng",
+        "Jia Deng",
+        "Huatong Song",
+        "Jinhao Jiang",
+        "Wayne Xin Zhao",
+        "Hongteng Xu",
+        "Ji-Rong Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28416",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.23462": {
+      "title": "Long-Tail Rebalancing for Non-Verbal Vocalization-Aware ASR: A Track 1 System for the NVVSpeech Challenge",
+      "authors": [
+        "Shangyue Jia",
+        "Jingru Ma",
+        "Yangzhuo Li",
+        "Daoping Luo",
+        "Bowen Tian",
+        "Hanchen Lu",
+        "Wenze Ren",
+        "Yunxiang Chen",
+        "Houdun Liu",
+        "Su Feng",
+        "Lei Xie",
+        "Liumeng Xue"
+      ],
+      "abs": "https://arxiv.org/abs/2609.23462",
+      "categories": [
+        "eess.AS",
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2609.27205": {
+      "title": "Phonemizing User-Generated Text: A Benchmark, Taxonomy, and Compositional Approach",
+      "authors": [
+        "MinJu Jeon",
+        "Younghan Park",
+        "Han Sung Park",
+        "Jong-Hwan Kim",
+        "Dong-Jin Kim",
+        "Hoyeon Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27205",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.28256": {
+      "title": "MemBodied: Recurrent Associative Memory for Vision-Language-Action Models",
+      "authors": [
+        "Tej Deep Pala",
+        "Navonil Majumder",
+        "Bryce Goh",
+        "Raphael Yee",
+        "Jianfei Yang",
+        "Liming Chen",
+        "Soujanya Poria"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28256",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2609.26829": {
+      "title": "Balancing Generality and Specialization: A Survey on AI Datacenter Hardware Architecture",
+      "authors": [
+        "Yufeng Gu",
+        "Jiazhen Wang",
+        "Reetuparna Das"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26829",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.27162": {
+      "title": "Agentic-IC3: Enabling Semantic Proof Search in IC3 Model Checking",
+      "authors": [
+        "Yu-Wei Fan",
+        "SooHyuk Cho",
+        "Aarti Gupta",
+        "Sharad Malik"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27162",
+      "categories": [
+        "cs.LO",
+        "cs.AR"
+      ]
+    },
+    "2609.27746": {
+      "title": "The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems",
+      "authors": [
+        "Luchang Li",
+        "Shuaishuai Wang",
+        "Zhao Ruan",
+        "Dongfang Li",
+        "Bozhao Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27746",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.22926": {
+      "title": "Embodied Snap: Octopus-Inspired Distributed Reach-and-Attach with a Speed-Limited Soft Arm",
+      "authors": [
+        "Linxin Hou",
+        "Zhihang Qin",
+        "Heyang Zou",
+        "Qirui Wu",
+        "Peiyi Wang",
+        "Muhammad Sunny Nazeer",
+        "Yongxin Guo",
+        "Cecilia Laschi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.22926",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.24124": {
+      "title": "ActiveArena: Benchmarking and Understanding Active Perception in Robotic Manipulation",
+      "authors": [
+        "Yibo Li",
+        "Enshen Zhou",
+        "Rui Chen",
+        "Yanjun Ding",
+        "Mengzhen Liu",
+        "Yi Han",
+        "Jiabo Zhan",
+        "Lipeng Wang",
+        "Shanghang Zhang",
+        "Lu Sheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.24124",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.26872": {
+      "title": "MSK-Bench: Benchmarking Full-Body Musculoskeletal Motor Control Across Tasks, Control Paradigms, and Physiological Metrics",
+      "authors": [
+        "Mengtao Ou",
+        "Zongzheng Zhang",
+        "Zhenghao Xiao",
+        "Yixuan Pan",
+        "Ziwen Zhuang",
+        "Hang Zhao",
+        "Hongyang Li",
+        "Yanan Sui",
+        "Libin Liu",
+        "Hao Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26872",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.26989": {
+      "title": "Spiderbot: An Open-Source Energy-Efficient Hexapod with Passive Gravity Compensation",
+      "authors": [
+        "Ritwik Sharma",
+        "Vimarsh Shah",
+        "Saransh Agrawal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26989",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.27381": {
+      "title": "CoPRE: Improving Sensitivity in Proprioceptive Contact Detection for Low-Cost Robot Arms",
+      "authors": [
+        "Yuxiao Zhu",
+        "Jinzhou Li",
+        "Yifei Dong",
+        "Muhammad Suhail",
+        "Chunyuan Yang",
+        "Xinyuan Luo",
+        "Haoyu Li",
+        "Boyuan Chen",
+        "Xianyi Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27381",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.27450": {
+      "title": "BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models",
+      "authors": [
+        "Weihui Zhao",
+        "Xiaohan Yan",
+        "Zunian Wan",
+        "Xuan Du",
+        "Zhaozhan Chi",
+        "Jianbo Mao",
+        "Ruipu Wu",
+        "Rushuai Yang",
+        "Houlin Li",
+        "Shukai Yang",
+        "Jing Wu",
+        "Yuxiang Yan",
+        "Yongcheng Liu",
+        "Chuankang Li",
+        "Guanghui Ren",
+        "Wei Shan",
+        "Maoqing Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27450",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.28044": {
+      "title": "AeRSoM: An Aerial Rigid-Soft Integrated Manipulator for Contact-Rich Manipulation",
+      "authors": [
+        "Jiacheng Liang",
+        "Hang Zhong",
+        "Yaonan Wang",
+        "Ge Chen",
+        "Zhixing Zhang",
+        "Bocheng Tian",
+        "Hui Zhang",
+        "Li Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28044",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28161": {
+      "title": "Dissecting Advantage-Guided Post-Training for Vision-Language-Action Policies",
+      "authors": [
+        "Jiahang Cao",
+        "Hanye Zhao",
+        "Hang Lai",
+        "Shenyu Zhang",
+        "Xiaoshen Han",
+        "Xinghang Li",
+        "Futeng Liu",
+        "Wanli Peng",
+        "Heyun Wang",
+        "Yunhong Wang",
+        "Jason Li",
+        "Yong Yu",
+        "Weinan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28161",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28314": {
+      "title": "TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning",
+      "authors": [
+        "Samrat Sahoo",
+        "Liang Ji",
+        "Tom Silver",
+        "Yixuan Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28314",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28393": {
+      "title": "PointCast: One World Model for Rigid, Articulated, and Deformable Object Manipulation",
+      "authors": [
+        "Hantao Ye",
+        "Ross Worobel",
+        "Zhuoli Xie",
+        "Mingen Li",
+        "Houjian Yu",
+        "Youngjin Hong",
+        "Changhyun Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28393",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.28431": {
+      "title": "LiMA: Bridging Long-term Imagination to Real-time Dexterous Manipulation via Asynchronous Diffusion",
+      "authors": [
+        "Ning Chen",
+        "Yankai Fu",
+        "Junkai Zhao",
+        "Qianpu Sun",
+        "Guocai Yao",
+        "Pengwei Wang",
+        "Zhongyuan Wang",
+        "Shanghang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28431",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.26835": {
+      "title": "Spec2COBOLRot: An Agentic-AI Degradation Loop for Realistic COBOL Corpus Generation",
+      "authors": [
+        "Jean-Baptiste Espinasse",
+        "Djamel Eddine Khelladi",
+        "Mathieu Acher"
+      ],
+      "abs": "https://arxiv.org/abs/2609.26835",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.27263": {
+      "title": "Specifying and Maintaining Agentic Workflows: An Empirical Study of GitHub Agentic Workflows",
+      "authors": [
+        "Jasem Khelifi",
+        "Issam Oukhay",
+        "Ali Ouni",
+        "Mohammed Sayagh",
+        "Mohamed Aymen Saied"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27263",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.28216": {
+      "title": "From Agent Output to Authorized Transition",
+      "authors": [
+        "Christopher Koch"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28216",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.27213": {
+      "title": "BoundaryMORPH: Budgeted Reranking via Active Set Selection for Diffuse Retrieval",
+      "authors": [
+        "Eylon Caplan",
+        "Shamik Roy",
+        "Shib Sankar Dasgupta",
+        "Yingfan Wang",
+        "Rashmi Gangadharaiah"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27213",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.27688": {
+      "title": "Test-Time Adaptation with Query-Dependent Residuals for Visual Document Retrieval",
+      "authors": [
+        "Zeliang Li",
+        "Xiaofen Xing",
+        "Kailing Guo",
+        "Xiangmin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27688",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.27994": {
+      "title": "Compliant with Local Controls, Collectively Discriminatory. A Governance Architecture for Multi-Agent AI in Regulated Finance",
+      "authors": [
+        "Jose Manuel de la Chica Rodriguez",
+        "Juan Manuel Vera Diaz",
+        "Pablo Delgado Romero"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27994",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2609.27184": {
+      "title": "Who Acts, Who Knows, Who Answers? A Corpus-Assisted Discourse Analysis of Agency, Epistemic Responsibility, and Accountability in Generative AI Higher Education Research",
+      "authors": [
+        "Biranchi Poudyal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27184",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.28137": {
+      "title": "\"We'll Fix It Later\": Education, AI, and the Deferral of Privacy in EdTech",
+      "authors": [
+        "Meghna Manoj Nair",
+        "Rachel Greenstadt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28137",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.27083": {
+      "title": "AI-Enabled Wireless Propagation Modeling and Radio Environment Maps for 5G Aerial Wireless Networks",
+      "authors": [
+        "Gautham Reddy",
+        "Kürşat Tekbıyık",
+        "Bryton Petersen",
+        "Antoine Lesage-Landry",
+        "Gunes Karabulut Kurt",
+        "Ismail Güvenç"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27083",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2609.27733": {
+      "title": "Analytical Framework of Radial Resolution for Near-Field Communications",
+      "authors": [
+        "Viviana Centritto",
+        "Sotiris Droulias",
+        "Angeliki Alexiou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27733",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.28353": {
+      "title": "Benchmarking Curvature-Domain Signaling for Continuous-Aperture Wireless Communications: Capacity, Robustness, Detection, and Conditioning Against Legacy Modal Bases",
+      "authors": [
+        "Yasser Al-Eryani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28353",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.28363": {
+      "title": "Curvature-Domain Wireless Communications: Gauge-Fixed Signal Spaces, Fredholm Capacity, and Differentiation-Limited Scaling for Continuous Apertures",
+      "authors": [
+        "Yasser Al Eryani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28363",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.27636": {
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "authors": [
+        "Walter Kurz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27636",
+      "categories": [
+        "q-fin.GN",
+        "cs.MA",
+        "q-fin.RM"
+      ]
+    },
+    "2609.28429": {
+      "title": "Watch, Recall, Act: Always-On Robots in Concurrent Embodied Streams",
+      "authors": [
+        "Ding Yi",
+        "Peiwen Sun",
+        "Chenchu Rong",
+        "Jianan Wang",
+        "Xili Dai",
+        "Xiangyu Yue",
+        "Xi Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28429",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.27650": {
+      "title": "Brain-to-Language Decoding: Paradigms, Signals, Methods, Evaluation, Practical Use and Beyond",
+      "authors": [
+        "Yiqian Yang",
+        "Yiqun Duan",
+        "Chenyu Liu",
+        "Yiqi Wang",
+        "Xinliang Zhou",
+        "Chin-Teng Lin",
+        "Yu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.27650",
+      "categories": [
+        "cs.CL",
+        "cs.HC",
+        "cs.NE"
+      ]
+    },
+    "2609.28060": {
+      "title": "A Native-Reference Coordinate Geometry for L2 Pronunciation Deviation Using Self-Supervised Speech Models",
+      "authors": [
+        "Tina Raissi",
+        "Nhan Phan",
+        "Mikko Kurimo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28060",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.28559": {
+      "title": "Who Is Behind the Harness? Verifying Model Identity in Coding Agents through Behavioral Fingerprinting",
+      "authors": [
+        "Chuyi Wang",
+        "Xiaohui Xie",
+        "Tongze Wang",
+        "Fangchen Luo",
+        "Yong Cui"
+      ],
+      "abs": "https://arxiv.org/abs/2609.28559",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    }
+  }
+}

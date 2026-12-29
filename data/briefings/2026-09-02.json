@@ -1,0 +1,885 @@
+{
+  "date": "2026-09-02",
+  "paper_count": 657,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "657 new papers, with concentrated work on diffusion models and image generation",
+  "executive_overview": "657 papers were announced across 47 primary categories, led by cs.CL (134), cs.CV (117) and cs.LG (106). The other concentrated groups today are autonomous driving and pose estimation and vision-language models and visual token pruning. The closest match to the listed interests is “A Mathematical Framework for Legacy, Governance, and Decision Integrity in Enterprise AI”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Diffusion models and image generation",
+      "summary": "51 papers. Distinctive terms: diffusion models, image generation, appearance, segmentation, typically. Closest to the center of the group: Advanced Pixel Diffusion Model with Guided Sparse Global Refinement (2609.00798): “To address these issues, we propose PixSGR, a novel Pixel diffusion framework with Sparse Global Refinement tailored for modeling the distribution of natural images directly in pixel space.” P-PatchDiff: Progressive Patch Diffusion Models for Low-light Image Enhancement (2609.01123): “To address these limitations, we propose P-PatchDiff, a scalable progressive patch diffusion framework for low-light image enhancement that dynamically adjusts patch size throughout the denoising process, enabling a gradual shift from local to global views.”",
+      "paper_ids": [
+        "2609.00798",
+        "2609.01123",
+        "2609.00956",
+        "2609.00984",
+        "2609.01516",
+        "2609.01146"
+      ],
+      "size": 51
+    },
+    {
+      "name": "Autonomous driving and pose estimation",
+      "summary": "43 papers. Distinctive terms: autonomous driving, pose estimation, scene, perception, reconstruction. Closest to the center of the group: Monocular Depth Estimation from a Single Image: Progress and Opportunities (2609.01172): “We then present common problem formulations and introduce the most widely used datasets, covering indoor, outdoor, and synthetic data.” Seeing the World and the Self from Egocentric Video (2609.01276): “We therefore propose RESELF (REconstructing the Scene and the sELF), a unified framework that couples deterministic metric geometry reconstruction with geometry-conditioned motion generation.”",
+      "paper_ids": [
+        "2609.01172",
+        "2609.01276",
+        "2609.01530",
+        "2609.01059",
+        "2609.00923",
+        "2609.00924"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Vision-language models and visual token pruning",
+      "summary": "43 papers. Distinctive terms: vision-language models, visual token pruning, multimodal, diagnostic, MLLMs. Closest to the center of the group: Visual Attention Faithfulness in Vision-Language Models is Heterogeneous (2609.00830): “We address this gap through causal perturbation analysis on current VLMs, evaluating both the comprehensiveness and sufficiency gap of attention-ranked visual tokens.” Slow to See, Slow to Suppress: Understanding the Effects of Modality in Context-Memory… (2609.00293): “We investigate how vision-language models (VLMs) handle context-memory conflicts; that is, situations in which the model is given information in context that differs from what was stored parametrically during training.”",
+      "paper_ids": [
+        "2609.00830",
+        "2609.00293",
+        "2609.01004",
+        "2609.00868",
+        "2609.01147",
+        "2608.26806"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Multilingual LLMs and forward pass",
+      "summary": "34 papers. Distinctive terms: Multilingual LLMs, forward pass, languages, probing, granularity. Closest to the center of the group: The Interlingua Hypothesis: LLMs Translate via a Latent Task-agnostic Feature Space (2609.00515): “Motivated by recent interpretability findings--namely, that LLMs use massively multilingual latent feature representations to perform language modeling--we propose the interlingua hypothesis.” Separating Syntax from Language: A Mechanistic Account of Translation in Multilingual LLMs (2609.01356): “In this work, we show that translation is even more modular than previously assumed and that the output language production in translation processes is actually further separable into a syntax and a surface language process.”",
+      "paper_ids": [
+        "2609.00515",
+        "2609.01356",
+        "2609.00329",
+        "2609.00155",
+        "2609.01341",
+        "2609.00565"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "25 papers. Distinctive terms: coding agents, software engineering, execution, harness, agentic. Closest to the center of the group: Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork (2609.00252): “Method: We conducted a conceptual analysis drawing predominantly on gray literature, including ASE vision and roadmap papers, practitioner reports, talks, and tooling, because peer-reviewed evidence and a shared academic-industrial vocabulary are not yet…” HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness? (2609.01437): “We introduce HarnessDev, a benchmark that shifts the unit of evaluation from task outputs to runnable infrastructure.”",
+      "paper_ids": [
+        "2609.00252",
+        "2609.01437",
+        "2609.01271",
+        "2609.00006",
+        "2609.01600",
+        "2609.00714"
+      ],
+      "size": 25
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.00572",
+      "title": "A Mathematical Framework for Legacy, Governance, and Decision Integrity in Enterprise AI",
+      "plain_english": "This paper develops a design-science framework for institutional legacy: the durable capacity of a decision system to continue producing beneficial, lawful, explainable, and adaptable outcomes after its original designers have stepped away.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 657 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.28632",
+      "title": "AutoScientist-Quant: Self-Evolving Coding Agents for Automatic Research in Quantitative Investment",
+      "plain_english": "We present AutoScientist-Quant, a self evolving search process that regards quantitative research as one budgeted search problem.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 657 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.01281",
+      "title": "EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent",
+      "plain_english": "We present EmbodiedSkills, a skill-based agent framework that augments frozen VLA policies with world action models for consequence-aware action selection. An additional CALVIN evaluation with the frozen FLOWER policy increases five-task-chain success from 77.10% to 77.90%.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 657 papers that day for Robotics.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.01275",
+      "title": "The Constitutional Coverage Trilemma in AI Governance",
+      "plain_english": "We ask whether the supply of frontier constitutional types covers human demand. The fix is sparse: a 2-vertex menu \\{e_{HON}, e_{AUT}\\} beats the full 23-archetype frontier by 47% on mean regret (CI [43%, 52%]); three vertex additions cut mean/worst-group regret by up to 81%/64%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 657 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.00677",
+      "title": "ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control",
+      "plain_english": "We present ADAPT, an end-to-end framework for interactive, text-conditioned humanoid whole-body control.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 657 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.00373",
+      "title": "Corporate Loyalty: Some AI Systems Differentially Downplay their Creators' Controversies",
+      "plain_english": "In this paper, we ask whether popular AI systems have a tendency to downplay the controversies associated with the companies that created them. We find strong evidence (p<10^-5) that models from xAI, DeepSeek, Anthropic, and OpenAI tend to discuss controversies from their respective companies in a differentially positive way compared to others.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 657 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.00548",
+      "title": "Time-Decayed Vector Search in the Rhythm of TANGO: Jointly Modeling Semantic Similarity and Temporal Freshness",
+      "plain_english": "In this paper, we formalize time-decayed vector search (TDVS), which incorporates continuous temporal decay into the search objective so that relevance is jointly determined by semantic similarity and temporal freshness. Extensive experiments show that TANGO achieves up to 3.5× higher query throughput and 4.05× faster index construction than state-of-the-art graph-based competitors.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 657 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.30084",
+      "title": "AMINA: The Inclusive and Accountable AI for Marginalized Immigrant Nonprofit Assistance",
+      "plain_english": "This paper reports a three-phase mixed-methods study with Iranian immigrant nonprofit practitioners: 27 semi-structured interviews, a co-design session, and 7 evaluation and feedback interviews on a prototyped AI assistant, AMINA.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 657 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.00731",
+      "one_liner": "We define AEAP and identify its core building blocks."
+    },
+    {
+      "arxiv_id": "2609.00250",
+      "one_liner": "We release CompanionSim: a simulation framework with 2,240 simulated human-chatbot conversations representing 16 chatbot behaviors across seven use cases."
+    },
+    {
+      "arxiv_id": "2609.01040",
+      "one_liner": "We introduce Causal Evidentiary Governance (CEG), a framework in which regulated institutions commit to a versioned directed acyclic graph (DAG) that partitions causal pathways into allowable and disallowed groups."
+    },
+    {
+      "arxiv_id": "2609.01316",
+      "one_liner": "We introduce MIDR (Multimodal Indexing for Document Retrieval), a training-free framework for enrichment-augmented indexing that shifts multimodal reasoning to index time."
+    },
+    {
+      "arxiv_id": "2609.00171",
+      "one_liner": "This paper provides a comprehensive review of XAI techniques in industrial cybersecurity, focusing on industrial SOC environments and operational security workflows."
+    },
+    {
+      "arxiv_id": "2609.01084",
+      "one_liner": "We co-design WIFiV-LPDDR, a wide-I/O LPDDR system for precision-tagged reads, BRQ-KV for a canonical low-rank-plus-INT8-residual prefix with query-dependent per-entry precision, and DAT-FFN for drift-mapped canonical replacement…"
+    },
+    {
+      "arxiv_id": "2609.00857",
+      "one_liner": "This article presents a hardware-software co-design framework that unifies distributed compute, memory, and communication into a seamless processing-communication fabric."
+    },
+    {
+      "arxiv_id": "2609.01518",
+      "one_liner": "We present a robot-local, runtime-editable behavior authoring and runtime system that addresses these challenges."
+    }
+  ],
+  "paper_index": {
+    "2609.00373": {
+      "title": "Corporate Loyalty: Some AI Systems Differentially Downplay their Creators' Controversies",
+      "authors": [
+        "Lennart Finke",
+        "Stephen Casper"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00373",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.00006": {
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "authors": [
+        "Paul Barbaste",
+        "Tristan Darrigol",
+        "Germain Vu",
+        "Tom Wiltberger"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00006",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2609.00155": {
+      "title": "Lingua Franca or Probing Artifact? Rethinking Latent Language in Multilingual LLMs",
+      "authors": [
+        "Deniz Bayazit",
+        "Badr AlKhamissi",
+        "Antoine Bosselut"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00155",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.00250": {
+      "title": "CompanionSim: Synthetic Data for Evaluating Anthropomorphism in Human-AI Relationships",
+      "authors": [
+        "Jacy Reese Anthis",
+        "Mark Díaz",
+        "Renee Shelby"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00250",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.00329": {
+      "title": "The Curse of Multilinguality in Lexical Normalization",
+      "authors": [
+        "Saman Rahbar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00329",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.28632": {
+      "title": "AutoScientist-Quant: Self-Evolving Coding Agents for Automatic Research in Quantitative Investment",
+      "authors": [
+        "Zongqian Li",
+        "Yaoyiran Li",
+        "Yaohui Guo",
+        "Ming Zhang",
+        "Nigel Collier",
+        "Eugene Ie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.28632",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.00731": {
+      "title": "Agentic Empirical Asset Pricing: Methodological Foundations",
+      "authors": [
+        "Yingjian Pan",
+        "Xiaowei Ding",
+        "Kay Giesecke"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00731",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-fin.ST"
+      ]
+    },
+    "2609.00868": {
+      "title": "The Visual Insensitivity Gap: Diagnosing When Vision-Language Models Fail to Use Visual Evidence",
+      "authors": [
+        "Genpei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00868",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.01004": {
+      "title": "SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models",
+      "authors": [
+        "Shiyu Li",
+        "Zi-Yuan Hu",
+        "Shijia Huang",
+        "Yanyang Li",
+        "Yiwu Zhong",
+        "Liwei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01004",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.01316": {
+      "title": "MIDR: Enrichment-Augmented Indexing for Multimodal Document Retrieval",
+      "authors": [
+        "Debanjan Mahata",
+        "Atharva Tendle",
+        "Daniel Preotiuc-Pietro",
+        "Yong Zhuang",
+        "Ozan Irsoy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01316",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.00293": {
+      "title": "Slow to See, Slow to Suppress: Understanding the Effects of Modality in Context-Memory Conflicts",
+      "authors": [
+        "Athulith Paraselli",
+        "Etha Tianze Hua",
+        "Ellie Pavlick"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00293",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.00515": {
+      "title": "The Interlingua Hypothesis: LLMs Translate via a Latent Task-agnostic Feature Space",
+      "authors": [
+        "Jacob Brinton",
+        "Jannik Brinkmann",
+        "Mark Crovella",
+        "Aaron Mueller"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00515",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.00565": {
+      "title": "Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs",
+      "authors": [
+        "Jingshen Zhang",
+        "Shaoyang Xu",
+        "Wenxuan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00565",
+      "categories": [
+        "cs.SI",
+        "cs.CL"
+      ]
+    },
+    "2609.00714": {
+      "title": "ChatDev 2.0: A No-Code Multi-Agent Platform for Developing Everything",
+      "authors": [
+        "Yufan Dang",
+        "Shu Yao",
+        "Bowen Lai",
+        "Chenting Xu",
+        "Ruijie Shi",
+        "Wai-Shing Leung",
+        "Huatao Li",
+        "Chen Qian",
+        "Zhiyuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00714",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2609.01147": {
+      "title": "On the Design Fundamentals of Pixel Text Representation Learning",
+      "authors": [
+        "Chaohao Yuan",
+        "Ruifeng Yuan",
+        "Zhuoxu Huang",
+        "Yu Rong",
+        "Hong Cheng",
+        "Hou Pong Chan",
+        "Chenghao Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01147",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2609.01341": {
+      "title": "Probing Factual Knowledge Transfer with Training Data Interventions",
+      "authors": [
+        "Romina Oji",
+        "Marc Braun",
+        "Marcel Bollmann",
+        "Marco Kuhlmann",
+        "Jenny Kunz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01341",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.01356": {
+      "title": "Separating Syntax from Language: A Mechanistic Account of Translation in Multilingual LLMs",
+      "authors": [
+        "Mikhail Sonkin",
+        "Tanja Baeumel",
+        "Daniil Gurgurov",
+        "Josef van Genabith",
+        "Simon Ostermann"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01356",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.01437": {
+      "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+      "authors": [
+        "Yuhao Wu",
+        "Jingyuan Zhang",
+        "Jiajun Shi",
+        "Xinping Lei",
+        "Qingshui Gu",
+        "Yuxuan Zhang",
+        "Zexuan Wang",
+        "Chen He",
+        "Chen Huang",
+        "Maojia Song",
+        "Zhiyuan Zeng",
+        "Shaowen Wang",
+        "Jinkai Liu",
+        "Yunfeng Shi",
+        "Jiaheng Liu",
+        "Shen Yan",
+        "Wenhao Huang",
+        "Ge Zhang",
+        "Wenxuan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01437",
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ]
+    },
+    "2609.01600": {
+      "title": "CordisBench: Can Language Models Reason About Component Lifecycles in Dynamic Agent Harnesses?",
+      "authors": [
+        "Damien Sileo",
+        "Dimitri Kachler"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01600",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.26806": {
+      "title": "Multi-Image Visual Token Pruning in Large Visual Language Models",
+      "authors": [
+        "Rongyang Zhang",
+        "Chengqiang Lu",
+        "Cong Li",
+        "Hongchao Gu",
+        "Tingjia Shen",
+        "Xuyang Zhi",
+        "Qimeng Wang",
+        "Yan Gao",
+        "Yi Wu",
+        "Yao Hu",
+        "Hao Wang",
+        "Enhong Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26806",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.00798": {
+      "title": "Advanced Pixel Diffusion Model with Guided Sparse Global Refinement",
+      "authors": [
+        "Weiyi You",
+        "Jinhua Zhang",
+        "Xingyu Zhou",
+        "Wei Long",
+        "Junyu Lou",
+        "Shuhang Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00798",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.00830": {
+      "title": "Visual Attention Faithfulness in Vision-Language Models is Heterogeneous",
+      "authors": [
+        "Xurui Song",
+        "Weishi Wang",
+        "Zhongqi Yue",
+        "Kuluhan Binici",
+        "Tao Bai",
+        "Hongxin Shao",
+        "Daniel Dahlmeier",
+        "Jun Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00830",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.00923": {
+      "title": "On-the-Fly3R: Towards Robust Online 3D Reconstruction with Feed-Forward 3R Models for Large-Scale UAV Scenarios",
+      "authors": [
+        "Zhe Shen",
+        "Liyuan Lou",
+        "Yifei Yu",
+        "Guanbo Wang",
+        "Quanjian Ji",
+        "Xin Wang",
+        "Zongqian Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00923",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.00924": {
+      "title": "Beyond the Image Plane: World-Grounded Queries for Multi-Object Tracking",
+      "authors": [
+        "Orcun Cetintas",
+        "Guillem Brasó",
+        "Tim Meinhardt",
+        "Laura Leal-Taixé"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00924",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.00956": {
+      "title": "PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance",
+      "authors": [
+        "Waikit Xiu",
+        "Qiang Lu",
+        "Junbiao Chen",
+        "Xiying Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00956",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.00984": {
+      "title": "Semi-Supervised Virtual Staining via Morphology Preservation and Histopathological Realism Constraints",
+      "authors": [
+        "Baoshun Wang",
+        "Weiping Lin",
+        "Linwu Wang",
+        "Yihuang Hu",
+        "Baptiste Magnier",
+        "Liansheng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00984",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.01123": {
+      "title": "P-PatchDiff: Progressive Patch Diffusion Models for Low-light Image Enhancement",
+      "authors": [
+        "Ruoyu Guo",
+        "Haonan Zhong",
+        "Maurice Pagnucco",
+        "Yang Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01123",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01146": {
+      "title": "StainPresetNet: Stain Preset Network for Fast Multi-to-Multi Stain Normalization",
+      "authors": [
+        "Hongtao Kang",
+        "Die Luo",
+        "Li Chen",
+        "Jing Cai",
+        "Junbo Hu",
+        "Xiuli Liu",
+        "Shenghua Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01146",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.01172": {
+      "title": "Monocular Depth Estimation from a Single Image: Progress and Opportunities",
+      "authors": [
+        "Muxin Liu",
+        "Xiaoyang Lyu",
+        "Yang-Tian Sun",
+        "Yi-Hua Huang",
+        "Ziyi Yang",
+        "Peng Dai",
+        "Xiaojuan Qi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01172",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01276": {
+      "title": "Seeing the World and the Self from Egocentric Video",
+      "authors": [
+        "Kai Guan",
+        "Minchao Jiang",
+        "Ruichen WangLi",
+        "Wentao Zhu",
+        "Lei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01276",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01516": {
+      "title": "DualDiff3D: Dual Structure-Appearance Diffusion Priors for Reliability-Enhanced 3D Gaussian Splatting",
+      "authors": [
+        "Qian Wang",
+        "Yu Wang",
+        "Weiqi Li",
+        "Xinhua Cheng",
+        "Xiandong Meng",
+        "Ronggang Wang",
+        "Jian Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01516",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.01530": {
+      "title": "Revisiting Cross-View Completion: Self-Supervised Pre-Training via Reconstruction Error Comparison",
+      "authors": [
+        "Thibaut Loiseau",
+        "Guillaume Bourmaud",
+        "Vincent Lepetit"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01530",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.00857": {
+      "title": "LLM Inference on IMC-NoC Architecture with Balanced Dataflow and Fine-Grained Parallelism",
+      "authors": [
+        "Yimin Wang",
+        "Yue Jiet Chong",
+        "Xuanyao Fong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00857",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.01084": {
+      "title": "Hardware Acceleration of Block-Diffusion LLM for Edge Devices",
+      "authors": [
+        "Wei-Hsing Huang",
+        "Kiseok Lee",
+        "Ming-Yen Lee",
+        "Weiyu Sun",
+        "Cheng-Jhih Shih",
+        "Gayatri Tanksali",
+        "Arpit Khandelwal",
+        "Pin-Jun Chen",
+        "Yingyan Celine Lin",
+        "Shimeng Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01084",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.00548": {
+      "title": "Time-Decayed Vector Search in the Rhythm of TANGO: Jointly Modeling Semantic Similarity and Temporal Freshness",
+      "authors": [
+        "Jiuqi Wei",
+        "Qiyao Luo",
+        "Quanqing Xu",
+        "Chuanhui Yang",
+        "Themis Palpanas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00548",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.00677": {
+      "title": "ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control",
+      "authors": [
+        "Yan Wu",
+        "Chenhao Li",
+        "Kaifeng Zhao",
+        "Gen Li",
+        "Marco Hutter",
+        "Siyu Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00677",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.01518": {
+      "title": "A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots",
+      "authors": [
+        "Duncan Calvert",
+        "Luigi Penco",
+        "Dexton Anderson",
+        "Tomasz Bialek",
+        "Arghya Chatterjee",
+        "Beomyeong Park",
+        "Robert Griffin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01518",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.00171": {
+      "title": "Explainable Artificial Intelligence for Industrial Cybersecurity: A Review of Methods, Operational Integration, and Research Challenges",
+      "authors": [
+        "Amr S. Mohamed",
+        "Charlotte Fritz",
+        "Ahmad Mohammad Saber",
+        "Yiqun Ma",
+        "Ratinder Kaur",
+        "Mohammed Al-Darwbi",
+        "Daniela Friedrich",
+        "Deepa Kundur"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00171",
+      "categories": [
+        "cs.CR",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.00252": {
+      "title": "Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork",
+      "authors": [
+        "Jessica Diaz",
+        "Joaquin Gayoso",
+        "Andrea Cimminio",
+        "Jorge Perez"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00252",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.30084": {
+      "title": "AMINA: The Inclusive and Accountable AI for Marginalized Immigrant Nonprofit Assistance",
+      "authors": [
+        "Maryam Mokhberi",
+        "Dipto Das",
+        "Syed Ishtiaque Ahmed"
+      ],
+      "abs": "https://arxiv.org/abs/2608.30084",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.00572": {
+      "title": "A Mathematical Framework for Legacy, Governance, and Decision Integrity in Enterprise AI",
+      "authors": [
+        "Shorab Sarker"
+      ],
+      "abs": "https://arxiv.org/abs/2609.00572",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.01040": {
+      "title": "Causal Evidentiary Governance for High-Risk Machine Learning Systems",
+      "authors": [
+        "Samah Kareem",
+        "Barış Çeliktaş"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01040",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.01281": {
+      "title": "EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent",
+      "authors": [
+        "Wei Wang",
+        "Wenqiao Zhang",
+        "Yutong Lin",
+        "Yuqian Yuan",
+        "Tianwei Lin",
+        "Jinhao Mao",
+        "Zhenxuan Fan",
+        "Mingjian Gao",
+        "Yang Dai",
+        "Wentong Li",
+        "Zheqi Lv",
+        "Zheng Dong",
+        "Yingjie Niu",
+        "Jiaqi Zhu",
+        "Jun Xiao",
+        "Chao Li",
+        "Yueting Zhuang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01281",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.01271": {
+      "title": "Choosing Coding-Agent Benchmarks for Practice: Lessons from Task Demands and Agent Behaviour",
+      "authors": [
+        "Radin Shayanfar",
+        "Keheliya Gallaba",
+        "Ahmed E. Hassan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01271",
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ]
+    },
+    "2609.01275": {
+      "title": "The Constitutional Coverage Trilemma in AI Governance",
+      "authors": [
+        "Natalija Mitic",
+        "Soona Sedahmed A. O.",
+        "Mamadou Selly Ly",
+        "Moustapha Cisse"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01275",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2609.01059": {
+      "title": "Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models",
+      "authors": [
+        "Jiayu Ding",
+        "Zhuodong Liu",
+        "Lei Zhang",
+        "Manyu Xiong",
+        "Hongbo Jin",
+        "Haoran Tang",
+        "Hongbo Zhang",
+        "Changen Zhu",
+        "Wenbo Xing"
+      ],
+      "abs": "https://arxiv.org/abs/2609.01059",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "date": "2026-11-19",
+  "paper_count": 731,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "731 new papers, with concentrated work on multi-agent systems and software engineering",
+  "executive_overview": "731 papers were announced across 44 primary categories, led by cs.CV (187), cs.LG (118) and cs.RO (79). The other concentrated groups today are coding agents and literature review and Vision-Language-Action Models and VLA policies. The closest match to the listed interests is “Vibe-Trading: Towards Agent-Native Trading”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Multi-agent systems and software engineering",
+      "summary": "39 papers. Distinctive terms: multi-agent systems, software engineering, execution, LLM-based, behavior. Closest to the center of the group: Agent-Native Applications: A New Application Paradigm (2611.23243): “We therefore propose an architectural model that represents the application as a portable graph of agents, tools, data sources, and human-in-the-loop (HITL) checkpoints, and encodes the application's permitted behavior as a behavioral envelope within a…” Securing and Auditing Long-Horizon LLM Agents: State-Transfer Auditing and Controls in… (2611.23346): “We present a state-transfer audit architecture for the agent harness.”",
+      "paper_ids": [
+        "2611.23243",
+        "2611.23346",
+        "2611.23281",
+        "2611.23260",
+        "2611.23234",
+        "2611.23507"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Coding agents and literature review",
+      "summary": "34 papers. Distinctive terms: coding agents, literature review, tests, checks, dependency. Closest to the center of the group: Checking Retry Transparency in Agent Tools (2611.23307): “We study how to test the recovery guarantee behind an agent tool's local idempotence claim.” Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown (2611.23287): “We propose reporting each comparison as decided or open.”",
+      "paper_ids": [
+        "2611.23307",
+        "2611.23287",
+        "2611.23299",
+        "2611.23275",
+        "2611.23267",
+        "2611.23715"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Vision-Language-Action Models and VLA policies",
+      "summary": "30 papers. Distinctive terms: Vision-Language-Action Models, VLA policies, scene, success, planning. Closest to the center of the group: Homeward: No Place Like the Training View (2611.24455): “We present Homeward, a training-free, plug-and-play observation adapter that canonicalizes observations from an uncalibrated deployment camera back into the training view for frozen VLA policies.” Z-sight: Unifying Vision-Language-Action and Latent World Modeling (2611.24940): “We introduce Z-sight, a unified robot foundation model that couples vision-language-action (VLA) and generative latent world modeling.”",
+      "paper_ids": [
+        "2611.24455",
+        "2611.24940",
+        "2611.24360",
+        "2611.24192",
+        "2611.24247",
+        "2611.23843"
+      ],
+      "size": 30
+    },
+    {
+      "name": "Gradient descent and broad class",
+      "summary": "37 papers. Distinctive terms: gradient descent, broad class, optimal, stochastic, linear. Closest to the center of the group: Taming the Tails of Stochastic Gradient Descent in the Interpolation Regime (2611.24562): “In this paper, we study stochastic gradient descent in the smooth interpolation regime, where the population objective shares a common minimizer with the sample losses.” A Systematic Analysis of a Small Optimal Subspace for Physics-Informed Neural Networks… (2611.23773): “We argue this failure is structural: the directions of highest curvature are not, in general, the directions along which training moves.”",
+      "paper_ids": [
+        "2611.24562",
+        "2611.23773",
+        "2611.23979",
+        "2611.24151",
+        "2611.24325",
+        "2611.24272"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Gaussian Splatting and image restoration",
+      "summary": "40 papers. Distinctive terms: Gaussian Splatting, image restoration, reconstruction, textures, super-resolution. Closest to the center of the group: Gaussian Primitive Fusion for Any-Resolution Multimodal Images (2611.24164): “To address this problem, we propose Gaussian Primitive Fusion (GPF), which reformulates heterogeneous-resolution fusion in a shared continuous Gaussian space.” UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation (2611.24941): “We present UltraTex, a cascaded multi-view framework that moves beyond appearance matching by integrating physical knowledge into multi-view diffusion-based PBR generation.”",
+      "paper_ids": [
+        "2611.24164",
+        "2611.24941",
+        "2611.24404",
+        "2611.22699",
+        "2611.23450",
+        "2611.24212"
+      ],
+      "size": 40
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.24845",
+      "title": "Vibe-Trading: Towards Agent-Native Trading",
+      "plain_english": "We present Vibe-Trading, a comprehensive agent-native trading framework and all-in-one workspace for building, evaluating, and evolving agents for financial trading.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 731 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.24028",
+      "title": "Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book",
+      "plain_english": "We show one such consistent mechanism.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 731 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.24039",
+      "title": "A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises",
+      "plain_english": "From these lessons we propose a gate-then-score evaluation protocol with four layers (capability, execution reliability, governance gates, business value), trace-level reliability metrics estimated over repeated runs, an autonomy-readiness scale and a reproducibility protocol.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 731 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.23260",
+      "title": "Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey",
+      "plain_english": "This survey examines how LLM-based Agents are engineered across five software lifecycle stages: Requirements Engineering, Architecture and Design, Implementation and Integration, Testing and Assurance, and Maintenance and Evolution.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 731 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.23606",
+      "title": "VIBRA: Backward-Compatible Cross-Modal Retrieval with Consensus Barycenters",
+      "plain_english": "We propose VIBRA, which matches relevance on the old gallery, corrects the errors of a single model with the barycenter of several views, which is itself a query in the old space, and trains the new encoder to inherit this consensus, so that models absent at deployment still shape every query. We show that the barycenter gains margin over the average of its views exactly when their hardest irrelevant items differ, and we characterize the share of this gain that one encoder can reach.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 731 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.23261",
+      "title": "Artificial Intelligence in Finance and the Early-Career Skills Shift: A Structured Evidence Synthesis of Decision Delegation, Bank Deployments, and Business Education",
+      "plain_english": "This paper asks which parts of finance work can be delegated safely, which remain human-owned, and how education should change when AI compresses the tasks through which novices traditionally build judgment.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 731 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.23286",
+      "title": "The Illusion of Relief: How GenAI Redistributes Cognitive Workload in Software Organizations",
+      "plain_english": "This study explores how Generative AI (GenAI) reshapes software practitioners' cognitive work across software development activities.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 731 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.21478",
+      "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
+      "plain_english": "Jetriever replaces similarity search with full-pool utility scoring: given a query, it uses Jev, an LLM-derived System One decision model, to score every stored memory for the probability that it is useful to the answer, ranking the memory pool directly by those probabilities. On a dimension-proportional random sample of 60 MemoryAgentBench questions, Jetriever raises the four-dimension average from 44.3% (ReFind) to 55.4%, at a mean retrieval cost of USD 0.00834 per InMind query and USD 0.03103 per MAB query.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 731 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.24987",
+      "one_liner": "This article examines the distinctive safety considerations of evaluation and their implications for control placement, observation and intervention, and presents five architectural patterns to support safe AI evaluation, including nested…"
+    },
+    {
+      "arxiv_id": "2611.23533",
+      "one_liner": "To examine this assumption, we introduce LUCID, a benchmark that evaluates whether models can infer latent market structures from event descriptions and historical financial observations."
+    },
+    {
+      "arxiv_id": "2611.24927",
+      "one_liner": "We provide several illustrative analyses, including studying the most central actors, analyzing network concentration, and identifying communities and chokepoints."
+    },
+    {
+      "arxiv_id": "2611.23251",
+      "one_liner": "Because such modifications can affect an entire development pipeline, this study examines the trade-off between execution cost and governance risk in agentic CI/CD."
+    },
+    {
+      "arxiv_id": "2611.23663",
+      "one_liner": "To unlock this opportunity, we present Lodestone, an agentic framework that automatically discovers hardware specialization opportunities by reasoning about what the executed code computes."
+    },
+    {
+      "arxiv_id": "2611.24849",
+      "one_liner": "In this paper, we ask whether an LLM can write a readable program for each topic that replaces its per-document judgments."
+    },
+    {
+      "arxiv_id": "2611.23810",
+      "one_liner": "This work proposes \\ours, continual tool-space extension learning, that adds new tools at efficient adapter-level cost. \\ours locates two sets of parameter directions; One triggers a tool call and thereby opens a multi-turn reasoning…"
+    },
+    {
+      "arxiv_id": "2611.23243",
+      "one_liner": "We therefore propose an architectural model that represents the application as a portable graph of agents, tools, data sources, and human-in-the-loop (HITL) checkpoints, and encodes the application's permitted behavior as a behavioral…"
+    }
+  ],
+  "paper_index": {
+    "2611.23234": {
+      "title": "Tracing the Messy Middle: A Runtime Transaction Schema for AI Coding Agents",
+      "authors": [
+        "Yuelin Hou",
+        "Haorui Li",
+        "Lu Chen",
+        "Zhen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23234",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23243": {
+      "title": "Agent-Native Applications: A New Application Paradigm",
+      "authors": [
+        "David Luo",
+        "Alberto Leon-Garcia"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23243",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2611.23251": {
+      "title": "Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23251",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23260": {
+      "title": "Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey",
+      "authors": [
+        "Yifei Ge",
+        "Yalin Feng",
+        "Weisong Sun",
+        "Junjie Shi",
+        "Zhenpeng Chen",
+        "Chunrong Fang",
+        "Zhihong Zhao",
+        "Zhenyu Chen",
+        "Yang Liu",
+        "Zhi Jin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23260",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23261": {
+      "title": "Artificial Intelligence in Finance and the Early-Career Skills Shift: A Structured Evidence Synthesis of Decision Delegation, Bank Deployments, and Business Education",
+      "authors": [
+        "Prakhar Singh Sisodia"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23261",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23267": {
+      "title": "An Industry Perspective on Software Vulnerability Management: A Systematic Review of Approaches, Tools, Practices, and Challenges",
+      "authors": [
+        "M. Mehdi Kholoosi",
+        "Triet Huynh Minh Le",
+        "M. Ali Babar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23267",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2611.23275": {
+      "title": "AI Code Review Requires Revision-Aware Evidence of Concern Resolution",
+      "authors": [
+        "Mamdouh Alenezi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23275",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23281": {
+      "title": "Log Analysis for LLM-Based Agents: A Lifecycle-Oriented Survey",
+      "authors": [
+        "Cong Wang",
+        "Yaowei Sun",
+        "Guohua Xin",
+        "Jiongchi Yu",
+        "Shuangcheng Sang",
+        "Guangquan Xu",
+        "Maode Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23281",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23286": {
+      "title": "The Illusion of Relief: How GenAI Redistributes Cognitive Workload in Software Organizations",
+      "authors": [
+        "Chamari Dasanayake",
+        "Vladimir Mandić",
+        "Rahul Mohanani",
+        "Burak Turhan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23286",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.23287": {
+      "title": "Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown",
+      "authors": [
+        "Sadnan Nafis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23287",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23299": {
+      "title": "When Code Works but the License Doesn't: Evaluating License Constraint Handling in Coding Agents",
+      "authors": [
+        "Sundaraparipurnan Narayanan",
+        "Sandeep Vishwakarma"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23299",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.ET"
+      ]
+    },
+    "2611.23307": {
+      "title": "Checking Retry Transparency in Agent Tools",
+      "authors": [
+        "Jiapeng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23307",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.23533": {
+      "title": "Can LLMs Understand What They Predict? Evaluating Latent Causal Structure Inference in Financial Markets",
+      "authors": [
+        "Yixiang Zheng",
+        "Yuechen Jiang",
+        "Zhiwei Liu",
+        "Jimin Huang",
+        "Yuyan Wang",
+        "Sophia Ananiadou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23533",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.23773": {
+      "title": "A Systematic Analysis of a Small Optimal Subspace for Physics-Informed Neural Networks: n-DAS \\subset \\mathbb{R}^p",
+      "authors": [
+        "Ahmad AliAhmad",
+        "Khemraj Shukla"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23773",
+      "categories": [
+        "cs.LG",
+        "math.AP",
+        "math.OC"
+      ]
+    },
+    "2611.23843": {
+      "title": "RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models",
+      "authors": [
+        "Apoorva Vashisth",
+        "Manav Kulshrestha",
+        "Damon Conover",
+        "Zachary Kingston",
+        "Aniket Bera"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23843",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.23979": {
+      "title": "Optimal Deep Nonparametric Regression with Uniformly Bounded Lipschitz Constants",
+      "authors": [
+        "Jiaxin Shi",
+        "Ziyuan Chen",
+        "Jian Huang",
+        "Hansheng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23979",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST",
+        "stat.TH"
+      ]
+    },
+    "2611.24028": {
+      "title": "Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book",
+      "authors": [
+        "Sai Niranjan Ramachandran"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24028",
+      "categories": [
+        "cs.LG",
+        "q-fin.MF",
+        "q-fin.TR"
+      ]
+    },
+    "2611.24151": {
+      "title": "Nearly Tight Almost Sure Convergence Rates for the Last iterate of SGD",
+      "authors": [
+        "Weiming Ou",
+        "Andrea Paudice",
+        "Xiao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24151",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ]
+    },
+    "2611.24272": {
+      "title": "Stability-compatible kernels: beyond Gaussianity for impulse response estimation",
+      "authors": [
+        "Gianluigi Pillonetto",
+        "Mauro Bisiacco"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24272",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2611.24325": {
+      "title": "Structure-Preserving Neural Approximation of Convex, Semiconvex, and Quasiconvex Functions",
+      "authors": [
+        "Yeachan Park",
+        "Yeoneung Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24325",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2611.24562": {
+      "title": "Taming the Tails of Stochastic Gradient Descent in the Interpolation Regime",
+      "authors": [
+        "Leonardo Galli",
+        "Daniela Angela Parletta",
+        "Andrea Paudice"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24562",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ]
+    },
+    "2611.21478": {
+      "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
+      "authors": [
+        "Ruizhe Li",
+        "Licheng Zhang",
+        "Mingxuan Du",
+        "Zhendong Mao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.21478",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.24845": {
+      "title": "Vibe-Trading: Towards Agent-Native Trading",
+      "authors": [
+        "Haozhe Wu",
+        "Zhonghang Li",
+        "Chao Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24845",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2611.24849": {
+      "title": "Can Programs Replace LLM Judges? Executable Program Judges for Scalable and Efficient Relevance Labeling",
+      "authors": [
+        "Eugene Agichtein",
+        "Charles L. A. Clarke",
+        "Kaustubh Dhole",
+        "William Stern"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24849",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2611.23606": {
+      "title": "VIBRA: Backward-Compatible Cross-Modal Retrieval with Consensus Barycenters",
+      "authors": [
+        "Shubing Yang",
+        "Xutong Liu",
+        "Dongfang Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23606",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ]
+    },
+    "2611.22699": {
+      "title": "TANGO: Real-World Unregistered RGB-Guided Hyperspectral Super-Resolution with Two-Camera Acquisitions",
+      "authors": [
+        "Matteo Kolyszko",
+        "Marco Buzzelli",
+        "Simone Bianco",
+        "Raimondo Schettini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.22699",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.24164": {
+      "title": "Gaussian Primitive Fusion for Any-Resolution Multimodal Images",
+      "authors": [
+        "Baoshuo Cai",
+        "Xinrui Jiang",
+        "Bing Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24164",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.24192": {
+      "title": "TrajWAM: Trajectory-Conditioned Future Learning for Vision-Language Driving",
+      "authors": [
+        "Xuerui Fang",
+        "Gulimila Kezierbieke",
+        "Chen Wangxing",
+        "Hui Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24192",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.24212": {
+      "title": "DetailScale-SR: Decoupling Restoration and Continuous Detail Control for Real-World Super-Resolution",
+      "authors": [
+        "Shengchuan Gao",
+        "Zhongjie Duan",
+        "Yingda Chen",
+        "Jingjing Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24212",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.24247": {
+      "title": "Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation",
+      "authors": [
+        "Haotian Xu",
+        "Yue Hu",
+        "Zhengqiu Zhu",
+        "Tuo Feng",
+        "Wenguan Wang",
+        "Quanjun Yin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24247",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.24360": {
+      "title": "Towards Pose-Robust Few-Shot Vision-Language-Action Models",
+      "authors": [
+        "Wenhao Li",
+        "Zhongyi Han",
+        "Yuhao Wei",
+        "Liang Han",
+        "Yilong Yin",
+        "Liqiang Nie"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24360",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.24404": {
+      "title": "RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting",
+      "authors": [
+        "Daisong Ouyang",
+        "Linlin Xia",
+        "Liangkun Yan",
+        "Song Gu",
+        "Shedong Zhao",
+        "Xin Dai",
+        "Yi Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24404",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.24940": {
+      "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
+      "authors": [
+        "Junjie Ye",
+        "Yiqi Zhao",
+        "Muchen Xu",
+        "Celina Shiyu Wang",
+        "Hao Dong",
+        "Ruohai Ge",
+        "Rong Xue",
+        "Benjamin J Kolligs",
+        "Aditya Dutt",
+        "Sasanka Nagavalli",
+        "Nassim A. Samad",
+        "Gaurav S. Sukhatme",
+        "Jyotirmoy V. Deshmukh",
+        "Yue Wang",
+        "Yuliang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24940",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.24941": {
+      "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "authors": [
+        "Jingzhi Bao",
+        "Xiaohe Ma",
+        "Hong Li",
+        "Yuanming Hu",
+        "Xiaoguang Han"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24941",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.23663": {
+      "title": "Lodestone: Automated Semantic Discovery of Datacenter Hardware Specialization",
+      "authors": [
+        "Peizhe Liu",
+        "Akanksha Jain",
+        "Gerasimos Gerogiannis",
+        "Vidushi Dadu",
+        "Parthasarathy Ranganathan",
+        "Jovan Stojkovic"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23663",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2611.23346": {
+      "title": "Securing and Auditing Long-Horizon LLM Agents: State-Transfer Auditing and Controls in the Agent Harness",
+      "authors": [
+        "Deep Shah",
+        "Nehal Kathrotia"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23346",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.23507": {
+      "title": "ACaM: Automated Capability Modeling for Agentic AI Security",
+      "authors": [
+        "Monika Santra",
+        "Dhilung Kirat",
+        "Qiushi Wu",
+        "Kevin Eykholt",
+        "Xiaokui Shu",
+        "Ian Molloy"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23507",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.23715": {
+      "title": "JITAtlas: Checking Lifetime and Protection Obligations in Compiler Rewrites",
+      "authors": [
+        "Baihong Chen",
+        "Wen Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23715",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2611.24039": {
+      "title": "A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises",
+      "authors": [
+        "Abbas Raza Ali",
+        "Muhammad Ajmal Siddiqui",
+        "Moona Zahid"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24039",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "stat.ML"
+      ]
+    },
+    "2611.24927": {
+      "title": "Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market Concentration in the AI Ecosystem",
+      "authors": [
+        "Sarah H. Cen",
+        "Lindsey A. Gailmard",
+        "Joohan Kim",
+        "Rishi Bommasani",
+        "Daniel E. Ho",
+        "Percy Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24927",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.23450": {
+      "title": "NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics",
+      "authors": [
+        "Latchan Chhetri",
+        "Aman Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23450",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.23810": {
+      "title": "Continual Tool-Space Extension Learning for Multimodal Agents",
+      "authors": [
+        "Jinbae Seo",
+        "Jungin Park",
+        "Hyunsung Jang",
+        "Namkoo Ha",
+        "Jiyoung Lee",
+        "Kwanghoon Sohn"
+      ],
+      "abs": "https://arxiv.org/abs/2611.23810",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.24987": {
+      "title": "Safe AI Evaluation: A Systems Perspective",
+      "authors": [
+        "Qinghua Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24987",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.24455": {
+      "title": "Homeward: No Place Like the Training View",
+      "authors": [
+        "Mingyang Lyu",
+        "Yinqian Sun",
+        "Gongce Cao",
+        "Guobin Shen",
+        "Yuhao Zhang",
+        "Lu Jia",
+        "Chenfei Yan",
+        "Qian Zhang",
+        "Pin Lyu",
+        "Chen Gao",
+        "Bo Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.24455",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

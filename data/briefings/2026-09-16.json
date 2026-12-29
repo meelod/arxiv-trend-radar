@@ -1,0 +1,873 @@
+{
+  "date": "2026-09-16",
+  "paper_count": 541,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "541 new papers, with concentrated work on LLM Agents and reinforcement learning",
+  "executive_overview": "541 papers were announced across 41 primary categories, led by cs.LG (96), cs.CV (94) and cs.CL (62). The other concentrated groups today are robot demonstrations and visual feedback and language understanding and machine translation. The closest match to the listed interests is “AI-Driven Feedback Systems, Digital Labour, and Silent Quitting: Transforming African Workplaces”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM Agents and reinforcement learning",
+      "summary": "42 papers. Distinctive terms: LLM Agents, reinforcement learning, agentic, tool, failures. Closest to the center of the group: BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using… (2609.16305): “We introduce Blindspot, a benchmark for trajectory-level safety calibration of long-horizon tool-using agents.” Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act (2609.16268): “In this work, we study when and why RL-trained agents learn shortcut tool-selection policies: invoking tools based on superficial prompt cues rather than genuine task requirements.”",
+      "paper_ids": [
+        "2609.16305",
+        "2609.16268",
+        "2609.16051",
+        "2609.16287",
+        "2609.16096",
+        "2609.17527"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Robot demonstrations and visual feedback",
+      "summary": "27 papers. Distinctive terms: robot demonstrations, visual feedback, manipulation, contact, hand. Closest to the center of the group: UniDex-ViTac: Learning Unified Visuo-Tactile Dexterous Manipulation Policy from Human… (2609.16504): “We present UniDex-ViTac, a framework that uses human-video-guided simulation to generate robot demonstrations paired with fingertip contact observations for training a deployable visuo-tactile policy.” ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation (2609.16586): “To address these, we present ProxiDex, a dynamics-guided proximity policy framework that treats hand-object proximity as an interaction state for dexterous manipulation.”",
+      "paper_ids": [
+        "2609.16504",
+        "2609.16586",
+        "2609.17172",
+        "2609.16683",
+        "2609.17035",
+        "2609.16331"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Language understanding and machine translation",
+      "summary": "32 papers. Distinctive terms: language understanding, machine translation, speech, words, multilingual. Closest to the center of the group: Speaker-Specific and Language-Dependent Temporal Organization in Bilingual Political… (2609.16274): “This study asks how politicians organize timing when speaking Luxembourgish and French.” CLASH: Counterfactual Auditing of Lexical and Prosodic Reliance in Spoken Sarcasm… (2609.16582): “We introduce CLASH (Controlled Lexical-Acoustic Separation Harness), a bilingual counterfactual diagnostic framework that evaluates each utterance under original, lexical-preserving, prosody-preserving, and approximately neutralised conditions.”",
+      "paper_ids": [
+        "2609.16274",
+        "2609.16582",
+        "2609.13151",
+        "2609.16275",
+        "2609.16967",
+        "2609.16854"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Diffusion models and foundation model",
+      "summary": "31 papers. Distinctive terms: diffusion models, foundation model, denoising, validation, imaging. Closest to the center of the group: Efficient 3D Whole-Body PET Image Denoising via Conditional Rectified Flow With Optimized… (2609.16690): “To bridge this gap, we propose a one-pass conditional 3D rectified flow (3D Flow) framework for whole-body PET image denoising that incorporates a novel optimized non-uniform sampling strategy.” A deep dictionary network-based foundation model for ultra-low-dose CT denoising (2609.16031): “To address these limitations, we propose an architecture?interpretable foundation model based on the deep dictionary network (DDN) for unified multi-organ ULDCT denoising.”",
+      "paper_ids": [
+        "2609.16690",
+        "2609.16031",
+        "2609.17068",
+        "2609.16755",
+        "2609.16775",
+        "2609.17169"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Gaussian Splatting and geometric consistency",
+      "summary": "32 papers. Distinctive terms: Gaussian Splatting, geometric consistency, object, optical flow, video generation. Closest to the center of the group: Bi-FlowGS: Bridging Generative View Completion and Gaussian Geometry through… (2609.17039): “We present Bi-FlowGS, which uses optical flow to bridge generative view completion and Gaussian geometry regularization.” ORCA: Occlusion-Aware Refinement and Completion for Novel View Synthesis (2609.17450): “In order to eliminate expensive process of generating image we introduce ORCA, an occlusion-aware method for reconstructing and completing explorable 3D scenes from a single image.”",
+      "paper_ids": [
+        "2609.17039",
+        "2609.17450",
+        "2609.15018",
+        "2609.17230",
+        "2609.16727",
+        "2609.16233"
+      ],
+      "size": 32
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.16192",
+      "title": "AI-Driven Feedback Systems, Digital Labour, and Silent Quitting: Transforming African Workplaces",
+      "plain_english": "This paper investigates how AI-driven feedback mechanisms, including sentiment analysis systems, pulse surveys, chatbots, engagement dashboards, and predictive analytics, are changing African workplaces through offering continuous listening, instant performance information and proactive engagement with employees. In African organisations, where there is increasing adoption of remote work, hybrid models of work, digital collaboration, and data-based HR management, the notion of silent quitting has become more relevant, defined as worker disengagement when employees are still doing their job but do not put…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 541 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.13489",
+      "title": "Pre-retrieval Query Clustering for Adaptive Top-k Document Retrieval in RAG Systems",
+      "plain_english": "Motivated by the question of how many documents must be retrieved to answer an arbitrary query reliably, we propose a practical, general framework for query-adaptive retrieval depth. Finally, this framework has been tested in full-traffic queries that improved F_1 by over 36% while reducing token usage by 14% on low-complexity clusters without accuracy loss.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 541 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.16175",
+      "title": "BOA: Beamwidth Online Adaptation for Filtered-ANNS on a GPU",
+      "plain_english": "In this paper we present a filtered ANNS engine for a single GPU named BOA that uses online beamwidth adaptation to customize the search effort across queries within a batch under multi-attribute range filters. Consequently, adaptivity increases throughput by 7x to 12.5x",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 541 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.16260",
+      "title": "Mapping U.S. Federal AI Governance Against Sector Vulnerability",
+      "plain_english": "We then compare sector coverage patterns for each of the 24 risks with vulnerability assessments from a Delphi study of 272 experts.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 541 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.17210",
+      "title": "FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence",
+      "plain_english": "We present FluxVLA Engine, an open, configuration-driven platform that turns heterogeneous embodied-policy components into a reproducible data-to-deployment workflow.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 541 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.17372",
+      "title": "XPACE: Joint World and Action Modeling from Heterogeneous Experience",
+      "plain_english": "We introduce XPACE, a unified embodied world model that serves as both a world action model, jointly predicting executable robot actions and future video, and a world simulator, predicting the visual consequences of prescribed actions.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 541 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.16907",
+      "title": "Disrupted Companionship: A Risk Assessment Framework and Cross-Platform Quantitative Analysis of Psychosocial Responses to AI Companion Disruptions",
+      "plain_english": "We study AI companion disruptions: platform changes that alter or terminate users' ongoing companionship with an AI.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 541 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.16496",
+      "title": "AI Policies: Help or Hindrance? A Software Developer's Perspective",
+      "plain_english": "We draw on 19 software developer interviews to show how AI policies help and hinder developers.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #4 of 541 papers that day for AI and society.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.16000",
+      "one_liner": "We present an LLM prompting method that uses codebooks from qualitative cybercrime research to detect cybercrime topics in consumer narratives."
+    },
+    {
+      "arxiv_id": "2609.17115",
+      "one_liner": "We present the reward formulation, central research questions, and an evaluation methodology linking reward reliability to task success and supervision effort."
+    },
+    {
+      "arxiv_id": "2609.16850",
+      "one_liner": "In this paper, we present ASC and K-ASC, two novel and efficient algorithms for approximate and top-K Swing queries, to address the aforementioned limitations."
+    },
+    {
+      "arxiv_id": "2609.16641",
+      "one_liner": "We propose SAVLA, an end-to-end symmetry-aware VLA model for robust and data-efficient policy learning."
+    },
+    {
+      "arxiv_id": "2609.16221",
+      "one_liner": "We introduce left and right vector fields on small categories as tools for reducing finite acyclic categories while preserving their directed homotopical information."
+    },
+    {
+      "arxiv_id": "2609.16590",
+      "one_liner": "Here, we find systematic differences across access modes."
+    },
+    {
+      "arxiv_id": "2609.15999",
+      "one_liner": "We introduce an AI-powered legal assistant that is tailored for Nepali legal texts and is built on a fine-tuned large language model."
+    },
+    {
+      "arxiv_id": "2609.16390",
+      "one_liner": "Acceptance of such systems plausibly depends both on how well they perform and on the procedure that produces the decision."
+    }
+  ],
+  "paper_index": {
+    "2609.15999": {
+      "title": "NepKANUN: A RAG-Based Nepali Legal Assistant",
+      "authors": [
+        "Bhabuk Thapa",
+        "Prasiddha Koirala",
+        "Ranjit Raut",
+        "Sunil Regmi",
+        "Bal Krishna Bal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15999",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16000": {
+      "title": "Using Codebooks to Detect Cybercrime Topics in Text Narratives",
+      "authors": [
+        "Shufan Chai",
+        "Liangliang Sun",
+        "Jessica Staddon"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16000",
+      "categories": [
+        "cs.CY",
+        "cs.CR",
+        "cs.HC"
+      ]
+    },
+    "2609.16221": {
+      "title": "Vector fields, initial scaffolds and database reduction",
+      "authors": [
+        "Isaac Carcacía-Campos"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16221",
+      "categories": [
+        "math.CT",
+        "cs.DB",
+        "math.AT"
+      ]
+    },
+    "2609.16274": {
+      "title": "Speaker-Specific and Language-Dependent Temporal Organization in Bilingual Political Speech",
+      "authors": [
+        "Nina Hosseini-Kivanani",
+        "Nafiseh Taghva",
+        "Peter Gilles",
+        "Oliver Niebuhr"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16274",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16275": {
+      "title": "Speaker or Language? Explaining Variance in Charismatic Prosody Across Luxembourgish and French",
+      "authors": [
+        "Nina Hosseini-Kivanani",
+        "Nafiseh Taghva",
+        "Peter Gilles",
+        "Oliver Niebuhr"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16275",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16031": {
+      "title": "A deep dictionary network-based foundation model for ultra-low-dose CT denoising",
+      "authors": [
+        "Baoshun Shi",
+        "Shuangyi Yang",
+        "Ke Jiang",
+        "Bin Zhu",
+        "Zhanli Hu",
+        "Huazhu Fu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16031",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.16305": {
+      "title": "BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using Agents",
+      "authors": [
+        "Sadia Asif",
+        "Mohammad Mohammadi Amiri",
+        "Momin Abbas",
+        "Tejaswini Pedapati",
+        "Prasanna Sattigeri"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16305",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2609.16683": {
+      "title": "Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions",
+      "authors": [
+        "Liu Cao",
+        "Xingze Wu",
+        "Jingzhi Cui",
+        "Botian Xu",
+        "Mingzhi Pei",
+        "Ruoqu Chen",
+        "Mengdi Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16683",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.17115": {
+      "title": "Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement",
+      "authors": [
+        "Tobias Schaffer",
+        "Mohab Elkhayat",
+        "Daniela Nicklas",
+        "Mustafa Almohamad",
+        "Elham Al-Fuqara"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17115",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2609.13151": {
+      "title": "Token Merging for Multilingual Speech Recognition: A Systematic Study Across Model Scale and Fine-Tuning",
+      "authors": [
+        "Dylan Luke Holyoak"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13151",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16268": {
+      "title": "Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act",
+      "authors": [
+        "Yiwei Yang",
+        "Haoxiang Zhang",
+        "Bingbing Wen",
+        "Yao Lu",
+        "Yuchen Wu",
+        "Lei Zhang",
+        "Julian McAuley",
+        "Pan Lu",
+        "Bill Howe"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16268",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16582": {
+      "title": "CLASH: Counterfactual Auditing of Lexical and Prosodic Reliance in Spoken Sarcasm Detection",
+      "authors": [
+        "Qiyang Sun",
+        "Xudong Li",
+        "Yupei Li",
+        "Jiabin Xue",
+        "Yuhang Dai",
+        "Jiaming Li",
+        "Bjorn W. Schuller"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16582",
+      "categories": [
+        "cs.SD",
+        "cs.CL"
+      ]
+    },
+    "2609.16590": {
+      "title": "Challenges of Auditing: Variability in Outputs of Large Language Models for Health",
+      "authors": [
+        "Yuan Pu",
+        "Yewon Chang",
+        "Furong Jia",
+        "Xunjian Yin",
+        "Jessica Ma",
+        "Ayman Ali",
+        "Monica Agrawal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16590",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.16907": {
+      "title": "Disrupted Companionship: A Risk Assessment Framework and Cross-Platform Quantitative Analysis of Psychosocial Responses to AI Companion Disruptions",
+      "authors": [
+        "Chau Do",
+        "Yunhao Yuan",
+        "Koustuv Saha",
+        "Renwen Zhang",
+        "Talayeh Aledavood"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16907",
+      "categories": [
+        "cs.HC",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.16967": {
+      "title": "Target-Language Generation in Multilingual Models: Activation Steering and Optimal Control",
+      "authors": [
+        "James A. Michaelov",
+        "Carmen Amo Alonso",
+        "Tyler A. Chang",
+        "Roger P. Levy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16967",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.15018": {
+      "title": "G-ray: Ray-Level Relative Geometric Position Encoding in Multi-View Vision Transformers under Camera Heterogeneity",
+      "authors": [
+        "Shuo Zhang",
+        "Xin Su",
+        "Wei Wang",
+        "Jun Liu",
+        "Xinrui Zeng",
+        "Yongsen Chen",
+        "Chenjie Wang",
+        "Guibo Zhu",
+        "Jinqiao Wang",
+        "Bin Luo",
+        "Liangpei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.15018",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.16233": {
+      "title": "SceneBench: A Hierarchical Benchmark for Vision-Language Understanding of 3D Scenes",
+      "authors": [
+        "Anubhav Khanal",
+        "Prabigya Acharya",
+        "Roshni Poudel",
+        "Sujan Kapali",
+        "Bigyan Bhatta",
+        "Pramish Paudel",
+        "Francois Rameau",
+        "Danda Pani Paudel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16233",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.16690": {
+      "title": "Efficient 3D Whole-Body PET Image Denoising via Conditional Rectified Flow With Optimized Sampling Strategy",
+      "authors": [
+        "Jiale Shen",
+        "Guolin Wang",
+        "Chenhao Wang",
+        "Xinhui Su",
+        "Wei Luo",
+        "Feng Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16690",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.16775": {
+      "title": "IMVS: Interactive Medical Volume Segmentation with Test-Time Adaptation - A New Method for Annotating Radiology Datasets",
+      "authors": [
+        "Abhilaksh Singh Reen",
+        "Kushal Borkar",
+        "Ritvik Mahapatra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16775",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.17039": {
+      "title": "Bi-FlowGS: Bridging Generative View Completion and Gaussian Geometry through Bidirectional Flow Co-Refinement",
+      "authors": [
+        "Yuetong Wang",
+        "Jinsheng Quan",
+        "Yi Yang",
+        "Yawei Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17039",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.17230": {
+      "title": "DecoGS: Adaptive Static-Dynamic Decoupling of 3D Gaussians for Free-Viewpoint Video Streaming",
+      "authors": [
+        "Idil Sulo",
+        "Alexey Supikov",
+        "Ilke Demir",
+        "Sainan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17230",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.17450": {
+      "title": "ORCA: Occlusion-Aware Refinement and Completion for Novel View Synthesis",
+      "authors": [
+        "Weronika Jakubowska",
+        "Maciej Zięba",
+        "Przemysław Spurek"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17450",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.16175": {
+      "title": "BOA: Beamwidth Online Adaptation for Filtered-ANNS on a GPU",
+      "authors": [
+        "Farhana Akter Tumpa",
+        "Rajiv Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16175",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.16504": {
+      "title": "UniDex-ViTac: Learning Unified Visuo-Tactile Dexterous Manipulation Policy from Human Video Data",
+      "authors": [
+        "Hyesung Lee",
+        "Si-Hwan Heo",
+        "Sungwook Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16504",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.16586": {
+      "title": "ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation",
+      "authors": [
+        "Yushan Bai",
+        "Boyu Zheng",
+        "Zhiyang Mao",
+        "Hongzheng Sun",
+        "Yuchuang Tong",
+        "En Li",
+        "Zhengtao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16586",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.16641": {
+      "title": "SAVLA: Symmetry-Aware Vision-Language-Action Models for Robotic Manipulation",
+      "authors": [
+        "Junle Li",
+        "Weixian Waylon Li",
+        "Fuxiang Wu",
+        "Fusheng Hao",
+        "Fengxiang He"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16641",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.17035": {
+      "title": "SWIM: Vision-Language-Grounded Soft Whole-Body Interactive Manipulation",
+      "authors": [
+        "Tingcong Liu",
+        "Aye Phyu Phyu Aung",
+        "Junjie Xiong",
+        "Siyi Ma",
+        "Bo An",
+        "Ke Wu",
+        "Senthilnath Jayavelu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17035",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.17172": {
+      "title": "Fingers as Legs: Learning Self-Supported Locomotion and Manipulation with an Anthropomorphic Hand",
+      "authors": [
+        "Amirhossein Kazemipour",
+        "Hehui Zheng",
+        "Robert Katzschmann"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17172",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.17372": {
+      "title": "XPACE: Joint World and Action Modeling from Heterogeneous Experience",
+      "authors": [
+        "Jiacheng Wei",
+        "Jerry Bai",
+        "Xiaoyu Yue",
+        "Zidong Wang",
+        "Xiaoyang Guo",
+        "Cheng Chen",
+        "Fanqi Pu",
+        "Fan Wu",
+        "Zhixu Yue",
+        "Yizhuo Li",
+        "Feng Qiu",
+        "Bo Liu",
+        "Yuying Ge",
+        "Hui Zhou",
+        "Chenyi Chen",
+        "Yixiao Ge"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17372",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.16096": {
+      "title": "Coaching Qwen3 Coder 30B to Think Like a CodeClash Arena Agent",
+      "authors": [
+        "Ivy Ning Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16096",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.16287": {
+      "title": "AgentGuard: Learning Execution Guardrails from Anomalous Coding-Agent Trajectories",
+      "authors": [
+        "Wuyang Dai",
+        "Song Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16287",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.16496": {
+      "title": "AI Policies: Help or Hindrance? A Software Developer's Perspective",
+      "authors": [
+        "Samuel Ferino",
+        "Rashina Hoda",
+        "John Grundy",
+        "Christoph Treude",
+        "Hashini Gunatilake"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16496",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.13489": {
+      "title": "Pre-retrieval Query Clustering for Adaptive Top-k Document Retrieval in RAG Systems",
+      "authors": [
+        "Ye Xia",
+        "Emre Yamangil",
+        "Haixun Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13489",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.16850": {
+      "title": "Efficient Swing Computation for Retrieval in Large-Scale Recommender Systems",
+      "authors": [
+        "Runhao Jiang",
+        "Renchi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16850",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.16051": {
+      "title": "\"Looking for Something Weird to Happen\": How Humans Sustain AI Agent Novelty Amid Semantic Collapse",
+      "authors": [
+        "Shiyang Lai",
+        "Arna Woemmel",
+        "Hongkai Mao",
+        "Junsol Kim",
+        "Summer Eunhyung Ann",
+        "James Evans"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16051",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2609.16192": {
+      "title": "AI-Driven Feedback Systems, Digital Labour, and Silent Quitting: Transforming African Workplaces",
+      "authors": [
+        "Abayomi O. Agbeyangi",
+        "Jose M. Lukose"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16192",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.16260": {
+      "title": "Mapping U.S. Federal AI Governance Against Sector Vulnerability",
+      "authors": [
+        "Ho Ting Hung",
+        "Angelica Chowdhury",
+        "James Teague",
+        "Simon Mylius",
+        "Spencer Michaels",
+        "Peter Slattery",
+        "Alexander Saeri",
+        "Neil Thompson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16260",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.16390": {
+      "title": "Do job seekers value procedure in AI hiring only for error correction? Evidence from a conjoint experiment",
+      "authors": [
+        "Chuyao Wang",
+        "Patrick Sturgis",
+        "Daniel de Kadt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16390",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.16331": {
+      "title": "ManiSkillFormer: Demonstration-Free Compositional Manipulation via Geometric Contracts and Agentic Skill Graph",
+      "authors": [
+        "Peiqi Yu",
+        "Mosam Dabhi",
+        "Shangtao Li",
+        "Bowei Li",
+        "Laszlo Jeni",
+        "Changliu Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16331",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.16854": {
+      "title": "A Data-free Universal Prior over Syntactic Structures",
+      "authors": [
+        "Fermín Moscoso del Prado Martín"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16854",
+      "categories": [
+        "cs.CL",
+        "cond-mat.dis-nn"
+      ]
+    },
+    "2609.16755": {
+      "title": "De-GAN - Dynamic Parameter Tuned GAN for 3D Medical Image Segmentation: A Step Towards Generalisation",
+      "authors": [
+        "Zoha Usama",
+        "Azadeh Alavi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16755",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.17210": {
+      "title": "FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence",
+      "authors": [
+        "Yinhao Li",
+        "Weixin Mao",
+        "Zihan Lan",
+        "Jikun Rong",
+        "Qirui Hu",
+        "Yiming Zhang",
+        "Weipeng Deng",
+        "Bowen Shen",
+        "Minzhao Zhu",
+        "Yiming Mao",
+        "Yan Yang",
+        "Chenguang Cui",
+        "Hongyuan Chen",
+        "Xu Huang",
+        "Zheyi Zhao",
+        "Pinxi Shen",
+        "Bozhen He",
+        "Zhen Fu",
+        "Yifan Wang",
+        "Zexin Zhang",
+        "Ang Gao",
+        "Haoyu Chen",
+        "Chengqi Shi",
+        "Wenda Wu",
+        "Hua Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17210",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.17527": {
+      "title": "Agentic Societies Need a Social Harness",
+      "authors": [
+        "Tapan Chugh",
+        "Vidushi Singh",
+        "Krish Jain",
+        "Arvind Krishnamurthy",
+        "Ratul Mahajan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17527",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.NI"
+      ]
+    },
+    "2609.17169": {
+      "title": "MUMINS: Metadata-conditioned Uncertainty-aware Medical Image Next-state Synthesis",
+      "authors": [
+        "Anna Oliveras",
+        "Roger Marí",
+        "Rafael Redondo",
+        "Oriol Guardià",
+        "Cynthia Ifeyinwa Ugwu",
+        "Ana Tost",
+        "Bhalaji Nagarajan",
+        "Carolina Migliorelli",
+        "Vicent Ribas",
+        "Petia Radeva"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17169",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.17068": {
+      "title": "Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation",
+      "authors": [
+        "Aniketh Vijesh",
+        "Shrisharanyan Vasu",
+        "Abhijit Ramesh",
+        "Clare Pomeroy-Ward",
+        "Harikrishnan Anil Maya",
+        "Sarin Xavier",
+        "Mahesh Kappanayil",
+        "Gilad Gressel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.17068",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.16727": {
+      "title": "PriorPose: Reference-Guided Joint Deformation and Alignment for Category-Level Object Pose Estimation",
+      "authors": [
+        "Yihan Chen",
+        "Huan Ren",
+        "Wenfei Yang",
+        "Hang Du",
+        "Tianzhu Zhang",
+        "Feng Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.16727",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

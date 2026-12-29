@@ -162,12 +162,12 @@
     "2607.07403": {
       "title": "Multi-Agent Robotic Control with Onboard Vision-Language Models",
       "authors": [
-        "Kajetan RachwaÅ",
+        "Kajetan Rachwał",
         "Maciej Majek",
-        "BartÅomiej Boczek",
+        "Bartłomiej Boczek",
         "Jakub Matejczyk",
         "Dominik Matejkowski",
-        "Adam DÄbrowski",
+        "Adam Dąbrowski",
         "Tim Seyde",
         "Alexander Amini",
         "Maria Ganzha"
@@ -740,7 +740,7 @@
       "title": "Efficient Long-Horizon Learning for Learned Optimization",
       "authors": [
         "Xiaolong Huang",
-        "Benjamin ThÃ©rien",
+        "Benjamin Thérien",
         "James Harrison",
         "Eugene Belilovsky"
       ],
@@ -1011,9 +1011,9 @@
         "Wiktor Matykiewicz",
         "Piotr Wzorek",
         "Kamil Jeziorek",
-        "TomÃ¡s MuÃ±oz",
+        "Tomás Muñoz",
         "Antonio Rios-Navarro",
-        "Angel JimÃ©nez-FernÃ¡ndez",
+        "Angel Jiménez-Fernández",
         "Tomasz Kryjak"
       ],
       "abs": "https://arxiv.org/abs/2605.09570",

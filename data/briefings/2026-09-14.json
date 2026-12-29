@@ -1,0 +1,830 @@
+{
+  "date": "2026-09-14",
+  "paper_count": 437,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "437 new papers, with concentrated work on Dice score and object detection",
+  "executive_overview": "437 papers were announced across 44 primary categories, led by cs.LG (97), cs.CV (76) and cs.RO (51). The other concentrated groups today are active perception and action generation and execution evidence and false positives. The closest match to the listed interests is “When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration”. 8 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Dice score and object detection",
+      "summary": "41 papers. Distinctive terms: Dice score, object detection, segmentation, regions, RGB. Closest to the center of the group: NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis (2609.12682): “To address these limitations, we propose NOVA-GS, a unified noise-aware framework for low-light 3D Gaussian Splatting that subsumes enhancement, denoising, and geometry optimization within a single process.” LG-PF: Lightweight Confidence-Guided Polarization Image Fusion (2609.12787): “We therefore propose LG-PF, a lightweight confidence-guided framework that formulates polarization fusion as a selective residual transfer process.”",
+      "paper_ids": [
+        "2609.12682",
+        "2609.12787",
+        "2609.12343",
+        "2609.12151",
+        "2609.12798",
+        "2609.12521"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Active perception and action generation",
+      "summary": "32 papers. Distinctive terms: active perception, action generation, manipulation, object, robotic. Closest to the center of the group: ArtManip: Category-Level Articulated In-Hand Manipulation (2609.12498): “In this work, we present ArtManip, the first category-level articulated in-hand manipulation method that generalizes across object instances and diverse initial grasps.” Control Architecture for Safe Grasping of Fragile Objects Using a Coarse… (2609.12737): “We present a geometry-aware force/torque-based contact estimation method for a coarse position-controlled gripper, combined with an adaptive admittance controller for safe grasp acquisition.”",
+      "paper_ids": [
+        "2609.12498",
+        "2609.12737",
+        "2609.12634",
+        "2609.12721",
+        "2609.12549",
+        "2609.12347"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Execution evidence and false positives",
+      "summary": "37 papers. Distinctive terms: execution evidence, false positives, implementation, runs, runtime. Closest to the center of the group: Access Control as Verified Parse Constraints (2609.12488): “In both cases the bug is in the deployed enforcement code, not in the policy.” Test-Driven Approaches to Software Engineering with Large Language Models: A Survey of… (2609.12012): “We present a structured scoping survey organized around the question of what decision a test changes.”",
+      "paper_ids": [
+        "2609.12488",
+        "2609.12012",
+        "2609.12239",
+        "2609.12039",
+        "2609.12008",
+        "2609.13004"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Question answering and linear attention",
+      "summary": "41 papers. Distinctive terms: question answering, linear attention, retrieval, relevant, recommendation. Closest to the center of the group: CueMem: Cue-Guided Context Reconstruction for Long-Term Conversational Memory (2609.12354): “Motivated by the reconstructive view of autobiographical memory, we propose CueMem, a cue-guided framework that treats extracted memory records as retrieval cues rather than self-contained evidence and reconstructs query-relevant dialogue context from their…” MemRetriever: Learning to Search, Reflect, and Retrieve from Long-Term Memory (2609.11951): “We present MemRetriever, an agentic retrieval model that treats memory access as a multi-step search process.”",
+      "paper_ids": [
+        "2609.12354",
+        "2609.11951",
+        "2609.12268",
+        "2609.12517",
+        "2609.12375",
+        "2609.12686"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Retrieval-augmented generation and trust",
+      "summary": "39 papers. Distinctive terms: retrieval-augmented generation, trust, review, outcomes, agreement. Closest to the center of the group: Tasks over Application Manuals: Revealing Gaps in Long-Horizon Procedural Reasoning for… (2609.13005): “In this paper, we introduce Tasks over Application Manuals (TAM), a benchmark for evaluating long-horizon procedural reasoning.” PRISMA-LLM: An Empirical Reporting Framework for AI-Assisted Systematic Reviews (2609.11559): “We analyze SciLitBench, a corpus of 888 review-automation papers with 14,726 annotations, to characterize changes in methods, review-stage use, evaluation and reported limitations.”",
+      "paper_ids": [
+        "2609.13005",
+        "2609.11559",
+        "2609.12156",
+        "2609.12366",
+        "2609.13148",
+        "2609.12002"
+      ],
+      "size": 39
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.12482",
+      "title": "When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration",
+      "plain_english": "Current studies largely measure this value in terms of the current automation capabilities and public adoption of AI.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 437 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.10630",
+      "title": "AI Safety: Not Optional, Not Later",
+      "plain_english": "We present a safety-by-design assurance architecture combining model-level supervision, such as Scientist AI, with system-level controls over scaffolds and harnesses, independent verification, monitoring, and evidence infrastructure, supported by governance for accountability and evidence interoperability.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 437 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.11559",
+      "title": "PRISMA-LLM: An Empirical Reporting Framework for AI-Assisted Systematic Reviews",
+      "plain_english": "We analyze SciLitBench, a corpus of 888 review-automation papers with 14,726 annotations, to characterize changes in methods, review-stage use, evaluation and reported limitations. Reporting coverage increased with LLM workflow complexity, yet 52% of positive-only LLM evaluations still reported an unmet reliability or performance requirement.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 437 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.12681",
+      "title": "Bridging the First-Hour Gap: Evaluating AI Reliability and Benchmarking Deficiencies in Cyber Incident Response for Law Enforcement",
+      "plain_english": "This paper provides a systematic survey of decision-support architectures designed to assist first responders of a cybercrime, categorizing them into playbooks, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) frameworks, and Agentic AI systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 437 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.12551",
+      "title": "RoofLang: Enabling AI-Driven Architecting of LLM Inference Systems",
+      "plain_english": "To enable the AI-driven LLM inference system architecting loop, we argue that a general workload representation, a verifiable mutation space, and an implementation-independent evaluator are required. A persistent optimizer agent further discovered several new architectures that improved both throughput and interactivity of DeepSeek V4 Pro on NVIDIA B300 by 6.23-50.1%.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 437 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.13073",
+      "title": "Autonomous Research for Open-Ended Problems: A Case Study on Telecom Ticket Retrieval",
+      "plain_english": "In this paper, we explore how autonomous research can be adapted to solve open-ended, industry-grade ML problems, by considering a case study: telecom ticket retrieval, an open-ended task with degrees of freedom in representation, architecture, and training data generation. Even with minimal human supervision, autonomous research can reach 90% of state-of-the-art performance (0.34 vs.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 437 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.06718",
+      "title": "SkillX: Unified Multi-Skill Policy Learning for Humanoid Soccer",
+      "plain_english": "To address this, we present SkillX, a unified reinforcement learning framework that learns and composes multiple atomic soccer skills through a single command-conditioned policy.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 437 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2609.12449",
+      "title": "HeatCache: Thermal-aware Energy-efficient LLM Inference Scheduling for Chassis-level Liquid Cooling in Sustainable Edge Server Rooms",
+      "plain_english": "In this paper, we present HeatCache, a thermal-aware, energy-efficient LLM inference scheduler for commercial chassis-level AIO liquid-cooled GPUs at sustainable ambient temperatures. We implement HeatCache atop vLLM and show that it reduces computing energy by up to 18.0%, decreases thermal-throttle exposure by 81.7%, and maintains SLO violation rates below 0.9% even up to 48~^{\\circ}C.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 437 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.12412",
+      "one_liner": "We present HoliBench, a modular benchmarking and deployment toolkit that jointly characterizes accuracy, latency, and energy across platforms from single-board computers to GPU servers."
+    },
+    {
+      "arxiv_id": "2609.12932",
+      "one_liner": "Proposed governance framework for autonomous robotic systems, introducing a three-layer compliance architecture (ARC) instantiated through model safety validation, cognitive certification benchmarks, and operational authorization standards."
+    },
+    {
+      "arxiv_id": "2609.11993",
+      "one_liner": "In this paper, we introduce FINESSE, a Financial Event Sequence Simulation Environment, an agent-based simulation framework for generating synthetic, structured datasets composed of multiple interdependent event streams."
+    },
+    {
+      "arxiv_id": "2609.12345",
+      "one_liner": "We introduce ParaRecover, a process-level benchmark for evaluating error localization and recovery in multi-turn parallel tool-use agents."
+    },
+    {
+      "arxiv_id": "2609.07096",
+      "one_liner": "We present RoboDreamer, a two-stage teacher--student framework that combines next-observation consistency with randomized continuous temporal masking."
+    },
+    {
+      "arxiv_id": "2609.11951",
+      "one_liner": "We present MemRetriever, an agentic retrieval model that treats memory access as a multi-step search process."
+    },
+    {
+      "arxiv_id": "2609.12017",
+      "one_liner": "We present a retrospective measurement audit of selected Praxa AI implementation files, historical evaluation artifacts, and operational records."
+    },
+    {
+      "arxiv_id": "2609.13064",
+      "one_liner": "We study reward mechanisms, with NFT-based rewards as the motivating application, in which a user can create multiple linked identities and submit fraudulent claims for a reward that vests after a delay."
+    }
+  ],
+  "paper_index": {
+    "2609.11951": {
+      "title": "MemRetriever: Learning to Search, Reflect, and Retrieve from Long-Term Memory",
+      "authors": [
+        "Ruiyang Jiang",
+        "Chunyu Li",
+        "Zhiyu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11951",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.11993": {
+      "title": "FINESSE: An Agent-Based Simulator and Benchmark Dataset for Multimodal Financial Event Sequences",
+      "authors": [
+        "Tyler Farnan",
+        "Benjamin Eng",
+        "Adam Abate",
+        "Xirui Hou",
+        "Rizal Fathony",
+        "Nam H. Nguyen",
+        "Senthil Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11993",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.12002": {
+      "title": "Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration",
+      "authors": [
+        "Gemma Zhang",
+        "Prachi Badarayani",
+        "Asmi Kumar",
+        "Sadid Hasan",
+        "Sulaiman Vesal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12002",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2609.12345": {
+      "title": "ParaRecover: A Process-Level Benchmark for Error Localization and Recovery in Parallel Tool-Use Agents",
+      "authors": [
+        "Bowen Guan",
+        "Zhentao Yin",
+        "Yanming Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12345",
+      "categories": [
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2609.12412": {
+      "title": "HoliBench: A Cross-Platform Benchmarking and Deployment Toolkit for Foundation Models in CPS-IoT Applications",
+      "authors": [
+        "Inesh Chakrabarti",
+        "Zejun Xiong",
+        "Pragya Sharma",
+        "Mani Srivastava"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12412",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2609.13073": {
+      "title": "Autonomous Research for Open-Ended Problems: A Case Study on Telecom Ticket Retrieval",
+      "authors": [
+        "Junghyun Min",
+        "Huseyin Uzunalioglu",
+        "Mohamed Trabelsi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13073",
+      "categories": [
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2609.11559": {
+      "title": "PRISMA-LLM: An Empirical Reporting Framework for AI-Assisted Systematic Reviews",
+      "authors": [
+        "Miguel Zabaleta",
+        "Baihan Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11559",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.12268": {
+      "title": "EAR: Entity-Aware Partitioning Approach for Retrieval-Augmented Generation Development",
+      "authors": [
+        "Cenab Batu Bora",
+        "Oylum Alatlı",
+        "Sebnem Bora",
+        "Oguz Dikenelli"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12268",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2609.12354": {
+      "title": "CueMem: Cue-Guided Context Reconstruction for Long-Term Conversational Memory",
+      "authors": [
+        "Changjian Wang",
+        "Rongzhen Li",
+        "Weili Guan",
+        "Shuming Shi",
+        "Quan Lu",
+        "Ning Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12354",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.12366": {
+      "title": "ORQA: An Occupation-Realistic Question and Answer Framework for LLM Professional Knowledge",
+      "authors": [
+        "Shreyas Krishnan",
+        "Serina Chang",
+        "Abhishek Nagaraj"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12366",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.12686": {
+      "title": "Residual Vector-based Reconstruction as Long-Context Recall Regardless of Context Window Size",
+      "authors": [
+        "MyungHoon Ryu",
+        "XinYu Piao",
+        "Jong-Kook Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12686",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.13005": {
+      "title": "Tasks over Application Manuals: Revealing Gaps in Long-Horizon Procedural Reasoning for Language Models",
+      "authors": [
+        "Utkarsh Soni",
+        "Syed Shariyar Murtaza",
+        "Yifan Nie",
+        "Sachin Chandrasekhar",
+        "Eugene Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13005",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.12343": {
+      "title": "VS-Splat: Voxel-Selective feed-forward Gaussian Splatting for end-to-end 3D object reconstruction from sparse-views",
+      "authors": [
+        "Yunsu Jeong",
+        "Hyuk Heo",
+        "Youngsang Kwak",
+        "Jaehwa Kwak",
+        "Il Yong Chun"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12343",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.12517": {
+      "title": "One Skill Does Not Fit All: Automatic Discovery and Taxonomy-Guided Routing of Frame-Selection Skills for Long-Video Question Answering",
+      "authors": [
+        "Jian Hu",
+        "Zixu Cheng",
+        "Da Li",
+        "Wei Li",
+        "Ziquan Liu",
+        "Shaogang Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12517",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.12521": {
+      "title": "Aligned Radiometric RGB-Thermal Fusion for UAV Facade Anomaly Screening",
+      "authors": [
+        "Yuan Yang",
+        "Shulei Li",
+        "Haobo Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12521",
+      "categories": [
+        "cs.CV",
+        "eess.IV"
+      ]
+    },
+    "2609.12682": {
+      "title": "NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis",
+      "authors": [
+        "Shaurya Pavan A",
+        "Vemunuri Divya Madhuri",
+        "Yash Pradeep Gawande",
+        "Kaushik Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12682",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.12239": {
+      "title": "Specifying Paxos for System Builders: Pseudocode Made Executable",
+      "authors": [
+        "Yanhong A. Liu",
+        "Rahul Sihag"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12239",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.12449": {
+      "title": "HeatCache: Thermal-aware Energy-efficient LLM Inference Scheduling for Chassis-level Liquid Cooling in Sustainable Edge Server Rooms",
+      "authors": [
+        "Rui Lu",
+        "Huanghuang Liang",
+        "Kaiqi Guan",
+        "Dan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12449",
+      "categories": [
+        "cs.DC",
+        "cs.PF",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.06718": {
+      "title": "SkillX: Unified Multi-Skill Policy Learning for Humanoid Soccer",
+      "authors": [
+        "Zhangchen Ye",
+        "Enxuan Ruan",
+        "Yifei Bao",
+        "Runhan Huang",
+        "Jiankun Yang",
+        "Jiakang Jin",
+        "Yixiao Huo",
+        "Pengyuan Wang",
+        "Yinan Han",
+        "Huaxing Huang",
+        "Wenhao Cui",
+        "Yiming Li",
+        "Xiaoyu Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06718",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.07096": {
+      "title": "RoboDreamer: Anticipatory Humanoid Locomotion with Predictive State-Space Models",
+      "authors": [
+        "Zhe Li",
+        "Yangyang Wei",
+        "Xichen Yuan",
+        "Zhenzhe Zhang",
+        "Weihao Yuan",
+        "Shanghang Zhang",
+        "Jianfei Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07096",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12347": {
+      "title": "DWMP: Leveraging Dual World Models for Humanoid Obstacle Traversal",
+      "authors": [
+        "Rongjun Jin",
+        "Jianming Ma",
+        "Yue Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12347",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12498": {
+      "title": "ArtManip: Category-Level Articulated In-Hand Manipulation",
+      "authors": [
+        "Yang Yang",
+        "Tengyu Liu",
+        "Puhao Li",
+        "Zeyuan Chen",
+        "Yuyang Li",
+        "Xingwan Wang",
+        "Yingying Wu",
+        "Zhaopeng Cui",
+        "Siyuan Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12498",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12634": {
+      "title": "Online Material Estimation for Conditioned Diffusion Policy in Shaping Deformable Linear Objects",
+      "authors": [
+        "Ryunosuke Yamada",
+        "Tomohiro Motoda",
+        "Yukiyasu Domae",
+        "Tokuo Tsuji"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12634",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12932": {
+      "title": "ARC: Autonomous Robotics Compliance A Three-Layer Governance Architecture for Deployed Autonomous Systems",
+      "authors": [
+        "Tord Eide",
+        "Einar Holt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12932",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.12008": {
+      "title": "Investigating Developer-Reported Software Security Testing Challenges",
+      "authors": [
+        "Md Erfan",
+        "Ahmed Ryan",
+        "Md Rayhanur Rahman"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12008",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2609.12488": {
+      "title": "Access Control as Verified Parse Constraints",
+      "authors": [
+        "Saranachon Iammongkol",
+        "Zhiyi Huang",
+        "David Eyers"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12488",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.12681": {
+      "title": "Bridging the First-Hour Gap: Evaluating AI Reliability and Benchmarking Deficiencies in Cyber Incident Response for Law Enforcement",
+      "authors": [
+        "Roshin Sleeba C",
+        "Hiran V Nath"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12681",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.13004": {
+      "title": "IntentFuzz: A Protocol-Aware Fuzzer for Automated Invariant Violation Detection in Intent-Based Cross-Chain Bridges",
+      "authors": [
+        "André Augusto",
+        "Christof Ferreira Torres",
+        "André Vasconcelos",
+        "Miguel Correia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13004",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.10630": {
+      "title": "AI Safety: Not Optional, Not Later",
+      "authors": [
+        "Qinghua Lu",
+        "Yoshua Bengio"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10630",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.12012": {
+      "title": "Test-Driven Approaches to Software Engineering with Large Language Models: A Survey of Phases, Tasks, and Agent Skills",
+      "authors": [
+        "Yunhao Liang",
+        "Chengguang Gan",
+        "Ruixuan Ying",
+        "Hanjun Wei",
+        "Zhe Cui",
+        "Shiwen Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12012",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.12017": {
+      "title": "When Agent Metrics Measure Different Things: An Evidence-Grounded Audit of the Praxa AI Pipeline",
+      "authors": [
+        "Stefan G. Creadore",
+        "Peyton Woakz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12017",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.12039": {
+      "title": "Reality Is the Final Verifier: On Two Key Gaps in Agentic Software Engineering",
+      "authors": [
+        "Alexander Krentsel",
+        "Shubham Agarwal",
+        "Mert Cemri",
+        "Shu Liu",
+        "Sidharth Sankhe",
+        "Ziming Mao",
+        "Matei Zaharia",
+        "Ion Stoica"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12039",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.12156": {
+      "title": "A decision-basis contract for auditable LLM-assisted medical billing verification: deterministic rules, verbatim evidence, and fail-closed abstention",
+      "authors": [
+        "Jan Hölter",
+        "Kevin Geis",
+        "Benjamin Raab",
+        "Boris Bauke"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12156",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.12375": {
+      "title": "ChronicleRec: Pre-training Temporally Anchored Tokens for Lifelong User Modeling",
+      "authors": [
+        "Chengkai Huang",
+        "Yubin Sheng",
+        "Liang Guo",
+        "Haoxi Liu",
+        "Junwei Pan",
+        "Shangyu Zhang",
+        "Zhixiang Feng",
+        "Chao Zhou",
+        "Chengguo Yin",
+        "Lina Yao",
+        "Haijie Gu",
+        "Jie Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12375",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.12482": {
+      "title": "When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration",
+      "authors": [
+        "AI Collaboration",
+        "Jiaying Wu",
+        "Caleb Ziems",
+        "Raymond Chan",
+        "Nancy F. Chen",
+        "Corlyss Chua",
+        "Gerard Chung",
+        "Jungpil Hahn",
+        "Wee Sun Lee",
+        "Zhengyuan Liu",
+        "Jamie Ng",
+        "Desmond C. Ong",
+        "Jeryl Ong",
+        "Da Ren Soon",
+        "Tianqi Song",
+        "Zhi-Xuan Tan",
+        "Sixing Tao",
+        "Emily Yang",
+        "Yajing Yang",
+        "Stella Xin Yin",
+        "Min-Yen Kan",
+        "Diyi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12482",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2609.12549": {
+      "title": "STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation",
+      "authors": [
+        "Xiangcheng Liu",
+        "Tianhao Wu",
+        "Le Zheng",
+        "Yidong Wang",
+        "Bowen Jiang",
+        "Mingjie Pan",
+        "Xinlin Ren",
+        "Yi Liu",
+        "Jianlan Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12549",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12787": {
+      "title": "LG-PF: Lightweight Confidence-Guided Polarization Image Fusion",
+      "authors": [
+        "Zhuangfan Huang",
+        "Zhenyu Kuang",
+        "Gao Wang",
+        "Yang Liu",
+        "Haishu Tan",
+        "Xiaosong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12787",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.12798": {
+      "title": "LGFN: Lightweight Gated RGB-Polarization Fusion with Modality-Availability Conditioning for Camouflaged Object Detection",
+      "authors": [
+        "Zhuangfan Huang",
+        "Xiaosong Li",
+        "Yang Liu",
+        "Tao Ye",
+        "Haishu Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12798",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.12551": {
+      "title": "RoofLang: Enabling AI-Driven Architecting of LLM Inference Systems",
+      "authors": [
+        "Ziyue Yang",
+        "Yuting Jiang",
+        "Lei Qu",
+        "Peng Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12551",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2609.12737": {
+      "title": "Control Architecture for Safe Grasping of Fragile Objects Using a Coarse Position-Controlled Gripper",
+      "authors": [
+        "Marko Pavlic",
+        "Moritz Geier",
+        "Timo Markert",
+        "Darius Burschka"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12737",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.12151": {
+      "title": "HSI-Road Relabeled: Surface-Aware Road-Scene Segmentation",
+      "authors": [
+        "Imad Ali Shah",
+        "Imran Mehmood",
+        "Enda Ward",
+        "Martin Glavin",
+        "Edward Jones",
+        "Brian Deegan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12151",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.13148": {
+      "title": "When Can You Trust Your Synthetic Users? Diagnostics and Corrections for LLM Consumer Panels",
+      "authors": [
+        "Robson Tigre",
+        "Hugo Gobato Souto"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13148",
+      "categories": [
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2609.12721": {
+      "title": "Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining",
+      "authors": [
+        "Shogo Iwakata",
+        "Tomohiro Motoda",
+        "Ryosuke Yamada",
+        "Koshi Makihara",
+        "Ryoichi Nakajo",
+        "Keitaro Tanaka",
+        "Masaki Murooka",
+        "Roman Mykhailyshyn",
+        "Hirokatsu Kataoka",
+        "Shigeo Morishima",
+        "Yukiyasu Domae"
+      ],
+      "abs": "https://arxiv.org/abs/2609.12721",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.13064": {
+      "title": "NFT-Based Reward Mechanisms: Sybil Farming, Vesting, and Stochastic Verification",
+      "authors": [
+        "Marco Alberto Javarone",
+        "Stefanos Leonardos",
+        "Carmine Ventre"
+      ],
+      "abs": "https://arxiv.org/abs/2609.13064",
+      "categories": [
+        "cs.CE",
+        "cs.DC",
+        "cs.GT"
+      ]
+    }
+  }
+}

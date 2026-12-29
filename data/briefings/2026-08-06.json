@@ -1,0 +1,820 @@
+{
+  "date": "2026-08-06",
+  "paper_count": 494,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "494 new papers, with concentrated work on AI systems and LLM agents",
+  "executive_overview": "494 papers were announced across 38 primary categories, led by cs.CV (112), cs.LG (94) and cs.CL (71). The other concentrated groups today are low-resource languages and machine translation and gradient descent and partial differential. The closest match to the listed interests is “A Chain Is Only as Strong as Its Weakest Link: A Scoping Review of System Integration Audits in AI”. 9 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "AI systems and LLM agents",
+      "summary": "48 papers. Distinctive terms: AI systems, LLM agents, agentic, practices, spanning. Closest to the center of the group: AgentForge: An Immersive Role-Playing Platform for Learning Agentic Software Engineering (2608.04148): “To address this challenge, we present AgentForge, an immersive learning system in which novices take on one of four software-engineering roles: Task Planner, Patch Author, Code Reviewer, or Test Runner, within a multi-agent code-repair workflow.” Governing Execution Risk in Agentic AI Systems: A Trajectory-Guided Framework for Red… (2608.04018): “We argue that agent execution risk should be understood as a trajectory-level phenomenon.”",
+      "paper_ids": [
+        "2608.04148",
+        "2608.04018",
+        "2608.04828",
+        "2608.04020",
+        "2608.04588",
+        "2608.04318"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Low-resource languages and machine translation",
+      "summary": "32 papers. Distinctive terms: low-resource languages, machine translation, linguistic, multilingual, English. Closest to the center of the group: Easy to Complete, Hard to Choose: Investigating LLM Performance on the ProverbIT Benchmark (2608.04670): “This paper introduces ProverbIT, a novel Italian benchmark comprising 100 multiple-choice questions designed to evaluate LLMs' ability to complete Italian proverbs.” ConlangBench: Exploring Language Knowledge and Learning in LLMs through Diverse… (2608.03505): “We present ConlangBench, the first large-scale benchmark for evaluating and training LLMs on 21 existing conlangs.”",
+      "paper_ids": [
+        "2608.04670",
+        "2608.03505",
+        "2608.05028",
+        "2608.04260",
+        "2608.04299",
+        "2608.04186"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Gradient descent and partial differential",
+      "summary": "39 papers. Distinctive terms: gradient descent, partial differential, classical, matrix, random. Closest to the center of the group: Variational Bounds for Perceptron Learning from Structured Data (2608.04882): “We introduce a variational approach to a finite-temperature continuous-spin perceptron trained on a Gaussian mixture.” From Non-Convex Self-Concordant Regularization to Scalable Quasi-Newton Training of PINNs (2608.04206): “Building on these two lines of work, we propose SCORE, a self-concordance-inspired quasi-Newton method with decrement-coupled shifted secant geometry for PINN training.”",
+      "paper_ids": [
+        "2608.04882",
+        "2608.04206",
+        "2608.04252",
+        "2608.04406",
+        "2608.01434",
+        "2608.04607"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Unmanned aerial and autonomous driving",
+      "summary": "30 papers. Distinctive terms: unmanned aerial, autonomous driving, motion, geometry, camera. Closest to the center of the group: Differential 6-DOF Pose Estimation with Provable First-Order Immunity to Camera… (2608.04673): “We present a differential pose estimation method that directly recovers platform motion from inter-frame image displacements and known 3D control points.” Interpretable Fuzzy Inference for UAV Target Tracking Using Bounding-Box Geometry (2608.04121): “We present an interpretable fuzzy-inference framework that generates continuous yaw commands from low-dimensional features extracted from YOLO boxes: target centroid location, area, and aspect ratio.”",
+      "paper_ids": [
+        "2608.04673",
+        "2608.04121",
+        "2608.04723",
+        "2608.05066",
+        "2608.04737",
+        "2608.04568"
+      ],
+      "size": 30
+    },
+    {
+      "name": "Diffusion models and flow matching",
+      "summary": "34 papers. Distinctive terms: diffusion models, flow matching, guidance, regions, synthesis. Closest to the center of the group: Rethinking Pixel Mean Flows via Interval Denoiser (2608.04818): “We propose the Interval Denoiser, a theoretically rigorous framework for latent-free generation.” CSGen: A Multi-Domain Curvilinear Structure Generation Model via Hierarchical Multimodal… (2608.04655): “To address this, we propose CSGen, a hierarchical multimodal diffusion model that synthesizes high-fidelity images precisely aligned with multiple control conditions.”",
+      "paper_ids": [
+        "2608.04818",
+        "2608.04655",
+        "2608.04701",
+        "2608.02835",
+        "2608.04944",
+        "2608.04557"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.04921",
+      "title": "A Chain Is Only as Strong as Its Weakest Link: A Scoping Review of System Integration Audits in AI",
+      "plain_english": "Scanning through 4,259 documents, we present a scoping review of AI audits that treat system integration as a core tenet of evaluation (n = 58). We find that the corpus represents an emerging yet still fragmented form of AI auditing: few existing measures target integration-specific risks; large gaps remain in meeting traditional audit expectations; and access to necessary information and resources significantly influences audit design.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 494 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.04011",
+      "title": "Towards a New Grammar of Reasoning for Artificial Legal Intelligence and the Mecelle as Its Semantic Protocol",
+      "plain_english": "This article examines the enduring epistemic and methodological crisis of traditional legal practice in light of the opportunities and constraints introduced by artificial intelligence.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 494 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.04641",
+      "title": "AI Literacy for Legal Translation: Developing Digital Resilience",
+      "plain_english": "This chapter examines the implications of AI for professional legal translation and proposes an AI literacy framework tailored to the profession.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 494 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.04019",
+      "title": "Hidden Underbelly of the Silicon Valley: Algorithmic Exploitation and Health in Data Work Value Chains",
+      "plain_english": "For over a decade, large Silicon Valley technology firms have been relying on outsourcing of data work via a host of intermediary suppliers and labour platforms to different parts of the globe often the Global South region, such as East Africa. Much of this work is often shrouded in secrecy as firms rarely reveal the extent of their value chains.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 494 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.04020",
+      "title": "Artificial Institutions: How Institutional Design Shapes LLM Simulations",
+      "plain_english": "This paper argues that the institutional architecture of a simulation is equally important. Call markets realize 88.6% of efficient surplus; posted-offer and posted-bid markets realize about 66%; continuous double auctions realize 71.5%; and bilateral bargaining realizes 56.4%.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 494 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.04401",
+      "title": "Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection",
+      "plain_english": "We introduce elbow-based routing, a training-free inference-time modification that dynamically adjusts the number of experts on a per-token basis. Experiments on a state-of-the-art MoE model demonstrate an average latency reduction of 5.3% while maintaining accuracy across six benchmarks.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 494 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.04692",
+      "title": "Suppression Sticks, Locality Is Fragile: A Closed-Loop Target-and-Control Audit of Task-Vector Negation in VLA Policies",
+      "plain_english": "We present a target-and-control audit of per-skill task-vector subtraction from multitask vision-language-action (VLA) policies. On held-out initial states, the five suppressible targets remain at 0% success; however, mean baseline-normalized control retention is only 52%, and each target-suppressing edit materially harms at least one nominally unrelated control.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 494 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.04373",
+      "title": "Public Trader Identity: Adverse Selection and Return Predictability",
+      "plain_english": "A decentralized exchange now publishes the counterparty. Adding the live activity of the highest-ranked wallets to a standard anonymous benchmark of prices, quotes, and order flow raises the out-of-sample R2 for one-second returns to 12.31%, a 13.2% gain (t = 9.2) that is 1.6 times the largest of 200 activity-matched placebo cohorts.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 494 papers that day for Markets.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.04077",
+      "one_liner": "We introduce FinProBench, a benchmark for professional financial tasks, and Role-Grounded Rubric Construction (RGRC), a reusable pipeline that derives rubrics from deliverables produced by practitioners in the same role."
+    },
+    {
+      "arxiv_id": "2608.04273",
+      "one_liner": "This paper introduces the standard roles on a technology product team and the decisions each one controls, reviews the disciplines around AI-era technology together with the social work scholarship that meets each, and identifies five…"
+    },
+    {
+      "arxiv_id": "2608.03387",
+      "one_liner": "In this work, we present RoboReact, a framework that automatically synthesizes whole-body humanoid manipulation skills from a single egocentric RGB-D observation."
+    },
+    {
+      "arxiv_id": "2608.04934",
+      "one_liner": "We study an environment learning paradigm in which agents acquire interaction and manipulation capabilities solely through environment interaction, without externally specified tasks."
+    },
+    {
+      "arxiv_id": "2608.01147",
+      "one_liner": "To address these challenges, we propose UniHEAR, a unified lightweight framework for heterogeneous-source entity retrieval and reranking."
+    },
+    {
+      "arxiv_id": "2608.04341",
+      "one_liner": "We present a framework that gives LLM agents two mechanisms for searching large solution spaces autonomously."
+    },
+    {
+      "arxiv_id": "2608.04677",
+      "one_liner": "We propose Tractable Recourse Distributions, a probabilistic framework that represents the space of feasible alternatives for a given factual instance as a probability distribution over favorable outcomes."
+    },
+    {
+      "arxiv_id": "2608.04270",
+      "one_liner": "To address this gap, we propose CURATE (Composition, User-in-the-loop, Reuse, and Automated Task Execution), a novel human-in-the-loop multi-agent system that uses LLM agents to manage and develop composable workflows across their entire…"
+    }
+  ],
+  "paper_index": {
+    "2608.04011": {
+      "title": "Towards a New Grammar of Reasoning for Artificial Legal Intelligence and the Mecelle as Its Semantic Protocol",
+      "authors": [
+        "Ali Goksu",
+        "F. Gozde Kardes",
+        "Mustafa Yaylali"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04011",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.04018": {
+      "title": "Governing Execution Risk in Agentic AI Systems: A Trajectory-Guided Framework for Red Teaming",
+      "authors": [
+        "Zhihao Zhu",
+        "Yi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04018",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.04019": {
+      "title": "Hidden Underbelly of the Silicon Valley: Algorithmic Exploitation and Health in Data Work Value Chains",
+      "authors": [
+        "Mophat Okinyi",
+        "Richard Mathenge",
+        "Mohammad Amir Anwar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04019",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.04020": {
+      "title": "Artificial Institutions: How Institutional Design Shapes LLM Simulations",
+      "authors": [
+        "Maxim Chupilkin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04020",
+      "categories": [
+        "cs.CY",
+        "cs.GT"
+      ]
+    },
+    "2608.01434": {
+      "title": "Statistical Mechanics of Learning on Product Wasserstein Manifolds",
+      "authors": [
+        "Srinivasa Rao P Vangmayi P Reddy"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01434",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.MG",
+        "q-bio.NC",
+        "stat.ML"
+      ]
+    },
+    "2608.04252": {
+      "title": "Dynamical Lie Algebras Cannot Describe Shallow QAOA: Cragged Terrains, Barren Plateaus, and Empirical Hardness Models",
+      "authors": [
+        "Harrison Copp",
+        "Charlton Li",
+        "Anžej Margeta-Cacace",
+        "Amy Qiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04252",
+      "categories": [
+        "quant-ph",
+        "cs.ET",
+        "cs.LG"
+      ]
+    },
+    "2608.04401": {
+      "title": "Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection",
+      "authors": [
+        "Robin Pan",
+        "Raymond Liu",
+        "Daniel Fang",
+        "Adelina Andrei",
+        "Rosa Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04401",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.04607": {
+      "title": "On MUON optimization: From non-convergence to an error analysis with Polar Express and the Newton-Schulz polynomial from implementations",
+      "authors": [
+        "Thang Do",
+        "Steffen Dereich",
+        "Arnulf Jentzen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04607",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ]
+    },
+    "2608.04677": {
+      "title": "Diverse and Plausible Algorithmic Recourse via Tractable Recourse Distributions",
+      "authors": [
+        "Anagha Sabu",
+        "Hrithik Suresh",
+        "Narayanan C. Krishnan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04677",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.04692": {
+      "title": "Suppression Sticks, Locality Is Fragile: A Closed-Loop Target-and-Control Audit of Task-Vector Negation in VLA Policies",
+      "authors": [
+        "Shaoguang Wang",
+        "Weiyu Guo",
+        "Rushi Dai",
+        "Yiren Zhao",
+        "Yandong Guo",
+        "Hui Xiong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04692",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.04882": {
+      "title": "Variational Bounds for Perceptron Learning from Structured Data",
+      "authors": [
+        "Francesco Camilli",
+        "Pierluigi Contucci",
+        "Federica Gerace",
+        "Emanuele Mingione"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04882",
+      "categories": [
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "math-ph",
+        "math.MP",
+        "stat.ML"
+      ]
+    },
+    "2608.04934": {
+      "title": "State2State: Environment-Derived Mid-Training for LLM Agents",
+      "authors": [
+        "Xuanyu Lei",
+        "Yiqi Zhu",
+        "Chenliang Li",
+        "Kaiming Liu",
+        "Peng Li",
+        "Ming Yan",
+        "Jieping Ye",
+        "Ya-Qin Zhang",
+        "Yang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04934",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.04944": {
+      "title": "A geometry-based deep equilibrium model for image restoration under multiplicative Gamma noise",
+      "authors": [
+        "Shengkun Yang",
+        "Luca Ratti",
+        "Zhichang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04944",
+      "categories": [
+        "math.NA",
+        "cs.LG",
+        "cs.NA"
+      ]
+    },
+    "2608.01147": {
+      "title": "UniHEAR: Unified Heterogeneous-Source Attentive Retrieval for Knowledge-Based Visual Question Answering",
+      "authors": [
+        "Ganzhong Luo",
+        "Yang Ren",
+        "Hanyong Wang",
+        "Shuyu Zheng",
+        "Menglong Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01147",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2608.03505": {
+      "title": "ConlangBench: Exploring Language Knowledge and Learning in LLMs through Diverse Constructed Languages",
+      "authors": [
+        "Jinhong Jeong",
+        "Seungyeop Yi",
+        "Sangah Lee",
+        "Youngjae Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03505",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.04077": {
+      "title": "FinProBench: Evaluating Financial AI Agents with Role-Grounded Rubrics Derived from Professional Deliverables",
+      "authors": [
+        "Ben Wang",
+        "Kang Zhou",
+        "Lifan Guo",
+        "Feng Chen",
+        "Chi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04077",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.04260": {
+      "title": "Towards End-to-End Multilingual Metaphor Processing: Integrating Detection, Translation, and Evaluation",
+      "authors": [
+        "Jiahui Liang",
+        "Lifeng Han"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04260",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.04299": {
+      "title": "Searching for Sound-Meaning Collisions: Graph-Based Affordance Retrieval and Multi-Evaluator Ranking for Pun Translation at CLEF 2026 JOKER Task 2",
+      "authors": [
+        "Russell Taylor",
+        "Adam Brikman",
+        "Prateek Awate"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04299",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.04641": {
+      "title": "AI Literacy for Legal Translation: Developing Digital Resilience",
+      "authors": [
+        "Łucja Biel"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04641",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.04670": {
+      "title": "Easy to Complete, Hard to Choose: Investigating LLM Performance on the ProverbIT Benchmark",
+      "authors": [
+        "Enrico Mensa",
+        "Lorenzo Zane",
+        "Calogero Jerik Scozzaro",
+        "Matteo Delsanto",
+        "Tommaso Milani",
+        "Daniele Paolo Radicioni"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04670",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.04828": {
+      "title": "Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?",
+      "authors": [
+        "Jinyi Han",
+        "Yuanjian Xu",
+        "Ying Liao",
+        "Xinyi Wang",
+        "Zishang Jiang",
+        "Zixiang Di",
+        "Fanyang Lu",
+        "Zhichao Hu",
+        "Yanghua Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04828",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.02835": {
+      "title": "A Human-in-the-Loop Deep Learning Framework for Color Reconstruction of Lenticular Films",
+      "authors": [
+        "Saptarshi Neil Sinha",
+        "Tiago Kleist",
+        "Giorgio Trumpy"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02835",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.04121": {
+      "title": "Interpretable Fuzzy Inference for UAV Target Tracking Using Bounding-Box Geometry",
+      "authors": [
+        "Reza Ahmari",
+        "Ahmad Mohammadi",
+        "Vahid Hemmati",
+        "Nicholas Edmond",
+        "Hossein Z. Saghazadeh",
+        "Olusola Odeyomi",
+        "Parham Kebria",
+        "Abdollah Homaifar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04121",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2608.04557": {
+      "title": "VoxStruct3D: Structure-Leading Flow Matching for Voxel-Space 3D MRI Synthesis",
+      "authors": [
+        "Fang Li",
+        "Yang Gao",
+        "Shihao Zou",
+        "Weixin Si",
+        "Hongyu Wu",
+        "Qing Xia",
+        "Shuai Li",
+        "Aimin Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04557",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.04568": {
+      "title": "Talk2Sensors: 3D Visual Grounding in Autonomous Driving via Sensor-Adaptive Physical Cue Matching",
+      "authors": [
+        "Runwei Guan",
+        "Di Tian",
+        "Ningwei Ouyang",
+        "Ruixiao Zhang",
+        "Shaofeng Liang",
+        "Haocheng Zhao",
+        "Lianqing Zheng",
+        "Xiaokai Bai",
+        "Guotao Wang",
+        "Daizong Liu",
+        "Henghui Ding",
+        "Hui Xiong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04568",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.04655": {
+      "title": "CSGen: A Multi-Domain Curvilinear Structure Generation Model via Hierarchical Multimodal Diffusion",
+      "authors": [
+        "Zhe Shan",
+        "Ziming Yang",
+        "Lei Zhou",
+        "Wenwen Zhang",
+        "Cong Lin",
+        "Xia Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04655",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.04673": {
+      "title": "Differential 6-DOF Pose Estimation with Provable First-Order Immunity to Camera Calibration Errors",
+      "authors": [
+        "Yueqiang Zhang",
+        "Liang Deng",
+        "Yi Zhang",
+        "Baoqiong Wang",
+        "Wenjun Chen",
+        "Shuixin Pan",
+        "Yulan Guo",
+        "Qifeng Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04673",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2608.04737": {
+      "title": "Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors",
+      "authors": [
+        "Hakyeong Kim",
+        "Ruicheng Wang",
+        "Chengtang Yao",
+        "Jiaolong Yang",
+        "Min H. Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04737",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2608.04818": {
+      "title": "Rethinking Pixel Mean Flows via Interval Denoiser",
+      "authors": [
+        "Alexander Zaytsev",
+        "Dmitry Baranchuk",
+        "Alexander Korotin",
+        "Aibek Alanov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04818",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05066": {
+      "title": "Beyond Reprojection Error: Camera Calibration with 3D Targets",
+      "authors": [
+        "Dennis Ruppel",
+        "Hasan Kutlu",
+        "Kai A. Neumann",
+        "Martin Knuth",
+        "Pedro Santos",
+        "Andreas Weinmann",
+        "Arjan Kuijper"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05066",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.03387": {
+      "title": "RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation",
+      "authors": [
+        "Shuliang He",
+        "Shuai Wang",
+        "Bo Yue",
+        "Junchi Teng",
+        "Changyu Wang",
+        "Guiliang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03387",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.04723": {
+      "title": "A Vision-based Control Framework for Real-time Autonomous UUV Operations",
+      "authors": [
+        "Erik Tjærand Frøland",
+        "Marco Job",
+        "Md Ether Deowan",
+        "Eleni Kelasidi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04723",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.04148": {
+      "title": "AgentForge: An Immersive Role-Playing Platform for Learning Agentic Software Engineering",
+      "authors": [
+        "Zihan Fang",
+        "Yueke Zhang",
+        "Yu Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04148",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.04921": {
+      "title": "A Chain Is Only as Strong as Its Weakest Link: A Scoping Review of System Integration Audits in AI",
+      "authors": [
+        "Leah Davis",
+        "Dominic Martin",
+        "AJung Moon"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04921",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.04318": {
+      "title": "Responsibility in Multi-Agent Sequential Decision-Making: Comparing Human Judgments to Formal Models of Causal Attribution",
+      "authors": [
+        "Nripsuta Ani Saxena",
+        "Stelios Triantafyllou",
+        "Goran Radanović"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04318",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2608.04341": {
+      "title": "Continuous Improvement and Parallel Autonomous Exploration: An LLM-Agent Framework for Searching Large Solution Spaces",
+      "authors": [
+        "Dulmini Hettiarachchi",
+        "Andre Rusli",
+        "Julio Christian Young",
+        "Sho Akiyama"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04341",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2608.04273": {
+      "title": "Building and Governing AI Systems: Advancing Social Workers' Roles across the Technology Industry, Human Service Organizations, and Policy Institutions",
+      "authors": [
+        "Nari Yoo",
+        "Daphne Watkins",
+        "Brian Perron",
+        "Jessica Kane",
+        "Matthew Smith"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04273",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.04406": {
+      "title": "Incremental Aggregation on the Grassmannian for Asynchronous Eigenspace Computation",
+      "authors": [
+        "Xiaolu Wang",
+        "Jiang Hu",
+        "Hoi-To Wai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04406",
+      "categories": [
+        "math.OC",
+        "cs.NA",
+        "eess.SP",
+        "math.NA",
+        "stat.ML"
+      ]
+    },
+    "2608.04206": {
+      "title": "From Non-Convex Self-Concordant Regularization to Scalable Quasi-Newton Training of PINNs",
+      "authors": [
+        "Chenhao Si",
+        "Kang An",
+        "Shiqian Ma",
+        "Ming Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04206",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.04373": {
+      "title": "Public Trader Identity: Adverse Selection and Return Predictability",
+      "authors": [
+        "Daojing Zhai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04373",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.PR"
+      ]
+    },
+    "2608.04186": {
+      "title": "Large Language Models for Low-Resource Languages: A Conceptual Framework for an Electronic Explanatory Dictionary of the Tajik Language",
+      "authors": [
+        "Mullosharaf K. Arabov",
+        "Saidali M. Pirzoda",
+        "Behruz A. Sultonov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04186",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.04588": {
+      "title": "E^3-Orch: Towards Effective, Efficient, and Extensible Agentic Orchestration with Reinforcement Learning",
+      "authors": [
+        "Junnan Liu",
+        "Linhao Luo",
+        "Thuy-Trang Vu",
+        "Gholamreza Haffari"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04588",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.04270": {
+      "title": "CURATE: Leveraging LLM Agents to Compose, Catalog, and Deploy Reproducible Workflows",
+      "authors": [
+        "Nolan Cutler",
+        "Chia-Chen Kuo",
+        "Nanda Velugoti",
+        "Kathryn Newhart",
+        "Renato Figueiredo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04270",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2608.04701": {
+      "title": "UniView: Large-Baseline View Synthesis via Video Diffusion Models",
+      "authors": [
+        "Wangbo Yu",
+        "Haiyang Zhou",
+        "Chaoran Feng",
+        "Xunyu Zhou",
+        "Li Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.04701",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.05028": {
+      "title": "Language Models Generalize to Human-like Word Order Preferences",
+      "authors": [
+        "Amanda Popadich",
+        "Shane Steinert-Threlkeld"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05028",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

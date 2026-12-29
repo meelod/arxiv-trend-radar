@@ -1,0 +1,896 @@
+{
+  "date": "2026-08-10",
+  "paper_count": 426,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "426 new papers, with concentrated work on diffusion models and Image Segmentation",
+  "executive_overview": "426 papers were announced across 42 primary categories, led by cs.LG (85), cs.CV (73) and cs.CL (55). The other concentrated groups today are LLM Agents and cognitive and world-action models and legged robots. The closest match to the listed interests is “Against Explainable Artificial Intelligence In Law: Why Justifiable Ai Matters. A Credit Scoring Example”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Diffusion models and Image Segmentation",
+      "summary": "39 papers. Distinctive terms: diffusion models, Image Segmentation, geometric, spatial, consistency. Closest to the center of the group: WaveFreqAnchor: Wave-Structural Anchoring and Frequency Correction Diffusion for… (2608.06717): “To address this, we propose WaveFreqAnchor, a training-free framework based on Wave-Structural Anchoring and Frequency Correction Diffusion.” Multiple Hypothesis Flow Estimation for Video Frame Interpolation under Matching Ambiguity (2608.07120): “If the selected match is incorrect or inconsistent with those of neighboring pixels, warping samples content from mismatched locations, producing ghosting, structural distortion, or blur.To address this limitation, we propose a multiple hypothesis flow…”",
+      "paper_ids": [
+        "2608.06717",
+        "2608.07120",
+        "2608.06981",
+        "2608.06832",
+        "2608.06574",
+        "2608.06878"
+      ],
+      "size": 39
+    },
+    {
+      "name": "LLM Agents and cognitive",
+      "summary": "38 papers. Distinctive terms: LLM Agents, cognitive, education, suggest, music. Closest to the center of the group: Critical Acclaim Orientation in Large Language Models: Evidence from Film Preference… (2608.06955): “We probe this question through a study of film evaluations with eight models from four families (Anthropic, OpenAI, Alibaba, and Mistral), using a 200-film benchmark partitioned into critically acclaimed, commercially successful, and dual-legitimacy (critical…” Can Language Models Imagine Without Seeing? Ekphrasis: Measuring Visual Creative Ideation… (2608.06967): “We formalize this capability as Visual Creative Ideation (VCI) and introduce Ekphrasis, a 400-task benchmark spanning four visual operations.”",
+      "paper_ids": [
+        "2608.06955",
+        "2608.06967",
+        "2608.06977",
+        "2608.07316",
+        "2608.06506",
+        "2608.06589"
+      ],
+      "size": 38
+    },
+    {
+      "name": "World-action models and legged robots",
+      "summary": "23 papers. Distinctive terms: world-action models, legged robots, VLA, latent space, success. Closest to the center of the group: WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN (2608.07267): “We present WNM-3D, a generative World Navigation Model with 3D scene conditioning for continuous VLN.” Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models (2608.05903): “To overcome this dilemma, we propose Robust-WAM, a general post-training method for video-generation-based WAMs that preserves the VAE-based generative path and adds a lightweight semantic foresight alignment objective on the action stream.”",
+      "paper_ids": [
+        "2608.07267",
+        "2608.05903",
+        "2608.06994",
+        "2608.06965",
+        "2608.06729",
+        "2608.07468"
+      ],
+      "size": 23
+    },
+    {
+      "name": "Vision-language models and visual perception",
+      "summary": "38 papers. Distinctive terms: vision-language models, visual perception, object detection, detectors, multimodal. Closest to the center of the group: RegionDet: A Benchmark for Region Detection Beyond Object Instances (2608.06850): “To address this gap, we introduce Region Detection, a task that extends conventional object detection beyond object instances, and construct RegionDet, a benchmark for region target localization.” ECAD: Expanding Class-Agnostic Detection Beyond Thing-Centric Objectness (2608.06841): “We further propose ECADet, a lightweight DETR-based detector built upon a frozen DINOv3 encoder, and introduce Geometry-Aware Expert Regression (GAER) and Prototype-Guided Query Modulation (PGQM) to improve localization and objectness estimation for diverse…”",
+      "paper_ids": [
+        "2608.06850",
+        "2608.06841",
+        "2608.07302",
+        "2608.07088",
+        "2608.07015",
+        "2608.07144"
+      ],
+      "size": 38
+    },
+    {
+      "name": "LLM Agents and attack success",
+      "summary": "26 papers. Distinctive terms: LLM Agents, attack success, skills, execution, trajectories. Closest to the center of the group: SynChain: Inducing Computer-Use Agent Systems to Construct Their Own Attack Chains (2608.06862): “To formalize this threat, we introduce SynChain, a self-synthesized attack paradigm utilizing persistence-aware directed supervised fine-tuning to induce agents to create poisoned yet benign-looking artifacts.” SkillTrace: Multi-Trace Provenance Auditing for LLM-Agent Skill Reuse (2608.05204): “We present SKILLTRACE, a multi-trace provenance auditing framework for LLM-agent skill reuse.”",
+      "paper_ids": [
+        "2608.06862",
+        "2608.05204",
+        "2608.03509",
+        "2608.06790",
+        "2608.05563",
+        "2608.07317"
+      ],
+      "size": 26
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.07452",
+      "title": "Against Explainable Artificial Intelligence In Law: Why Justifiable Ai Matters. A Credit Scoring Example",
+      "plain_english": "We review the relevant EU legal background and integrate this review with insights from technical sciences to interpret relevant legal provisions in the light of technological possibilities.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 426 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.07474",
+      "title": "Flow-by-Flow:Content-Judgment Bypass for Governing AI Output in High-Loss Domains",
+      "plain_english": "This paper asks how institutions can keep this supervisory load within capacity without judging content, since content judgment either reintroduces hallucination risk or consumes scarce review capacity. Treating supervisory load as submission volume times per-item load, we show that if it grows at a compound rate while capacity grows linearly, capacity is exceeded in finite time; added capacity or one-off load reductions postpone exceedance only logarithmically, whereas lowering the growth rate…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 426 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.06831",
+      "title": "\"Death by a thousand taxonomies?\": AI Risk Classification In Practice",
+      "plain_english": "This paper presents an empirical study of SOT development and use, drawing on 25 interviews with researchers and practitioners across industry, academia, civil society, and government. We find SOT are weakly integrated into AI governance processes, and identify two features of SOT design and use that explain why.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 426 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.06557",
+      "title": "Cascade: Exploiting SLO-Aware latency budget for fair and high goodput LLM inference serving",
+      "plain_english": "We present Cascade, an LLM serving system that coordinates these decisions using a per-request latency budget: the difference between a request's SLO and its predicted remaining service time, continuously updated from request characteristics, KV-cache state, and system load. On production traces across three LLMs, Cascade improves goodput by 10.4x over vLLM and 1.8x over a SLO-aware scheduler, and reduces SLO violations by 76% and 31%, respectively, while remaining fair across heterogeneous requests.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 426 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.06510",
+      "title": "Agentic AI: User Empowerment or Foreclosure?",
+      "plain_english": "We conduct a comparative case analysis of four earlier, more mature domains in which similar forms of agency emerged: browser-based ad blockers, platform recommender systems, financial robo-advisors, and email spam filtering. Applying this lens to agentic AI, we find a similar pattern forming: governance is consolidating around the Model Context Protocol and the Agentic AI Foundation, an industry-governed venue already deciding what agents will be able to do.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 426 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.06860",
+      "title": "Bridging the Gap Between Hyperdimensional Computing and Kernel Methods via the Nyström Method",
+      "plain_english": "In this work, we propose NysHD, a new method for constructing this mapping that is based on the Nyström method from the literature on kernel approximation. Empirical evaluation against existing HDC encoding methods shows that NysHD can achieve, on average, 11% and 17% better classification accuracy on graph and string datasets respectively.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 426 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.07314",
+      "title": "TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models",
+      "plain_english": "We propose TEMPO, a semantic-action decoupled, two-timescale RL post-training framework for VLA models. Experiments on the CALVIN benchmark and real-world manipulation tasks demonstrate that TEMPO outperforms both pretrained state-of-the-art VLA models and the RL post-training baseline, while reaching and maintaining higher evaluation rewards on three real-world tasks.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 426 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.07001",
+      "title": "Every Cache Entry Earns Its Place: Global Allocation of Resolution and Coverage for KV Cache Compression",
+      "plain_english": "Therefore, we propose GraceKV, a global approach for the allocation of resolution and coverage in KV cache compression, and formulate the compression process as a global resource allocation problem under a fixed cache budget.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 426 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.07337",
+      "one_liner": "In this paper, we explore the challenges and opportunities of using digital watermarking for AI governance, paying special attention to the specific problem of watermarking AI-generated text."
+    },
+    {
+      "arxiv_id": "2608.07446",
+      "one_liner": "This paper proposes a structured protocol to automate AI risk mitigation through a taxonomy-driven analysis of open-source LLM evaluation and security tools."
+    },
+    {
+      "arxiv_id": "2608.06434",
+      "one_liner": "In this paper, we propose Environment-aware Model Selection (EMS), an adaptive VLA inference framework that switches between two fully decoupled systems of different scales through environment-aware model selection."
+    },
+    {
+      "arxiv_id": "2608.06790",
+      "one_liner": "We propose AgentChaos, a chaos engineering framework for controlled, runtime, non-intrusive LLM API fault injection."
+    },
+    {
+      "arxiv_id": "2608.07449",
+      "one_liner": "We introduce SkillProx, a proximal-gradient-inspired forward--backward framework that couples closed-loop diagnostic evolution with utility-aware proximal refinement."
+    },
+    {
+      "arxiv_id": "2608.07458",
+      "one_liner": "This paper optimizes the Pareto frontier under low prefill latency constraints while maximizing accuracy by proposing CoinRAG (Contextualized Information Nugget KV Cache Reuse for Long-Context RAG)."
+    },
+    {
+      "arxiv_id": "2608.06962",
+      "one_liner": "We propose RECAST, a region-scoped adaptive index for exact similarity search."
+    },
+    {
+      "arxiv_id": "2608.06614",
+      "one_liner": "We propose Factorized Hypothesis Search (FHS), which maintains multiple partial interpretations over named semantic dimensions."
+    }
+  ],
+  "paper_index": {
+    "2608.05204": {
+      "title": "SkillTrace: Multi-Trace Provenance Auditing for LLM-Agent Skill Reuse",
+      "authors": [
+        "Jialuo Chen",
+        "Minghe Wang",
+        "Lingqi Jiang",
+        "Jianan Ma",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Ruixiao Lin",
+        "Yunhao Feng",
+        "Linkang Du",
+        "Jingyi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05204",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.06434": {
+      "title": "Fast and Accurate: An Adaptive VLA Inference Framework through Environment-aware Model Selection",
+      "authors": [
+        "Yuewei Sun",
+        "Lang Qin",
+        "Zechuan Tian",
+        "Jingwen Li",
+        "Guiqin Wang",
+        "Shengzeng Huo",
+        "Wenxin Ren",
+        "Tao Fang",
+        "Xiaochen Zhang",
+        "Guanqing Deng",
+        "Xiang Wang",
+        "Xiaowen Dong",
+        "Qinghai Guo",
+        "Yuxin Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06434",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.06860": {
+      "title": "Bridging the Gap Between Hyperdimensional Computing and Kernel Methods via the Nyström Method",
+      "authors": [
+        "Quanling Zhao",
+        "Anthony Hitchcock Thomas",
+        "Ari Brin",
+        "Xiaofan Yu",
+        "Tajana Rosing"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06860",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.06506": {
+      "title": "Measuring the Cross-Lingual Comprehension Gap: How the language of the evidence shapes what language models understand",
+      "authors": [
+        "Rafael da Silva",
+        "Jeff Eicher"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06506",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.06589": {
+      "title": "Beyond \"AI Language\": The case for the idiolectal nature of LLM output",
+      "authors": [
+        "Karolina Rudnicka",
+        "Thomas Stephan Juzek"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06589",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.06977": {
+      "title": "Confirming Our Biases? Evaluating the Capabilities, Risks, and Societal Impact of Large Language Models",
+      "authors": [
+        "Mudar Adas",
+        "Polina Tsvilodub",
+        "Michael Franke",
+        "Martin V. Butz"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06977",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.07316": {
+      "title": "Natural Language Processing Psychometrics",
+      "authors": [
+        "Edoardo Sebastiano De Duro",
+        "Emma Franchino",
+        "Massimo Stella"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07316",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SI"
+      ]
+    },
+    "2608.07449": {
+      "title": "SkillProx: Self-Evolving Agent Skills via Proximal Textual Gradient Descent",
+      "authors": [
+        "Mingxuan Zheng",
+        "Yujin Zhou",
+        "Chuxue Cao",
+        "Boqin Yin",
+        "Yuyao Zhang",
+        "Jiapeng Sun",
+        "Shuaishuai Gong",
+        "Sirui Han",
+        "Yike Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07449",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.05903": {
+      "title": "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
+      "authors": [
+        "Haodong Yan",
+        "Junfeng Li",
+        "Junjie He",
+        "Zhide Zhong",
+        "MingMing Yu",
+        "Wenxuan Song",
+        "Jiaguan Zhu",
+        "Yangyang Zheng",
+        "Yuqiao Du",
+        "Jiadi You",
+        "Yingjie Cai",
+        "Xu Yan",
+        "Guanyi Zhao",
+        "Bingbing Liu",
+        "Haoang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05903",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2608.06574": {
+      "title": "Implicit Neural Speckle Denoising",
+      "authors": [
+        "Matthew R. Ziemann",
+        "Casey J. Pellizzari",
+        "Tyler J. Hardy",
+        "Christopher A. Metzler"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06574",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "physics.optics"
+      ]
+    },
+    "2608.06717": {
+      "title": "WaveFreqAnchor: Wave-Structural Anchoring and Frequency Correction Diffusion for Training-Free Face Restoration",
+      "authors": [
+        "Zelin Du",
+        "Wenjie Li",
+        "Zhengxue Wang",
+        "Juncheng Li",
+        "Cailing Wang",
+        "Guangwei Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06717",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06729": {
+      "title": "AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models",
+      "authors": [
+        "Guiyu Zhao",
+        "Longteng Guo",
+        "Yanghong Mei",
+        "Zilin Zhu",
+        "Yu Zhang",
+        "Bin Cao",
+        "Mingming Yu",
+        "Xingjian He",
+        "Jie Jiang",
+        "Jing Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06729",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.06832": {
+      "title": "Bend the Basics: Degradation-Aware Deformable Tokenization for All-in-One Image Restoration",
+      "authors": [
+        "Zihao He",
+        "Yunfeng Wu",
+        "Xinchao Wang",
+        "Songhua Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06832",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06841": {
+      "title": "ECAD: Expanding Class-Agnostic Detection Beyond Thing-Centric Objectness",
+      "authors": [
+        "Liang Wan",
+        "Zixin Ren",
+        "Yupeng Zhang",
+        "Yuhan Wang",
+        "Fangzhuo Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06841",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06850": {
+      "title": "RegionDet: A Benchmark for Region Detection Beyond Object Instances",
+      "authors": [
+        "Liang Wan",
+        "Yuhan Wang",
+        "Yupeng Zhang",
+        "Zhen Xu",
+        "Han Wang",
+        "Fangjie Fu",
+        "Sirui Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06850",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.07088": {
+      "title": "RoRA: Role-Oriented Regional Allocation for Visual Token Pruning in MLLMs",
+      "authors": [
+        "Qiyanhui Lu",
+        "Han Wu",
+        "Rongjian Xu",
+        "Tingzhang Luo",
+        "Cheng Fan",
+        "Xinghao Chen",
+        "Minjing Dong",
+        "Jufeng Yang",
+        "Jianyuan Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07088",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.07144": {
+      "title": "InstanceSplat: Instance-Aware Feed-Forward 3D Gaussian Splatting for Scene Understanding",
+      "authors": [
+        "Minchao Jiang",
+        "Xiaoxuan Ma",
+        "Shunyu Jia",
+        "Haoru Wang",
+        "Zhang Liang",
+        "Wentao Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07144",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.07302": {
+      "title": "Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination",
+      "authors": [
+        "Zichuan Wang",
+        "Songlin Yang",
+        "Bo Peng",
+        "Zhenchen Tang",
+        "Yang Li",
+        "Beibei Dong",
+        "Jing Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07302",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.06962": {
+      "title": "RECAST: A Region-Scoped Adaptive Index for Exact Similarity Search",
+      "authors": [
+        "Yining Liu",
+        "Rui Mao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06962",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.03509": {
+      "title": "SkillJack: Persistent Skill Backdoors in Self-Evolving Agents",
+      "authors": [
+        "Zonghao Ying",
+        "Xiangfan Wu",
+        "Huiyu Wu",
+        "Xing Zheng",
+        "Huangsheng Cheng",
+        "Xiaorong Shi",
+        "Jing Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.03509",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.05563": {
+      "title": "When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems",
+      "authors": [
+        "Jialuo Chen",
+        "Lingqi Jiang",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Jianan Ma",
+        "Yunhao Feng",
+        "Yuqi Qing",
+        "Zhihao Yuan",
+        "Linkang Du",
+        "Jingyi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.05563",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.06862": {
+      "title": "SynChain: Inducing Computer-Use Agent Systems to Construct Their Own Attack Chains",
+      "authors": [
+        "Fuyao Zhang",
+        "Jiaming Zhang",
+        "Che Wang",
+        "Boyang Chen",
+        "Yurong Hao",
+        "Xiongtao Sun",
+        "Guowei Guan",
+        "Blaise Delattre",
+        "Yang Cao",
+        "Wei Yang Bryan Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06862",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.06790": {
+      "title": "AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection",
+      "authors": [
+        "Gou Tan",
+        "Zhensu Sun",
+        "Jieke Shi",
+        "Ting Zhang",
+        "Zilong He",
+        "Qingfu Wu",
+        "Shuai Liang",
+        "Weifeng Sun",
+        "Junda He",
+        "Pengfei Chen",
+        "Chuanfu Zhang",
+        "Lwin Khin Shar",
+        "David Lo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06790",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.07317": {
+      "title": "Towards Assurance Closure in AI-Native Large-Scale Agile Software Development",
+      "authors": [
+        "Ricardo Britto"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07317",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.07446": {
+      "title": "Taxonomy-Driven Analysis of Open-Source AI Risk Mitigation Tools",
+      "authors": [
+        "Afreen Alam",
+        "Evgenija Popchanovska",
+        "Ana Gjorgjevikj",
+        "Maryan Rizinski",
+        "Lubomir T. Chitkushev",
+        "Irena Vodenska",
+        "Dimitar Trajanov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07446",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.06955": {
+      "title": "Critical Acclaim Orientation in Large Language Models: Evidence from Film Preference Elicitation",
+      "authors": [
+        "Jonghyun Jee",
+        "Aaron Shaw"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06955",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.07337": {
+      "title": "From Forensics to Ecosystems: Rethinking Watermarks for Generative AI Oversight",
+      "authors": [
+        "Daniel Susser",
+        "John Thickstun",
+        "Gili Vidan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07337",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.07452": {
+      "title": "Against Explainable Artificial Intelligence In Law: Why Justifiable Ai Matters. A Credit Scoring Example",
+      "authors": [
+        "Łukasz Górski"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07452",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.06510": {
+      "title": "Agentic AI: User Empowerment or Foreclosure?",
+      "authors": [
+        "David Gamba",
+        "Daniel M. Romero",
+        "Grant Schoenebeck"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06510",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.06831": {
+      "title": "\"Death by a thousand taxonomies?\": AI Risk Classification In Practice",
+      "authors": [
+        "Glen Berman",
+        "Ned Cooper",
+        "Angel Hsing-Chi Hwang",
+        "Wesley Hanwen Deng",
+        "Renee Shelby",
+        "Ben Hutchinson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06831",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.06965": {
+      "title": "Cross-View Action Consistency for Camera-Robust Vision-Language-Action Policies",
+      "authors": [
+        "Bingqi Huang",
+        "Bingchuan Wei",
+        "Xuan Wang",
+        "Yingkai Cai",
+        "Zhaokui Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06965",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.06994": {
+      "title": "Decoupling Intention from Trajectory: A Representational Deduction Framework for World Action Models",
+      "authors": [
+        "Xiangkai Ma",
+        "Yue Ma",
+        "Junjie Wang",
+        "Sheng Xu",
+        "Mingyang Li",
+        "Han Zhang",
+        "Yuzheng Zhuang",
+        "Wenzhong Li",
+        "Zhihao Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06994",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.07468": {
+      "title": "SimWAM: A Simple World Action Model for End-to-End Autonomous Driving",
+      "authors": [
+        "Zongchuang Zhao",
+        "Xin Zhou",
+        "Tianyang Xu",
+        "Zhengyang Sun",
+        "Kaixuan Zhou",
+        "Yu Wu",
+        "Honglin Li",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07468",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.07001": {
+      "title": "Every Cache Entry Earns Its Place: Global Allocation of Resolution and Coverage for KV Cache Compression",
+      "authors": [
+        "Haolin Tian",
+        "Yuzhe Liu",
+        "Tonghan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07001",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.06614": {
+      "title": "Factorized Hypothesis Search for Evidence-to-Taxonomy Retrieval",
+      "authors": [
+        "Linhai Ma",
+        "Ethan F. Wei",
+        "Xueqing Peng",
+        "Yan Wang",
+        "Lingfei Qian",
+        "Víctor Gutiérrez-Basulto"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06614",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.07458": {
+      "title": "CoinRAG: Contextualized Information Nugget KV Cache Reuse for Long-Context RAG",
+      "authors": [
+        "Gyuwan Kim",
+        "Cheoneum Park",
+        "Tao Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07458",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2608.06981": {
+      "title": "Local Epistemic Uncertainty Guided Active Sampling for Plug-and-play Diffusive Image Restoration",
+      "authors": [
+        "Jiaqi Zhang",
+        "Zheng Pang",
+        "Rongrong Gao",
+        "Qiyuan Zhang",
+        "Yang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06981",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.07267": {
+      "title": "WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN",
+      "authors": [
+        "Yuehao Huang",
+        "Yunzi Wu",
+        "Xiaotao Zhang",
+        "Xinhai Li",
+        "Jiankun Dong",
+        "Sunyao Zhou",
+        "Jiajun Lv",
+        "Chi Zhang",
+        "Chenjia Bai",
+        "Yong Liu",
+        "Xuelong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07267",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2608.07015": {
+      "title": "Understand Before Detect: Vision--Language Learning for Omni-Domain Infrared Small Target Detection",
+      "authors": [
+        "Haoyang Yuan",
+        "Boyang Li",
+        "Yingqian Wang",
+        "Yimian Dai",
+        "Nuo Chen",
+        "Xinfei Huang",
+        "Shuqi Yi",
+        "Zaiping Lin",
+        "Weidong Sheng",
+        "Wei An"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07015",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.07314": {
+      "title": "TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models",
+      "authors": [
+        "Ziheng Liu",
+        "Quantao Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07314",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.06557": {
+      "title": "Cascade: Exploiting SLO-Aware latency budget for fair and high goodput LLM inference serving",
+      "authors": [
+        "Muhammad Adnan",
+        "Rohan Mahapatra",
+        "Prashant J. Nair",
+        "Daniel Berger",
+        "Pantea Zardoshti",
+        "Rodrigo Fonseca",
+        "Esha Choukse"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06557",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2608.07474": {
+      "title": "Flow-by-Flow:Content-Judgment Bypass for Governing AI Output in High-Loss Domains",
+      "authors": [
+        "Hiroki Naito"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07474",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.07120": {
+      "title": "Multiple Hypothesis Flow Estimation for Video Frame Interpolation under Matching Ambiguity",
+      "authors": [
+        "Zibo Su",
+        "Kun Wei",
+        "Ruixing Wang",
+        "Jing Kong",
+        "Zhanhe Zhang",
+        "Xu Yang",
+        "Cheng Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.07120",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06878": {
+      "title": "ControlRef: Efficient Layout-Guided Multi-Instance Generation via Anchored 4D-RoPE",
+      "authors": [
+        "Yunkai Yang",
+        "Yudong Zhang",
+        "Xinying Chen",
+        "Haoyuan Liang",
+        "Yizhuo Niu",
+        "Jinshuai Cheng",
+        "Kunquan Zhang",
+        "Liziyue Fang",
+        "Weitao Wan",
+        "Runmin Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06878",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.06967": {
+      "title": "Can Language Models Imagine Without Seeing? Ekphrasis: Measuring Visual Creative Ideation in Text-Only LLMs",
+      "authors": [
+        "Hongyu Luo",
+        "He Wang",
+        "Huihao Jing",
+        "Hong Ting Tsang",
+        "Yuxuan Liu",
+        "Wuganjing Song",
+        "Yauwai Yim",
+        "Chunyang Li",
+        "Yangqiu Song"
+      ],
+      "abs": "https://arxiv.org/abs/2608.06967",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

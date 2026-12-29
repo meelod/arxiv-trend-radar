@@ -1,0 +1,874 @@
+{
+  "date": "2026-12-21",
+  "paper_count": 729,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "729 new papers, with concentrated work on Vision-Language-Action Models and robotic manipulation",
+  "executive_overview": "729 papers were announced across 53 primary categories, led by cs.CV (159), cs.LG (144) and cs.RO (74). The other concentrated groups today are Gaussian Splatting and camera poses and vision-language models and question answering. The closest match to the listed interests is “Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance”. 18 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Vision-Language-Action Models and robotic manipulation",
+      "summary": "45 papers. Distinctive terms: Vision-Language-Action Models, robotic manipulation, success, motion, demonstrations. Closest to the center of the group: STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action… (2612.29539): “We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training.” DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction… (2612.29869): “We present DexPrism, a training framework that decouples demonstration futures into two complementary supervision paths over a shared dexterity-adapted V-JEPA 2 latent space.”",
+      "paper_ids": [
+        "2612.29539",
+        "2612.29869",
+        "2612.30207",
+        "2612.29910",
+        "2612.30624",
+        "2612.30334"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Gaussian Splatting and camera poses",
+      "summary": "27 papers. Distinctive terms: Gaussian Splatting, camera poses, rendering, scene, reconstruction. Closest to the center of the group: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (2612.30011): “We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering.” InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training (2612.29510): “We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution.”",
+      "paper_ids": [
+        "2612.30011",
+        "2612.29510",
+        "2612.30187",
+        "2612.29812",
+        "2612.30758",
+        "2612.30480"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Vision-language models and question answering",
+      "summary": "46 papers. Distinctive terms: vision-language models, question answering, visual tokens, spatial, multimodal. Closest to the center of the group: Look Closer, Segment Better: Query-Guided Visual Token Unfolding (2612.30454): “To address this issue, we propose query-guided Visual Token Unfolding (VTU), which enables fine-grained visual tokens to directly perform in vision-language interaction before mask prediction.” PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (2612.30448): “In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference.”",
+      "paper_ids": [
+        "2612.30454",
+        "2612.30448",
+        "2612.30950",
+        "2612.31079",
+        "2612.30240",
+        "2612.30038"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Coding agents and reinforcement learning",
+      "summary": "32 papers. Distinctive terms: coding agents, reinforcement learning, workflows, run, execution. Closest to the center of the group: Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution (2612.30721): “We formalize this constraint as the dependency wall.” Decentralized Agent Swarms: How Do Agents Communicate and Coordinate? (2612.31265): “We find that increased parallel activity does not necessarily translate into cumulative progress.”",
+      "paper_ids": [
+        "2612.30721",
+        "2612.31265",
+        "2612.30761",
+        "2612.30302",
+        "2612.30161",
+        "2612.31191"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Social and responses",
+      "summary": "26 papers. Distinctive terms: social, responses, affective, humans, condition. Closest to the center of the group: Language Differences in Large Language Model Responses to Personality Assessment using… (2612.30924): “In order to systematically study typical LLM behavior along a psychologically meaningful concept in a contextualized setting, we assess the output of a legacy model (GPT-3.5 Turbo) when repeatedly prompted over 100 calls with a Situational Judgement Test…” Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part… (2612.30717): “To address this gap, we investigated LLM-generated utterances intended to represent three IFS part categories---Manager, Firefighter, and Exile---and the Self [5], [6].”",
+      "paper_ids": [
+        "2612.30924",
+        "2612.30717",
+        "2612.30427",
+        "2612.30902",
+        "2612.30709",
+        "2612.31278"
+      ],
+      "size": 26
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.30974",
+      "title": "Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance",
+      "plain_english": "Through a qualitative comparison of ten existing AI governance and assurance instruments, we identify persistent gaps in human-centred outcome evaluation, lifecycle assessment, and independent verification.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.24531",
+      "title": "The Politics of Verification in Frontier AI Governance",
+      "plain_english": "In this paper, we introduce a framework for understanding the politics of verification: a broader set of questions spanning monitoring, judgement, response, and strategic context.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 729 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.29895",
+      "title": "TREFIN: Interpretable Financial Forecasting through Typed State Dynamics",
+      "plain_english": "We introduce TREFIN (Typed Relational Evolution for Financial Forecasting), a probabilistic framework that links asset concepts, residual dependence, and market conditions through an observed-factor measurement procedure.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 729 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.30772",
+      "title": "The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)",
+      "plain_english": "To address power asymmetry and effectively operationalize explainability and its associated justice assumptions in XAI techniques, we propose the responsible XAI (RX) framework.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 729 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.29680",
+      "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+      "plain_english": "Drawing on development theory, this paper argues that the periphery's question moves from the terms of trade to the terms of use: who may learn from the use, who may withdraw the service, and who is paid.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.29939",
+      "title": "Reducing KV Cache Restoration Stalls in LLM Serving",
+      "plain_english": "However, we find that existing approaches suffer from substantial inference stalls, with mean time to first token (TTFT) reaching up to 24× that of ideal restoration. Experimental results show that Perry reduces mean TTFT by 15%-96% and mean end-to-end latency by 5%-92% over state-of-the-art approaches, while achieving 95% of the available PCIe bandwidth.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 729 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.27214",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "plain_english": "We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #4 of 729 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.29933",
+      "title": "TRIM: Training-Free Retrieval from Intermediate Model States",
+      "plain_english": "We introduce training-free retrieval from intermediate model states (TRIM), a framework combining theoretical analysis and retrieval interventions to investigate this question without training or modifying the underlying model. It reduces query encoding time by 26.8-30.5% in our timed setting.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 729 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.30751",
+      "one_liner": "This paper analyses publicly available national AI strategies across the African continent, employing LDA topic modelling and qualitative thematic analysis."
+    },
+    {
+      "arxiv_id": "2612.29911",
+      "one_liner": "We present an environment-aware framework that first constructs policy-relevant agent environments and generates natural-language governance policies over them."
+    },
+    {
+      "arxiv_id": "2612.30973",
+      "one_liner": "In this paper, we study a continuous-time Kyle-Back model with a large number N of insiders, who receive correlated private Gaussian signals and face quadratic trading costs."
+    },
+    {
+      "arxiv_id": "2612.29823",
+      "one_liner": "In this paper, I argue that neurosymbolic AI is a natural architecture for agentic AI systems that combines LLM agility and flexibility with provable guarantees offered by symbolic formal methods like automated reasoning."
+    },
+    {
+      "arxiv_id": "2612.30529",
+      "one_liner": "We investigate how learned robot policies can support the identification of candidate control relations."
+    },
+    {
+      "arxiv_id": "2612.30761",
+      "one_liner": "To study this, we build Agent Stave, an extensible and composable infrastructure that fairly evaluates these methods."
+    },
+    {
+      "arxiv_id": "2612.30254",
+      "one_liner": "We present Parallax, a framework for studying interventions through LLM agent simulations of hybrid social settings, in which a rule-based environment determines the consequences of actions while agents, each taking the role of an…"
+    },
+    {
+      "arxiv_id": "2612.30101",
+      "one_liner": "In this paper, we present the design and performance evaluation of LLM-Codec, a hardware IP that combines randomized Hadamard transformation with a heterogeneous primary-residual quantization datapath to reduce KV cache traffic."
+    }
+  ],
+  "paper_index": {
+    "2612.31278": {
+      "title": "A Black-box Test for Assessing Concept Learning in LLMs",
+      "authors": [
+        "Oliver Niggemann"
+      ],
+      "abs": "https://arxiv.org/abs/2612.31278",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.30717": {
+      "title": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances",
+      "authors": [
+        "Adrian Ryser",
+        "Tim Schlippe"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30717",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2612.30721": {
+      "title": "Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution",
+      "authors": [
+        "Yuzhen Mao",
+        "Jerry Gu",
+        "Justin Oh",
+        "Kyle Tianshi",
+        "Genghan Zhang",
+        "Qizheng Zhang",
+        "Azalia Mirhoseini",
+        "Christos Kozyrakis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30721",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2612.30751": {
+      "title": "An Analysis of National AI Strategies in Africa",
+      "authors": [
+        "Faidat Abdullahi",
+        "Ayantola Alayande",
+        "Fola Adeleke"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30751",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.30709": {
+      "title": "Conversational Commitments as Lexical Priors for Gender Judgments in Large Audio-Language Models",
+      "authors": [
+        "Sieun Choi",
+        "Byeongmin Kang",
+        "Minho Sohn",
+        "Jihie Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30709",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.30772": {
+      "title": "The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)",
+      "authors": [
+        "Weina Jin",
+        "Ghassan Hamarneh"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30772",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.27214": {
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan",
+        "Kaijian Zou",
+        "Jaehyuk J. Lim",
+        "Long Phan",
+        "Dan Hendrycks"
+      ],
+      "abs": "https://arxiv.org/abs/2612.27214",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2612.29823": {
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "authors": [
+        "Luis C. Lamb"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29823",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.29895": {
+      "title": "TREFIN: Interpretable Financial Forecasting through Typed State Dynamics",
+      "authors": [
+        "Hongwei Ma",
+        "Junbin Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29895",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.31191": {
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "authors": [
+        "Ruihua Luo",
+        "Yuan Guo",
+        "Jiaxuan Li",
+        "Yilong Chen",
+        "Jiani Wu",
+        "Jie Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.31191",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.31265": {
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "authors": [
+        "Haizhou Shi",
+        "Srijan Bansal",
+        "Zeyu Liu",
+        "Shrey Pandit",
+        "Yiran Zhao",
+        "Yang Li",
+        "Jiayu Wang",
+        "Shafiq Joty",
+        "Semih Yavuz"
+      ],
+      "abs": "https://arxiv.org/abs/2612.31265",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2612.29911": {
+      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "authors": [
+        "Sadat Shahriar",
+        "Chao Shang",
+        "Wanyu Du",
+        "Rui Dong",
+        "Min Bai",
+        "Sandesh Swamy"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29911",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.30902": {
+      "title": "Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts",
+      "authors": [
+        "Felix Jozsa",
+        "Julia Ive",
+        "Chloe Macpherson",
+        "Sophie Reale",
+        "Paulina Schenk",
+        "Costafreda Gonzalez S",
+        "Liz Steed"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30902",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.30924": {
+      "title": "Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to measure personality",
+      "authors": [
+        "Maximilian Paul",
+        "Patrick Mussel"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30924",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.29510": {
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "authors": [
+        "Jongyoon Kim",
+        "Jungdam Won"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29510",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2612.29812": {
+      "title": "C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind",
+      "authors": [
+        "Tuan Duc Ngo",
+        "Ahan Shabanov",
+        "Adam W. Harley",
+        "Jonathon Luiten",
+        "Peter Hedman",
+        "You Xie",
+        "Tuotuo Li",
+        "Lei Luo",
+        "Chuang Gan",
+        "Evangelos Kalogerakis",
+        "Bo Zhu",
+        "Numair Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29812",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30011": {
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "authors": [
+        "Guoxi Huang",
+        "Ge Gao",
+        "Zipeng Qi",
+        "Haoran Wang",
+        "Zeke Xie",
+        "Nantheera Anantrasirichai"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30011",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2612.30038": {
+      "title": "I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models",
+      "authors": [
+        "Tejas Vyas",
+        "Christopher Indris",
+        "Leihan Chen",
+        "Alaa Asfour",
+        "Guanghui Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30038",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30187": {
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "authors": [
+        "Zhang Chen",
+        "Mengting Yu",
+        "Shuai Wan",
+        "Fuzheng Yang",
+        "Junhui Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30187",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30240": {
+      "title": "When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models",
+      "authors": [
+        "Xiangqi Li",
+        "Libo Huang",
+        "Jiarui Zhao",
+        "Weilun Feng",
+        "Chuanguang Yang",
+        "Zhulin An",
+        "Boyu Diao",
+        "Yongjun Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30240",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30448": {
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "authors": [
+        "Yi Zhang",
+        "Run Luo",
+        "Xiaohao Liu",
+        "Jiaheng Wei",
+        "Lu Wang",
+        "Xiaobo Xia"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30448",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30454": {
+      "title": "Look Closer, Segment Better: Query-Guided Visual Token Unfolding",
+      "authors": [
+        "Wenbin Liao",
+        "Heyu Sun",
+        "Xinyuan Liu",
+        "Hao Zhu",
+        "Feng Dai"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30454",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30480": {
+      "title": "GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting",
+      "authors": [
+        "Ming Yang",
+        "Yaoxing Wang",
+        "Shuohui Shi",
+        "Jiaxu Tian",
+        "Chaowei Wang",
+        "Jingjun Sun",
+        "Shan Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30480",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.30758": {
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "authors": [
+        "Pengfei Wang",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Yang Liu",
+        "Hao Yu",
+        "Junta Wu",
+        "Penghao Zhao",
+        "Jinhao Zhang",
+        "Tengfei Wang",
+        "Lei Zhang",
+        "Chunchao Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30758",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30950": {
+      "title": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
+      "authors": [
+        "Zengran Wang",
+        "Huiqun Wang",
+        "Chunjie Wang",
+        "Xiao Liu",
+        "Di Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30950",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.31079": {
+      "title": "StyleRecall: Long-Term Appearance Consistency for Rendered Video Stylization",
+      "authors": [
+        "Liangzhen Fei",
+        "Zhizhen Wu",
+        "Ganggui Ding",
+        "Yazhen Yuan",
+        "Juyong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.31079",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.30101": {
+      "title": "LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization",
+      "authors": [
+        "Miao Sun",
+        "Umit Yusuf Ogras",
+        "Partha Pratim Pande"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30101",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.29939": {
+      "title": "Reducing KV Cache Restoration Stalls in LLM Serving",
+      "authors": [
+        "Hyunmok Choi",
+        "Younghun Go",
+        "Jaerim Park",
+        "Minchul Kang",
+        "Chuck Yoo",
+        "Gyeongsik Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29939",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.29539": {
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "authors": [
+        "Youssef Ghallab",
+        "Asif Hanif",
+        "Shreya Shukla",
+        "Liang Ma",
+        "Xiaodan Liang",
+        "Fakhri Karray",
+        "Ivan Laptev"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29539",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.29869": {
+      "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+      "authors": [
+        "Zhibo Zhang",
+        "Dongming Han",
+        "Changhong He",
+        "Jiahao Xie",
+        "Si Liu",
+        "Huaxia Xia",
+        "Xuetao Xing"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29869",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.29910": {
+      "title": "EventVLA: Where Actions Meet the World",
+      "authors": [
+        "Dian Zhou",
+        "Yipeng Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29910",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.30207": {
+      "title": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+      "authors": [
+        "Zitong Feng",
+        "Jiayi Chen",
+        "Jiangran Lyu",
+        "Li Yi",
+        "He Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30207",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.30334": {
+      "title": "ForceWorld: A Force World Simulator with Visual and Force Feedback",
+      "authors": [
+        "Yefei Chen",
+        "Yaxuan Li",
+        "Zhongyi Zhou",
+        "Junjie Wen",
+        "Jinming Li",
+        "Minjie Zhu",
+        "Yaxin Peng",
+        "Chaomin Shen",
+        "Yichen Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30334",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.30529": {
+      "title": "PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill",
+      "authors": [
+        "Hyunyoung Han",
+        "Jieyeon Woo",
+        "Mingyu Han",
+        "Ammar Al-Taie",
+        "John H Williamson",
+        "Roderick Murray-Smith",
+        "Ian Oakley"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30529",
+      "categories": [
+        "cs.HC",
+        "cs.RO"
+      ]
+    },
+    "2612.30624": {
+      "title": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+      "authors": [
+        "Shengzhe Gan",
+        "Zijian Wu",
+        "Xinglei Yu",
+        "Mazeyu Ji",
+        "Haowen Gong",
+        "Qiming Qiu",
+        "Kaiyan Xiao",
+        "Zhongyuan Bao",
+        "Fangneng Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30624",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.30302": {
+      "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+      "authors": [
+        "Haoran Li",
+        "Yulin Chen",
+        "Yuxuan Liu",
+        "Wenbin Hu",
+        "Huihao Jing",
+        "Haochen Shi",
+        "Sirui Zhang",
+        "Sirui Han",
+        "Shuai Wang",
+        "Yangqiu Song"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30302",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.29933": {
+      "title": "TRIM: Training-Free Retrieval from Intermediate Model States",
+      "authors": [
+        "Runpu Wang",
+        "Zongxi Li",
+        "Haoran Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29933",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.30161": {
+      "title": "GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration",
+      "authors": [
+        "Chen Han",
+        "Xijin Tang",
+        "Wenxiang Jiao",
+        "Yuan Lu",
+        "Guo Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30161",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2612.30254": {
+      "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+      "authors": [
+        "Ernest Bitkivskij",
+        "Bokang Jia",
+        "Neha Sengupta",
+        "Satheesh Katipomu",
+        "Larry Murray",
+        "Ashish Koshy"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30254",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2612.30761": {
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "authors": [
+        "Yihong Tang",
+        "Guilong Li",
+        "Chunwei Yang",
+        "Fengjie Liang",
+        "Junlin He",
+        "Ao Qu",
+        "Weipeng Deng",
+        "Dingyi Zhuang",
+        "Zihan Wang",
+        "Chuanyang Jin",
+        "Haolun Wu",
+        "Tong Nie",
+        "Sicong Jiang",
+        "Yu Tang",
+        "Bang Liu",
+        "Lijun Sun",
+        "Issam H. Laradji",
+        "Spandana Gella"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30761",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2612.24531": {
+      "title": "The Politics of Verification in Frontier AI Governance",
+      "authors": [
+        "Sophia Hatz",
+        "Magnus Lundgren"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24531",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.29680": {
+      "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+      "authors": [
+        "Martin Hilbert"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29680",
+      "categories": [
+        "econ.GN",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2612.30427": {
+      "title": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+      "authors": [
+        "Yuanzi Li",
+        "Junhao Wang",
+        "Boyi Li",
+        "Minghui Liu",
+        "Bingchen Chen",
+        "Zihang Tian",
+        "Jingyu Zhao",
+        "Yuhan Wang",
+        "Jiarun Fu",
+        "Sida Chen",
+        "Jinchao Wu",
+        "Pei Wang",
+        "Lei Wang",
+        "Ji-Rong Wen",
+        "Xu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30427",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.30974": {
+      "title": "Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance",
+      "authors": [
+        "Jiaee Cheong",
+        "Farah Nanji",
+        "Catherine Feldmen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30974",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.30973": {
+      "title": "A Kyle-Back mean-field model with a large population of insiders",
+      "authors": [
+        "Pierpaolo Armilio",
+        "Luciano Campi",
+        "Umut Çetin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.30973",
+      "categories": [
+        "q-fin.MF",
+        "math.OC",
+        "math.PR",
+        "q-fin.TR"
+      ]
+    }
+  }
+}

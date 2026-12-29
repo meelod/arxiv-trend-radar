@@ -1,0 +1,900 @@
+{
+  "date": "2026-08-27",
+  "paper_count": 503,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "503 new papers, with concentrated work on attack success and LLM agents",
+  "executive_overview": "503 papers were announced across 43 primary categories, led by cs.LG (101), cs.CV (88) and cs.CL (68). The other concentrated groups today are robotic manipulation and vision-language-action models and Automatic Speech Recognition and human judgments. The closest match to the listed interests is “The AI Adaptation Gap in Higher Education: Students, Faculty, and Administrative Staff”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Attack success and LLM agents",
+      "summary": "51 papers. Distinctive terms: attack success, LLM agents, defense, benign, malicious. Closest to the center of the group: From Verdict to Diagnosis: Attributable Security Review of Pull Requests (2608.25730): “We present MalPR-Bench, a mechanism-grounded benchmark of 89 malicious PRs and 50 paired benign controls across 44 repositories and eight language families.” ToolMinimize: Auditing and Rewriting LLM Agent Tool Calls to Minimize Privacy Exposure (2608.24957): “We present \\system{}, a middleware that intercepts tool calls and rewrites their arguments to the minimum data necessary for tool functionality, combining schema-aware necessity analysis with four operations: removal, generalization, substitution, and…”",
+      "paper_ids": [
+        "2608.25730",
+        "2608.24957",
+        "2608.26204",
+        "2608.24962",
+        "2608.25667",
+        "2608.26049"
+      ],
+      "size": 51
+    },
+    {
+      "name": "Robotic manipulation and vision-language-action models",
+      "summary": "35 papers. Distinctive terms: robotic manipulation, vision-language-action models, motion, reinforcement learning, success. Closest to the center of the group: Trajectory-Level Continuous Action Representation for Robotic Manipulation (2608.24111): “We propose CAT, a trajectory-level continuous action representation framework for robotic manipulation.” MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional… (2608.25864): “We present MA-VLA, a unified framework for multi-arm collaboration via atomic action assignment.”",
+      "paper_ids": [
+        "2608.24111",
+        "2608.25864",
+        "2608.25659",
+        "2608.25798",
+        "2608.25284",
+        "2608.25405"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Automatic Speech Recognition and human judgments",
+      "summary": "43 papers. Distinctive terms: Automatic Speech Recognition, human judgments, multilingual, families, strategies. Closest to the center of the group: The Dialect Tax: Dialectal Biases Persist throughout the Language Modeling Pipeline (2608.24952): “Our study traces this \"dialect tax\" across the natural language processing pipeline.” Prompt Language Is Not Neutral: Evaluation Bias, Token Budgets, and Safety Risks in… (2608.26186): “This study examines how prompt and response languages jointly influence text generation across five models (GPT-4o, DeepSeek V3, Gemini 2.5 Pro, Claude 3.5 Haiku, and Phi-4-multimodal), using 68 questions across ethics, culture, health, and social topics in…”",
+      "paper_ids": [
+        "2608.24952",
+        "2608.26186",
+        "2608.25005",
+        "2608.25904",
+        "2608.25574",
+        "2608.24920"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Integrated sensing and wireless systems",
+      "summary": "25 papers. Distinctive terms: integrated sensing, wireless systems, communication, channel, derive closed-form. Closest to the center of the group: UW-OCDM for Low-Altitude UAV Communication and Cooperative Sensing (2608.21050): “This paper proposes an ISAC waveform that embeds a unique word (UW) into orthogonal chirp division multiplexing (OCDM), termed UW-OCDM, together with corresponding communication reception and cooperative sensing schemes for high-mobility UAV scenarios.” End-to-End Mobility-Aware Multi-RIS Optimization via Blockage Detection and Closed-Form… (2608.25393): “This paper proposes an end-to-end mobility-aware multi-RIS optimization framework that integrates per-RIS blockage detection with closed-form Riemannian updates.”",
+      "paper_ids": [
+        "2608.21050",
+        "2608.25393",
+        "2608.25597",
+        "2608.25301",
+        "2608.25510",
+        "2608.25589"
+      ],
+      "size": 25
+    },
+    {
+      "name": "Retrieval-augmented generation and question answering",
+      "summary": "32 papers. Distinctive terms: retrieval-augmented generation, question answering, knowledge graph, RAG, retrieved. Closest to the center of the group: ReliableRAG: Combating Misinformation in Retrieval-Augmented Generation via… (2608.25487): “To address this limitation, we propose ReliableRAG, which, to the best of our knowledge, is the first reliability-driven framework that mitigates deceptive misinformation in multi-hop QA through fine-grained evaluation of individual triples.” Query Expansion Is More Than Generation: Improving Dense Retrieval through Better… (2608.25521): “We identify an underexplored factor: prior work has often focused on what text is generated, while how generated text is incorporated into dense retrievers has received less systematic attention.”",
+      "paper_ids": [
+        "2608.25487",
+        "2608.25521",
+        "2608.25717",
+        "2608.25115",
+        "2608.25625",
+        "2608.25245"
+      ],
+      "size": 32
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.25063",
+      "title": "The AI Adaptation Gap in Higher Education: Students, Faculty, and Administrative Staff",
+      "plain_english": "The purpose of this study was to analyze patterns of artificial intelligence (AI) use and attitudes toward AI among students, faculty, and administrative staff at a large university specializing in teacher education. The results revealed a pronounced AI adaptation gap across university groups.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 503 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.21156",
+      "title": "Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence",
+      "plain_english": "We introduce Graph Engineering, an emerging paradigm for next-generation agent systems. Achieving it requires more than adding agents; it demands explicit structures to organize work, coordinate heterogeneous agents, and maintain evolving execution states.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 503 papers that day for Agents.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.25185",
+      "title": "Analyzing and Reducing Search Quality Differences in Vector Similarity Search",
+      "plain_english": "We show that optimizing for mean recall masks significant differences in recall across queries even when target recall is met. At the same throughput, RCheck improves mean recall by 11-93% and enables 8-47% more queries to meet target recall compared to the state-of-the-art globally-tuned configuration.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 503 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.25839",
+      "title": "Non-Great-Power Conflict and AI Risk",
+      "plain_english": "This paper evaluates the null hypothesis that NGPC is much less important than great power conflict (GPC) as a source of catastrophic risk in an era of increasingly capable AI, against the alternative that it is within an order of magnitude of GPC in importance. We find the null poorly supported for H1 and H2, and identify H3 as a priority for further work rather than a settled finding.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 503 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.25585",
+      "title": "RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation",
+      "plain_english": "To address these limitations, we present RA-VLA, a retrieval-augmented VLA framework that integrates behavior-aligned context retrieval with a grounded execution pipeline. Our empirical evaluations across the LIBERO benchmark and a real-world UR5e environment demonstrate that RA-VLA achieves superior success rates and computational efficiency, establishing a robust framework for training-free robotic adaptation.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 503 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.25623",
+      "title": "Using profiles of cognitive capability to assess AI suitability for workplace tasks",
+      "plain_english": "We introduce a pipeline that profiles agents and tasks using a shared set of core cognitive capabilities.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 503 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.25625",
+      "title": "RetrievalRouter: Joint Modality and Architecture Selection for Document Retrieval",
+      "plain_english": "We show that this compromise is unnecessary. Furthermore, compared with prior adaptive strategy selection methods, RetrievalRouter achieves significantly higher nDCG@5 across accuracy-oriented settings, while matching or numerically outperforming them on both nDCG@5 and latency in latency-oriented settings.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 503 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.25053",
+      "title": "Hydra: Phase-Aware Workload Characterization of LLM Inference across Edge SoC Generations, Backends, and Quantization Levels",
+      "plain_english": "We present Hydra, a common-schema, phase-aware workload characterization framework for LLM inference on edge SoCs.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 503 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.25050",
+      "one_liner": "This paper proposes ARISMA, an AI Reporting and Integration standard for Systematic Methods and Analysis."
+    },
+    {
+      "arxiv_id": "2608.26053",
+      "one_liner": "In this paper, we study whether VLMs can be trained to reason directly in natural language to guide low-level manipulation policies."
+    },
+    {
+      "arxiv_id": "2608.25864",
+      "one_liner": "We present MA-VLA, a unified framework for multi-arm collaboration via atomic action assignment."
+    },
+    {
+      "arxiv_id": "2608.25780",
+      "one_liner": "We introduce PUMA, a sparse autoencoder recipe that maps universal multimodal embeddings to compact sparse codes without retraining the backbone: a pretraining stage preserves dense dot-product geometry, after which the sparse encoder is…"
+    },
+    {
+      "arxiv_id": "2608.25321",
+      "one_liner": "In this work, by deploying laser voltage imaging, we show that one can extract LLM assets during inference, namely embeddings, attention, and quantized MLP weights, activations, and other inference states, from localized memories and…"
+    },
+    {
+      "arxiv_id": "2608.23831",
+      "one_liner": "In this work, we introduce a latency-aware framework, Asynchronous RL with Intermediate Information (ARLI), that enables RL-based improvement of generalist policies under inference delays."
+    },
+    {
+      "arxiv_id": "2608.25277",
+      "one_liner": "We propose Routed Graph Handoff, where a lightweight LLM router (155 tokens, 0.15% overhead) selects between a typed dependency graph and natural language for each delegation."
+    },
+    {
+      "arxiv_id": "2608.24914",
+      "one_liner": "We report on a two-year effort to build a workflow that enables a Science and Technology Studies unit to query, analyze, and enrich OpenAlex--a database of some 460 million scholarly records--on the MareNostrum supercomputer, using methods…"
+    }
+  ],
+  "paper_index": {
+    "2608.24914": {
+      "title": "AI-Ready Research Workflows in Computational Social Science: Lessons on Building a Shared Language for Interdisciplinary Collaboration",
+      "authors": [
+        "Joan Giner-Miguelez",
+        "Alexandra Málaga",
+        "Felipe Gómez-Cortés",
+        "Adrian Carrascosa",
+        "Mariona Coll-Ardanuy",
+        "Andrés F. Castro-Torres",
+        "Raül Sirvent",
+        "Rosa M. Badia",
+        "Clara Guasch",
+        "Mercè Crosas"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24914",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2608.24920": {
+      "title": "Semantic Variability of Replies Across LLMs: Implications for Designing Conversation-Based Assessment",
+      "authors": [
+        "Jiangang Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24920",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.23831": {
+      "title": "Learning to Act While Waiting: RL Finetuning of Generalist Robot Policies Under Inference Latency",
+      "authors": [
+        "Brian Zhu",
+        "Momen Khalil",
+        "E Harrison",
+        "Emanuele Poggi",
+        "Philipp Schmitt",
+        "Bernd Kast",
+        "Philine Meister",
+        "Pranav Atreya",
+        "Qiyang Li",
+        "Finn Ferchau",
+        "Cesar Colmenero",
+        "Yash Shahapurkar",
+        "Gokul Narayanan",
+        "Melih Erdogan",
+        "Kai Wurm",
+        "Georg von Wichert",
+        "Oier Mees",
+        "Eugen Solowjow",
+        "Andrew Wagenmaker",
+        "Sergey Levine"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23831",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.24952": {
+      "title": "The Dialect Tax: Dialectal Biases Persist throughout the Language Modeling Pipeline",
+      "authors": [
+        "Elle"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24952",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.26053": {
+      "title": "R^3: Training Robots to Reason in Natural Language via Reinforcement Learning",
+      "authors": [
+        "Lehong Wu",
+        "Yuxiao Qu",
+        "Zheyuan Hu",
+        "Ivan Zhang",
+        "Limin Wei",
+        "Zackory Erickson",
+        "Aviral Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26053",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.25115": {
+      "title": "Less can be More: Relieving RAG Bottlenecks via Evidence Frontloading and Pressure-Adaptive Budgeting",
+      "authors": [
+        "Weibin Cai",
+        "Reza Zafarani"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25115",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2608.25277": {
+      "title": "Routed Graph Handoff: Adaptive Format Selection for Multi-Agent LLM Delegation",
+      "authors": [
+        "Pratyay Banerjee",
+        "Ankit Chadha"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25277",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.25487": {
+      "title": "ReliableRAG: Combating Misinformation in Retrieval-Augmented Generation via Reliability-Guided Reasoning Chains",
+      "authors": [
+        "Jinpu Jiang",
+        "Xuan Wu",
+        "Wenhao Song",
+        "Bo Yang",
+        "You Zhou",
+        "Hongwei Ge",
+        "Heow Pueh Lee",
+        "Yanchun Liang",
+        "Chunguo Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25487",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2608.25574": {
+      "title": "Generative vs. Encoder Large Language Models for ASR Evaluation: A Comparative Study",
+      "authors": [
+        "Thibault Bañeras-Roux",
+        "Shashi Kumar",
+        "Driss Khalil",
+        "Sergio Burdisso",
+        "Petr Motlicek",
+        "Shiran Liu",
+        "Mickael Rouvier",
+        "Jane Wottawa",
+        "Richard Dufour"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25574",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.25717": {
+      "title": "When RAG Fails to Equalize: Geo-bias in Factual Question Answering over Public Companies",
+      "authors": [
+        "Abhinav Havaldar",
+        "Enrico Santus"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25717",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.25053": {
+      "title": "Hydra: Phase-Aware Workload Characterization of LLM Inference across Edge SoC Generations, Backends, and Quantization Levels",
+      "authors": [
+        "Amir Taherin",
+        "Sana Taghipour Anvari",
+        "Charles Amante",
+        "Yixiao Chen",
+        "Ruben Noroian",
+        "Zlatan Feric",
+        "Nicolas Bohm Agostini",
+        "Pu Zhao",
+        "José Cano",
+        "Bin Ren",
+        "Yanzhi Wang",
+        "David Kaeli"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25053",
+      "categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2608.26049": {
+      "title": "RTLGuard: A Lightweight Teacher-Student Defense for Poisoned RTL Code Generation Models",
+      "authors": [
+        "Mahshid Rezakhani",
+        "Kimia Azar",
+        "Hadi Kamali"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26049",
+      "categories": [
+        "cs.CR",
+        "cs.AR"
+      ]
+    },
+    "2608.25185": {
+      "title": "Analyzing and Reducing Search Quality Differences in Vector Similarity Search",
+      "authors": [
+        "Sara Mahdizadeh Shahri",
+        "Martin Prammer",
+        "Jignesh M. Patel",
+        "Akshitha Sriraman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25185",
+      "categories": [
+        "cs.DB",
+        "cs.OS"
+      ]
+    },
+    "2608.24111": {
+      "title": "Trajectory-Level Continuous Action Representation for Robotic Manipulation",
+      "authors": [
+        "Tong Yang",
+        "Jingkai Jia",
+        "Yuecheng Xu",
+        "Xueyao Chen",
+        "Chi Zhang",
+        "Wenqiang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24111",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.25659": {
+      "title": "GaussianDream++: Efficient 3D Gaussian World Modeling for Robotic Manipulation",
+      "authors": [
+        "Yuqing Jiang",
+        "Zijian Zhang",
+        "Weitao Zhou",
+        "Jiawei Wang",
+        "Junjie He",
+        "Lei Yang",
+        "Haifang Qing",
+        "Si Liu",
+        "Ding Zhao",
+        "Ping Luo",
+        "Haibao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25659",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.25864": {
+      "title": "MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization",
+      "authors": [
+        "Zaibin Zhang",
+        "Junlan Xiao",
+        "Zhongbo Zhang",
+        "Yifan Wang",
+        "Li Kang",
+        "Yiran Qin",
+        "Changxing Xia",
+        "Heng Zhou",
+        "Talas Fu",
+        "Enshen Zhou",
+        "Ruimao Zhang",
+        "Zhenfei Yin",
+        "Huchuan Lu",
+        "Lijun Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25864",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.24957": {
+      "title": "ToolMinimize: Auditing and Rewriting LLM Agent Tool Calls to Minimize Privacy Exposure",
+      "authors": [
+        "Wenbiao Li",
+        "Yuqiao Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24957",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2608.24962": {
+      "title": "Evaluating and Preventing Security Smells in AI-Generated Ansible Code",
+      "authors": [
+        "Pandu Ranga Reddy Konala",
+        "Vimal Kumar",
+        "David Bainbridge",
+        "Junaid Haseeb"
+      ],
+      "abs": "https://arxiv.org/abs/2608.24962",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2608.25321": {
+      "title": "LLMscope: Extracting LLM Assets from Edge AI Chips via Optical Probing",
+      "authors": [
+        "Dev Mehta",
+        "Lily Dukette",
+        "William Folan",
+        "Olivia Kochol",
+        "Noah Solomon",
+        "Shahin Tajik",
+        "Fatemeh Ganji"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25321",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.25730": {
+      "title": "From Verdict to Diagnosis: Attributable Security Review of Pull Requests",
+      "authors": [
+        "Zhuo Chen",
+        "Boyang Wang",
+        "Xiyue Zhang",
+        "Xiaoyun Xu",
+        "Ahmad-Reza Sadeghi",
+        "Stjepan Picek",
+        "Lichao Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25730",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.25050": {
+      "title": "ARISMA: Guidelines for AI- and LLM-Assisted Systematic Reviews, Scoping Reviews, and Mapping Studies",
+      "authors": [
+        "Mahyar Tourchi Moghaddam",
+        "Mina Alipour"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25050",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.21156": {
+      "title": "Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence",
+      "authors": [
+        "Yuyuan Feng",
+        "Zhishang Xiang",
+        "Chaobin Yang",
+        "Qichao Ma",
+        "Zerui Chen",
+        "Yujing Zhang",
+        "Ke Huang",
+        "Chuanjie Wu",
+        "Zhaoxu Liu",
+        "Yili Wang",
+        "Xin He",
+        "Jiapu Wang",
+        "Zijin Hong",
+        "Hao Chen",
+        "Yuanchen Bei",
+        "Kun Wang",
+        "Shengyuan Chen",
+        "Ningyu Zhang",
+        "Enyan Dai",
+        "Linhao Luo",
+        "Qingyi Pan",
+        "Qi Wang",
+        "Wenqi Fan",
+        "Guangjing Wang",
+        "Na Zou",
+        "Yangqiu Song",
+        "Xin Wang",
+        "Zechao Li",
+        "Xia Hu",
+        "Qing Li",
+        "Xiao Huang",
+        "Zhihong Zhang",
+        "Jinsong Su",
+        "Qinggang Zhang",
+        "Yi Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21156",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.ET"
+      ]
+    },
+    "2608.25625": {
+      "title": "RetrievalRouter: Joint Modality and Architecture Selection for Document Retrieval",
+      "authors": [
+        "Emre Kuru",
+        "Mehmet Onur Keskin",
+        "Reza Farahbakhsh",
+        "Noel Crespi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25625",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.25780": {
+      "title": "PUMA: Post-Hoc Sparsification of Universal Multimodal Embeddings for Efficient Retrieval",
+      "authors": [
+        "Matteo Attimonelli",
+        "Alessandro De Bellis",
+        "Franco Maria Nardini",
+        "Claudio Pomo",
+        "Cosimo Rulli",
+        "Rossano Venturini",
+        "Tommaso Di Noia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25780",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.25063": {
+      "title": "The AI Adaptation Gap in Higher Education: Students, Faculty, and Administrative Staff",
+      "authors": [
+        "Yuriy S. Braun",
+        "Salavat M. Khafizov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25063",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.25839": {
+      "title": "Non-Great-Power Conflict and AI Risk",
+      "authors": [
+        "Kristina Kempkey",
+        "Seán Boddy",
+        "Catherine Ge-Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25839",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.21050": {
+      "title": "UW-OCDM for Low-Altitude UAV Communication and Cooperative Sensing",
+      "authors": [
+        "Yi Tao",
+        "Zhen Gao",
+        "Ziwei Wan",
+        "Yuezu Lv",
+        "Hua Wang",
+        "Kaibin Huang",
+        "Sheng Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21050",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2608.25301": {
+      "title": "Security-Aware Pinching-Antenna Systems (PASS): Physical-Layer Security Transmission",
+      "authors": [
+        "Zhaoming Hu",
+        "Xiaochen Nie",
+        "Ruikang Zhong",
+        "Haochen Li",
+        "Dengao Li",
+        "Xidong Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25301",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.25393": {
+      "title": "End-to-End Mobility-Aware Multi-RIS Optimization via Blockage Detection and Closed-Form Riemannian Updates",
+      "authors": [
+        "Sehyun Ryu",
+        "Seungmin Choi",
+        "Hyun Jong Yang",
+        "John M. Cioffi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25393",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2608.25510": {
+      "title": "Near-Field Dual-UPA Communications: A Generalized Geometric Approach",
+      "authors": [
+        "Li Zheng",
+        "Xing Hao",
+        "Ziru Chen",
+        "Yong Liu",
+        "Li Chen",
+        "Lin X. Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25510",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.25589": {
+      "title": "Power from Space: Coordinated Satellite Charging for Off-Grid Wireless Systems",
+      "authors": [
+        "Osmel M. Rosabal",
+        "Amirhossein Azarbahram",
+        "Mateen Ashraf",
+        "Mohammad Shehab",
+        "Abdul Basit Khattak",
+        "Onel L. A. López",
+        "Mohamed-Slim Alouini"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25589",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.25284": {
+      "title": "Generative Action-Chunk Sampling for Adaptive Stiffness Control in Physical Human-Robot Collaboration",
+      "authors": [
+        "Aoi Otake",
+        "Ferdinand Hartmann",
+        "Ko Igari",
+        "Shingo Murata"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25284",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.25904": {
+      "title": "One Form to Transfer Them All: Pretraining Multilingual Language Models Beyond Native Orthography",
+      "authors": [
+        "Muge Zhang",
+        "Aaron Jencks",
+        "Krishna Badikela",
+        "Yulia Tsvetkov",
+        "Sachin Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25904",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.26204": {
+      "title": "ADeptS-Bench: Measuring the Trustworthiness of Computer Use Agents Across Devices",
+      "authors": [
+        "Joy Chen",
+        "Alejandro Castillejo Munoz",
+        "Pierluca D'Oro",
+        "Yuxuan Sun",
+        "Chloe Evans",
+        "Joseph Tighe"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26204",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.25245": {
+      "title": "The \"Curse of Knowledge\" in LLM Query Simulation: Concept Provenance for Tracing Answer-Side Intrusion",
+      "authors": [
+        "Chenglong Ma",
+        "Xinye Wanyan",
+        "Danula Hettiachchi",
+        "Ziqi Xu",
+        "Jeffrey Chan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25245",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2608.25585": {
+      "title": "RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation",
+      "authors": [
+        "Sanghwan Jang",
+        "Minjin Jeon",
+        "Minsoo Kim",
+        "Seongjin Choi",
+        "Dongha Kim",
+        "Hwanjo Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25585",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.25623": {
+      "title": "Using profiles of cognitive capability to assess AI suitability for workplace tasks",
+      "authors": [
+        "Jonathan Prunty",
+        "Marko Tešić",
+        "Patrick Quinn",
+        "José Hernández-Orallo",
+        "Lucy Cheke"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25623",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.25667": {
+      "title": "AI Slop and Hallucinations in Vulnerability Assessment: A Survey on Reasoning Failures and Trustworthy Mitigation",
+      "authors": [
+        "Junchen Ding",
+        "Jialiang Dong",
+        "Yichen Zhu",
+        "Yi Liu",
+        "Gelei Deng",
+        "Willy Susilo",
+        "Siqi Ma",
+        "Yuekang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25667",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.25005": {
+      "title": "The Imperfective Paradox Is Not Necessarily in Large Language Models: A Benchmark Failure Before a Model Failure",
+      "authors": [
+        "Kaiqiao Han",
+        "Mark Steedman",
+        "Yizhou Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25005",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.25597": {
+      "title": "Multi-UE Networked Sensing for 6G Perceptive Mobile Networks",
+      "authors": [
+        "J. Andrew Zhang",
+        "Jingying Bao",
+        "Kai Wu",
+        "Henk Wymeersch",
+        "Christos Masouros",
+        "Y. Jay Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25597",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.25405": {
+      "title": "LAC: Linear and Angular Compliance for Humanoid Whole-body Control",
+      "authors": [
+        "Yang Liu",
+        "Zhongkai Gu",
+        "Wei Zhu",
+        "Mitsuhiro Hayashibe"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25405",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.25521": {
+      "title": "Query Expansion Is More Than Generation: Improving Dense Retrieval through Better Integration",
+      "authors": [
+        "Siyuan Sun",
+        "Mihai Surdeanu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25521",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.25798": {
+      "title": "TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback",
+      "authors": [
+        "Jianbo Zhou",
+        "Boyuan Zhao",
+        "Yuzheng Zhang",
+        "Yiyang Chen",
+        "Wenxin Chen",
+        "Qiuyue Li",
+        "Xiangyang Gu",
+        "Yuhan Cao",
+        "Xiao Xia",
+        "Yi Yang",
+        "Yanzhe Hu",
+        "Zhijie Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.25798",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.26186": {
+      "title": "Prompt Language Is Not Neutral: Evaluation Bias, Token Budgets, and Safety Risks in Multilingual Large Language Models",
+      "authors": [
+        "Thi Thanh Nhan Nguyen",
+        "Mai Khoi Tieu",
+        "Michael A. Riegler",
+        "Pål Halvorsen",
+        "Thu Nguyen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.26186",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    }
+  }
+}

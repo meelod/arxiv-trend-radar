@@ -1,0 +1,875 @@
+{
+  "date": "2026-10-26",
+  "paper_count": 543,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "543 new papers, with concentrated work on LLM agents and GPT-6 Astra",
+  "executive_overview": "543 papers were announced across 40 primary categories, led by cs.CV (112), cs.LG (108) and cs.CL (76). The other concentrated groups today are frontier language models and supervised fine-tuning and scene geometry and flow matching. The closest match to the listed interests is “The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM agents and GPT-6 Astra",
+      "summary": "39 papers. Distinctive terms: LLM agents, GPT-6 Astra, workflows, trajectories, harness. Closest to the center of the group: From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in… (2610.32338): “We present the first empirical study of such claims, which we term task-grounded reasoning, analyzing 400 trajectories of four open-weight reasoning models on SWE-bench Pro.” SCI-AGENT-EXAM: Benchmarking Agents on Scientific Research Tasks (2610.32441): “We introduce SCI-AGENT-EXAM, a workflow-oriented benchmark comprising 120 expert-curated tasks across 11 scientific fields and 7 research task types defined by the Scientific Workflow Task Taxonomy (SWTT).”",
+      "paper_ids": [
+        "2610.32338",
+        "2610.32441",
+        "2610.32196",
+        "2610.32483",
+        "2610.31698",
+        "2610.31709"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Frontier language models and supervised fine-tuning",
+      "summary": "57 papers. Distinctive terms: frontier language models, supervised fine-tuning, answer, English, speech. Closest to the center of the group: Do Language Models Trust Their Own Justifications? A Study on Functional Consistency (2610.32665): “In this work, we propose an experimental framework based on the principle of auto-consistency: if a model identifies certain tokens as decisive, then isolating, removing, or semantically inverting them should produce systematic and interpretable changes in…” \"Not\" is Not Lost in Translation: A Causal Analysis of Negation Representations in… (2610.32281): “We study this question in six open models across English, French, Vietnamese, and Chinese, using causal interventions on a synthetic contrastive dataset and a negation translation dataset derived from FLORES-200.”",
+      "paper_ids": [
+        "2610.32665",
+        "2610.32281",
+        "2610.32144",
+        "2610.32309",
+        "2610.32109",
+        "2610.32382"
+      ],
+      "size": 57
+    },
+    {
+      "name": "Scene geometry and flow matching",
+      "summary": "35 papers. Distinctive terms: scene geometry, flow matching, geometric, regions, spatial. Closest to the center of the group: Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction (2610.32250): “We propose Easy-3Dfy, a compositional workflow that decouples object generation from scene layout estimation, allowing specialized models to fully exploit their respective strengths.” RADIANT: Object-Centric Feed-Forward Global Illumination (2610.32075): “We introduce RADIANT (RADiance-based Inter-Actor Neural Transformer), an object-centric architecture for feed-forward global illumination from point inputs.”",
+      "paper_ids": [
+        "2610.32250",
+        "2610.32075",
+        "2610.31908",
+        "2610.31765",
+        "2610.32728",
+        "2610.32800"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Medical image and complementary information",
+      "summary": "31 papers. Distinctive terms: medical image, complementary information, clinical, imaging, segmentation. Closest to the center of the group: Automated Nucleus Segmentation in Histology Images: An Attention U-Net Approach with… (2610.31902): “Methods: This study implements a lightweight Attention U-Net model on the MoNuSeg 2018 dataset to overcome these challenges.” VTRL-Med: Progressive Visual Refinement with Topology-Guided Regularization for Medical… (2610.32884): “We introduce VTRL-Med, a progressive visual-structural learning framework with topology-guided regularization for medical image clustering.”",
+      "paper_ids": [
+        "2610.31902",
+        "2610.32884",
+        "2610.32774",
+        "2610.32468",
+        "2610.32374",
+        "2610.32377"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Reinforcement learning and robotic manipulation",
+      "summary": "25 papers. Distinctive terms: reinforcement learning, robotic manipulation, VLA, vision-language-action, success. Closest to the center of the group: MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill… (2610.32312): “We propose MAST-VLA (Multi-skill Adaptation with Skill-conditioned experts and Trajectory-affordance priors), a dual-conditioning framework for robot manipulation.” If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs (2610.32941): “We introduce Backtrack, a lightweight failure detection and recovery mechanism for frozen VLAs that needs none of these.”",
+      "paper_ids": [
+        "2610.32312",
+        "2610.32941",
+        "2610.29264",
+        "2610.32271",
+        "2610.32093",
+        "2610.32676"
+      ],
+      "size": 25
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.32461",
+      "title": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
+      "plain_english": "Yet because AI-generated outputs require interpretation, verification, and social legitimation, generative AI may instead increase collaboration among workers.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 543 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.32226",
+      "title": "Democratic Accountability for Autonomous Systems: A Legislative Notification Framework and Comparative Institutional Design",
+      "plain_english": "We formalise the Tripartite Attribution Framework's three attribution levels and add a fourth, non-legal Democratic Accountability level (A_{dem}): a 72-hour legislative notification requirement.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 543 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.32238",
+      "title": "Autonomous Cyber Weapons as AI-Enabled Digital Harms: A Platform Accountability Framework",
+      "plain_english": "We address this gap with three contributions: a digital-harm taxonomy (six ACW modes × five harm categories); the Meaningful Human Control (MHC) Model, a governance-compliance function with a closed-form IHL threshold and a proved weight-sensitivity bound; and a platform accountability architecture with treaty language grounded in ARSIWA…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 543 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.32780",
+      "title": "AI Alignment for Digital Democracy: Fairer Voters Representation against LLM Biases",
+      "plain_english": "We investigate demographic biases in LLM-emulated electorates: how accurately LLMs represent individual votes, whether some voter groups are represented more accurately than others, and whether AI alignment can reduce these disparities without sacrificing overall accuracy. Removing gender from the voter profile reduces the largest group error of the models by 22-42%, and removing education reduces it by 64%, whereas removing self-reported race increases the mean group error by over 40%, all without lowering accuracy.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 543 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.31827",
+      "title": "KVStream: Adaptive Parallel Storage Management for KV Caching in Large-Scale LLM Serving",
+      "plain_english": "A single node-local NVMe absorbs all retrievals, while the parallel file system or cloud file store that nodes already mount carries almost no inference traffic. Plugged into LMCache and evaluated on four models, six datasets, and up to 128 GPUs, KVStream retrieves within 5% of the bound, delivers up to 1.49× higher offline throughput than LMCache, and lowers mean TTFT by up to 6.1× under bursty arrivals.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 543 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.31711",
+      "title": "MBABench-2.0: Evaluating AI Agents on Constructing Financial Spreadsheets Beyond Simple Verifiability",
+      "plain_english": "We introduce MBABench-2.0, a benchmark of 101 original spreadsheet construction tasks, the hardest of which is estimated to take 33 hours for a modeler with 3+ years of experience. Evaluating over 20 agents across 8 models and 4 harness types, we find that frontier agents rarely construct spreadsheets that are both accurate and meet our quality criteria: the top agent achieves a pass rate of only 16% on the benchmark.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 543 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.32638",
+      "title": "InferSlice: A Reference Architecture for SLO-driven LLM Inference over a Telco Wide-Area Network",
+      "plain_english": "We present InferSlice, a reference architecture for Service-Level Objective (SLO)-driven LLM inference over a telco infrastructure, integrating network slicing, GPU partitioning, elastic serving and observability. Our results show that, on a general-purpose telco network, tiers yield distinct latency-throughput regimes, and weight streaming shortens scale-out time.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 543 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.31903",
+      "title": "Optimal Size in Market Making under State-Dependent Hawkes Process",
+      "plain_english": "We study market making with a parametric model of executed volume that accounts for quote placement and state-dependent order flow. In retrospective evaluations conditional on realised order-flow paths, the selected calibration achieves higher terminal utility than a baseline while respecting the prescribed inventory bound.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 543 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.32576",
+      "one_liner": "To investigate them, we conducted an online survey of 156 U.S. information system developers, examining the role of organizational privacy climate in the association between developers' perceptions of the GDPR and their privacy engineering…"
+    },
+    {
+      "arxiv_id": "2610.32933",
+      "one_liner": "We present Yalda Embedding, a 595.8-million-parameter Persian retrieval model adapted from Qwen3-Embedding-0.6B using more than one million query-document pairs."
+    },
+    {
+      "arxiv_id": "2610.32574",
+      "one_liner": "Drawing on research ethics, AI disclosure policy, human-model interaction, and researcher formation, this article argues that disclosure documents model use, whereas responsible use requires claim-level authorial warrant: a contributor's…"
+    },
+    {
+      "arxiv_id": "2610.32686",
+      "one_liner": "We present OpenDraco, an open-source platform that integrates these activities into a single workflow."
+    },
+    {
+      "arxiv_id": "2610.32190",
+      "one_liner": "To this end, we introduce Markets of Minds, a framework for allocating expert reasoning across agents before expert outputs are observed."
+    },
+    {
+      "arxiv_id": "2610.32271",
+      "one_liner": "In this work, we study the practical demands of this embodiment change across data collection, model adaptation, and inference design to achieve closed-loop loco-manipulation on a Unitree Go2 with an AgileX Piper arm."
+    },
+    {
+      "arxiv_id": "2610.29295",
+      "one_liner": "This paper proposes search algorithms for structured latent spaces (LS) of NNs which allow to speed up top K item retrieval owing to O(1) complexity small candidate gallery subset search."
+    },
+    {
+      "arxiv_id": "2610.31840",
+      "one_liner": "We propose SpecMem, a tool-call memory kept alive and managed throughout deployment: verified calls are written back online into bounded per-user stores with LRU eviction, and a side-effect gate defers irreversible calls until verification…"
+    }
+  ],
+  "paper_index": {
+    "2610.32075": {
+      "title": "RADIANT: Object-Centric Feed-Forward Global Illumination",
+      "authors": [
+        "Sarah Zhang",
+        "Zhiyang Dou",
+        "Minghao Guo",
+        "Benjamin Tod Jones",
+        "Wojciech Matusik"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32075",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ]
+    },
+    "2610.32196": {
+      "title": "SWE-Shift: Evaluating Coding Agents in Evolving Workspaces",
+      "authors": [
+        "Victor Shea-Jay Huang",
+        "Rongqing Li",
+        "Zhangyue Yin",
+        "Kelong Mao",
+        "Yaqi Zhao",
+        "Xinyuan Wang",
+        "Yao Yin",
+        "Lirui Luo",
+        "Renrui Zhang",
+        "Hongsheng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32196",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.32382": {
+      "title": "Acoustic and Lexical Signals for Native Language Identification of Language Learners",
+      "authors": [
+        "Ahmet Yavuz Uluslu",
+        "Mengjie Qian",
+        "Kate Knill",
+        "Mark Gales"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32382",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.32665": {
+      "title": "Do Language Models Trust Their Own Justifications? A Study on Functional Consistency",
+      "authors": [
+        "Alisson Rosa Pereira",
+        "Bruno Iochins Grisci"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32665",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.32774": {
+      "title": "Deep Learning-Based Prediction of HER2 Status from Whole-Brain MRI in Breast Cancer Brain Metastases",
+      "authors": [
+        "Sara Early",
+        "Chris Kang",
+        "Vibujithan Vigneshwaran",
+        "Kimberly Amador",
+        "Roger Y. Tsang",
+        "Nils D. Forkert"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32774",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.32941": {
+      "title": "If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs",
+      "authors": [
+        "Thomas Landeg",
+        "Thierry Tambe"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32941",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2610.32109": {
+      "title": "Context or Knowledge: How LLMs Attribute Their Own Answers",
+      "authors": [
+        "Kirill Afendulev",
+        "Alexey Dontsov",
+        "Alla Chepurova",
+        "Elena Tutubalina",
+        "Anton Korznikov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32109",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.32144": {
+      "title": "Disentangling Question, Response, and Verifier Languages in Multilingual P(True) Self-Evaluation",
+      "authors": [
+        "Jewon Yeom",
+        "Jaewon Sok",
+        "Seonghyeon Park",
+        "Jeongjae Park",
+        "Hwiyeong Lee",
+        "Taesup Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32144",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.32281": {
+      "title": "\"Not\" is Not Lost in Translation: A Causal Analysis of Negation Representations in Multilingual LLMs",
+      "authors": [
+        "Giang Son Nguyen",
+        "Wray Buntine",
+        "Dung D. Le",
+        "Wenya Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32281",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.32309": {
+      "title": "Many Perturbations, Shared Failure Dynamics: Tracing Direction-Sensitive Perturbation Influence in Language Models",
+      "authors": [
+        "Zhibo Hu",
+        "Chen Wang",
+        "Yanfeng Shu",
+        "Liming Dong",
+        "Hye-young Paik",
+        "Liming Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32309",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.32441": {
+      "title": "SCI-AGENT-EXAM: Benchmarking Agents on Scientific Research Tasks",
+      "authors": [
+        "Tianyun Zhong",
+        "Wei Wang",
+        "Jialin Li",
+        "Jianhong Tu",
+        "Liyao Li",
+        "Chuqiao Kuang",
+        "Tianshi Zheng",
+        "Songchi Zhou",
+        "Weiqi Zhai",
+        "Qile Jin",
+        "Jiajia Li",
+        "Jiasheng Zheng",
+        "Boxi Cao",
+        "Yaojie Lu",
+        "Hongyu Lin",
+        "Shiwei Ye",
+        "Bing Zhao",
+        "Hu Wei",
+        "Lin Qu",
+        "Xianpei Han"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32441",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.32483": {
+      "title": "When Agents Fail: Model or Harness--Who's to Blame?",
+      "authors": [
+        "Shao Zhang",
+        "Hangfan Zhang",
+        "Yuanyuan Shi",
+        "Hao Li",
+        "Min-Le Su",
+        "Kangcong Li",
+        "Jingping Wang",
+        "Chunjiang Mu",
+        "Chen Zhang",
+        "Yang Chen",
+        "Bo Zhang",
+        "Shuyue Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32483",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    "2610.32933": {
+      "title": "Yalda-Embedding: Open Development of a Competitive Persian Retrieval Model",
+      "authors": [
+        "Yalda Taheri",
+        "Mohammad Hassan Heydari",
+        "Armon Rasooli"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32933",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.29295": {
+      "title": "Latent space configuration for neural network finetuning, fast ranking, and embedding dimensionality reduction",
+      "authors": [
+        "Nikita Gabdullin",
+        "Anton Raskovalov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29295",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.31765": {
+      "title": "SyncVid: World-Equivariant Diffusion for Synchronized Video Generation",
+      "authors": [
+        "Farhad G. Zanjani",
+        "Animesh Karnewar",
+        "Fatih Porikli",
+        "Amirhossein Habibian"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31765",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.31902": {
+      "title": "Automated Nucleus Segmentation in Histology Images: An Attention U-Net Approach with Comprehensive Preprocessing and Inference Pipelines",
+      "authors": [
+        "Akshat G",
+        "Divyansh Gupta",
+        "Tusar Kanti Mishra"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31902",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.31908": {
+      "title": "PixGR: Pixel-Space Generative Decoding for Fast Feed-Forward 3D Reconstruction",
+      "authors": [
+        "Ranran Huang",
+        "Wenjing Bian",
+        "Weixun Luo",
+        "Ye Mao",
+        "Krystian Mikolajczyk"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31908",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.32250": {
+      "title": "Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction",
+      "authors": [
+        "Ziang Zhang",
+        "Wenyou Yi",
+        "Zehan Wang",
+        "Jiachen Xu",
+        "Xintong Han",
+        "Chunchao Guo",
+        "Zhou Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32250",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.32374": {
+      "title": "EigenGradCAM with AugSmooth: Enhancing Explainability and Precision in Multi-Stage Alzheimer's Disease Detection",
+      "authors": [
+        "Arsham Azam",
+        "Sagar Ashraf",
+        "Tayyaba Farhat",
+        "Rasikh Ali",
+        "Sheeraz Akram"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32374",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.32377": {
+      "title": "Sam-Correction: Fully Adaptive Label Noise Reduction for Medical Image Segmentation",
+      "authors": [
+        "Takuro Shimaya",
+        "Masahiro Saiko"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32377",
+      "categories": [
+        "cs.CV",
+        "physics.med-ph"
+      ]
+    },
+    "2610.32468": {
+      "title": "OPTARI: An open-source software framework for clinical translation of optoacoustic imaging",
+      "authors": [
+        "Moritz Schillinger",
+        "Maximilian Bader",
+        "Adrian Buehler",
+        "Felix Wachter",
+        "Ferdinand Knieling",
+        "Vasilis Ntziachristos",
+        "Katharina Breininger"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32468",
+      "categories": [
+        "cs.SE",
+        "cs.CV",
+        "physics.med-ph"
+      ]
+    },
+    "2610.32728": {
+      "title": "CityLift: Compositional 3D Urban Generation from a Single Image",
+      "authors": [
+        "Haoran Gong",
+        "Jie Feng",
+        "Chenxu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32728",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.32800": {
+      "title": "CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction",
+      "authors": [
+        "Dong-hwi Kim",
+        "Chaewon Moon",
+        "Hojun Song",
+        "Dongbeom Kim",
+        "Junyeong Jang",
+        "Aro Kim",
+        "Gahyeon Kim",
+        "Heejung Choi",
+        "Jehee Kim",
+        "Gianella Cravioto",
+        "Sohyun Lee",
+        "Gyeongjin Choi",
+        "EunHye Jeong",
+        "Soo Ye Kim",
+        "Jaehyup Lee",
+        "Sang-hyo Park"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32800",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.32884": {
+      "title": "VTRL-Med: Progressive Visual Refinement with Topology-Guided Regularization for Medical Image Clustering",
+      "authors": [
+        "Guangyu Meng",
+        "Pengfei Gu",
+        "Peixian Liang",
+        "John P. Lalor",
+        "Erin Wolf Chambers",
+        "Danny Z. Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32884",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.31827": {
+      "title": "KVStream: Adaptive Parallel Storage Management for KV Caching in Large-Scale LLM Serving",
+      "authors": [
+        "Avinash Maurya",
+        "Jaiaid Mobin",
+        "Jie Ye",
+        "M. Mustafa Rafique",
+        "Franck Cappello",
+        "Bogdan Nicolae"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31827",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.32638": {
+      "title": "InferSlice: A Reference Architecture for SLO-driven LLM Inference over a Telco Wide-Area Network",
+      "authors": [
+        "Juan Parra-Ullauri",
+        "Anthony Chiu",
+        "Hari Madhukumar",
+        "Zhaozhou Wu",
+        "Anderson Bravalheri",
+        "Alex Healing",
+        "Andy Corston-Petrie",
+        "Dimitra Simeonidou",
+        "Nektaria Efthymiou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32638",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2610.29264": {
+      "title": "Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation",
+      "authors": [
+        "Chun Gu",
+        "Xiaofei Wei",
+        "Yiming Chen",
+        "Bozhou Zhang",
+        "Juntong Zhang",
+        "Xiatian Zhu",
+        "Li Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29264",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.32093": {
+      "title": "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning",
+      "authors": [
+        "Minho Park",
+        "Kinam Kim",
+        "Donghu Kim",
+        "Byungkun Lee",
+        "Dongyoon Hwang",
+        "Yongjae Shin",
+        "Junha Hyung",
+        "Hojoon Lee",
+        "Jaegul Choo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32093",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.32271": {
+      "title": "From Tabletop to Walking Bot: Deploying a VLA Model on a Legged Manipulator Robot",
+      "authors": [
+        "Giovanni Minelli",
+        "Antonio Langella",
+        "Giovanni B. Dessy",
+        "Lorenzo Amatucci",
+        "Giulio Turrisi",
+        "Victor Barasuol",
+        "Claudio Semini"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32271",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.32312": {
+      "title": "MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill Robot Manipulation",
+      "authors": [
+        "Jiachi Yang",
+        "Zhiyi Xu",
+        "Hongquan Zhang",
+        "Xin Tan",
+        "Zhizhong Zhang",
+        "Jingyu Gong",
+        "Yuan Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32312",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.32676": {
+      "title": "Retiming Robot Demonstrations with a Learned Speed Prior",
+      "authors": [
+        "Seungyong Moon",
+        "Deokjae Lee",
+        "Hansang Lee",
+        "Munkhtselmeg Battsengel",
+        "Youngin Kim",
+        "Seonghyeon Yun",
+        "Sungjin Jeon",
+        "SongEun Kim",
+        "Jeongmin Park",
+        "Hyun Oh Song"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32676",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2610.32226": {
+      "title": "Democratic Accountability for Autonomous Systems: A Legislative Notification Framework and Comparative Institutional Design",
+      "authors": [
+        "Samarjeet Malik",
+        "Mansi Ganga Nayak",
+        "Mugdha Raje Ashiya",
+        "Hritika Adhikary",
+        "Vaibhav Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32226",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2610.32238": {
+      "title": "Autonomous Cyber Weapons as AI-Enabled Digital Harms: A Platform Accountability Framework",
+      "authors": [
+        "Mansi Ganga Nayak",
+        "Samarjeet Malik",
+        "Shaurya Pratap Singh",
+        "Vaibhav Sharma",
+        "Hritika Adhikary"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32238",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2610.31698": {
+      "title": "Understanding Tool-Mediated Interaction Failures in Agentic GUI Software: An Empirical Study",
+      "authors": [
+        "Yuchen Shao",
+        "Wenjing Liu",
+        "Yuheng Huang",
+        "Mengqian Xu",
+        "Ziqun Bao",
+        "Long Yang",
+        "Lei Ma",
+        "Ting Su",
+        "Chengcheng Wan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31698",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.31709": {
+      "title": "Mining the Design Space of Multi-Agent Workflows",
+      "authors": [
+        "Xavier Cadet",
+        "Junyan Cheng",
+        "Peter Chin",
+        "Kyle Richardson"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31709",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.31711": {
+      "title": "MBABench-2.0: Evaluating AI Agents on Constructing Financial Spreadsheets Beyond Simple Verifiability",
+      "authors": [
+        "Julian Poeltl",
+        "Thomson Yen",
+        "Patrick Shea",
+        "Shubham Anil Varma",
+        "Dhruv Rastogi",
+        "Zihao Chen",
+        "Mengshi Zhang",
+        "Hongseok Namkoong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31711",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.32338": {
+      "title": "From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents",
+      "authors": [
+        "You Wang",
+        "Jinjun Huang",
+        "Zhonghao Jiang",
+        "Jialun Cao",
+        "Jiachi Chen",
+        "Zhongxin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32338",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.32576": {
+      "title": "From Regulation to Engineering: Organizational Privacy Climate as Mediator",
+      "authors": [
+        "Oshrat Ayalon",
+        "Eran Toch",
+        "Irit Hadar",
+        "Michael Birnhack"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32576",
+      "categories": [
+        "cs.CY",
+        "cs.HC",
+        "cs.SE"
+      ]
+    },
+    "2610.32686": {
+      "title": "OpenDraco: A Platform for Engineering and Experimenting with Configurable Multi-Agent Architectures for Software Engineering",
+      "authors": [
+        "Xiang Feng Ye Pan",
+        "Vincenzo De Martino",
+        "Matias Martinez"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32686",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.32190": {
+      "title": "Markets of Minds: A 51-Billion-State Economy of Intelligence",
+      "authors": [
+        "Jusheng Zhang",
+        "Xuekun Wu",
+        "Wenhao Wang",
+        "Mark Wang",
+        "Ming-Hsuan Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32190",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2610.32461": {
+      "title": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
+      "authors": [
+        "Giuseppe Soda",
+        "Alessandro Iorio",
+        "Leonardo Rizzo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32461",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CY"
+      ]
+    },
+    "2610.32574": {
+      "title": "When disclosure rules are not enough: authorial warrant and judgment in ai-supported scholarship",
+      "authors": [
+        "Marcin Mirończuk"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32574",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.32780": {
+      "title": "AI Alignment for Digital Democracy: Fairer Voters Representation against LLM Biases",
+      "authors": [
+        "Yi Qi",
+        "Srijoni Majumdar",
+        "Evangelos Pournaras"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32780",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2610.31903": {
+      "title": "Optimal Size in Market Making under State-Dependent Hawkes Process",
+      "authors": [
+        "Jonathan Chávez Casillas",
+        "Li Gan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31903",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.CP",
+        "q-fin.MF"
+      ]
+    },
+    "2610.31840": {
+      "title": "SPECMEM: Accelerating Agentic Tool Calling via Live Memory Management",
+      "authors": [
+        "Zihe Song",
+        "Wenting Zhao",
+        "Ye Liu",
+        "Yuanjie Zhu",
+        "Ke Xu",
+        "Shanghao Li",
+        "Philip S. Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31840",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

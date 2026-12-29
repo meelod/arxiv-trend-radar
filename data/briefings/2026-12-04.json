@@ -1,0 +1,819 @@
+{
+  "date": "2026-12-04",
+  "paper_count": 829,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "829 new papers, with concentrated work on coding agents and Agentic AI",
+  "executive_overview": "829 papers were announced across 43 primary categories, led by cs.CV (249), cs.LG (117) and cs.RO (107). The other concentrated groups today are attack success and agentic systems and robot policies and vision-language-action models. The closest match to the listed interests is “A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems”. 19 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Coding agents and Agentic AI",
+      "summary": "52 papers. Distinctive terms: coding agents, Agentic AI, production, completion, checks. Closest to the center of the group: ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company… (2612.04464): “We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues.” A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative… (2612.05774): “This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for predictive, generative, and agentic AI.”",
+      "paper_ids": [
+        "2612.04464",
+        "2612.05774",
+        "2612.04803",
+        "2612.04609",
+        "2612.04613",
+        "2612.05893"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Attack success and agentic systems",
+      "summary": "37 papers. Distinctive terms: attack success, agentic systems, vulnerability, defenses, vulnerabilities. Closest to the center of the group: Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical… (2612.04847): “We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows.” SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection (2612.05531): “To address this gap, we introduce SteelYourHeart, a benchmark of 195 incomplete security fixes from 136 repositories.”",
+      "paper_ids": [
+        "2612.04847",
+        "2612.05531",
+        "2612.04641",
+        "2612.05271",
+        "2612.05583",
+        "2612.04546"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Robot policies and vision-language-action models",
+      "summary": "32 papers. Distinctive terms: robot policies, vision-language-action models, success, execution, planner. Closest to the center of the group: Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning (2612.05579): “We investigate a different paradigm: using agent computation to improve a robot policy rather than requiring the agent to control the robot at deployment.” Agentic Policies: A Tutorial (2612.06301): “We first formalize an agentic policy and the loop it runs.”",
+      "paper_ids": [
+        "2612.05579",
+        "2612.06301",
+        "2612.05733",
+        "2612.05133",
+        "2612.05284",
+        "2612.03897"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Instruction following and token budget",
+      "summary": "35 papers. Distinctive terms: instruction following, token budget, English, languages, multilingual. Closest to the center of the group: Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language… (2612.04461): “To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language.” SensiDiff: Distilling Structured Text Comparison into Encoder Models (2612.05725): “This paper presents a family of encoder models trained on LLM-annotated sentence pairs between English and 42 other languages.”",
+      "paper_ids": [
+        "2612.04461",
+        "2612.05725",
+        "2612.05132",
+        "2612.05460",
+        "2612.04985",
+        "2612.05046"
+      ],
+      "size": 35
+    },
+    {
+      "name": "LLM serving and functional correctness",
+      "summary": "32 papers. Distinctive terms: LLM serving, functional correctness, GPUs, runtime, kernels. Closest to the center of the group: MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on… (2612.03838): “We present MiniMesh, a distributed MLX runtime co-designed around these walls via a 100% 1-hop 1 Draft + (TP=2 x PP=3) dual-fabric ring, Single-Pass Snapshot Rollback (SSR) for (K+1) speculative verification (0.15-0.64 ms/round zero-weight-read commit), and…” xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference (2612.05145): “We present xInfer, an inference system that adapts both its parallel layout and its request placement at runtime.”",
+      "paper_ids": [
+        "2612.03838",
+        "2612.05145",
+        "2612.06132",
+        "2612.05654",
+        "2612.05921",
+        "2612.05714"
+      ],
+      "size": 32
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.05774",
+      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+      "plain_english": "This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for predictive, generative, and agentic AI.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 829 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.04573",
+      "title": "MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs",
+      "plain_english": "We present MARS, a CPU engine that can serve its whole index from much cheaper SSD with efficient computation and storage access. On the larger corpora, with up to 7.9 billion token vectors, all-SSD MARS achieves 12-19x the throughput of PLAID while using at most 13.9 GiB of DRAM.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 829 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.38297",
+      "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+      "plain_english": "We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 829 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.00874",
+      "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "plain_english": "Drawing on organizational decision-making, data governance, meaningful human control, and system safety, we propose the Decision Intelligence Framework (DIF), a five-layer architecture for governing AI in high-stakes decision-making.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 829 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.04567",
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "plain_english": "We present SPRINT, a private-search framework that treats search as a sequence of fixed-size retrieval steps: the server privately returns candidates, while the client scores them and chooses what to explore next.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 829 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.05616",
+      "title": "Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR",
+      "plain_english": "Acknowledging that erasure in LLMs is not an all or nothing concept, but admits degrees of approximation, this paper examines how erasure obligations can be operationalised, rather than asking whether perfect erasure is technically achievable. It argues that GDPR compliant erasure in LLMs cannot be achieved merely by suppressing output, as is currently done in practice, but requires verifiable elimination of a data points influence on the model.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 829 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.05815",
+      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+      "plain_english": "We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 829 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.05386",
+      "title": "Abundance through Automation: Robots, AI and Universal Desired Resources for a Society of Care",
+      "plain_english": "We design an institution for that economy from its technology.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 829 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.05551",
+      "one_liner": "This paper develops a bit-aware scaling framework for memory-bounded dense retrieval."
+    },
+    {
+      "arxiv_id": "2612.05702",
+      "one_liner": "This survey reviews trajectory analysis for failure attribution and system enhancement in LLM agents."
+    },
+    {
+      "arxiv_id": "2612.06139",
+      "one_liner": "This article treats AI agents as actors whose departures from rules can be studied as deviance."
+    },
+    {
+      "arxiv_id": "2612.05041",
+      "one_liner": "We introduce MuddleBench, a benchmark of 5,383 items in which every request comes in four matched versions that cross the two properties in a 2×2 design."
+    },
+    {
+      "arxiv_id": "2612.04464",
+      "one_liner": "We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues."
+    },
+    {
+      "arxiv_id": "2612.03838",
+      "one_liner": "We present MiniMesh, a distributed MLX runtime co-designed around these walls via a 100% 1-hop 1 Draft + (TP=2 x PP=3) dual-fabric ring, Single-Pass Snapshot Rollback (SSR) for (K+1) speculative verification (0.15-0.64 ms/round…"
+    },
+    {
+      "arxiv_id": "2612.05145",
+      "one_liner": "We present xInfer, an inference system that adapts both its parallel layout and its request placement at runtime."
+    },
+    {
+      "arxiv_id": "2612.05071",
+      "one_liner": "In this paper, we conduct an empirical study of 443 open-source LangGraph systems that ship deployment artifacts."
+    }
+  ],
+  "paper_index": {
+    "2612.04609": {
+      "title": "The Agent Amendments: Repairing exams for trustworthy evaluation",
+      "authors": [
+        "Matthew Hull",
+        "Alex Greenhalgh",
+        "Jonathan Bodea",
+        "Aeree Cho",
+        "ShengYun Peng",
+        "Ali Payani",
+        "Duen Horng Chau"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04609",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.04985": {
+      "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+      "authors": [
+        "Haotian Gao",
+        "Feng Zhang",
+        "Changya Li",
+        "Guanghua Yu",
+        "Yutong Tian",
+        "Xiaotong Zhang",
+        "Hong Yu",
+        "Han Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04985",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    "2612.05654": {
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "authors": [
+        "Wei Qiang",
+        "Ganxiang Yang",
+        "Yi Rong",
+        "Ronghui Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05654",
+      "categories": [
+        "cs.PL",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.05702": {
+      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "authors": [
+        "Junjie Wang",
+        "Yawen Wang",
+        "Mengzhuo Chen",
+        "Xiaofei Xie",
+        "Chunyang Chen",
+        "Fangwen Mu",
+        "Zhe Liu",
+        "Qing Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05702",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.05733": {
+      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+      "authors": [
+        "Simon Sukup",
+        "Albert Wilcox",
+        "Giuliano Albanese",
+        "Carl Brander",
+        "Isar Meijer",
+        "Reuben Tan",
+        "Marc Pollefeys",
+        "Oier Mees"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05733",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.04461": {
+      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+      "authors": [
+        "Anne-Marie Lutgen",
+        "Felicia Körner",
+        "Alistair Plum",
+        "Christoph Purschke",
+        "Barbara Plank"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04461",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.04464": {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "authors": [
+        "Yingpeng Ma",
+        "Yifei Leng",
+        "Yixin Huang",
+        "Yurun Chen",
+        "Chiyu Song",
+        "Shudong Liu",
+        "Jianing Zhao",
+        "Pu Shi",
+        "Xinyi Yang",
+        "Yafu Li",
+        "Jianhao Yan",
+        "Yun Luo",
+        "Dehan Kong",
+        "Derek F. Wong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04464",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.05041": {
+      "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+      "authors": [
+        "Beiduo Chen",
+        "Muxi Chen",
+        "Wenyu Jiang",
+        "Jianhuan Zhuo",
+        "Tianwen Jiang",
+        "Qiuyong Xiao",
+        "Jihong Zhang",
+        "Barbara Plank"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05041",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.05046": {
+      "title": "Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models",
+      "authors": [
+        "Bibek Nagpal",
+        "Shrisay Shandilya",
+        "Soham Kumar",
+        "Aditya Sharan",
+        "Yash Sinha",
+        "Dhruv Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05046",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.05132": {
+      "title": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
+      "authors": [
+        "Tjeng Wawan Cenggoro",
+        "Ganjar Widiatmansyah",
+        "Evan Purnama"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05132",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.05583": {
+      "title": "SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness",
+      "authors": [
+        "Yuanwei Wu",
+        "Kanye Ye Wang",
+        "Yicheng Li",
+        "Nanjun Zhou",
+        "Yunlong Mao",
+        "Sheng Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05583",
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ]
+    },
+    "2612.05725": {
+      "title": "SensiDiff: Distilling Structured Text Comparison into Encoder Models",
+      "authors": [
+        "Jannis Vamvas",
+        "Michelle Wastl",
+        "Rico Sennrich"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05725",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.03838": {
+      "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+      "authors": [
+        "YinChing Zhao",
+        "YangKuang Ou",
+        "Kenny Gao",
+        "Yuanjie Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03838",
+      "categories": [
+        "cs.DC",
+        "cs.AR",
+        "cs.PF"
+      ]
+    },
+    "2612.05714": {
+      "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+      "authors": [
+        "Hanzhang Ma",
+        "Qianjun Zheng",
+        "Bohua Zou",
+        "Debayan Roy",
+        "Sudeep Kanav",
+        "Binqi Sun",
+        "Lin Wang",
+        "Yutao Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05714",
+      "categories": [
+        "cs.AR",
+        "cs.SE"
+      ]
+    },
+    "2612.06132": {
+      "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+      "authors": [
+        "Siddharth Jayashankar",
+        "Michael B. Sullivan",
+        "Simon Langowski",
+        "Wenting Zheng",
+        "Dimitrios Skarlatos",
+        "Christos Kozyrakis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06132",
+      "categories": [
+        "cs.CR",
+        "cs.AR"
+      ]
+    },
+    "2611.38297": {
+      "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+      "authors": [
+        "Sharath Chandra Kampili",
+        "Abhilash Rao Mesala",
+        "Ramakrishna Kommineni"
+      ],
+      "abs": "https://arxiv.org/abs/2611.38297",
+      "categories": [
+        "cs.DB",
+        "cs.DC",
+        "cs.IR"
+      ]
+    },
+    "2612.04803": {
+      "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+      "authors": [
+        "You Liu",
+        "Quanchao Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04803",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    "2612.05145": {
+      "title": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
+      "authors": [
+        "Ao Sun",
+        "Yinghao Chen",
+        "Shiju Wang",
+        "Weilin Zhao",
+        "Yuxiang Huang",
+        "Chaojun Xiao",
+        "Xu Han",
+        "Zhiyuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05145",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.PF"
+      ]
+    },
+    "2612.04567": {
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "authors": [
+        "Xuefeng Xu",
+        "Graham Cormode",
+        "Hakan Ferhatosmanoglu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04567",
+      "categories": [
+        "cs.CR",
+        "cs.DB"
+      ]
+    },
+    "2612.04573": {
+      "title": "MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs",
+      "authors": [
+        "Juelin Liu",
+        "Yanqi Chen",
+        "Qi Qi",
+        "Alexandra Meliou",
+        "Marco Serafini"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04573",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.03897": {
+      "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+      "authors": [
+        "Xuan Dong",
+        "Tianhao Niu",
+        "Zhe Han",
+        "Qingfu Zhu",
+        "Wanxiang Che"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03897",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.05133": {
+      "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+      "authors": [
+        "Cixiao Zhang",
+        "Jingwei Xu",
+        "Mufan Liu",
+        "Runhao Li",
+        "Yanhao Liu",
+        "Xiangyu Xu",
+        "Yehan Zhao",
+        "Zhenbo Yu",
+        "Yin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05133",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.05284": {
+      "title": "Robots Should Not Start Over",
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Shaohan Yu",
+        "Yong Wang",
+        "Ken Li",
+        "Jiazhe Wei",
+        "Wende Tan",
+        "Yujun Shen",
+        "Yukang Cao",
+        "Chenyang Si"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05284",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.05579": {
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "authors": [
+        "Wenxuan Yuan",
+        "Haoyu Wang",
+        "Yiming Yang",
+        "Xiaohang Tang",
+        "Zhuo Sun",
+        "Xiaoyuan Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05579",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06301": {
+      "title": "Agentic Policies: A Tutorial",
+      "authors": [
+        "Benjamin A. Christie",
+        "Simon Stepputtis",
+        "Dylan P. Losey"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06301",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.04546": {
+      "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+      "authors": [
+        "HyungSeok Han",
+        "Dongkwan Kim",
+        "Eunsoo Kim",
+        "Yechan Bae",
+        "Cen Zhang",
+        "Sarah Fakhoury",
+        "Saikat Chakraborty",
+        "Xiang Mei",
+        "Kyle Thompson",
+        "Nikhil Swamy",
+        "Taesoo Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04546",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.04641": {
+      "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+      "authors": [
+        "Vahid Babaey",
+        "Arun Ravindran"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04641",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.04847": {
+      "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+      "authors": [
+        "Mukesh Mani Tripathi",
+        "Damodar Dhital",
+        "Himal Aryal"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04847",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.05531": {
+      "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "authors": [
+        "Run Hao",
+        "Zhuoran Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05531",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.05774": {
+      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+      "authors": [
+        "Hernan Huwyler"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05774",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2612.05071": {
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+      "authors": [
+        "Meriem Mastouri",
+        "Emna Ksontini",
+        "Amine Barrak"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05071",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.05271": {
+      "title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?",
+      "authors": [
+        "Xinhao Song",
+        "Xiaofei Yin",
+        "Yuxuan Xiao",
+        "Ji He",
+        "Lijun Li",
+        "Yan Teng",
+        "Gongshen Liu",
+        "Huijia Zhu",
+        "Jie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05271",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.05893": {
+      "title": "Diagnosing State Validity in Agent-Generated Code",
+      "authors": [
+        "Abhishek Kaushik",
+        "Jordan Feldstein",
+        "Dalila Pîrvu",
+        "Krishnendu Ray",
+        "Leo Tsourides"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05893",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.00874": {
+      "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "authors": [
+        "Ayoub Merimi",
+        "Merieme Askour",
+        "Fatimzahra Melki",
+        "Niama El Moujahid",
+        "Souhail Bakkali",
+        "Abdeljalil Sakat",
+        "Abdessamad Dine"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00874",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.GT"
+      ]
+    },
+    "2612.05386": {
+      "title": "Abundance through Automation: Robots, AI and Universal Desired Resources for a Society of Care",
+      "authors": [
+        "Eduardo C. Garrido-Merchán"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05386",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.05616": {
+      "title": "Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR",
+      "authors": [
+        "Stephanie von Maltzan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05616",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.06139": {
+      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+      "authors": [
+        "Frederic Lemieux",
+        "Shadi Abouzeid"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06139",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.05460": {
+      "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+      "authors": [
+        "Jiaquan Zhang",
+        "Yunbo Long",
+        "Pengze Li",
+        "Zihang Zeng",
+        "Xi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05460",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.05921": {
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "authors": [
+        "Donghua Jiang",
+        "Yuqing Yang",
+        "Yangjia Hu",
+        "Wei Liu",
+        "Kai Liu",
+        "Jianchen Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05921",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.05815": {
+      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+      "authors": [
+        "Tianyuan Wu",
+        "Wei Gao",
+        "Ruibo Fan",
+        "Chaokun Chang",
+        "Hanfeng Lu",
+        "Yuechen Tao",
+        "Yinghao Yu",
+        "Wei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05815",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2612.04613": {
+      "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+      "authors": [
+        "Jay Desai",
+        "Fanyou Wu",
+        "Srinivasan H. Sengamedu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04613",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.05551": {
+      "title": "Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval",
+      "authors": [
+        "Shu Zhou",
+        "Yufei Song",
+        "Jinman Leng",
+        "Xin Wang",
+        "Tao Fan",
+        "Hao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.05551",
+      "categories": [
+        "cs.IR"
+      ]
+    }
+  }
+}

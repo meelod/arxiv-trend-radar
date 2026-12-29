@@ -1,0 +1,836 @@
+{
+  "date": "2026-08-04",
+  "paper_count": 1097,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,097 new papers, with concentrated work on vision-language models and visual evidence",
+  "executive_overview": "1,097 papers were announced across 60 primary categories, led by cs.CV (265), cs.LG (158) and cs.CL (122). The other concentrated groups today are Gaussian Splatting and view synthesis and integrated sensing and reconfigurable intelligent. The closest match to the listed interests is “Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems”. 25 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Vision-language models and visual evidence",
+      "summary": "77 papers. Distinctive terms: vision-language models, visual evidence, multimodal, VLMs, spatial reasoning. Closest to the center of the group: Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations (2608.00561): “We introduce LENS (Local Explanation of Neighborhood Subspaces), a method that decomposes VLM activations into local low-rank Gaussian neighborhoods using a Mixture of Factor Analyzers.” Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression (2608.02134): “Every token traverses the language decoder and persists in its prompt KV cache, inflating inference cost and motivating aggressive visual compression.”",
+      "paper_ids": [
+        "2608.00561",
+        "2608.02134",
+        "2608.00518",
+        "2608.01614",
+        "2608.02109",
+        "2608.01635"
+      ],
+      "size": 77
+    },
+    {
+      "name": "Gaussian Splatting and view synthesis",
+      "summary": "48 papers. Distinctive terms: Gaussian Splatting, view synthesis, geometric, rendering, reconstruction. Closest to the center of the group: Manifold-GS: Certified Hybrid Assets via Varifold-Conservative Gaussian Splatting (2608.00214): “We introduce Manifold-GS, a certified hybrid asset layer for Gaussian scenes.” D^2-4DGS: Dual-Depth Guided Sparse-Camera 4D Gaussian Splatting (2608.01588): “To exploit their complementarity, we propose D^2-4DGS, a sparse-camera dynamic 4D Gaussian Splatting framework guided by dual-source depth priors.”",
+      "paper_ids": [
+        "2608.00214",
+        "2608.01588",
+        "2608.02006",
+        "2608.00931",
+        "2608.01958",
+        "2608.01186"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Integrated sensing and reconfigurable intelligent",
+      "summary": "46 papers. Distinctive terms: integrated sensing, reconfigurable intelligent, channel, wireless, radio. Closest to the center of the group: Channel-Estimation-Free Beamforming for RIS-Assisted Systems with Limited Feedback (2608.01681): “We propose stochastic and deterministic algorithms for passive and active beamforming.” Performance Analysis and Joint Beamforming for Hybrid RIS-Aided Massive MIMO ISAC (2608.02169): “To solve the formulated non-convex problem, we propose an alternating optimization algorithm based on fractional programming and successive convex approximation.”",
+      "paper_ids": [
+        "2608.01681",
+        "2608.02169",
+        "2608.01854",
+        "2608.00620",
+        "2608.01086",
+        "2608.00724"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Action expert and robotic manipulation",
+      "summary": "51 papers. Distinctive terms: action expert, robotic manipulation, VLA, success, motion. Closest to the center of the group: DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for… (2608.01381): “We present DreamTrajectory, a trajectory-guided framework for language-conditioned mobile manipulation that introduces one component for each limitation.” OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic… (2608.01066): “We propose OC-VLA++, an extension of OC-VLA for viewpoint generalization under limited camera coverage.”",
+      "paper_ids": [
+        "2608.01381",
+        "2608.01066",
+        "2608.02257",
+        "2608.00725",
+        "2608.02197",
+        "2608.01826"
+      ],
+      "size": 51
+    },
+    {
+      "name": "LLM Agents and deep research",
+      "summary": "51 papers. Distinctive terms: LLM Agents, deep research, agentic, tool, execution. Closest to the center of the group: Learning Compositional Meta-Routing for Agentic Workflows: An Executable Benchmark (2608.00106): “We introduce an executable benchmark and a budget-aware meta-router that composes heterogeneous operations from raw task text.” LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks (2608.01964): “However, existing agent harnesses maintain task execution, task state, and completion assessment within a growing context, making the state difficult to track and allowing incorrect self-assessments to propagate into later decisions.”",
+      "paper_ids": [
+        "2608.00106",
+        "2608.01964",
+        "2608.00966",
+        "2608.00107",
+        "2608.01347",
+        "2608.02358"
+      ],
+      "size": 51
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.00937",
+      "title": "Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems",
+      "plain_english": "This paper proposes a neuro-symbolic decentralized governance framework for verifiable agents in collaborative digital twin environments.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,097 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.02100",
+      "title": "From Information to Delegation: Mapping Human-AI Financial Decision Making",
+      "plain_english": "We introduce a behavioural measurement framework combining intent and delegated decision authority to quantify what consumers seek from AI and how much decision-making authority they assign to it. Applied to 1.5 million real-world ChatGPT and Gemini interactions from 6,304 users in the United States and India, we find that financial services are already a substantial AI use case.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,097 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.01789",
+      "title": "Towards Autonomous Formulaic Alpha Discovery: An Evolutionary Computation Perspective",
+      "plain_english": "This article introduces, for the first time, a unified evolutionary computation (EC) perspective on automated formulaic alpha discovery, formulating it as a noisy, dynamic, and multiobjective symbolic evolutionary optimization problem.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,097 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.00886",
+      "title": "Joint Optimization of Human Headcount and Stochastic AI Resource Capacity",
+      "plain_english": "However, while these tools can drive productivity, their unpredictable, and often significant, costs are putting severe financial strain on organizations.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,097 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.02660",
+      "title": "AI Alignment and Fiduciary Obligation",
+      "plain_english": "This paper considers AI alignment criteria in the user-AI-developer triad, since every user-AI interaction is mediated by a developer who exercises discretionary control over a system's behaviour, memory, and engagement parameters.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,097 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.01255",
+      "title": "RaG-Tree: Combining R-Tree and HNSW for Multi-Attribute Range Filtered Approximate Nearest Neighbor Search",
+      "plain_english": "In this paper, we propose RaG-Tree, a unified index that couples an R-tree with partition-aware HNSW graphs for MR-ANNS. Extensive experiments on three real-world datasets show that RaG-Tree achieves superior query performance over state-of-the-art baselines, while also providing lightweight indexing and fast incremental updates.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,097 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.00885",
+      "title": "Optimal Trading of Microstructure Mean Reversion",
+      "plain_english": "We build an order book whose own flow produces that error and solve for the trading rule that maximises the long-run average profit rate net of the bid-ask spread.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,097 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.27553",
+      "title": "AI and Its Impact on Creativity and Diversity: An Empirical Study of LLM-Generated Product Ideas",
+      "plain_english": "Across a series of studies, we identify key strengths and weaknesses of using LLMs for product innovation. Our first study shows that LLM-generated product ideas have higher average quality than human ideas, based on purchase intent, and are 7 times more likely to rank in the top 10%.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 1,097 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.02472",
+      "one_liner": "In this paper, we present CTRAG, a novel Retrieval-Augmented Generation (RAG) pipeline designed for automated compliance checking."
+    },
+    {
+      "arxiv_id": "2608.00650",
+      "one_liner": "This paper presents TEngineDB-V, an OLAP-native vector search system for large-k workloads."
+    },
+    {
+      "arxiv_id": "2608.00208",
+      "one_liner": "Specifically, we present an approach to (1) learning a whole-body reaching and grasping policy and (2) combining it and a standing-up and walking policy to compose a more complex policy of manipulation and locomotion: grasping, standing…"
+    },
+    {
+      "arxiv_id": "2608.01299",
+      "one_liner": "First, using causal inference methods, we show that racial bias is not only present in the COMPAS dataset but is also amplified by the models trained on it."
+    },
+    {
+      "arxiv_id": "2608.00961",
+      "one_liner": "This paper argues that the dominant anthropomorphism frame operates from a position of institutional advantage rather than earned epistemic authority: collapsing the variety of academic perspectives into a single outbound position of user…"
+    },
+    {
+      "arxiv_id": "2608.01211",
+      "one_liner": "To address this gap, we propose VaRS-Doc, a visual document retrieval framework that diversifies document representations by enabling the model to actively explore variant latent interpretations during document encoding, while preserving…"
+    },
+    {
+      "arxiv_id": "2608.00577",
+      "one_liner": "In this paper, we propose HetRoute, a heterogeneous-cost-aware collaborative routing framework for distributed edge MoE inference."
+    },
+    {
+      "arxiv_id": "2608.01425",
+      "one_liner": "We take up both threads in spatial cooperative games, where small frozen LLMs prompted with low-level actions fail outright, earning zero reward."
+    }
+  ],
+  "paper_index": {
+    "2608.01299": {
+      "title": "The Overstated Cost of AI Fairness in Criminal Justice",
+      "authors": [
+        "Ignacio Cofone",
+        "Warut Khern-am-nuai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01299",
+      "categories": [
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2608.00106": {
+      "title": "Learning Compositional Meta-Routing for Agentic Workflows: An Executable Benchmark",
+      "authors": [
+        "Natan Vidra",
+        "Alina Kapanova",
+        "Arun Kanhai",
+        "Spurthi Setty"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00106",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.00107": {
+      "title": "MetaRoute-Bench: Evaluating Meta-Decision Policies for Agentic Workflow Routing",
+      "authors": [
+        "Natan Vidra",
+        "Alina Kapanova",
+        "Arun Kanhai",
+        "Spurthi Setty"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00107",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.01425": {
+      "title": "Training Small LLMs as Spatial Multi-Agent Policies",
+      "authors": [
+        "Yi Mao",
+        "Andrew Perrault"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01425",
+      "categories": [
+        "cs.MA",
+        "cs.LG"
+      ]
+    },
+    "2607.27553": {
+      "title": "AI and Its Impact on Creativity and Diversity: An Empirical Study of LLM-Generated Product Ideas",
+      "authors": [
+        "Christian Terwiesch",
+        "Lennart Meincke",
+        "Karan Girotra",
+        "Ethan Mollick",
+        "Gideon Nave",
+        "Karl T. Ulrich"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27553",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2608.00561": {
+      "title": "Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations",
+      "authors": [
+        "Shalom Kachko",
+        "Raz Lapid",
+        "Margarita Vald",
+        "Almog Dubin",
+        "Moshe Sipper"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00561",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2608.02358": {
+      "title": "ScrambleToolBench: Agents Search Exhaustively Even When Their Own Map Points to the Next Step",
+      "authors": [
+        "Vernon Toh",
+        "Navonil Majumder",
+        "Zhengyuan Liu",
+        "Nancy F. Chen",
+        "Soujanya Poria"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02358",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.02472": {
+      "title": "CTRAG: An In-Context Retrieval-based Framework for Automated Compliance Checking using LLMs",
+      "authors": [
+        "Muhammad Roman",
+        "Karen Rafferty",
+        "Barry Devereux"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02472",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.00214": {
+      "title": "Manifold-GS: Certified Hybrid Assets via Varifold-Conservative Gaussian Splatting",
+      "authors": [
+        "Boyang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00214",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.00518": {
+      "title": "GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding",
+      "authors": [
+        "Yiwen Wang",
+        "Yuyang Deng",
+        "Yihao Long",
+        "Xi Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00518",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.01186": {
+      "title": "QuerySplat: Decoupling Geometry and Appearance Representations in 3DGS Prediction",
+      "authors": [
+        "Yinglong Li",
+        "Donghui Shen",
+        "Xiaoyu Zhang",
+        "Zhichao Ye",
+        "Hongyu Wu",
+        "Aimin Hao",
+        "Guofeng Zhang",
+        "Haomin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01186",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.01211": {
+      "title": "VaRS-Doc: Interpretation-Aware Variant Representations via Latent Self-Probing for Visual Document Retrieval",
+      "authors": [
+        "Haocheng Wang",
+        "Tongkun Guan",
+        "Wei Shen",
+        "Xiaokang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01211",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.01588": {
+      "title": "D^2-4DGS: Dual-Depth Guided Sparse-Camera 4D Gaussian Splatting",
+      "authors": [
+        "Jijian Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01588",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.01614": {
+      "title": "Linear Multi-Timescale Retention as a Memory-Efficient Vision-Language Bridge",
+      "authors": [
+        "Ashfak Yeafi",
+        "Mehedi Hasan",
+        "Md Khairul Islam"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01614",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.01635": {
+      "title": "Mitigating Visual Degradation in MLLMs via Spatial-Spectral Visual Anchor Learning",
+      "authors": [
+        "Qianlong Yang",
+        "Bowen Ye",
+        "Xianda Guo",
+        "Yanlun Peng",
+        "Wenke Huang",
+        "Hongyuan Zhang",
+        "Yulei Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01635",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.02109": {
+      "title": "Same Semantics, Different Paths: Self-Improving Alignment for Vision-Text Compression",
+      "authors": [
+        "Tianyu Liang",
+        "Xiangxi Zheng",
+        "Yilin Wang",
+        "Dongxing Mao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02109",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.02134": {
+      "title": "Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression",
+      "authors": [
+        "Long Qian",
+        "Jiaqi Wei",
+        "Bingke Zhu",
+        "Yingying Chen",
+        "Jinqiao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02134",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.00650": {
+      "title": "TEngineDB-V: An OLAP-Native Vector Search System for Large-k Workloads at Tencent",
+      "authors": [
+        "Xufei Wu",
+        "Pengcheng Zhang",
+        "Yitong Song",
+        "Xiaobo Zhang",
+        "Anqi Liang",
+        "Kai Wang",
+        "Jijun Du",
+        "Yidi Xiong",
+        "Guangxu Cheng",
+        "Zhe Chen",
+        "Peng Chen",
+        "Guoliang Li",
+        "Xuanhe Zhou",
+        "Fan Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00650",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.01255": {
+      "title": "RaG-Tree: Combining R-Tree and HNSW for Multi-Attribute Range Filtered Approximate Nearest Neighbor Search",
+      "authors": [
+        "Jiawei Liu",
+        "Xiang Zhang",
+        "Chao Zhang",
+        "Ju Fan",
+        "Xiaoyong Du"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01255",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.00208": {
+      "title": "Developing Combined Manipulation and Locomotion Skills with Interaction Representation and Skill Composition",
+      "authors": [
+        "Fanxing Meng",
+        "Jing Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00208",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.01826": {
+      "title": "Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies",
+      "authors": [
+        "Jiarui Yang",
+        "Yehao Lu",
+        "Yuning Su",
+        "Yufeng Xie",
+        "Yu Zhong",
+        "Haiyu Lan",
+        "Tianjing Hao",
+        "Kaixiang Lu",
+        "Peiwen Lin",
+        "Chuang Wang",
+        "Enyu Li",
+        "Junwei Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01826",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.02197": {
+      "title": "Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models",
+      "authors": [
+        "Jin Cui",
+        "Yanbin Hu",
+        "Xinyue Long",
+        "Linkai Li",
+        "Boran Zhao",
+        "Pengju Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02197",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.02257": {
+      "title": "Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation",
+      "authors": [
+        "Donglin Yang",
+        "Haoran Chen",
+        "Xingyu Chen",
+        "Lixing Liu",
+        "Manyi Li",
+        "Changhe Tu",
+        "Ke Xu",
+        "Xiaojian Ma",
+        "Si Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02257",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.00937": {
+      "title": "Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems",
+      "authors": [
+        "Juan Li",
+        "Wei Cai",
+        "Yan Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00937",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.00886": {
+      "title": "Joint Optimization of Human Headcount and Stochastic AI Resource Capacity",
+      "authors": [
+        "Marco Montes de Oca"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00886",
+      "categories": [
+        "cs.SE",
+        "econ.GN",
+        "math.OC",
+        "q-fin.EC"
+      ]
+    },
+    "2608.00966": {
+      "title": "AgenTag: Attribution of AI Coding Agents from Behavioral Fingerprints",
+      "authors": [
+        "Taher A. Ghaleb"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00966",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.01789": {
+      "title": "Towards Autonomous Formulaic Alpha Discovery: An Evolutionary Computation Perspective",
+      "authors": [
+        "Xinwei Yu",
+        "Yiyang Fu",
+        "Mingcheng Fan",
+        "Enqi Li",
+        "Yilin Gao",
+        "Shugong Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01789",
+      "categories": [
+        "cs.NE"
+      ]
+    },
+    "2608.00620": {
+      "title": "Spatially Reconfigurable Antenna Systems for 6G: EM-based Channel Modeling, Measurements, and Orientation Design",
+      "authors": [
+        "Chen Xu",
+        "Yizhu Yan",
+        "Gengbo Wu",
+        "Shu Sun",
+        "Xianghao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00620",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.00724": {
+      "title": "Symbiotic FAS Strategies for 6G UAVs Assisted Backscatter Networks",
+      "authors": [
+        "Nagla Abuzgaia",
+        "Abdelhamid Salem",
+        "Ahmed Elbarsha",
+        "Khaled Rabie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00724",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.01086": {
+      "title": "Security in Low-Altitude ISAC with Coupled Communication and Sensing Information Leakage",
+      "authors": [
+        "Meiding Liu",
+        "Yuyuan Fang",
+        "Zhengchun Zhou",
+        "Qiao Shi",
+        "Pingzhi Fan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01086",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.01681": {
+      "title": "Channel-Estimation-Free Beamforming for RIS-Assisted Systems with Limited Feedback",
+      "authors": [
+        "Hossein Maleki",
+        "Hamid Jafarkhani"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01681",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.02169": {
+      "title": "Performance Analysis and Joint Beamforming for Hybrid RIS-Aided Massive MIMO ISAC",
+      "authors": [
+        "Smriti Uniyal",
+        "Tianyu Fang",
+        "Marco Di Renzo",
+        "Markku Juntti",
+        "Nhan Thanh Nguyen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02169",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.00885": {
+      "title": "Optimal Trading of Microstructure Mean Reversion",
+      "authors": [
+        "Lucas Rabechini Amaral"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00885",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ]
+    },
+    "2608.01958": {
+      "title": "FAST-GS: Frequency Aware Space-time Gaussian Splatting for Photorealistic Dynamic Novel View Synthesis",
+      "authors": [
+        "Zhengyang Zhang",
+        "Ziyu Lu",
+        "PengCheng Li",
+        "Hongbo Duan",
+        "Yi Liu",
+        "Pengting Luo",
+        "Peiyu Zhuang",
+        "Xinghui Li",
+        "Shaohua Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01958",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.00577": {
+      "title": "HetRoute Heterogeneous and Cost-aware Collaborative Routing Framework for Distributed Edge MoE Inference",
+      "authors": [
+        "Xin Yuan",
+        "Ning Li",
+        "Wenchao Xu",
+        "Song Guo",
+        "Haijun Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00577",
+      "categories": [
+        "cs.NI",
+        "cs.CL"
+      ]
+    },
+    "2608.00961": {
+      "title": "The Epistemic Politics of AI Anthropomorphism",
+      "authors": [
+        "Donna M. Bye",
+        "Levin Kuhlmann"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00961",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.01381": {
+      "title": "DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation",
+      "authors": [
+        "Zheng Yang",
+        "Wenjie Zhang",
+        "Xiangyu Chen",
+        "Wenxuan Song",
+        "Xianpeng Wang",
+        "Yihang Kang",
+        "Jiawen Wen",
+        "Wen Chen",
+        "Lujia Wang",
+        "Renjing Xu",
+        "Haoang Li",
+        "Xiaowen Chu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01381",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.02006": {
+      "title": "ASTRA: Asynchronous Spatio-Temporal Reconstruction via Trajectory Alignment",
+      "authors": [
+        "Junyu Zhu",
+        "Hao Zhu",
+        "Xinzhuo Zhang",
+        "Xu Zhang",
+        "Hongdong Li",
+        "Zhan Ma",
+        "Xun Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02006",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.01347": {
+      "title": "Prompt-Induced Waste in Coding Agents: Reasoning, Effort, Harness Design, and End-to-End Cost",
+      "authors": [
+        "Sarel Weinberger",
+        "Amir Hozez"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01347",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.02100": {
+      "title": "From Information to Delegation: Mapping Human-AI Financial Decision Making",
+      "authors": [
+        "Iman Munire Bilal",
+        "Yingcan Carol Wang",
+        "Ajan Raj",
+        "Filippo Giovagnini",
+        "Pranav Tewari",
+        "Yuwei Zhang",
+        "Mei-Chen Zoe Liou",
+        "Qamar Zaman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02100",
+      "categories": [
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2608.02660": {
+      "title": "AI Alignment and Fiduciary Obligation",
+      "authors": [
+        "Benjamin Lange"
+      ],
+      "abs": "https://arxiv.org/abs/2608.02660",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.01964": {
+      "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+      "authors": [
+        "Ziyu Ma",
+        "Hailang Huang",
+        "Shun Zou",
+        "Yong Wang",
+        "Shidong Yang",
+        "Yiming Hu",
+        "Fei Wei",
+        "Xiangxiang Chu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01964",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.00931": {
+      "title": "Stipple: Real-Time Photometric 3DGS with Visual-Inertial SLAM",
+      "authors": [
+        "Kilian Northoff",
+        "Mateo de Mayo",
+        "Daniel Cremers"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00931",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.00725": {
+      "title": "SelfWAM: A Self-Grounded Unified World Action Model for Fast Robot Control",
+      "authors": [
+        "Bikang Pan",
+        "Fan Liu",
+        "Haotao Lu",
+        "Jingya Wang",
+        "Ye Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.00725",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.01066": {
+      "title": "OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation",
+      "authors": [
+        "Tianyi Zhang",
+        "Ziyang Gong",
+        "Zhenjie Yang",
+        "Zhe Qian",
+        "Haonan Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01066",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.01854": {
+      "title": "Movable Subarray-Aided ISAC in Hybrid Near-Far Field Channels",
+      "authors": [
+        "Ruiqi Liu",
+        "Yuanshuo Gang",
+        "Honghao Wang",
+        "Tianqi Mao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.01854",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    }
+  }
+}

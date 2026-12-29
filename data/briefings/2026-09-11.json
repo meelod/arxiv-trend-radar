@@ -1,0 +1,790 @@
+{
+  "date": "2026-09-11",
+  "paper_count": 476,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "476 new papers, with concentrated work on software engineering and indirect prompt injection",
+  "executive_overview": "476 papers were announced across 45 primary categories, led by cs.CV (79), cs.LG (74) and cs.CL (63). The other concentrated groups today are supervised fine-tuning and low-resource languages and Generative AI and empirical evidence. The closest match to the listed interests is “Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Software engineering and indirect prompt injection",
+      "summary": "48 papers. Distinctive terms: software engineering, indirect prompt injection, attacks, execution, vulnerabilities. Closest to the center of the group: Beyond Static Guarantees: Measuring the Static-Pass Dynamic-Fail Gap in… (2609.10762): “This paper introduces the Static-Pass Dynamic-Fail (SPDF) phenomenon and a three-stage agentic pipeline combining static scanning, LLM-driven Common Weakness Enumeration (CWE) reasoning, and autonomous exploit verification in isolated Docker containers.” \"They don't care about this\": A Systematic Study of TEE Build Reproducibility in the Wild (2609.11411): “In this paper, we investigate the reproducibility of TEE builds through a technical analysis of 115 TEE deployments.”",
+      "paper_ids": [
+        "2609.10762",
+        "2609.11411",
+        "2609.10548",
+        "2609.10854",
+        "2609.11264",
+        "2609.11504"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Supervised fine-tuning and low-resource languages",
+      "summary": "39 papers. Distinctive terms: supervised fine-tuning, low-resource languages, multilingual, speech, word. Closest to the center of the group: Whisper-Based Speech Transcription from Videos Across Multiple Languages for… (2609.11772): “This paper presents techniques for improving speech recognition-based transcript creation in multiple languages from videos to better train these automated tools.” IndicTriMix: Developing Language Identification Datasets and Models for Tri-Language… (2609.11851): “We evaluate these systems on three different data configurations (Hindi, Gujarati, and Bengali) to predict language labels for individual tokens.”",
+      "paper_ids": [
+        "2609.11772",
+        "2609.11851",
+        "2609.10758",
+        "2609.11786",
+        "2609.11892",
+        "2609.11724"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Generative AI and empirical evidence",
+      "summary": "30 papers. Distinctive terms: Generative AI, empirical evidence, behavior, organizational, software engineering. Closest to the center of the group: From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good (2609.11910): “In this paper, we examine the proposed framework in light of Pope Leo XIVs Magnifica Humanitas, particularly its treatment of human dignity, ownership, and technological power.” Finishing the Task Is Not Enough: Evaluating Agent Resilience and Considerate… (2609.10724): “We propose operational resilience and considerate participation as two complementary aspects of evaluating such agents: the former captures how agents recover from blocked work while preserving progress and communicating their limits, and the latter captures…”",
+      "paper_ids": [
+        "2609.11910",
+        "2609.10724",
+        "2609.11018",
+        "2609.11381",
+        "2609.11019",
+        "2609.10595"
+      ],
+      "size": 30
+    },
+    {
+      "name": "Medical images and early diagnosis",
+      "summary": "19 papers. Distinctive terms: medical images, early diagnosis, imaging, segmentation, convolutional. Closest to the center of the group: DINO-Med: A Unified Patch-Based Adaptation Framework for Multi-Modal Medical Image… (2609.11380): “We present a unified, patch-based framework that processes raw multimodal imaging through training-free registration, automated localization, and mask-filtered patch extraction.” A Comparative Evaluation of Pre-trained Convolutional Neural Networks for Melanoma… (2609.11550): “In this study, we evaluate pre-trained convolutional neural networks (CNNs) for skin lesion classification using dermatoscopic and histopathological image datasets.”",
+      "paper_ids": [
+        "2609.11380",
+        "2609.11550",
+        "2609.10652",
+        "2609.11703",
+        "2609.10825",
+        "2609.11477"
+      ],
+      "size": 19
+    },
+    {
+      "name": "Retrieval-augmented generation and LLM judges",
+      "summary": "37 papers. Distinctive terms: retrieval-augmented generation, LLM judges, RAG, documents, knowledge graph. Closest to the center of the group: SearchAtlas: Analyzing Agentic Search Strategies via Evidential Query Graphs (2609.10901): “We introduce SearchAtlas, a framework that converts search trajectories into structured graphs whose edges represent how evidence is propagated across the reasoning trace, from the query that retrieves it to the final answer.” Enabling Knowledge Graph Understanding at Scale with the EXplore Your Graphs ENgine… (2609.11569): “We present EXYGEN (EXplore Your Graphs ENgine), a framework for knowledge graph (KG) understanding that enables conversational access to KGs at scale.”",
+      "paper_ids": [
+        "2609.10901",
+        "2609.11569",
+        "2609.11390",
+        "2609.11115",
+        "2609.11082",
+        "2609.11493"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.04895",
+      "title": "Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference",
+      "plain_english": "We evaluate both modes on Qwen3 and GPT-OSS across GSM8K, MATH, and CommonsenseQA. On Qwen3, the full mode improves adjusted hit rate by 1.15--18.03 points and reduces traffic by 4.6--53.3% relative to the strongest evaluated prefetching baseline; GPT-OSS results are competitive but task-dependent.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 476 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.10881",
+      "title": "AspisAI: A Canonical, Machine-Interpretable Governance Framework for Automated Multi-Standard Compliance Monitoring",
+      "plain_english": "This paper presents AspisAI, a bounded, standard-agnostic governance framework that translates selected requirements from several frameworks into a canonical, machine-interpretable control model, and evaluates submitted evidence against condition-based decision rules to produce explainable, traceable compliance determinations.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 476 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.11019",
+      "title": "Work, Wellbeing, and Choice: Empirical Lessons for AI Futures",
+      "plain_english": "To help provide empirical grounding for these questions, we survey the psychological, sociological, and economic literature that investigates the relationship between wellbeing and work.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 476 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.11910",
+      "title": "From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good",
+      "plain_english": "In this paper, we examine the proposed framework in light of Pope Leo XIVs Magnifica Humanitas, particularly its treatment of human dignity, ownership, and technological power. First, AI adoption can reveal unmet human needs and institutional weaknesses, while deployment can change how institutions respond to them.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 476 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.11391",
+      "title": "Buyer Artificial Intelligence-Enabled Environmental Governance and Supplier Environmental Controversies: An Organizational Information Processing and Signaling",
+      "plain_english": "This study examines whether overseas suppliers' exposure to buyers' artificial intelligence (AI)-enabled environmental governance reduces supplier environmental controversies. We find that suppliers' exposure to buyer AI-enabled environmental governance is negatively associated with supplier environmental controversies in the following year.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 476 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.07675",
+      "title": "Your Agent Says Yes: Interpreting Adversarial Market Behavior Beyond Individual Transactions",
+      "plain_english": "We study this interpretation gap in a virtual exchange populated by ten role-conditioned language-model agents.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 476 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.10915",
+      "title": "IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies",
+      "plain_english": "We introduce IMLE-VLA, which replaces the iterative action head with a single-step conditional generator trained via conditional Implicit Maximum Likelihood Estimation (cIMLE). Real-world experiments on a Franka Emika Panda across four tasks demonstrate smoother motion (2.2x to 3.0x lower jerk) and faster task completion, with IMLE-VLA outperforming π_{0.5} on every task and reducing average VLA inference time per episode by 3.9x to 6.6x.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 476 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.11270",
+      "title": "Beyond Noise Steering: Dual-Latent Space Reinforcement Learning for Generative Robot Policy",
+      "plain_english": "To address this limitation, we propose a novel Dual-Latent Space Reinforcement Learning (DLSRL) framework, which complements initial-noise steering with representation-level control inside the frozen generator. Experiments across generative policy architectures and robotic manipulation tasks show that DLSRL effectively accelerates online robot policy adaptation and achieves competitive performance.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 476 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.06769",
+      "one_liner": "In particular, we study how large language model (LLM)-powered chatbots respond to series of questions about legal reasonableness."
+    },
+    {
+      "arxiv_id": "2609.11808",
+      "one_liner": "To this end, we introduce Generative Late-Interaction Embeddings (GLIE): k << N vectors per page learned from the normalized centroids to serve as both a lightweight index and a basis for regenerating the page's full embedding set."
+    },
+    {
+      "arxiv_id": "2609.11125",
+      "one_liner": "This paper reverses the question: how can digital transformation make established human institutions more accountable?"
+    },
+    {
+      "arxiv_id": "2609.11611",
+      "one_liner": "We develop a Distributional Sociotechnical Audit (DSA) that integrates algorithmic equity, synthetic-data validity, and public-attitude heterogeneity into one empirical pipeline."
+    },
+    {
+      "arxiv_id": "2609.11646",
+      "one_liner": "Motivated by a Czech nuclear-regulator deployment where data sensitivity precludes third-party LLM APIs, we compare three Query Performance Prediction (QPP) paradigms for retrieval sufficiency in RAG: score-based features, a content-based…"
+    },
+    {
+      "arxiv_id": "2609.10970",
+      "one_liner": "We argue that operator-level disaggregation--tailoring microarchitecture, batching, and memory hierarchy to each operator--is essential to overcome these limitations, though the resulting highly bespoke accelerators incur prohibitive…"
+    },
+    {
+      "arxiv_id": "2609.10595",
+      "one_liner": "Drawing on an inductive interview study of eighteen senior practitioners across telecommunications, automotive, defence, aviation, banking, energy, government, and enterprise software services, this paper presents the Trustworthy Autonomy…"
+    },
+    {
+      "arxiv_id": "2609.11390",
+      "one_liner": "To reduce structural-context tokens without compromising high RAG accuracy, we present {\\sf VikingRAG}, a directory-aware semantic data management system that tightly integrates semantic and structural access to support…"
+    }
+  ],
+  "paper_index": {
+    "2609.10548": {
+      "title": "When Passing Tests Hides Vulnerabilities: An Empirical Study of Silent Failures in Agentic Systems",
+      "authors": [
+        "Wenji Bai",
+        "Muhammad Waseem",
+        "Zeeshan Rasheed",
+        "Jaakko Peltonen",
+        "Pekka Abrahamsson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10548",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2609.10652": {
+      "title": "Artificial Intelligence Algorithms for the Detection of Pathologies Related to Lung Cancer through Image Analysis using Convolutional Neural Networks and Data Augmentation: a systematic mapping of the literature",
+      "authors": [
+        "Pablo Ramirez Amador"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10652",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2609.10758": {
+      "title": "Multilingual in Name Only? Cultural and Linguistic Weaknesses of LLMs in Urdu",
+      "authors": [
+        "Farah Adeeba",
+        "Abdul Rafae Khan",
+        "Rajesh Bhatt",
+        "Hassan Sajjad"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10758",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.10825": {
+      "title": "Scale-Aware 3D Deep Learning for Robust Brain Metastasis Detection in Multimodal MRI",
+      "authors": [
+        "Sylvain Jaume",
+        "Hongming Wang",
+        "Simon K. Warfield"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10825",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.11504": {
+      "title": "DeFiFlowBench: Benchmarking and Improving Safe Executability in Natural-Language DeFi Workflow Synthesis",
+      "authors": [
+        "Abhinav Rajeev Kumar",
+        "Harshit Arora",
+        "Varun Singh",
+        "Manikandan Nanjappan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11504",
+      "categories": [
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2609.11569": {
+      "title": "Enabling Knowledge Graph Understanding at Scale with the EXplore Your Graphs ENgine (EXYGEN)",
+      "authors": [
+        "Harshdeep Singh",
+        "Yurui Zhu",
+        "Giovanni Colavizza",
+        "Matteo Romanello"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11569",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.04895": {
+      "title": "Cache-Aware Joint Router Adaptation for Memory-Efficient MoE Inference",
+      "authors": [
+        "Zhenhe Wu",
+        "Yaping Jin",
+        "Qinghua Xing",
+        "Hang Zhou",
+        "Wei He",
+        "Xianjie Wu",
+        "Xianfu Cheng",
+        "Jian Yang",
+        "Hanting Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04895",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.10901": {
+      "title": "SearchAtlas: Analyzing Agentic Search Strategies via Evidential Query Graphs",
+      "authors": [
+        "Jiacheng Sang",
+        "Mengyuan Li",
+        "Sanxing Chen",
+        "Yukun Huang",
+        "Yu Feng",
+        "Bhuwan Dhingra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10901",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.11724": {
+      "title": "The Eloquence submission for Task 2 of the Interspeech 2026 MLC-SLM challenge",
+      "authors": [
+        "Jordi Luque",
+        "Lorenzo Concina",
+        "Marco Matassoni",
+        "Alessio Brutti",
+        "Filippo Vella"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11724",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.11772": {
+      "title": "Whisper-Based Speech Transcription from Videos Across Multiple Languages for Cross-Cultural Understanding",
+      "authors": [
+        "Michael Picheny"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11772",
+      "categories": [
+        "eess.AS",
+        "cs.CL"
+      ]
+    },
+    "2609.11786": {
+      "title": "Beyond Word Error Rate: A Switch Aware Evaluation of ASR and Audio Language Models on English Yoruba Code-Switched Speech",
+      "authors": [
+        "Chibuzor Okocha",
+        "Christan Earl Grant"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11786",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.11851": {
+      "title": "IndicTriMix: Developing Language Identification Datasets and Models for Tri-Language Code-Mixing",
+      "authors": [
+        "Pruthwik Mishra",
+        "Rudra Trivedi",
+        "Avi Patel",
+        "Ashok Urlana",
+        "Shrikant Malviya"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11851",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.11892": {
+      "title": "Nuha-Speech: Building General-Purpose Arabic Speech-LLMs",
+      "authors": [
+        "Yingzhi Wang",
+        "Reem Alhazzani",
+        "Muhammad Alqurishi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11892",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.10915": {
+      "title": "IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies",
+      "authors": [
+        "Kian Hosseinkhani",
+        "Qinhe Peng",
+        "George Shramko",
+        "Mehran Aghabozorgi",
+        "Jianing Qian",
+        "Tristan Engst",
+        "Alireza Moazeni",
+        "Dinesh Jayaraman",
+        "Ke Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10915",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.11380": {
+      "title": "DINO-Med: A Unified Patch-Based Adaptation Framework for Multi-Modal Medical Image Analysis Applied to Liver Fibrosis Staging",
+      "authors": [
+        "Boya Wang",
+        "Ruizhe Li",
+        "Chao Chen",
+        "Xin Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11380",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.11477": {
+      "title": "Pre- and Post-Treatment Brain Metastases Segmentation Using nnU-Net with Post-Processing for BraTS 2026",
+      "authors": [
+        "Haobin Liu",
+        "Xin Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11477",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.11550": {
+      "title": "A Comparative Evaluation of Pre-trained Convolutional Neural Networks for Melanoma Detection",
+      "authors": [
+        "Wagner Moreno Schmitz",
+        "Marco Antonio de Castro Barbosa",
+        "Thiago Magalhães Amaral",
+        "Dalcimar Casanova",
+        "Jefferson Tales Oliva"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11550",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.11703": {
+      "title": "Spectral Adapters for Segment Anything Model-based Segmentation of Colorectal Liver Metastases in Computed Tomography",
+      "authors": [
+        "Ramtin Mojtahedi",
+        "Mohammad Hamghalam",
+        "Jacob J. Peoples",
+        "Natalie Gangai",
+        "Mithat Gonen",
+        "Yun Shin Chun",
+        "HyunSeon Christine Kang",
+        "Richard K. G. Do",
+        "Amber L. Simpson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11703",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.10970": {
+      "title": "Fengshui: Demystifying Chiplet Ecosystem and Bespoke Neural Network Accelerator Codesign",
+      "authors": [
+        "Haoran Jin",
+        "Jirong Yang",
+        "Zhiheng Zhang",
+        "Justin Shin",
+        "Barry Lyu",
+        "Kangqi Zhang",
+        "Yunpeng Liu",
+        "Nathan Bleier"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10970",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.11264": {
+      "title": "Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing",
+      "authors": [
+        "Wanrong Cai",
+        "Tianyu Yu",
+        "Shaorui Pi",
+        "Xiaoxuan Sun",
+        "Wenrui Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11264",
+      "categories": [
+        "cs.DC",
+        "cs.SE"
+      ]
+    },
+    "2609.11270": {
+      "title": "Beyond Noise Steering: Dual-Latent Space Reinforcement Learning for Generative Robot Policy",
+      "authors": [
+        "Pengfei Zhang",
+        "Teng Sun",
+        "Xianchao Xiu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11270",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.07675": {
+      "title": "Your Agent Says Yes: Interpreting Adversarial Market Behavior Beyond Individual Transactions",
+      "authors": [
+        "Zelin Li",
+        "Yiyun Su",
+        "Matt White",
+        "Zhipeng Wang",
+        "Xiao-Yang Liu",
+        "Tianyu Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.07675",
+      "categories": [
+        "cs.CE",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2609.10762": {
+      "title": "Beyond Static Guarantees: Measuring the Static-Pass Dynamic-Fail Gap in Security-Sensitive and LLM-Generated Python Code",
+      "authors": [
+        "Jessica Pourleyli",
+        "Maitreyee Das Urmi",
+        "Glaucia Melo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10762",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2609.10881": {
+      "title": "AspisAI: A Canonical, Machine-Interpretable Governance Framework for Automated Multi-Standard Compliance Monitoring",
+      "authors": [
+        "Tsafac Nkombong Regine Cyrille",
+        "Hasan Dag",
+        "Reiner Creutzburg",
+        "Knut Haufe"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10881",
+      "categories": [
+        "cs.CR",
+        "cs.CY",
+        "cs.SE"
+      ]
+    },
+    "2609.11082": {
+      "title": "ToxicRAG: Compromising Retrieval-Augmented Generation Systems via Single-Shot Knowledge Poisoning Attacks",
+      "authors": [
+        "Haozhe Lu",
+        "Jiaqi Li",
+        "Xinyuan Zhu",
+        "Xiang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11082",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.11411": {
+      "title": "\"They don't care about this\": A Systematic Study of TEE Build Reproducibility in the Wild",
+      "authors": [
+        "Annika Wilde",
+        "Marco Gutfleisch",
+        "Felix Reichmann",
+        "Anirban Chakraborty",
+        "Yuval Yarom",
+        "M. Angela Sasse",
+        "Ghassan Karame"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11411",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.10595": {
+      "title": "Generative AI for trustworthy systems - Towards a health check model",
+      "authors": [
+        "Jan Bosch",
+        "Rick Kazman",
+        "Henry Muccini",
+        "Helena Holmström Olsson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10595",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.11381": {
+      "title": "Agent-Integrated Software: Interaction Contracts and Continuous Assurance",
+      "authors": [
+        "Shengcheng Yu",
+        "Chunrong Fang",
+        "Zhenyu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11381",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.11646": {
+      "title": "Your Retriever Already Knows: Distribution-Shape QPP for RAG Retrieval Sufficiency",
+      "authors": [
+        "Matyáš Veselý",
+        "Michal Průšek",
+        "Jiří Franc"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11646",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.11808": {
+      "title": "Generative Late-Interaction Embeddings For Visual Document Retrieval",
+      "authors": [
+        "Mohamed Eltahir",
+        "Talal Aloushan",
+        "Rose Khairoalsendi",
+        "Jana Shata",
+        "Mohammed Alhassan",
+        "Leen Alrehaili",
+        "Tanveer Hussain",
+        "Naeemullah Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11808",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.10724": {
+      "title": "Finishing the Task Is Not Enough: Evaluating Agent Resilience and Considerate Participation under Accumulating Challenge",
+      "authors": [
+        "Yuanchen Bai",
+        "Zijian Ding",
+        "Angelique Taylor"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10724",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.MA"
+      ]
+    },
+    "2609.11018": {
+      "title": "Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks",
+      "authors": [
+        "Mia Lassiter",
+        "Brinnae Bent"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11018",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.06769": {
+      "title": "Ordinary, Reasonable Chatbots: Do AI Models Track Human Legal Judgments?",
+      "authors": [
+        "Nirav Patel",
+        "Emily Wenger",
+        "Christopher Buccafusco"
+      ],
+      "abs": "https://arxiv.org/abs/2609.06769",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.11019": {
+      "title": "Work, Wellbeing, and Choice: Empirical Lessons for AI Futures",
+      "authors": [
+        "Stephanie C. Y. Chan",
+        "Adam Bales",
+        "Katherine L. Hermann",
+        "Iason Gabriel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11019",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.11125": {
+      "title": "From Digital Accountability to Accountable Digitality Through Needs-Aware Information Systems: The Case of Auditable Child-Welfare Judgments",
+      "authors": [
+        "Soheil Human"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11125",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.11391": {
+      "title": "Buyer Artificial Intelligence-Enabled Environmental Governance and Supplier Environmental Controversies: An Organizational Information Processing and Signaling",
+      "authors": [
+        "Yongchao Martin Ma",
+        "Xinya Guan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11391",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "stat.AP"
+      ]
+    },
+    "2609.11611": {
+      "title": "Who Bears the Risk When Generative AI Enters Transport? A Distributional Sociotechnical Audit of Algorithmic Equity, Synthetic-Data Validity, and Public Trust",
+      "authors": [
+        "Amir Rafe",
+        "Subasish Das"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11611",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.11493": {
+      "title": "From Document Silos to Process Intelligence: A Multi-Layer Knowledge Graph for CMC Process Development",
+      "authors": [
+        "Reza Amirmoshiri",
+        "Faryad Sahneh",
+        "Yasser Jangjou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11493",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.11910": {
+      "title": "From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good",
+      "authors": [
+        "Nitesh V. Chawla",
+        "Paulo Benanti"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11910",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.10854": {
+      "title": "No-Box Vulnerability Analysis: Description-only Detection of Indirect Prompt Injection Vulnerabilities in MCP Servers",
+      "authors": [
+        "Zehua Zhang",
+        "Jie Hu",
+        "Pratham Hegde",
+        "Aditya Maheshbhai Gabani",
+        "Souradip Nath",
+        "Yibo Liu",
+        "Siyu Liu",
+        "Hongkai Chen",
+        "Hulin Wang",
+        "Zhuoer Lyu",
+        "Chang Zhu",
+        "Divij Handa",
+        "Yan Shoshitaishvili",
+        "Tiffany Bao",
+        "Ruoyu Wang",
+        "Adam Doupé"
+      ],
+      "abs": "https://arxiv.org/abs/2609.10854",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2609.11390": {
+      "title": "VikingRAG: Accurate and Token-efficient Retrieval-augmented Generation over Structured Documents",
+      "authors": [
+        "Peiyuan Gao",
+        "Gaoyuan Zhang",
+        "Haojie Qin",
+        "Yahui Sun",
+        "Qianyi Zhang",
+        "Yunhao Zhang",
+        "Zeyu Wang",
+        "Wei Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11390",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL",
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2609.11115": {
+      "title": "Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation",
+      "authors": [
+        "Koutian Wu",
+        "Wenjun Zhang",
+        "Junjie Zhou",
+        "Pengqian Han",
+        "Qiming Bao",
+        "Ergan Shang",
+        "Jiayu Wang",
+        "Junkai Wang",
+        "Wanghan Xu",
+        "Songyuanyi Lu",
+        "Yixuan Li",
+        "Rudy Mizrahi Celekli",
+        "Lazizbek Ravshanov",
+        "Yaoliang Bian",
+        "Xudong Han",
+        "Faizan Khan",
+        "Lin Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.11115",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    }
+  }
+}

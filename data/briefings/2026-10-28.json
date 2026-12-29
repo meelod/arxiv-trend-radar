@@ -1,0 +1,916 @@
+{
+  "date": "2026-10-28",
+  "paper_count": 682,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "682 new papers, with concentrated work on coding agents and software engineering",
+  "executive_overview": "682 papers were announced across 47 primary categories, led by cs.LG (149), cs.CV (127) and cs.RO (78). The other concentrated groups today are pretrained video and robot demonstrations and Unitree G1 and real robot. The closest match to the listed interests is “Conditional Values: The Contingent Foundations of Attitudes toward Artificial Intelligence”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "35 papers. Distinctive terms: coding agents, software engineering, repositories, developers, repository. Closest to the center of the group: PROBE: Frontier Coding Agents Find Different Bugs Than Maintainers Fix (2610.35987): “To close this gap, we introduce PROBE, a benchmark consisting of all 2,457 bugs fixed over the course of 18 months across 20 diverse GitHub repositories, together with a method for matching candidate findings to this partial reference set.” Benchmarking LLM Agents for Behaviorally Adequate Test Generation from Software… (2610.36584): “We introduce Req2Test-Bench, a benchmark containing 5,086 execution-validated instances recovered from developer-authored behavior-driven development (BDD) artifacts in 8 open-source projects, spanning 5 programming languages and 4 BDD frameworks.”",
+      "paper_ids": [
+        "2610.35987",
+        "2610.36584",
+        "2610.36010",
+        "2610.37332",
+        "2610.36015",
+        "2610.37434"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Pretrained video and robot demonstrations",
+      "summary": "38 papers. Distinctive terms: pretrained video, robot demonstrations, success, VLA, vision-language-action. Closest to the center of the group: RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions (2610.36791): “We present RynnWorld-Latent, a cross-embodiment video world model that uses the 3D-grounded latent actions introduced by RynnLAM as a shared conditioning interface.” PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations (2610.37381): “We introduce PDRVLA, whose lightweight Physical Dynamics Module extracts physical tokens from vision--language features to condition action generation without online video generation.”",
+      "paper_ids": [
+        "2610.36791",
+        "2610.37381",
+        "2610.37666",
+        "2610.37091",
+        "2610.36840",
+        "2610.36624"
+      ],
+      "size": 38
+    },
+    {
+      "name": "Unitree G1 and real robot",
+      "summary": "31 papers. Distinctive terms: Unitree G1, real robot, manipulation, motion, contact. Closest to the center of the group: A fully articulated humanoid dexterous hand with human-level joint structure enabled by… (2610.36789): “Here we present Torch-Hand, a fully articulated humanoid dexterous hand that replicates the joint structure and motion hierarchy of the human hand with 21 degrees of freedom (DOF), comprising a highly articulated five-DOF thumb and four DOF in each of the…” Dexterous In-Hand Object Pose Reaching with Learned Safety Filters (2610.37652): “We study in-hand object pose reaching, a task that demands diverse and difficult grasps: moving an object to almost any position and orientation within reach of the fingers, at any wrist orientation, through long sequences of consecutive goals.”",
+      "paper_ids": [
+        "2610.36789",
+        "2610.37652",
+        "2610.36539",
+        "2610.37550",
+        "2610.36270",
+        "2610.36961"
+      ],
+      "size": 31
+    },
+    {
+      "name": "Gaussian Splatting and feed-forward model",
+      "summary": "41 papers. Distinctive terms: Gaussian Splatting, feed-forward model, scenes, reconstruction, camera. Closest to the center of the group: GeoGSplat: Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting (2610.36760): “To address this issue, we introduce GeoGSplat, a geometry-grounded feed-forward model that explicitly incorporates geometric priors into the non-pixel-aligned framework.” D4GS: Efficient Gaussian Splatting SLAM with Depth Priors (2610.36853): “We present an online system that addresses this challenge by combining learned geometric priors with explicit geometric camera tracking, which efficiently performs camera tracking while maintaining the map to keep the predicted depth scale consistent.”",
+      "paper_ids": [
+        "2610.36760",
+        "2610.36853",
+        "2610.36150",
+        "2610.36876",
+        "2610.37036",
+        "2610.36610"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Video understanding and multimodal large language",
+      "summary": "37 papers. Distinctive terms: video understanding, multimodal large language, visual content, question answering, fine-grained. Closest to the center of the group: VideoLVR: Latent Visual Reasoning over Grounded Video Evidence (2610.37613): “To address these limitations, we introduce VideoLVR, which constructs latent visual evidence from local regions at relevant video moments, thereby providing visual support for intermediate reasoning steps.” Zooming without Zooming v2: From Seeing Details to Connecting Evidence for Generalizable… (2610.37037): “Our key insight is that these tasks share an underlying capability, which we call connecting evidence: identifying relevant visual facts, binding them to the correct entities, recovering their relations, and composing them into an answer.”",
+      "paper_ids": [
+        "2610.37613",
+        "2610.37037",
+        "2610.36809",
+        "2610.37471",
+        "2610.37019",
+        "2610.37662"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.37197",
+      "title": "Conditional Values: The Contingent Foundations of Attitudes toward Artificial Intelligence",
+      "plain_english": "This article analyzes provisional World Values Survey Wave 8 data from 40,960 respondents in 24 country samples using pooled and national prediction models, outcome-independent respondent profiles, and groups of countries. Eleven value profiles formed without AI attitudes span 49.1% to 62.2% favorable evaluation.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 682 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.37348",
+      "title": "Uneven Use, Similar Trust Generative AI in Denmark and Romania",
+      "plain_english": "This paper compares Denmark and Romania, the EU's highest and lowest GenAI users, and asks whether the difference in public and institutional trust between them corresponds to the difference in trust in AI. In 2025, 48.4% of Danes aged 16-74 had used GenAI in the past three months, against 17.8% of Romanians.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 682 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.36181",
+      "title": "Is the education gap in generative AI use smaller than the internet's was at a similar level of use? Evidence from 16 European countries",
+      "plain_english": "This paper asks whether the education gap in generative AI use in 2025 is smaller or larger than the internet's gap in the same country in the year when overall internet use was at a similar level. In the matched countries, the generative AI gap was smaller in 13 of 16 countries on the log ratio (median change -0.625, 95% bootstrap interval -0.969 to -0.291, two-sided sign test p = 0.021) and in 15 of 16 on the percentage-point gap (median change -27.6 points, interval -32.2 to -16.8, p =…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 682 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.37342",
+      "title": "Aligning Institutional Power and Operational Ability",
+      "plain_english": "In this study, we discuss design dimensions suitable for describing multi-agent systems in light of this norm-ability alignment requirement.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 682 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.34239",
+      "title": "Honesty Testing of LLMs and AI Agents: A Vision for Software Engineering",
+      "plain_english": "In this vision paper, we propose honesty testing of LLMs and AI agents as a new research area in software engineering.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 682 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.36476",
+      "title": "FIDES-Live: Evaluating Behavioral Concordance in Sequential Trading Agents",
+      "plain_english": "We present FIDES-Live, an operational extension of FIDES from generated strategy concordance to the audit of sequential agent traces. Commitment adherence is 94.36% overall; it falls to 62.63% on constraints emitted with nonempty order proposals, compared with 97.56% for valid empty proposals.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 682 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.37256",
+      "title": "Fast Approximate Line Nearest Neighbor Search",
+      "plain_english": "In this paper, we study approximate line nearest neighbor (LANN) search, where an infinite query line removes the distance contribution along a specified direction while database records remain points.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 682 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.37601",
+      "title": "SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory",
+      "plain_english": "To address these, we present four synthesizable peripheral blocks: a Flush-Merge Enable (FME) controller, a Confidence-Based Early-Exit (EE) module, a Precision Register with Decoder (PR/PD), and a Bit-Serial Cycle Controller (CC), co-designed to minimize switching activity, wordline overhead, and leakage. System evaluation on MobileNetV2 (CIFAR-100) shows efficiency scaling from 31.35 TOPS/W (8b/8b, 1.2 V) to 454.91 TOPS/W (2b/8b, 0.8 V), achieving 13.33x improvement without bitcell modification or retraining.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 682 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.36008",
+      "one_liner": "We ask what this does to two familiar prices in the wage structure: the return to schooling and the return to experience."
+    },
+    {
+      "arxiv_id": "2610.36631",
+      "one_liner": "We also find heterogeneity based on a page's position in the connectivity structure of the web."
+    },
+    {
+      "arxiv_id": "2610.37442",
+      "one_liner": "We present CRISP, a combination-aware framework that co-designs pruning and runtime scheduling for efficient MoE serving on memory-constrained edge platforms."
+    },
+    {
+      "arxiv_id": "2610.37330",
+      "one_liner": "To address this limitation, we propose Adaptive Failure-Informed Learning (AFIL), an end-to-end framework that leverages failure trajectories as adaptive negative guidance for diffusion- and flow-based VLA policies."
+    },
+    {
+      "arxiv_id": "2610.36334",
+      "one_liner": "We present FedTrust-CVDv2, a federated coordinated vulnerability disclosure framework that separates evidence validation, interorganizational coordination, human governance, and permissioned auditing."
+    },
+    {
+      "arxiv_id": "2610.36413",
+      "one_liner": "We report the redesign and first deployment of a 13-week, AI-permissive, software-intensive engineering course in which students may delegate substantial work to AI while retaining responsibility for planning, verification, review…"
+    },
+    {
+      "arxiv_id": "2610.37378",
+      "one_liner": "To address these limitations, we propose VLA-Stem, a lightweight, reinforcement-learning-based safety mechanism for VLA systems."
+    },
+    {
+      "arxiv_id": "2610.36561",
+      "one_liner": "We present and evaluate a governed, sovereign Retrieval-Augmented Generation (RAG) architecture deployed on the official portal of the State of Tlaxcala, Mexico (tlaxcaladigital.gob.mx), covering 1,143 procedures and a decoupled directory…"
+    }
+  ],
+  "paper_index": {
+    "2610.35987": {
+      "title": "PROBE: Frontier Coding Agents Find Different Bugs Than Maintainers Fix",
+      "authors": [
+        "Marco Paina",
+        "Mark Niklas Müller",
+        "Niels Mündler-Sasahara",
+        "Martin Vechev"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35987",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.37037": {
+      "title": "Zooming without Zooming v2: From Seeing Details to Connecting Evidence for Generalizable Multimodal Perception",
+      "authors": [
+        "Lai Wei",
+        "Yatai Li",
+        "Liangbo He",
+        "Jun Lan",
+        "Renjie Gu",
+        "Linhan Cao",
+        "Junkai Lin",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Linghe Kong",
+        "Yue Wang",
+        "Zhuosheng Zhang",
+        "Weiran Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37037",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.37442": {
+      "title": "CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers",
+      "authors": [
+        "Congwei Zhang",
+        "Youming Tao",
+        "Yifei Zou",
+        "Yu Yang",
+        "Ruirui Zhang",
+        "Xiaoyu Zhang",
+        "Falko Dressler",
+        "Xiuzhen Cheng",
+        "Dongxiao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37442",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.36809": {
+      "title": "Latent Visual Contrastive Reasoning with Multi-Branch Exploration",
+      "authors": [
+        "Kegeng Tang",
+        "Jingbo Wang",
+        "Yangming Zhang",
+        "Huanshu Zhang",
+        "Shaogang Ren",
+        "Zihao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36809",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2610.36610": {
+      "title": "4D Reconstruction with Events & RGB",
+      "authors": [
+        "Dulanga Weerakoon",
+        "Darshana Rathnayake",
+        "Van Minh Do",
+        "Hemanth Sabbella",
+        "Kaichen Zhou",
+        "Fangneng Zhan",
+        "Alok Prakash",
+        "Sanjay E. Sarma",
+        "Archan Misra",
+        "Paul Pu Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36610",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.36876": {
+      "title": "HoloRecon: Incremental Reconstruction of Long-Range Panoramas with Global Consistency",
+      "authors": [
+        "Zhuoxiao Li",
+        "Xinyi Liu",
+        "Hongye Hou",
+        "Jing OU",
+        "Kang Du",
+        "Shuai Zhang",
+        "Dongli Wu",
+        "Taoyu Wu",
+        "Siyuan Feng",
+        "Xiaohui Zhu",
+        "Wufan Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36876",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.37471": {
+      "title": "PerceptRL: Making Visual Perception Rewardable in MLLMs from Answers to Interactions",
+      "authors": [
+        "Tongkun Guan",
+        "Zhibo Yang",
+        "Mingkun Yang",
+        "Haocheng Wang",
+        "Wei Shen",
+        "Xiaokang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37471",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.37613": {
+      "title": "VideoLVR: Latent Visual Reasoning over Grounded Video Evidence",
+      "authors": [
+        "Shilong Li",
+        "Xingyuan Bu",
+        "Hao Shi",
+        "Yun Xing",
+        "Weixin Feng",
+        "Qiangpeng Yang",
+        "Shilei Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37613",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.37662": {
+      "title": "Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?",
+      "authors": [
+        "Jialv Zou",
+        "Xiaotong Li",
+        "Zhengrong Yue",
+        "Xu Huang",
+        "Yaxin Luo",
+        "Wenhao Yan",
+        "Haodong Li",
+        "Wenyu Liu",
+        "Xinggang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37662",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.37666": {
+      "title": "ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning",
+      "authors": [
+        "Chaehyun Kim",
+        "Chi-Pin Huang",
+        "Jisoo Kim",
+        "Min-Hung Chen",
+        "Yu-Chiang Frank Wang",
+        "Seungryong Kim",
+        "Fu-En Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37666",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2610.37601": {
+      "title": "SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory",
+      "authors": [
+        "Pratham Sharma",
+        "Mohd Faisal Khan",
+        "Santosh Kumar Vishvakarma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37601",
+      "categories": [
+        "cs.AR",
+        "cs.NE"
+      ]
+    },
+    "2610.37256": {
+      "title": "Fast Approximate Line Nearest Neighbor Search",
+      "authors": [
+        "Jiadong Xie",
+        "Jeffrey Xu Yu",
+        "Yingfan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37256",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2610.36270": {
+      "title": "Learning Multi-Phase Robot Loco-Manipulation via Phase-Conditioned Policy Optimization",
+      "authors": [
+        "Simone Manni",
+        "Annika Wollschläger",
+        "Dario Bellicoso",
+        "Abel Gawel",
+        "Marco Hutter",
+        "Simon Le Cleac'h",
+        "Jan Brüdigam"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36270",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.36789": {
+      "title": "A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation",
+      "authors": [
+        "Jihao Li",
+        "Jianguo Wang",
+        "Haotian Guo",
+        "Yanzhe Wang",
+        "Guodong Lu",
+        "Huixu Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36789",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.36791": {
+      "title": "RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions",
+      "authors": [
+        "Haoyu Zhao",
+        "Yinzhou Tang",
+        "Zixuan Wang",
+        "Minghao Zhu",
+        "Dongchi Huang",
+        "Xingyue Zhao",
+        "Qin Zhao",
+        "Kehan Li",
+        "Siteng Huang",
+        "Xin Li",
+        "Zhenyu Zeng",
+        "Mingxiu Chen",
+        "Deli Zhao",
+        "Zhongyu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36791",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.36840": {
+      "title": "Trace-WAM: Learning to Act via 3D Motion Prediction for World Action Models",
+      "authors": [
+        "Xu Hu",
+        "Changjie Wu",
+        "Linzhe Shi",
+        "Hang Zhang",
+        "Chen Yang",
+        "Lingjun Zhang",
+        "Guowen Zhang",
+        "Mu Xu",
+        "Junran Peng",
+        "Qing Li",
+        "Zhaoxiang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36840",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.37091": {
+      "title": "GAWM: A Compact Latent World-Action Model for Multi-Task Robot Manipulation",
+      "authors": [
+        "Yang Liu",
+        "Xiaoli Liu",
+        "Liuzhao Li",
+        "Yuduo Song",
+        "Muyuan Liu",
+        "Xiang Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37091",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.37330": {
+      "title": "Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer",
+      "authors": [
+        "Hanwen Ren",
+        "Meng Zheng",
+        "Wenzhe Cui",
+        "Benjamin Planche",
+        "Zhongpai Gao",
+        "Anwesa Choudhuri",
+        "Terrence Chen",
+        "Ziyan Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37330",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.37378": {
+      "title": "VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning",
+      "authors": [
+        "Bojun Zou",
+        "Wenhao Yu",
+        "Jiaohao Li",
+        "Jiaxuan Lin",
+        "Guanting Ye",
+        "Haohan Geng",
+        "Weihao Yu",
+        "Yanyong Zhang",
+        "Jianmin Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37378",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.37550": {
+      "title": "Kinematic Constraint-Referenced Evaluation for Articulated Object Manipulation",
+      "authors": [
+        "Baptiste Bonin",
+        "Caro Strickland",
+        "Audrey Durand"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37550",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.36961": {
+      "title": "Keeping Contact: Task-Adaptive Friction Margins for Bimanual Non-Prehensile Manipulation",
+      "authors": [
+        "Qian Ying Lee",
+        "Lin Yang",
+        "Domenico Campolo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36961",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.36334": {
+      "title": "PHP2Shell and the Future of AI-Discovered Vulnerability Disclosure: Evidence, Verification, and Human Authority",
+      "authors": [
+        "Toqeer Ali Syed",
+        "Asadullah Abdullah Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36334",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.36476": {
+      "title": "FIDES-Live: Evaluating Behavioral Concordance in Sequential Trading Agents",
+      "authors": [
+        "Arther Tian",
+        "Alex Ding",
+        "Simon Wu",
+        "Aaron Chan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36476",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2610.34239": {
+      "title": "Honesty Testing of LLMs and AI Agents: A Vision for Software Engineering",
+      "authors": [
+        "Ying Xiao",
+        "Xinjian Wu",
+        "Lukas Twist",
+        "Yaoqi Guo",
+        "Yepang Liu",
+        "Zhenpeng Chen",
+        "Jie M. Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34239",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.36010": {
+      "title": "CIVER: Causal Intervention Verification for Reliable Code Review",
+      "authors": [
+        "Xinyuan Song",
+        "Hasibul Haque",
+        "Jay Somasundaram",
+        "Ryan Turner",
+        "Bowen Zhu",
+        "Liang Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36010",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.36015": {
+      "title": "Do Coding Agents Still Need a Debugger? Frontier-Model-Based Fault Localization at the Accuracy Ceiling",
+      "authors": [
+        "Christoph Daxerer",
+        "Johann Glock",
+        "Christian Macho",
+        "Rudolf Ramler",
+        "Martin Pinzger",
+        "Josef Pichler"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36015",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.36413": {
+      "title": "When AI Can Build It, What Should We Assess? Rethinking Evidence of Engineering Competence",
+      "authors": [
+        "Ali Shakiba"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36413",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2610.36584": {
+      "title": "Benchmarking LLM Agents for Behaviorally Adequate Test Generation from Software Requirements",
+      "authors": [
+        "Binhang Qi",
+        "Yiming Liu",
+        "Yun Lin",
+        "Yangjie Zhou",
+        "Hailong Sun",
+        "Jin Song Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36584",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.37332": {
+      "title": "Hidden in Plain Sight: an Empirical Study about The Instruction Stacks of Coding Agents",
+      "authors": [
+        "Felipe de Sant'Anna Paixão",
+        "Dhyego Tavares",
+        "Eduardo Almeida",
+        "Iftekhar Ahmed"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37332",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.37434": {
+      "title": "FeatureArc: Benchmarking Coding Agents on Evolving Features",
+      "authors": [
+        "Yunlong Wang",
+        "Alyssa Wu",
+        "Cuiyun Gao",
+        "Jia Feng",
+        "Songyuanyi Lu",
+        "Zhichao Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37434",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.36181": {
+      "title": "Is the education gap in generative AI use smaller than the internet's was at a similar level of use? Evidence from 16 European countries",
+      "authors": [
+        "Keisuke Watanabe"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36181",
+      "categories": [
+        "cs.IR",
+        "cs.CY"
+      ]
+    },
+    "2610.36561": {
+      "title": "Governed Sovereign RAG for Public Administration: Tripartite Epistemic Routing, Facet-Guided Clarification, and Deterministic Numeric Verification in Citizen Services",
+      "authors": [
+        "Andres Cruz Degante"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36561",
+      "categories": [
+        "cs.CY",
+        "cs.IR"
+      ]
+    },
+    "2610.37342": {
+      "title": "Aligning Institutional Power and Operational Ability",
+      "authors": [
+        "Andrea Marino",
+        "Giovanni Sileno",
+        "Thomas van Binsbergen",
+        "Tom van Engers"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37342",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.36008": {
+      "title": "Practice Makes Perfect: Tacit Knowledge, Generative AI, and Returns to Schooling and Experience",
+      "authors": [
+        "Eduardo Levy Yeyati",
+        "Darío Judzik",
+        "Juan Ignacio Barbiero"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36008",
+      "categories": [
+        "econ.GN",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2610.36631": {
+      "title": "The uneven rise of AI-generated web content",
+      "authors": [
+        "Adam Visokay",
+        "Soumyakanti Pan",
+        "Molly Griston",
+        "Polina Iasakova",
+        "Mark Nepf",
+        "Denis Peskoff",
+        "Riya Sinha",
+        "Jikai Sun",
+        "Isabelle Thiara",
+        "Letao Wang",
+        "Yiwei Wu",
+        "Lauren Yan",
+        "Tyler H. McCormick"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36631",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.NI",
+        "stat.AP"
+      ]
+    },
+    "2610.37197": {
+      "title": "Conditional Values: The Contingent Foundations of Attitudes toward Artificial Intelligence",
+      "authors": [
+        "Sam Flanders",
+        "Melati Nungsari"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37197",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.37348": {
+      "title": "Uneven Use, Similar Trust Generative AI in Denmark and Romania",
+      "authors": [
+        "Iulian Lucau",
+        "Adelin-George Voicu",
+        "Simon Munk Christensen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37348",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.36624": {
+      "title": "Adapting Video Models for Robot Control via Motion-guided Asymmetric Prediction",
+      "authors": [
+        "Taeyoung Kim",
+        "Junyoung Sung",
+        "Heeseung Kwon",
+        "Minseop Kim",
+        "Jinwoo Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36624",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.37652": {
+      "title": "Dexterous In-Hand Object Pose Reaching with Learned Safety Filters",
+      "authors": [
+        "Ian Chuang",
+        "Hiya Shah",
+        "Vamsi Chilamkur",
+        "Iman Soltani",
+        "Claire Tomlin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37652",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.37381": {
+      "title": "PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations",
+      "authors": [
+        "Hanqing Wang",
+        "Zhaotian Cai",
+        "Ruichuan An",
+        "Bohan Zeng",
+        "Tao Zhang",
+        "Yilin Chen",
+        "Xu Jiang",
+        "Kaiquan Chen",
+        "Chongyang Wu",
+        "Haoran Li",
+        "Fan Yang",
+        "Mingan Lin",
+        "Wentao Zhang",
+        "Zenan Zhou",
+        "Youzheng Wu",
+        "Xiaodong He"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37381",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.37019": {
+      "title": "V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models",
+      "authors": [
+        "Miso Choi",
+        "Daekeun Kim",
+        "Eunji Kim",
+        "Jungbeom Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37019",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2610.36760": {
+      "title": "GeoGSplat: Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting",
+      "authors": [
+        "Jiale Wang",
+        "Chen Zhao",
+        "Haoyang Zhang",
+        "Yanhao Wu",
+        "Fei He",
+        "Yanhu Shan",
+        "Rui Wu",
+        "Wei Ke",
+        "Tong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36760",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.36150": {
+      "title": "Any3R: Feedforward 3D Reconstruction from Any Camera Type",
+      "authors": [
+        "Jingong Chen",
+        "Qingwen Zhang",
+        "Youming Deng",
+        "Chulwoo Pack",
+        "Olaf Wysocki",
+        "Boris Jutzi",
+        "Kwanghee Won",
+        "Kyle Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36150",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.36853": {
+      "title": "D4GS: Efficient Gaussian Splatting SLAM with Depth Priors",
+      "authors": [
+        "Da Li",
+        "Yihan Zang",
+        "Ivan Viola",
+        "Zeyu Wang",
+        "Dominik Engel"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36853",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.37036": {
+      "title": "GraftRay: Physically Based Mesh Insertion into Gaussian Splatting Scenes via Path Tracing",
+      "authors": [
+        "Jinxin Ai",
+        "Matthias Nießner"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37036",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.36539": {
+      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
+      "authors": [
+        "Cunxi Dai",
+        "Botao He",
+        "Francois R Hogan",
+        "Wei Pan",
+        "Rao Fu",
+        "Wen-Han Hsieh",
+        "Ruoshi Liu",
+        "Jitendra Malik",
+        "Guanya Shi",
+        "Akash Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36539",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

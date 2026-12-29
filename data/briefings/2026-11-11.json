@@ -1,0 +1,912 @@
+{
+  "date": "2026-11-11",
+  "paper_count": 598,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "598 new papers, with concentrated work on action generation and object manipulation",
+  "executive_overview": "598 papers were announced across 43 primary categories, led by cs.LG (130), cs.CV (117) and cs.RO (64). The other concentrated groups today are AI Agents and human review and medical image and report generation. The closest match to the listed interests is “Just AI Governance and the Forbidden-Boundary Principle”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Action generation and object manipulation",
+      "summary": "36 papers. Distinctive terms: action generation, object manipulation, success, interaction, motion. Closest to the center of the group: LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning (2611.14048): “To bridge this gap, we propose LaST0.5, a novel WAM that introduces an interaction-centric physical representation between world modeling and action generation.” DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight (2611.11166): “We introduce DexForesight, a framework that learns spatial foresight implicitly by injecting dynamics-aware world representations into the latent space of a dexterous policy.”",
+      "paper_ids": [
+        "2611.14048",
+        "2611.11166",
+        "2611.13610",
+        "2611.13732",
+        "2611.14274",
+        "2611.11089"
+      ],
+      "size": 36
+    },
+    {
+      "name": "AI Agents and human review",
+      "summary": "43 papers. Distinctive terms: AI Agents, human review, research, governance, workflows. Closest to the center of the group: When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges… (2611.14581): “Benchmarks compare the final state against a gold answer.” Do They Do as They Are Told? Investigating Coding Agents' Adherence to Explicit… (2611.13709): “We address this gap through an empirical study of real-world ACF snapshots and their linked agent-generated commits: characterizing the explicit, actionable instructions ACFs encode, operationalizing them into executable measurement scripts, and using these…”",
+      "paper_ids": [
+        "2611.14581",
+        "2611.13709",
+        "2611.14364",
+        "2611.13355",
+        "2611.13396",
+        "2611.14154"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Medical image and report generation",
+      "summary": "29 papers. Distinctive terms: medical image, report generation, segmentation, clinical, lesion. Closest to the center of the group: Medical Image Segmentation: Foundation Model Adaptation versus Task-Specific Training (2611.14519): “Most comparisons, however, use data from the training distribution and a single task-specific baseline whose configuration is rarely justified, and therefore provide limited evidence of performance at new clinical sites.” The BRIDGE dataset: paired brightfield whole-slide images of prostate core-needle… (2611.13883): “We present BRIDGE, a dataset of prostate core-needle biopsies collected at the Prof.”",
+      "paper_ids": [
+        "2611.14519",
+        "2611.13883",
+        "2611.09117",
+        "2611.13330",
+        "2611.13970",
+        "2611.14518"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Upper bound and channel estimation",
+      "summary": "37 papers. Distinctive terms: upper bound, channel estimation, spectral, stochastic gradient, approximation. Closest to the center of the group: Dual-Parabola Interpolator: A Low-Bias Peak Estimator for Distributed Radar… (2611.14225): “We propose the Dual-Parabola Interpolator (DPI), which combines two parabolic estimates from five amplitude samples near the matched-filter peak.” Sparse Range-Doppler Profile Recovery in Colored Interference for Adaptive Radar (2611.11810): “This article develops a unified sparsity-aware framework for on-grid and off-grid RDP recovery in the presence of correlated clutter with unknown spectral properties.”",
+      "paper_ids": [
+        "2611.14225",
+        "2611.11810",
+        "2611.13633",
+        "2611.13326",
+        "2611.13298",
+        "2611.14250"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Hidden states and fewer tokens",
+      "summary": "46 papers. Distinctive terms: hidden states, fewer tokens, answer, retrieval, question. Closest to the center of the group: SELD: Detecting Silent Evidence Loss in Context Compression beyond the Answer (2611.12903): “To address this challenge, we propose SELD (Silent Evidence Loss Detector), which needs no training and no labels.” Capacity Allocation at the Source: Sparse Target Optimization for LLM Knowledge Editing (2611.12995): “While most existing methods focus on the second stage of parameter editing in preserving other knowledge, we find that the upstream construction of the target hidden state also plays an important role in allocating the model's limited capacity space.”",
+      "paper_ids": [
+        "2611.12903",
+        "2611.12995",
+        "2611.10044",
+        "2611.13322",
+        "2611.13077",
+        "2611.13843"
+      ],
+      "size": 46
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.13007",
+      "title": "Just AI Governance and the Forbidden-Boundary Principle",
+      "plain_english": "This conceptual study develops an integrated framework for assessing just AI across normative, data, model, and governance layers.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 598 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.14477",
+      "title": "FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking",
+      "plain_english": "We compare against the published table recall of RASL, which uses Claude 3.5 models to extract keywords and select tables, on pooled BIRD, Spider, and Fiben catalogs. On Spider, where it was not fitted, its candidate pool alone reaches RASL's published recall at fifteen tables (98.0), and the ranker raises the share of questions with every gold table in the top five (complete@5) from 83.9% to 95.6%.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 598 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.13042",
+      "title": "Trust, but verify, audit and attribute: a human-in-the-loop framework for checking AI-produced research results",
+      "plain_english": "We propose a domain-independent, human-in-the-loop framework for checking AI-produced results.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 598 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.13968",
+      "title": "Advancing a Global Framework for AI Safety and Governance for the Well-being of Humanity",
+      "plain_english": "This report provides a systematic review of current global explorations and practices in AI safety and governance, identifies key issues that need to be addressed, and draws upon multilateral governance experiences from other domains.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 598 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.14154",
+      "title": "Uneven Self-Reported AI Use: An Embedded Case Study Across Eleven Teams in a Software Organization",
+      "plain_english": "This paper presents a descriptive, embedded single-case study examining self-reported AI use within a software organization. Although the pooled proportion reached 68.4% (67/98), differences in response anchors limit direct comparability, making the standardized-instrument results the primary analytical reference.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 598 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.09792",
+      "title": "Knowing When to Intervene: Causal Evaluation of AI Agents",
+      "plain_english": "We develop the first methodologically grounded framework for evaluating the causal effects of randomized interventions within agent trajectories. Applying our methods to tau-bench Retail, ToolSandbox, and ImpossibleBench, we find that intervention effects vary substantially across agent actions and states.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 598 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2611.13333",
+      "title": "Do AI Agents need Preventive Care? An Epidemiologic Cohort Design for Agentic AI",
+      "plain_english": "Here, we propose an epidemiologic cohort design for studying agentic AI, drawing on principles established in human population studies.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #4 of 598 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2611.13685",
+      "title": "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
+      "plain_english": "In this paper, we investigate how human egocentric videos can benefit robot policy learning without action supervision. We find that representations learned from egocentric videos improve downstream performance on out-of-distribution robot tasks, with further gains as video data scales.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 598 papers that day for Robotics.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.13873",
+      "one_liner": "We argue that frontier AI developers should report specific indicators to make these threats trackable and to better facilitate coordination to preserve CoT monitorability."
+    },
+    {
+      "arxiv_id": "2611.13595",
+      "one_liner": "Yet single-model accuracy remains insufficient for high-stakes use, and naive ensembling is vulnerable to systematic per-model biases that can drag aggregate accuracy below that of the strongest individual annotator."
+    },
+    {
+      "arxiv_id": "2611.14356",
+      "one_liner": "We present EngineAgent, an agentic system for automating on-device LLM model enablement."
+    },
+    {
+      "arxiv_id": "2611.13732",
+      "one_liner": "To address this gap, we introduce CIALLO, an action codec that aligns actions, visual changes, and observation-grounded language in a shared space of short-horizon behavioral intent."
+    },
+    {
+      "arxiv_id": "2611.14242",
+      "one_liner": "We introduce PARLEY, an extensible platform for studying LLM agent collaboration through four asymmetric puzzle tasks grounded in cognitive psychology (referential communication, joint coordination, perspective-taking, and spatial…"
+    },
+    {
+      "arxiv_id": "2611.14333",
+      "one_liner": "We study 1,260,967 blind votes cast from May 2023 to August 2024 on pairs of models whose versions are fixed: dated vendor snapshots and models with fixed open weights."
+    },
+    {
+      "arxiv_id": "2611.14288",
+      "one_liner": "To investigate whether models exhibit country-focused bias in social science research, we designed a benchmarking task requiring AI to write short essays on social science questions in relation to the US and China as well as some broader…"
+    },
+    {
+      "arxiv_id": "2611.13215",
+      "one_liner": "We study AI-assisted measurement when one text label applies to many administrative records, the target is a monetary total, and the human readings that anchor the machines disagree."
+    }
+  ],
+  "paper_index": {
+    "2611.12903": {
+      "title": "SELD: Detecting Silent Evidence Loss in Context Compression beyond the Answer",
+      "authors": [
+        "Wentao Lei",
+        "Li Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12903",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.09792": {
+      "title": "Knowing When to Intervene: Causal Evaluation of AI Agents",
+      "authors": [
+        "Ayush Sawarni",
+        "Wenqian Xing",
+        "Tijana Zrnic",
+        "Ramesh Johari",
+        "Vasilis Syrgkanis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09792",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "econ.EM",
+        "stat.ME"
+      ]
+    },
+    "2611.13077": {
+      "title": "One Temperature to Rule Them All?",
+      "authors": [
+        "Aviv Orly",
+        "Ori Shem-Ur",
+        "Yaron Oz"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13077",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.13298": {
+      "title": "Neural Network-Assisted CLEAN for Efficient Multipath Parameter Estimation in MIMO Systems",
+      "authors": [
+        "Chaofan Deng",
+        "Linyu Sun",
+        "Jaeho Lee",
+        "Zishen Wan",
+        "Arijit Raychowdhury"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13298",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.13322": {
+      "title": "MicroLens: Read, Trace, and Rewire the Residual Stream with Two Lenses",
+      "authors": [
+        "Nika Zahedi",
+        "Fangyi Zhu",
+        "Anna Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13322",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2611.09117": {
+      "title": "PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation",
+      "authors": [
+        "Zhaorui Tan",
+        "Jun Aun Tan",
+        "Weixiang Zhong",
+        "Xiaoxi Wang",
+        "Tan Pan",
+        "Xingdong Xue",
+        "Li Liu",
+        "Jing Zhang",
+        "Jing Zhang",
+        "Weimiao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.09117",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2611.10044": {
+      "title": "CulturalCrosswords: A Multilingual Benchmark of Answer Constraints and Grid Completion",
+      "authors": [
+        "Isaac Saxton-Knight",
+        "Gabriel Saxton-Knight",
+        "Diego Oliveira",
+        "Tidor-Vlad Pricope",
+        "Aston Garratt",
+        "Jocelyn D'Arcy"
+      ],
+      "abs": "https://arxiv.org/abs/2611.10044",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.12995": {
+      "title": "Capacity Allocation at the Source: Sparse Target Optimization for LLM Knowledge Editing",
+      "authors": [
+        "Dongyao Chen",
+        "Jiayun Lei",
+        "Zhiyuan Ji",
+        "Zhiying Deng",
+        "Wei Liu",
+        "Xiaobo Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.12995",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.13595": {
+      "title": "IFRS Compliance Verification: An Open Multi-LLM Benchmark and Content-Conditioned Ensemble Classifier",
+      "authors": [
+        "Aghoghomena Akasukpe",
+        "Li Yang",
+        "Xinyao Zhou",
+        "Chen Shen",
+        "Miguel Vargas Martin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13595",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2611.13843": {
+      "title": "PolyRoute: A Twelve-Language and Code-Mixed Benchmark for Typed-Decision Routing, with Baselines and a Leaderboard",
+      "authors": [
+        "Mohammed Nayeem Khan",
+        "Sarun Kumar K S"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13843",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.14333": {
+      "title": "AI Isn't Getting Dumber, We're Getting Pickier: Rising Standards in Human Evaluation of Large Language Models",
+      "authors": [
+        "Zihan Chen",
+        "Lei Nico Zheng",
+        "Di Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14333",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.14356": {
+      "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
+      "authors": [
+        "Zhengxiang Huang",
+        "Yujie Sun",
+        "Shengheng Chen",
+        "Zhaode Wang",
+        "Chaoyue Niu",
+        "Zeyu Zhao",
+        "Chengfei Lv",
+        "Fan Wu",
+        "Guihai Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14356",
+      "categories": [
+        "cs.OS",
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    "2611.14364": {
+      "title": "ARE-bench: Benchmarking Agents' Research Ability in Real-World Researcher Sessions and Workspaces",
+      "authors": [
+        "Jiahang Lin",
+        "Wanying Ren",
+        "Wanghan Xu",
+        "Huayu Sha",
+        "Yang Shu",
+        "Zhonghang Lu",
+        "Chengjun Pan",
+        "Yi Dong",
+        "Shichun Liu",
+        "Yuyang Hu",
+        "Shihan Dou",
+        "Honglin Guo",
+        "Huijie Lv",
+        "Pujun Zheng",
+        "Zhe Sun",
+        "Yuankai Ying",
+        "Yiding Wang",
+        "Jiahao Chen",
+        "Zhixiong Yang",
+        "Dingbo Yuan",
+        "Yicheng Zou",
+        "Zhecan Wang",
+        "Guoxiu He",
+        "Xiaoyu Xing",
+        "Qi Zhang",
+        "Tao Gui",
+        "Xuanjing Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14364",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.14477": {
+      "title": "FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking",
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14477",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2611.13330": {
+      "title": "Uni-Loc: Weakly Supervised 3D CT Pathology Localization via Spatially Grounded Vision-Language Classification",
+      "authors": [
+        "Hao-Chih Lee",
+        "Zahi A. Fayad",
+        "Xueyan Mei"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13330",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.13883": {
+      "title": "The BRIDGE dataset: paired brightfield whole-slide images of prostate core-needle biopsies in paraffin, after deparaffinization and H&E staining",
+      "authors": [
+        "Julia A. Mielcarz",
+        "Justyna Durślewicz",
+        "Marek Zdrenka",
+        "Ahmad Abbadi",
+        "Martin Eklund",
+        "Mateusz Matusiak",
+        "Łukasz Szylberg",
+        "Andrea Camilloni"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13883",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.14518": {
+      "title": "Toward Foundation Detection Models via Example-Based Grounding in EM-DETR",
+      "authors": [
+        "Sheethal Bhat",
+        "Bogdan Georgescu",
+        "Awais Mansoor",
+        "Florin C. Ghesu",
+        "Sasa Grbic",
+        "Andreas Maier"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14518",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.14519": {
+      "title": "Medical Image Segmentation: Foundation Model Adaptation versus Task-Specific Training",
+      "authors": [
+        "Emre Kutlusan",
+        "Yongmin Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14519",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2611.11089": {
+      "title": "Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution",
+      "authors": [
+        "Takayuki Osa",
+        "Kazuki Ota"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11089",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.11166": {
+      "title": "DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight",
+      "authors": [
+        "Zhongxi Chen",
+        "Yi Yang",
+        "Xinyi Chen",
+        "Mingzhe Ye",
+        "Yaping Li",
+        "Zhihong Liu",
+        "Congsheng Xu",
+        "Haonan Wang",
+        "Zhijie Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11166",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.13610": {
+      "title": "From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence",
+      "authors": [
+        "Yi Wang",
+        "Jingqiu Wu",
+        "Lei Yao",
+        "Zhaoshuo Li",
+        "Haoyu Zhu",
+        "Yirui Zhou",
+        "Huaiyuan Xu",
+        "Ying Zheng",
+        "Chuang Yang",
+        "Lap-Pui Chau"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13610",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.13732": {
+      "title": "CIALLO: Learning Shared Intent Representations for Cross-Embodiment Manipulation",
+      "authors": [
+        "Choo Sin Wai",
+        "Dake Zhong",
+        "Jingye Zhang",
+        "Zhifang Liu",
+        "Siyao Xiao",
+        "Zirong Ding",
+        "Yuhong Zhang",
+        "Kangjie Chen",
+        "Dongbin Zhang",
+        "Guorui Song",
+        "Guocun Wang",
+        "Peng Jiao",
+        "Haoqian Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13732",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.14048": {
+      "title": "LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning",
+      "authors": [
+        "Xuheng Zhang",
+        "Yiming Zhang",
+        "Jialin Gao",
+        "Hao Chen",
+        "Jiaming Liu",
+        "Ji Li",
+        "Runzhong Huang",
+        "Yinxi Wang",
+        "Chenyang Gu",
+        "Zihan Yang",
+        "Yaowei Liu",
+        "Zhonghao Yan",
+        "Ziyu Guo",
+        "Renrui Zhang",
+        "Peng Jia",
+        "Pheng-Ann Heng",
+        "Shanghang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14048",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.14274": {
+      "title": "From Prediction to Action: Learning Physical Context for Deformable Linear Object Manipulation",
+      "authors": [
+        "Chengxiao Dong",
+        "Alessio Caporali",
+        "Hongyu Lan",
+        "Gianluca Palli"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14274",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.13007": {
+      "title": "Just AI Governance and the Forbidden-Boundary Principle",
+      "authors": [
+        "Na Young Ahn"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13007",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.13396": {
+      "title": "The AI Era's Lines of Code? A Case Study on What an Engineer's Token Spend Measures",
+      "authors": [
+        "Shyam Agarwal",
+        "Olga Lvova",
+        "Agnia Sergeyuk",
+        "Anastasiia Serova",
+        "Timofey Bryksin",
+        "Thomas Zimmermann",
+        "Bogdan Vasilescu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13396",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.13709": {
+      "title": "Do They Do as They Are Told? Investigating Coding Agents' Adherence to Explicit Instructions in Context Files",
+      "authors": [
+        "Gianmario Voria",
+        "Yutaro Kashiwa",
+        "Gemma Catolino",
+        "Fabio Palomba"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13709",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.13333": {
+      "title": "Do AI Agents need Preventive Care? An Epidemiologic Cohort Design for Agentic AI",
+      "authors": [
+        "Shu Jiang",
+        "Graham A. Colditz"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13333",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.14242": {
+      "title": "PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles",
+      "authors": [
+        "Javier Hernandez",
+        "Andrew D. Wilson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14242",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2611.13042": {
+      "title": "Trust, but verify, audit and attribute: a human-in-the-loop framework for checking AI-produced research results",
+      "authors": [
+        "György Eigner",
+        "Patrik P. Süli",
+        "Roland Hollós"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13042",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC",
+        "cs.LO"
+      ]
+    },
+    "2611.13873": {
+      "title": "Transparency Disclosures for Chain-of-Thought Monitorability",
+      "authors": [
+        "Jacob Davies",
+        "Theo Bearman"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13873",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.13968": {
+      "title": "Advancing a Global Framework for AI Safety and Governance for the Well-being of Humanity",
+      "authors": [
+        "Zeng Yi",
+        "Seán Ó hÉigeartaigh",
+        "Wang Zhengqi",
+        "Lu Enmeng",
+        "Chen Yu",
+        "Cao Gongce",
+        "Guo Xiaoyang",
+        "Kang Yanrong",
+        "Han Kaiyu",
+        "Fan Jinyu",
+        "Xie Jiawei",
+        "Han Zhengqiang",
+        "Wang Jin",
+        "Huangfu Cunqing",
+        "Bao Aorigele",
+        "Dame Wendy Hall",
+        "Lin Lin",
+        "Duan Weiwen",
+        "Wang Rong",
+        "Zhang Junlin",
+        "Tang Xinhua",
+        "Vincent C. Müller",
+        "Chen Jingjing",
+        "Li Na",
+        "Cheng Kai",
+        "Sebastian Sunday Grève",
+        "Danil Kerimi",
+        "Bernd Holznagel",
+        "Anna Abramova",
+        "Jimena Sofia Viveros Alvarez",
+        "Edson Prestes",
+        "Shen Juncheng",
+        "Liu Yongmou",
+        "Zhang Jiji",
+        "Nada Laabidi",
+        "Yao Xin",
+        "Zhou Kai",
+        "George Chen",
+        "Fu Chunhui",
+        "Liu Xiaochun",
+        "Guo Sumin",
+        "Hu Naying",
+        "Qiao Qian",
+        "Meng Wei",
+        "Zhang Linghan",
+        "Tan Zhixing",
+        "Helen Meng",
+        "Qiao Yu",
+        "Bu Yuyan",
+        "Fan Wei",
+        "Wang Xingguang",
+        "Wang Feng",
+        "Gong Xinqi",
+        "Xia Wenhui",
+        "Wang Mengyin",
+        "Tao Feng",
+        "Hu Yongqi",
+        "Charuka Senal Damunupola",
+        "Cheng Ming",
+        "Liu Weichen",
+        "Nirosha Ananda",
+        "Peng Tao",
+        "Tao Tao",
+        "Wang Fengqiong",
+        "Wang Jianbing",
+        "Wang Tong",
+        "Wang Wei",
+        "Wang Xin",
+        "Wu Shuyan",
+        "Yang Yaodong",
+        "Yang Zhongliang",
+        "John Yeoh",
+        "Zhang Rong",
+        "Zhou Yuan",
+        "Zhang Xueli",
+        "Liang Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13968",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.14154": {
+      "title": "Uneven Self-Reported AI Use: An Embedded Case Study Across Eleven Teams in a Software Organization",
+      "authors": [
+        "Daniele Veri'"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14154",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.14288": {
+      "title": "Can AI be a 'Researcher Without Borders'? Auditing Bias in AI-Assisted Social Science Research about China and the US",
+      "authors": [
+        "Yuan Zhang",
+        "Thales Bertaglia",
+        "Ralph Schroeder"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14288",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.11810": {
+      "title": "Sparse Range-Doppler Profile Recovery in Colored Interference for Adaptive Radar",
+      "authors": [
+        "Tao Wang",
+        "Augusto Aubry",
+        "Antonio De Maio",
+        "Junli Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.11810",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.13326": {
+      "title": "ARIA: An AI-Powered Radio-Channel Inference and Analysis Pipeline",
+      "authors": [
+        "Homa Nikbakht",
+        "Mingjun Ying",
+        "Dipankar Shakya",
+        "Daniel Abraham",
+        "Theodore S. Rappaport"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13326",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2611.13633": {
+      "title": "Stability Analysis of Single- and Multi-Snapshot ESPRIT",
+      "authors": [
+        "Wenchong Huang",
+        "Ping Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13633",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.14225": {
+      "title": "Dual-Parabola Interpolator: A Low-Bias Peak Estimator for Distributed Radar Synchronization",
+      "authors": [
+        "Matteo Pardi",
+        "Giulio Meucci",
+        "Francesco Mancuso",
+        "Anna Lisa Saverino",
+        "Amerigo Capria"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14225",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.14250": {
+      "title": "CFAR Detection on Non-Coherently Integrated Angular Maps for mmWave Radio SLAM",
+      "authors": [
+        "Paolo Tosi",
+        "Ossi Kaltiokallio",
+        "Marcus Henninger",
+        "Silvio Mandelli",
+        "Mikko Valkama"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14250",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.13355": {
+      "title": "DEPUTYBENCH: Evaluating Contextual Authorization in Enterprise Agents",
+      "authors": [
+        "Hao Zhao",
+        "Minghao Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13355",
+      "categories": [
+        "cs.SE",
+        "cs.LG"
+      ]
+    },
+    "2611.13685": {
+      "title": "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
+      "authors": [
+        "Lin Long",
+        "Tianren Ma",
+        "Zhong Chu",
+        "Di Wu",
+        "Maosong Cao",
+        "Junbo Zhao",
+        "Shanghang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13685",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2611.13215": {
+      "title": "Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text",
+      "authors": [
+        "George Koomullil"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13215",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ME"
+      ]
+    },
+    "2611.14581": {
+      "title": "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
+      "authors": [
+        "Sungbin Im"
+      ],
+      "abs": "https://arxiv.org/abs/2611.14581",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2611.13970": {
+      "title": "Counterfactual Analysis of Annotation Leakage in Text-Guided Medical Image Segmentation",
+      "authors": [
+        "Niran Nataraj",
+        "Ankita Das",
+        "C. Krishna Mohan",
+        "Kenji Kawashima"
+      ],
+      "abs": "https://arxiv.org/abs/2611.13970",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG"
+      ]
+    }
+  }
+}

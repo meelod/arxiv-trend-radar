@@ -1,0 +1,816 @@
+{
+  "date": "2026-11-02",
+  "paper_count": 525,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "525 new papers, with concentrated work on robotic manipulation and motion planning",
+  "executive_overview": "525 papers were announced across 41 primary categories, led by cs.LG (112), cs.CV (79) and cs.RO (57). The other concentrated groups today are foundation model and medical image and camera poses and semantic cues. The closest match to the listed interests is “Infrastructure and its Discontents: Contestations of Power in Canada's AI Governance Scaffold”. 10 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and motion planning",
+      "summary": "50 papers. Distinctive terms: robotic manipulation, motion planning, success, demonstrations, humanoid. Closest to the center of the group: Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with… (2610.41330): “Existing cross-embodiment policies output normalized commands that disregard these differences, or compensate through per-robot training and distillation.” From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline… (2610.40828): “However, real-world performance remains difficult to predict, as conventional optimization signals such as validation loss show no consistent relationship with robot success.”",
+      "paper_ids": [
+        "2610.41330",
+        "2610.40828",
+        "2610.41336",
+        "2610.41320",
+        "2610.42021",
+        "2610.41643"
+      ],
+      "size": 50
+    },
+    {
+      "name": "Foundation model and medical image",
+      "summary": "35 papers. Distinctive terms: foundation model, medical image, clinical, pathology, segmentation. Closest to the center of the group: TopoHyperClinicalGraph: A Geometry and Topology-Aware Multimodal Framework for Cancer… (2610.41556): “We developed TopoHyperClinicalGraph, a multimodal framework combining hyperbolic tissue geometry, persistent topology and clinical graph learning for cancer survival prediction.” Enhancing Medical Lesion Segmentation via Several Simple Modules (2610.41652): “This work introduces three lightweight enhancement modules for medical lesion segmentation to improve clinical applicability, particularly under data-scarce and computationally constrained environments.”",
+      "paper_ids": [
+        "2610.41556",
+        "2610.41652",
+        "2610.41063",
+        "2610.40905",
+        "2610.41763",
+        "2610.41328"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Camera poses and semantic cues",
+      "summary": "29 papers. Distinctive terms: camera poses, semantic cues, geometry, geometric, scene. Closest to the center of the group: PGGT-Loc: Primitive-Grounded Geometry Transformer for Feed-Forward Camera Localization (2610.41833): “Alternatively, well-structured maps that organize scenes with compact yet expressive primitives are often readily available, providing rich structural and semantic cues that humans can interpret.” DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction (2610.41602): “We propose DrawSplat, an Atlanta World-guided implicit Gaussian SLAM framework for indoor reconstruction.”",
+      "paper_ids": [
+        "2610.41833",
+        "2610.41602",
+        "2610.42002",
+        "2610.41190",
+        "2610.42092",
+        "2610.41373"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Retrieval-augmented generation and documents",
+      "summary": "36 papers. Distinctive terms: retrieval-augmented generation, documents, relevance, question, multi-hop. Closest to the center of the group: Better Retrievers, Worse Labels: How Incomplete Relevance Judgments Distort Abstention… (2610.40966): “We release code, runs and labels, and recommend scoring refusals against content labels, not the presence of gold.” Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks (2610.41360): “We provide benchmark selection guidance and identify priorities for future benchmark design, emphasizing alignment between task requirements, relevance semantics, and evaluation protocols.”",
+      "paper_ids": [
+        "2610.40966",
+        "2610.41360",
+        "2610.40855",
+        "2610.41785",
+        "2610.37826",
+        "2610.41335"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Receive and preferences",
+      "summary": "29 papers. Distinctive terms: receive, preferences, effect, changes, people. Closest to the center of the group: Language Non-Invariance in the Ideological Evaluation of Large Language Models (2610.41135): “This paper examines how robust this non-invariance is to questionnaire translation, surface wording, stochastic model variation, and instrument choice, and how much it matters for cross-model comparison.” Language Models Show a \"Women-Are-Wonderful\" Effect in Blame Attribution That is Not Just… (2610.41116): “This paper investigates the Women-Are-Wonderful (WaW) effect in language-model blame attribution: a favorable bias in which women receive more positive evaluations than men.”",
+      "paper_ids": [
+        "2610.41135",
+        "2610.41116",
+        "2610.41854",
+        "2610.40893",
+        "2610.41012",
+        "2610.42039"
+      ],
+      "size": 29
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.38077",
+      "title": "Infrastructure and its Discontents: Contestations of Power in Canada's AI Governance Scaffold",
+      "plain_english": "This paper develops a critical theoretical framework for understanding national Artificial Intelligence (AI) strategies through the lens of \"Governance as Infrastructure.\" Integrating insights from Infrastructure Studies, Science and Technology Studies (STS), this paper employs Black Feminist Technoscience (BFTS) to reveal how AI… Our inductive thematic analysis reveals how AI governance infrastructure enacts specific configurations of power, particularly through the politics of expertise; how actors navigate profound ambiguities related to AI's opacity, often involving strategic ignorance; and how mechanisms for justice and…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 525 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.42001",
+      "title": "AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration",
+      "plain_english": "To address this challenge, we introduce AutoAnalysis: an automated, self-updating meta-analysis of when humans and AI work better together, and when they work better alone. These findings highlight the important distinction between improving human performance and achieving human-AI synergy and underscore the need to evaluate collaboration against both human and AI performance alone.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 525 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.41160",
+      "title": "ARK: Avoiding Routing Collisions for KV Cache Transfer in Disaggregated LLM Inference",
+      "plain_english": "We present ARK, a distributed elephant-flow path reservation mechanism. Packet-level RDMA simulations show that ARK reduces mean and P95 FCT by up to 27.3% and 34.0% under moderate load, and further reduces mean TTFT by up to 12.9%.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 525 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.41682",
+      "title": "The Ineliminable Anchor: Human Judgment as a Structural Requirement of Autonomous Artificial Intelligence Systems",
+      "plain_english": "Here, we introduce the anchor: the point at which reference information and human-authorized standards enter an autonomous system.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 525 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.41040",
+      "title": "Capability-Grounded Agentic Planning",
+      "plain_english": "We present Capability-Grounded Agentic Planning (CGAP), which instead reasons about what a request requires and what tools provide. With three LLMs on ToolSandbox, ComplexFuncBench, BFCL multi-turn, and τ^2-bench retail, CGAP outperforms a standard tool-calling agent by up to 28.9 points.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 525 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.39398",
+      "title": "Robustness of Chatbot LLM Judgments of Presidential Actions and Hypothetical Reforms",
+      "plain_english": "We identify three such changes, which shifted the judgments while leaving little or no trace in the interface. The judgments are robust: all configurations agree on the sign and the ranking of the administrations' mean scores, and two different configurations asked on the same day give opposite signs to the same action in about 4% of cases.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 525 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.42021",
+      "title": "Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space",
+      "plain_english": "To address this issue, we propose Nexus-VLA, a hybrid policy learning framework that enables cross-embodiment knowledge transfer through end-to-end human-robot joint training, allowing human manipulation experience to directly contribute to robot policy learning. Across RoboCasa-GR1, OOD settings, and real-world robot experiments, Nexus-VLA achieves an 80.5% task success rate on RoboCasa-GR1 and demonstrates strong advantages in human-data utilization, learning efficiency, and cross-scenario generalization.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 525 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.41407",
+      "title": "Pre-Execution Plan Selection for Approximate Vector Search",
+      "plain_english": "We show that a query's position in the embedding space predicts it, and that the prediction must be kept per configuration. Against the best static choice among the 11 configurations we built, selection costs a median of 0.59x with the network and 0.70x with the synopsis.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 525 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.41018",
+      "one_liner": "Here, we document a pilot expert workshop used to explore violet teaming as a governance methodology for biodefense-relevant AI capabilities and describe observations from the exercise."
+    },
+    {
+      "arxiv_id": "2610.41360",
+      "one_liner": "We provide benchmark selection guidance and identify priorities for future benchmark design, emphasizing alignment between task requirements, relevance semantics, and evaluation protocols."
+    },
+    {
+      "arxiv_id": "2610.41669",
+      "one_liner": "In this work, we present a novel approach for supervised similarity-aware cardinality estimation on knowledge graphs that incorporates similarities into the model training process, thus treating them as first-class citizens."
+    },
+    {
+      "arxiv_id": "2610.41192",
+      "one_liner": "We investigate how developers with different cognitive styles experience and interact with these tools and whether they exhibit cognitive inclusivity challenges."
+    },
+    {
+      "arxiv_id": "2610.41919",
+      "one_liner": "We evaluate NVIDIA B200 and B300 (Blackwell Ultra) GPUs on two independent eight-GPU clusters, spanning computer-vision inference and training, LLM inference with Llama-3-8B and 70B{llama3}, and six production HPC codes."
+    },
+    {
+      "arxiv_id": "2610.42066",
+      "one_liner": "We introduce the Knowledge Layer Model (KLM), an open, implementation-neutral specification for inference records with versioned epistemic assessments, evidence relations, and explicit unknowns."
+    },
+    {
+      "arxiv_id": "2610.41654",
+      "one_liner": "We show that exact gradients of the simulator itself do better, once two obstacles are removed: they contain rare unbounded samples, because contact dynamics is not differentiable everywhere, and they are expensive, because the adjoint has…"
+    },
+    {
+      "arxiv_id": "2610.41521",
+      "one_liner": "In this paper, we introduce KITE (Knowledge-Indexed Temporal Evidence), a vector-free framework that formulates memory re- trieval as an explicit decision procedure."
+    }
+  ],
+  "paper_index": {
+    "2610.40828": {
+      "title": "From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation",
+      "authors": [
+        "Ammar N. Abbas",
+        "Aayush Jain",
+        "Prashanth Viswanath",
+        "Nivesh Gadipudi",
+        "Giulia Vilone",
+        "Jim Gibbons"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40828",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.41652": {
+      "title": "Enhancing Medical Lesion Segmentation via Several Simple Modules",
+      "authors": [
+        "Ruichen Li",
+        "Zhao Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41652",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.41785": {
+      "title": "Peeling the Matryoshka: Extracting Ontological Structure from Retrieval Embeddings",
+      "authors": [
+        "Eunchan Kim",
+        "Inwhee Joe"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41785",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2610.42039": {
+      "title": "Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice",
+      "authors": [
+        "Artin Yousefi",
+        "Aizierjiang Aiersilan",
+        "Lorien C Abroms",
+        "David A Broniatowski"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42039",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG",
+        "cs.SC"
+      ]
+    },
+    "2610.37826": {
+      "title": "DeFT-RAG: Decomposing Multi-Hop Questions into Self-Contained Sub-Questions with Reusable Answers",
+      "authors": [
+        "Dingyi Kang",
+        "Bingzhe Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37826",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2610.39398": {
+      "title": "Robustness of Chatbot LLM Judgments of Presidential Actions and Hypothetical Reforms",
+      "authors": [
+        "Oleg Vasilyev"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39398",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2610.40893": {
+      "title": "Qistas: A Pre-Registered, Portable Protocol for Fairness Evaluation of Large Language Models",
+      "authors": [
+        "Nawar S. Alseelawi",
+        "Mustafa S. Aljumaily"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40893",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2610.40966": {
+      "title": "Better Retrievers, Worse Labels: How Incomplete Relevance Judgments Distort Abstention Evaluation in Conversational RAG",
+      "authors": [
+        "Ivan Kochergin",
+        "Vasily Konovalov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40966",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.41040": {
+      "title": "Capability-Grounded Agentic Planning",
+      "authors": [
+        "Shikha Shrestha",
+        "William Yeoh",
+        "Ning Zhang",
+        "Yevgeniy Vorobeychik"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41040",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.41116": {
+      "title": "Language Models Show a \"Women-Are-Wonderful\" Effect in Blame Attribution That is Not Just Leniency",
+      "authors": [
+        "Anika Sharma",
+        "Snehalkumar 'Neil' S. Gaikwad",
+        "Snigdha Chaturvedi",
+        "Shashank Srivastava"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41116",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.42066": {
+      "title": "The Knowledge Layer Model (KLM): Evidence-Visible AI Output, Routing Diagnostics, and Negative Results",
+      "authors": [
+        "Omer Asim Ozturk",
+        "Cihan Aydiner"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42066",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.40905": {
+      "title": "Sparse Autoencoders for Expert-Assisted Interpretation of Histopathology Foundation Model Embeddings",
+      "authors": [
+        "Šimon Šmída",
+        "Wanda Benesova"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40905",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41063": {
+      "title": "Segment Anything Pancreas: A Unified MRI Segmentation Model for Pancreatic Cancer Radiotherapy",
+      "authors": [
+        "Zach Eidex",
+        "Mojtaba Safari",
+        "Kundan Thind",
+        "Parag J. Parikh",
+        "Zhen Tian",
+        "Xiaofeng Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41063",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41190": {
+      "title": "FlowMoDE: Coarse-to-fine Flow Matching for Detail-aware Sim-to-Real Monocular Depth Estimation",
+      "authors": [
+        "Liangjing Shao",
+        "Wanhao Liu",
+        "Jinsong Lin",
+        "Zhiwei Fang",
+        "Hongliang Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41190",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41328": {
+      "title": "With foundation-model features, aggregator complexity does not improve cross-hospital discrimination in gastric whole-slide image classification",
+      "authors": [
+        "Nheng Vanchhay",
+        "Ali Hussain",
+        "Khan Ziaullah",
+        "Moon-Il Joo",
+        "Md Ariful Islam Mozumder",
+        "Rashedul Islam Sumon",
+        "Won-Ae Lee",
+        "Min-Sun Cho",
+        "Hyeong-Chan Shin",
+        "Yujun Park",
+        "Baek Hwan Cho",
+        "Nam-Hoon Cho",
+        "Heejung An",
+        "Heung-Kook Choi",
+        "Haeyoun Kang",
+        "Hyunki Kim",
+        "Hee Cheol Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41328",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2610.41360": {
+      "title": "Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks",
+      "authors": [
+        "Chongzhi Zhang",
+        "Yuqi Zuo",
+        "Aixin Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41360",
+      "categories": [
+        "cs.IR",
+        "cs.CV"
+      ]
+    },
+    "2610.41556": {
+      "title": "TopoHyperClinicalGraph: A Geometry and Topology-Aware Multimodal Framework for Cancer Survival Prediction",
+      "authors": [
+        "Noaman Khan",
+        "Zubair Shah"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41556",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2610.41602": {
+      "title": "DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction",
+      "authors": [
+        "Fan Zhu",
+        "Zhisong Xu",
+        "Ziyu Chen",
+        "Zhenjun Zhao",
+        "Takayuki Okatani"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41602",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.41763": {
+      "title": "Measuring What Matters: A Causal Reliance Score for Histopathology Image Segmentation",
+      "authors": [
+        "Samuel Thomas",
+        "Daniel Tweneboah Anyimadu",
+        "Ahmed Karam Eldaly",
+        "Somaia Elsheikh",
+        "Mohammed M. Abdelsamea"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41763",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41833": {
+      "title": "PGGT-Loc: Primitive-Grounded Geometry Transformer for Feed-Forward Camera Localization",
+      "authors": [
+        "Hanqiao Ye",
+        "Yuzhou Liu",
+        "Mengqi Rong",
+        "Jian Liu",
+        "Yangdong Liu",
+        "Shuhan Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41833",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.42092": {
+      "title": "Rethinking Asymmetry in Self-Supervised 3D Geometry Learning",
+      "authors": [
+        "Gyeongjin Kang",
+        "Freeman Cheng",
+        "Botao Ye",
+        "Weijie Lyu",
+        "Ming-Hsuan Yang",
+        "Eunbyung Park"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42092",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41160": {
+      "title": "ARK: Avoiding Routing Collisions for KV Cache Transfer in Disaggregated LLM Inference",
+      "authors": [
+        "Hung-Chun Lin",
+        "Ting-Wei Hsu",
+        "Chung-En Ho",
+        "Ahmed Saeed"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41160",
+      "categories": [
+        "cs.NI",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2610.41669": {
+      "title": "Supervised and LLM-Augmented Cardinality Estimation for Similarity Queries on Knowledge Graphs",
+      "authors": [
+        "Georgios Chatzigeorgakidis",
+        "Dimitrios Skoutas",
+        "Alkis Simitsis"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41669",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2610.41320": {
+      "title": "Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation",
+      "authors": [
+        "Yihan Zeng",
+        "Yisu Li",
+        "Kaixin Huang",
+        "Marc WuDunn",
+        "Amelia Kovacs",
+        "Mikael Harseno",
+        "Kimmy Lin",
+        "Porter Hunley",
+        "Fred Shentu",
+        "Philipp Wu",
+        "Zhongyu Li",
+        "Zike Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41320",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.41330": {
+      "title": "Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics",
+      "authors": [
+        "Zhidong Wang",
+        "Zirui Li",
+        "Haoran Xu",
+        "Yujie Yan",
+        "Zitong Shan",
+        "Jingsong Liang",
+        "Han Yu",
+        "Chen Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41330",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.41643": {
+      "title": "Direct Action-Manifold Modeling for Efficient and Robust Bimanual Manipulation",
+      "authors": [
+        "Hongren Wang",
+        "Mingyu You",
+        "Zihan Li",
+        "Zhipeng Wang",
+        "Shuo Jiang",
+        "Bin He"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41643",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.42021": {
+      "title": "Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space",
+      "authors": [
+        "Biaoliang Guan",
+        "Tingyu Yuan",
+        "Wen Ye",
+        "Ziming Ji",
+        "Xu Yang",
+        "Yan Huang",
+        "Jihua Zhu",
+        "Chaoyang Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42021",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.41192": {
+      "title": "Cognitive Inclusivity in AI Coding Assistants: Evidence from GitHub Copilot",
+      "authors": [
+        "Grace Kerr",
+        "Aarushi Parasrampuria",
+        "Faith Culas",
+        "Kelly Blincoe"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41192",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.40855": {
+      "title": "ProdCrawl: A Replayable Test Collection for Focused Crawling",
+      "authors": [
+        "Manuel Rey-Escobar",
+        "David Otero",
+        "Javier Parapar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40855",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.41335": {
+      "title": "Pix2Evidence: A Multimodal RAG System for Text and Visual Evidence",
+      "authors": [
+        "Ziniu Liu",
+        "Xiaoyang Chen",
+        "Dezhi Ye",
+        "Jie Liu",
+        "Jin Ma",
+        "Hao Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41335",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.41521": {
+      "title": "KITE: Retrieval as a Decision Procedure for Long-Term Conversational Memory",
+      "authors": [
+        "Feng Li",
+        "Kailun Tan",
+        "Zhibo Zhou",
+        "Youxiang Wang",
+        "Lejun Liu",
+        "Huaigu Li",
+        "Fei Du",
+        "Huilong An"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41521",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.38077": {
+      "title": "Infrastructure and its Discontents: Contestations of Power in Canada's AI Governance Scaffold",
+      "authors": [
+        "Christelle Tessono",
+        "Nusrat Jahan Mim",
+        "Shion Guha"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38077",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2610.41018": {
+      "title": "Violet Teaming in Practice: Lessons from a Pilot Expert Workshop on Governing Complex AI Systems",
+      "authors": [
+        "Steph Batalis",
+        "Kait Connors",
+        "Ben C. Snyder",
+        "Vikram Venkatram",
+        "Josh Wentzel"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41018",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2610.41135": {
+      "title": "Language Non-Invariance in the Ideological Evaluation of Large Language Models",
+      "authors": [
+        "Eduardo Levy Yeyati",
+        "César Ciappa",
+        "Milagros Onofri"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41135",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.41682": {
+      "title": "The Ineliminable Anchor: Human Judgment as a Structural Requirement of Autonomous Artificial Intelligence Systems",
+      "authors": [
+        "Junjie Li",
+        "Haoran Liu",
+        "Yidan Zhang",
+        "Jian Xu",
+        "Zhaoyuan Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41682",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.41854": {
+      "title": "LLM Recommenders Produce Demographic Inequality Through Content Preferences",
+      "authors": [
+        "Nicolò Pagan",
+        "Petter Törnberg",
+        "Christopher A. Bail",
+        "Christopher Barrie"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41854",
+      "categories": [
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2610.42001": {
+      "title": "AutoAnalysis: An automated, self-updating meta-analysis of human-AI collaboration",
+      "authors": [
+        "Michelle Vaccaro",
+        "Abdullah Almaatouq",
+        "Thomas W. Malone"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42001",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY",
+        "cs.DL"
+      ]
+    },
+    "2610.41336": {
+      "title": "HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos",
+      "authors": [
+        "Zihan Gao",
+        "Yufei Liu",
+        "Yuhong Zhang",
+        "Zhen Yu",
+        "Xinhao Huang",
+        "Zhinan You",
+        "Kai W. Ho",
+        "Zipeng Ye",
+        "Peng Jiao",
+        "Haoqian Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41336",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.41919": {
+      "title": "Matching Workloads to Blackwell: Power-Resolved Benchmarking of NVIDIA B200 and B300 across HPC and AI Workloads",
+      "authors": [
+        "Mohsen Zand",
+        "Trung Dac Nguyen",
+        "H. Birali Runesha"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41919",
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ]
+    },
+    "2610.41012": {
+      "title": "Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts",
+      "authors": [
+        "Mehrdad Ghassabi",
+        "Audrina Ebrahimi",
+        "Sadra Hakim",
+        "Hamidreza Baradaran Kashani",
+        "Zahra Zojaji",
+        "Amin Milani Fard"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41012",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.41373": {
+      "title": "Queryable Gaussian View Index: Retrieval, Localization, and Agentic View Search",
+      "authors": [
+        "Tianyu Xiong",
+        "Rui Li",
+        "Jiaqi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41373",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.41654": {
+      "title": "\\nablaMimic: Ultra-Efficient Humanoid Control with Differentiable Simulation",
+      "authors": [
+        "Weyl Lu",
+        "Yubei Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41654",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2610.41407": {
+      "title": "Pre-Execution Plan Selection for Approximate Vector Search",
+      "authors": [
+        "Adithya Ramanatha",
+        "Sanskar S. Singh",
+        "Maya Ramanath"
+      ],
+      "abs": "https://arxiv.org/abs/2610.41407",
+      "categories": [
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2610.42002": {
+      "title": "GeoFlip Preview: Benchmarking Geometry-Sensitive Physics in Video Generation",
+      "authors": [
+        "Yuqi Li",
+        "Junming Liu",
+        "Bowen Hu",
+        "Ruize Niu",
+        "Huiran Duan",
+        "Ming-Hsuan Yang",
+        "Yingli Tian",
+        "Hao Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.42002",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

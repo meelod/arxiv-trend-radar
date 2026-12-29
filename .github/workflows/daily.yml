@@ -51,8 +51,6 @@ jobs:
         run: python pipeline/embed.py
 
       - name: Write briefings
-        env:
-          INTERESTS: ${{ secrets.INTERESTS }}
         run: python pipeline/daily_brief.py
 
       - name: Update topics

@@ -1,0 +1,807 @@
+{
+  "date": "2026-10-15",
+  "paper_count": 737,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "737 new papers, with concentrated work on scores and document",
+  "executive_overview": "737 papers were announced across 37 primary categories, led by cs.LG (178), cs.CL (126) and cs.CV (123). The other concentrated groups today are Gaussian Splatting and spatial reasoning and attack success and Intrusion Detection. The closest match to the listed interests is “What Do Foundation Models for Market Microstructure Learn? A Controlled Study with Synthetic Limit Order Books”. 6 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Scores and document",
+      "summary": "44 papers. Distinctive terms: scores, document, extraction, retrieval, release. Closest to the center of the group: ListQA: A Benchmark for Evaluating List-Formatted Factual Knowledge Retrieval in Large… (2610.19165): “We introduce ListQA, a benchmark of 9,045 human-curated, cross-validated questions (audited error rate of 1.7%) that require LLMs to recall multiple facts and compose them into structured lists of 3-10 elements.” Fantastic Metrics and How to Find Them: Meta-Evaluating Metrics for Multi-lingual… (2610.19166): “Therefore, we propose a regression-based meta-evaluation of metrics that learns on calibrated metric outputs to predict human ratings.”",
+      "paper_ids": [
+        "2610.19165",
+        "2610.19166",
+        "2610.19003",
+        "2610.19387",
+        "2610.19848",
+        "2610.20479"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Gaussian Splatting and spatial reasoning",
+      "summary": "46 papers. Distinctive terms: Gaussian Splatting, spatial reasoning, rendering, geometry, scene. Closest to the center of the group: Feed-Forward Multi-View Feature Coding for 3D Gaussian Splatting (2610.20590): “We propose multi-view feature coding for Gaussian splatting (MFGS), an end-to-end feed-forward framework for scene coding.” GLoD-LVSM: Learning Geometry-Grounded Continuous-LoD Scene Representations for Large View… (2610.20254): “We present GLoD-LVSM, a compact, geometry-grounded scene representation for LVSMs with continuous levels of detail.”",
+      "paper_ids": [
+        "2610.20590",
+        "2610.20254",
+        "2610.18446",
+        "2610.19847",
+        "2610.19708",
+        "2610.20341"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Attack success and Intrusion Detection",
+      "summary": "44 papers. Distinctive terms: attack success, Intrusion Detection, adversarial, client updates, malicious. Closest to the center of the group: Tulva: Practical Asynchronous Threshold FHE (2610.20521): “We present Tulva, a practical threshold FHE scheme which equips a base FHE scheme with an asynchronous threshold decryption mechanism in a modular way.” FreeSBee: A Constant-Time Compilation Pipeline (2610.20171): “In this work, we present and evaluate a full workflow for hardening against timing side-channels during compilation.”",
+      "paper_ids": [
+        "2610.20521",
+        "2610.20171",
+        "2610.20047",
+        "2610.20315",
+        "2610.20437",
+        "2610.14453"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Reinforcement learning and function approximation",
+      "summary": "34 papers. Distinctive terms: reinforcement learning, function approximation, rewards, RL, policy gradients. Closest to the center of the group: Average-Reward Policy Identification from a Single Continuing Trajectory (2610.20486): “In this paper, we show that this additional cost is not always necessary.” Non-asymptotic Convergence of Average-reward Q-learning with Options (2610.20347): “We study the finite-sample convergence of Q-learning algorithms for the average-reward formulation of Reinforcement Learning (RL) with options.”",
+      "paper_ids": [
+        "2610.20486",
+        "2610.20347",
+        "2610.12848",
+        "2610.20413",
+        "2610.19372",
+        "2610.20255"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Parametric knowledge and Typed Decision Models",
+      "summary": "37 papers. Distinctive terms: parametric knowledge, Typed Decision Models, answer, dense model, retrieval-augmented generation. Closest to the center of the group: Scaling Multilingual Safety and Reasoning Evaluation through Reasoning-Guided Translation (2610.20221): “We introduce a reasoning-guided translation framework for constructing multilingual evaluations designed to preserve the structure and intended meaning of diverse benchmark tasks.” Does the Linguistic Register of Thinking Matter? Wenyan as a Compact Reasoning Register… (2610.19741): “We ask whether the linguistic register of reasoning can be used to improve efficiency.”",
+      "paper_ids": [
+        "2610.20221",
+        "2610.19741",
+        "2610.19827",
+        "2610.20067",
+        "2610.19568",
+        "2610.20052"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.20104",
+      "title": "What Do Foundation Models for Market Microstructure Learn? A Controlled Study with Synthetic Limit Order Books",
+      "plain_english": "Because the generative process of real markets is unknown, these models can be judged only by the realism of their output, leaving open what they actually learn.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 737 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.20367",
+      "title": "Cascaded Retrieval with Cross-Modal Query Refinement for Efficient Visual Document Search",
+      "plain_english": "We propose SCOUT, a cascaded two-track retrieval framework that separates retrieval performance from exhaustive search. We evaluate SCOUT on 4 major benchmarks against 6 baselines and observe a significant query-time latency improvement up to 80.7x (28.8x on average) relative to the best baseline, while exceeding state-of-the-art retrieval performance by up to 7.8% NDCG across all benchmarks.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 737 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.20122",
+      "title": "XViewRank: Overlap-Conditioned Score Fusion for LLM-Augmented Sparse Retrieval",
+      "plain_english": "We present XViewRank, a lightweight retrieval-side method for conditionally fusing BM25 results from an original query, a hypothesis view, and a step-back view.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 737 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.19268",
+      "title": "Whose Data, Whose Benchmark? A User-Centric Framework for Auditing Evaluation Resources",
+      "plain_english": "We introduce a user-centric audit framework that distinguishes users who contribute benchmark content from those whose needs evaluation results are intended to represent. Paired scoring experiments further show that meaning-preserving answer variants reduce DROP exact-match accuracy from 100.0% to 33.3%, while TruthfulQA exhibits metric-dependent reductions in reference similarity.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 737 papers that day for AI policy.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.17467",
+      "title": "Computed, not Memorized: Bit-Factorized Identifiers for Efficient Generative Retrieval",
+      "plain_english": "In this paper, we propose a numeric DocID design for generative retrieval that enables better adaptation to unseen documents without retraining. It achieves over 20 percentage points higher Hit@10 on unseen documents and up to 7 times lower inference latency than existing numeric DocID designs on NQ320K and TriviaQA, while performing only 3 percentage points below weight-update methods on MS MARCO without additional training.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 737 papers that day for Retrieval.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.19992",
+      "title": "SoK: Grading Open-Text Legal Answers, from Law School Exams to Trustworthy Rubric Judges",
+      "plain_english": "This paper systematizes how open-text legal answers can be evaluated.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 737 papers that day for AI policy.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.19405",
+      "title": "Scaling LLM Inference via Parallelism: Throughput-Latency Trade-off",
+      "plain_english": "In this paper, we develop a systematic framework for characterizing LLM inference parallelism via throughput-latency trade-offs, SLO-aware serving, and long-context scalability. We introduce the notion of parallelism operating regions by constructing TTFT-ITL feasible sets and Pareto frontiers across different workload compositions, thereby revealing a systematic transition from TP-dominant to PP-dominant configurations as workloads become increasingly prefill-heavy.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 737 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.19638",
+      "title": "J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction",
+      "plain_english": "We present J-tau, the first publicly available Japanese benchmark for evaluating tool-using LLM agents in interactive customer-support scenarios.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 737 papers that day for Agents.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.20048",
+      "one_liner": "We present TAGHN, a heterogeneous graph reranker over a per-document subgraph of retrieved candidates augmented with the thesaurus neighborhood."
+    },
+    {
+      "arxiv_id": "2610.19517",
+      "one_liner": "We therefore propose VLRLA, a general framework that equips existing VLA models with in-context reinforcement learning capabilities for deployment-time adaptation."
+    },
+    {
+      "arxiv_id": "2610.19581",
+      "one_liner": "We propose XferAgent, a framework for cross-agent experience transfer that organizes reusable experience in local and shared experience graphs."
+    },
+    {
+      "arxiv_id": "2610.19277",
+      "one_liner": "We present TALU, a 5-stage RISC-V core whose execute stage is an NxN grid of registered ALU tiles instead of a single ALU."
+    },
+    {
+      "arxiv_id": "2610.18948",
+      "one_liner": "We characterize this limitation for embodied and tool-use AI."
+    },
+    {
+      "arxiv_id": "2610.20548",
+      "one_liner": "We introduce PerSo, a benchmark that evaluates both aspects on real-world persuasion dialogues from Reddit's ChangeMyView community, using an LLM-in-the-loop pipeline to construct the evaluation tasks, validated through human annotation."
+    },
+    {
+      "arxiv_id": "2610.20136",
+      "one_liner": "Because the accelerators use different quantization and serving software, we compare deployment stacks rather than silicon."
+    },
+    {
+      "arxiv_id": "2610.14346",
+      "one_liner": "We study this problem through the lens of Skill LLMs: specialized executors that operate within a selected skill context and must complete a narrow, stateful workflow under policy and tool constraints."
+    }
+  ],
+  "paper_index": {
+    "2610.18948": {
+      "title": "Limits of Statistical Assurance for Embodied and Agentic AI under Adaptive Adversaries",
+      "authors": [
+        "Inderjeet Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.18948",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2610.12848": {
+      "title": "Reinforcement Learning via Fixed-point Flow Matching",
+      "authors": [
+        "Denis Blessing",
+        "Onur Celik",
+        "Gerhard Neumann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.12848",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2610.19372": {
+      "title": "Policy-Verified Self-Training: Learning Agent Compliance from Verifiable Policy Rewards",
+      "authors": [
+        "Min-Young Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19372",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2610.19405": {
+      "title": "Scaling LLM Inference via Parallelism: Throughput-Latency Trade-off",
+      "authors": [
+        "Javad Mirzaei",
+        "Jeebak Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19405",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2610.19568": {
+      "title": "INTACT: Inducing Latent Reasoning on a Frozen Backbone",
+      "authors": [
+        "Kutay Tire",
+        "Atula Tejaswi",
+        "Haris Vikalo",
+        "Sujay Sanghavi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19568",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.19827": {
+      "title": "MAPLE: A Multi-Axis Parametric Knowledge Extraction Lens for LLM Evaluation",
+      "authors": [
+        "Minsuh Joo",
+        "Youna Kim",
+        "Choonghyun Park",
+        "Soo Kyung Kim",
+        "Hyunsoo Cho"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19827",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2610.20104": {
+      "title": "What Do Foundation Models for Market Microstructure Learn? A Controlled Study with Synthetic Limit Order Books",
+      "authors": [
+        "Fernando Acero"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20104",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.20136": {
+      "title": "Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms",
+      "authors": [
+        "Junlin Liao",
+        "Harshit Kondle",
+        "Di Liu",
+        "Zonghua Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20136",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.20413": {
+      "title": "When Does Momentum Help in Reinforcement Learning with Verifiable Rewards?",
+      "authors": [
+        "Kaifei Wang",
+        "Zikang Shan",
+        "Liwei Wang",
+        "Yinyu Ye",
+        "Han Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20413",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.OC",
+        "stat.ML"
+      ]
+    },
+    "2610.20479": {
+      "title": "Lost in Translation: Why Lower Bias Scores Don't Mean Fairer Models",
+      "authors": [
+        "Harsh Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20479",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.20486": {
+      "title": "Average-Reward Policy Identification from a Single Continuing Trajectory",
+      "authors": [
+        "Tongxi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20486",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.14346": {
+      "title": "Evaluating LLMs as Agentic Workflow Executors in Real-World Customer Support Skills",
+      "authors": [
+        "Md Tahmid Rahman Laskar",
+        "Gundeep Singh",
+        "Xue-Yong Fu",
+        "Karol Chang",
+        "Kevin Sanders",
+        "Shi Zong",
+        "Tania Habib",
+        "Julien Bouvier Tremblay",
+        "Shayna Gardiner",
+        "Harsh Saini",
+        "Matthias Lee",
+        "Elena Khasanova",
+        "Quinten McNamara",
+        "Shashi Bhushan TN"
+      ],
+      "abs": "https://arxiv.org/abs/2610.14346",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.19003": {
+      "title": "Evaluating Large Language Models for Multilingual Abstractive Summarization: A Comprehensive Study of English and Bengali",
+      "authors": [
+        "Khan Mahi Al Atahar",
+        "Nazifa Tasneem",
+        "Ajwad Abrar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19003",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.19165": {
+      "title": "ListQA: A Benchmark for Evaluating List-Formatted Factual Knowledge Retrieval in Large Language Models",
+      "authors": [
+        "Mayank Kulkarni",
+        "Rakesh Vaideeswaran"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19165",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.19166": {
+      "title": "Fantastic Metrics and How to Find Them: Meta-Evaluating Metrics for Multi-lingual Style-Personalized Generation",
+      "authors": [
+        "Anubhav Jangra",
+        "Adrian de Wynter"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19166",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.19268": {
+      "title": "Whose Data, Whose Benchmark? A User-Centric Framework for Auditing Evaluation Resources",
+      "authors": [
+        "Mir Tafseer Nayeem",
+        "Davood Rafiei"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19268",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.ET",
+        "cs.HC"
+      ]
+    },
+    "2610.19387": {
+      "title": "The Sum of All Summaries: PROPALIGN for Graded Proposition Salience Evaluation",
+      "authors": [
+        "Lin Ai",
+        "Emma Thronson",
+        "Katherine Conhaim",
+        "Amir Zeldes"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19387",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.19638": {
+      "title": "J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction",
+      "authors": [
+        "Chihiro Yano",
+        "Jun Hirako",
+        "Hiroaki Yamagiwa",
+        "Ryota Hirobuchi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19638",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.19848": {
+      "title": "OpenTWBench (Open Taiwan Benchmark): Taiwan-Domain Knowledge Evaluation for Large Language Models, and How the Measurement Apparatus Shapes the Score",
+      "authors": [
+        "Liang-Hsun Huang",
+        "Min-Yi Chen",
+        "Chao-Chun Chuang",
+        "Yu-Wei Liu",
+        "Che-Yu Wu",
+        "Po-Feng Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19848",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.20052": {
+      "title": "What Is a Clarification? Estimating Model-Dependent Input Ambiguity",
+      "authors": [
+        "Jingqin Tang",
+        "Tim Tomov",
+        "Sebastian Schmidt",
+        "Dominik Fuchsgruber",
+        "Stephan Günnemann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20052",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.20067": {
+      "title": "Which Knowledge Should LLMs Trust? Uncovering a Generalizable Steering Direction Across Knowledge Conflicts",
+      "authors": [
+        "Yibin Lou",
+        "Yi Hu",
+        "Jianhui Chen",
+        "Chenpeng Wang",
+        "Muhan Zhang",
+        "Liangming Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20067",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.20221": {
+      "title": "Scaling Multilingual Safety and Reasoning Evaluation through Reasoning-Guided Translation",
+      "authors": [
+        "Zahraa Al Sahili",
+        "Ioannis Patras",
+        "Matthew Purver"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20221",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.20367": {
+      "title": "Cascaded Retrieval with Cross-Modal Query Refinement for Efficient Visual Document Search",
+      "authors": [
+        "Diana Turmakhan",
+        "Aseem Srivastava",
+        "Vivek Gupta",
+        "Iryna Gurevych",
+        "Thamar Solorio"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20367",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.20548": {
+      "title": "PerSo: Investigating Facets of LLMs' Social Intelligence in Real-World Persuasion Scenarios",
+      "authors": [
+        "Ali Zamani",
+        "Soroush Esfahanian",
+        "Erfan Shahabi",
+        "Mohammad Taher Pilehvar",
+        "Azadeh Shakery",
+        "Yadollah Yaghoobzadeh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20548",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SI"
+      ]
+    },
+    "2610.18446": {
+      "title": "CoTL: Compact Token Learning for 3D Scene Representation",
+      "authors": [
+        "Han Liang",
+        "Sibo Wu",
+        "Anpei Chen",
+        "Rüdiger Westermann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.18446",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.19708": {
+      "title": "SceneAE: Scene Generation and Reconstruction in Queryable 3D-Anchored Latent Space",
+      "authors": [
+        "Shuofeng Sun",
+        "Wenzhao Zheng",
+        "Yunpeng Zhang",
+        "Yi Wu",
+        "Linqing Zhao",
+        "Haibin Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19708",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.19847": {
+      "title": "VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting",
+      "authors": [
+        "Sven Kluge",
+        "Oliver Staadt"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19847",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.20254": {
+      "title": "GLoD-LVSM: Learning Geometry-Grounded Continuous-LoD Scene Representations for Large View Synthesis Models",
+      "authors": [
+        "Weikai Lin",
+        "Nicholas Milef",
+        "Carl S Marshall",
+        "Grant Kaijuin Yang",
+        "Todd Keeler",
+        "Yuhao Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20254",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.20341": {
+      "title": "InfiniSplat v2: Analyzing and Improving Feed-Forward 3DGS from Any Views",
+      "authors": [
+        "Yongzhen Hu",
+        "Hao Yu",
+        "Jiawei Wang",
+        "Xianming Zeng",
+        "Jianyun Xu",
+        "Xingliang Liu",
+        "Ruizhen Hu",
+        "Xiaowei Zhou",
+        "Hujun Bao",
+        "Sida Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20341",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.19277": {
+      "title": "TALU: A Reconfigurable Tiled-ALU Grid for RISC-V",
+      "authors": [
+        "Ali Emre Oztas",
+        "Can Erim Karsal",
+        "Mahir Demir",
+        "Mikel Luján"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19277",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2610.20255": {
+      "title": "Safe Reinforcement Learning with Receding-Horizon Safety Critic and Differentiable Action Shields",
+      "authors": [
+        "Siwei Ju",
+        "Jan Peters",
+        "Oleg Arenz"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20255",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.14453": {
+      "title": "SecReason: Vulnerability Detection and In-Stream Self-Repair for LLM Code Generation",
+      "authors": [
+        "Ruidong Han",
+        "Zhensu Sun",
+        "Chengyan Ma",
+        "Yuqing Niu",
+        "Zhou Yang",
+        "Siqi Ma",
+        "David Lo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.14453",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2610.20047": {
+      "title": "ESAU: Expeditious Swarm Remote Attestation for Pub-Sub IoT Networks with Untrusted Cloud-based Proxy Verifier",
+      "authors": [
+        "Ruei-Hau Hsu",
+        "Yu-Hsiang Hu",
+        "Rafael Kaliski",
+        "Tse-Yuan Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20047",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.20315": {
+      "title": "Building Sound Evaluation Practices for Rust-Based Security Frameworks",
+      "authors": [
+        "David Paaßen",
+        "Lucas Davi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20315",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.20437": {
+      "title": "From Training to Escalation: Forensic Analysis and Local Recreation of RL/RLHF-Induced Privilege Escalation in AI Agents (CVE-2026-65616)",
+      "authors": [
+        "Alicia Colmenero-Fernández"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20437",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2610.20521": {
+      "title": "Tulva: Practical Asynchronous Threshold FHE",
+      "authors": [
+        "Valerio Cini",
+        "Antonio Guimarães",
+        "Russell W. F. Lai",
+        "Michał Osadnik",
+        "Ivy K. Y. Woo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20521",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.17467": {
+      "title": "Computed, not Memorized: Bit-Factorized Identifiers for Efficient Generative Retrieval",
+      "authors": [
+        "I-Fan Lin",
+        "Zhen Zhang",
+        "Faegheh Hasibi",
+        "Suzan Verberne"
+      ],
+      "abs": "https://arxiv.org/abs/2610.17467",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.20048": {
+      "title": "Reading the Neighborhood: Text-Attentive Graph Reranking for Automated Subject Indexing",
+      "authors": [
+        "Lakshmi Rajendram Bashyam",
+        "Ralf Krestel"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20048",
+      "categories": [
+        "cs.IR",
+        "cs.DL"
+      ]
+    },
+    "2610.20122": {
+      "title": "XViewRank: Overlap-Conditioned Score Fusion for LLM-Augmented Sparse Retrieval",
+      "authors": [
+        "Xinxuan Lv",
+        "Minghan Li",
+        "Guodong Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20122",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.19581": {
+      "title": "XferAgent: Cross-Agent Experience Transfer for Self-Improving LLM Agents",
+      "authors": [
+        "Weihao Li",
+        "Jun Bai",
+        "Shijie Chen",
+        "Qincheng Lu",
+        "Xinyu Wang",
+        "Ziyang Song"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19581",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2610.19992": {
+      "title": "SoK: Grading Open-Text Legal Answers, from Law School Exams to Trustworthy Rubric Judges",
+      "authors": [
+        "Sebastian Nagl"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19992",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.20590": {
+      "title": "Feed-Forward Multi-View Feature Coding for 3D Gaussian Splatting",
+      "authors": [
+        "Seungmi Choi",
+        "Ji-Hyoun Choi",
+        "Suhyun Jo",
+        "Tae-Gwon Park",
+        "Hui Yong Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20590",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.20171": {
+      "title": "FreeSBee: A Constant-Time Compilation Pipeline",
+      "authors": [
+        "Julian Ganz",
+        "David Knothe",
+        "David Oswald",
+        "Sebastian Reiter",
+        "Thorben Schneider",
+        "Simon Wegener"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20171",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.19517": {
+      "title": "VLRLA: Deployment-Time Adaptation of Vision-Language-Action Models through In-Context Reinforcement Learning",
+      "authors": [
+        "Diyuan Shi",
+        "Yiqi Tang",
+        "Hongyin Zhang",
+        "You Wu",
+        "Donglin Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19517",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2610.20347": {
+      "title": "Non-asymptotic Convergence of Average-reward Q-learning with Options",
+      "authors": [
+        "Kintan Saha",
+        "Ahana Deb",
+        "Anders Jonsson",
+        "Debabrota Basu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.20347",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2610.19741": {
+      "title": "Does the Linguistic Register of Thinking Matter? Wenyan as a Compact Reasoning Register for Chinese LLMs",
+      "authors": [
+        "Minghan Li",
+        "Guodong Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.19741",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    }
+  }
+}

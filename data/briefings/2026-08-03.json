@@ -1,0 +1,814 @@
+{
+  "date": "2026-08-03",
+  "paper_count": 388,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "388 new papers, with concentrated work on Agentic AI and coding agents",
+  "executive_overview": "388 papers were announced across 36 primary categories, led by cs.LG (82), cs.CV (77) and cs.CL (48). The other concentrated groups today are foundation model and Gaussian Splatting and tumor segmentation and magnetic resonance imaging. The closest match to the listed interests is “From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI”. 9 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Agentic AI and coding agents",
+      "summary": "34 papers. Distinctive terms: Agentic AI, coding agents, failure, engineering, executable. Closest to the center of the group: Execution-First Synthetic Tool-Use Trace Generation for LLM Agents (2607.29175): “To address this limitation, we propose SyntheticAgentTraceQA, an execution- first framework for generating scalable supervision data for tool- augmented agents.” Code Is the Body: Agent-Owned Software Bodies for Recursive Evolution and Descent (2607.28691): “We present OurArk, an architecture for persistent personal agents centered on an agent-owned software body: an identity-bearing, inspectable, and versioned artifact under human custody.”",
+      "paper_ids": [
+        "2607.29175",
+        "2607.28691",
+        "2607.28825",
+        "2607.29529",
+        "2607.29055",
+        "2607.29610"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Foundation model and Gaussian Splatting",
+      "summary": "43 papers. Distinctive terms: foundation model, Gaussian Splatting, texture, scene, synthetic. Closest to the center of the group: Toward Robust and 3D-Aware RGB-NIR Imaging in the Dark (2607.29684): “This paper offers a new perspective for RGB-NIR low-light imaging by incorporating 3D-aware neural modeling.” Learning Manifolds in High-D Point Embedding for Anisotropic Surface Approximation from… (2607.28855): “In this paper, we propose an efficient and scalable learning-based anisotropic surface approximation framework, HD-PEA, that operates directly on unstructured point clouds, integrating anisotropic optimization into reconstruction to produce compact…”",
+      "paper_ids": [
+        "2607.29684",
+        "2607.28855",
+        "2607.29278",
+        "2607.28760",
+        "2607.29040",
+        "2607.29122"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Tumor segmentation and magnetic resonance imaging",
+      "summary": "27 papers. Distinctive terms: tumor segmentation, magnetic resonance imaging, clinical, medical, disease. Closest to the center of the group: A Unified Benchmark of Deep Learning Models for Multi-task 3D Brain Tumor Segmentation… (2607.28858): “This work presents a unified experimental benchmark for comparing representative convolutional neural networks (CNNs), Transformer-based models, and recent State Space Model (SSM) architectures under homogeneous experimental conditions.” DynoDINO: Harnessing Dynamic Latent Information from DINO Features for Multi-Phase… (2607.29568): “To address these challenges, we propose DynoDINO, a unified framework tailored to address the core challenges of multi-phase medical image segmentation.”",
+      "paper_ids": [
+        "2607.28858",
+        "2607.29568",
+        "2607.29253",
+        "2607.28771",
+        "2607.27087",
+        "2607.29090"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Imitation learning and flow matching",
+      "summary": "24 papers. Distinctive terms: imitation learning, flow matching, success, manipulation, observations. Closest to the center of the group: ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual… (2607.28993): “We identify Training-Distribution Hallucination, a recurring phenomenon in which futures conditioned on visually shifted observations hallucinate training-domain content rather than remain faithful to the current scene.” Temporal Policy: History-Initialized Action Generation for Robotic Learning from… (2607.29482): “This paper introduces Temporal Policy, a generative framework based on stochastic interpolants that formulates action generation as a temporally coupled transport problem.”",
+      "paper_ids": [
+        "2607.28993",
+        "2607.29482",
+        "2607.29302",
+        "2607.29613",
+        "2607.29169",
+        "2607.29285"
+      ],
+      "size": 24
+    },
+    {
+      "name": "Integrated sensing and channel",
+      "summary": "28 papers. Distinctive terms: integrated sensing, channel, devices, constraint, antenna. Closest to the center of the group: Bistatic Integrated Sensing and Communications with Flexible Intelligent Metasurfaces (2607.29137): “We propose a novel doubly-dispersive (DD) multiple-input multiple-output (MIMO) channel model incorporating flexible intelligent metasurfaces (FIMs), suitable for integrated sensing and communications (ISAC) in high-mobility scenarios.” Safety Analysis of Metasurface-Based Near-field Wireless Power Transfer System for Deep… (2607.29187): “In this study, a metasurface-based near-field magnetic wireless power transfer system for deep implants is presented, and electromagnetic safety parameters, including field distributions, specific absorption rate (SAR), and temperature variations, are…”",
+      "paper_ids": [
+        "2607.29137",
+        "2607.29187",
+        "2607.29542",
+        "2607.28941",
+        "2607.29150",
+        "2607.29183"
+      ],
+      "size": 28
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.28869",
+      "title": "From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI",
+      "plain_english": "We analyze the official record (i.e., the complete set of AI-related rules and guidelines) of the New York court system.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 388 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.29540",
+      "title": "Triangulating Across U.S. Federal AI Transparency Regimes",
+      "plain_english": "This paper examines three existing U.S. federal transparency regimes---System of Records Notices (SORNs), Information Collection Requests (ICRs), and the AI Use Case Inventory---and asks how well they, individually and together, describe government AI use. Our case studies finds that linking records provides greater insight into government AI use, but even linked records would constitute insufficient oversight compared to what public reporting has revealed about the same systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 388 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.29606",
+      "title": "QASP: Query-Adaptive Robust Vector Search Policy",
+      "plain_english": "We introduce QASP (Query-Adaptive robust vector Search Policy), which predicts the complete recall progression curve per query via a single upfront supervised regression, from which a search policy is derived for any recall target; this avoids iterative model invocations during search or separate predictors per target. Experimentally, QASP achieves significantly lower recall variance and deviation from target, higher query satisfaction rate, and scales to large data and hierarchical indices without retraining, achieving 99% recall with 80% less data access.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 388 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.28666",
+      "title": "The Checking Problem: What must be true before AI ships in a regulated firm",
+      "plain_english": "This paper measures the mechanism. Adding a self-verification pass costs 2.3 times the latency of the plain configuration, reaches 44%, and is the only configuration that fails to hold the error tolerance.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 388 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.29380",
+      "title": "The Tragedy of the Cognitive Commons: How AI Could Disrupt the Regeneration of Professional Expertise",
+      "plain_english": "This conceptual paper introduces the Cognitive Commons framework, integrating commons theory, HRD scholarship, and distributed cognition to explain how rational AI adoption decisions can deplete the shared expertise pool professions require for renewal.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 388 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.26497",
+      "title": "BM25 Wins at Scale: A Scaling Study of Retrieval-Augmented Generation Paradigms",
+      "plain_english": "To bridge this gap, we present a controlled study that varies corpus size along 28 strictly nested tiers spanning roughly 450-fold, while holding questions and a fixed bedrock of relevant and adversarial documents unchanged. The results reveal a scale-dependent crossover rather than an unconditional winner.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 388 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.28780",
+      "title": "Optimizing Monetization Strategies for Generative AI Firms: Implications for Search Engagement",
+      "plain_english": "Drawing on the compromise effect and affective primacy theories, we develop a framework wherein the introduction of advertising-supported monetization models influences user upgrading and downgrading decisions, contingent on the number of available monetization options. Across four experiments (N=1063), findings reveal that introducing a single advertising-supported option enhances the compromise effect, encouraging free users to upgrade, but leading paid subscribers to downgrade.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 388 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.29076",
+      "title": "Selective KV Cache Protection for Noise-Resilient LLM Inference on Analog Compute-In-Memory Systems",
+      "plain_english": "In this paper, we present the first systematic study of dynamic attention computation on analog CIM arrays, revealing that initial and recent tokens exhibit disproportionate vulnerability to hardware noise. Evaluations on nine LLMs show that our approach lowers average perplexity under analog noise from 33.91 to 11.95, close to the clean baseline of 11.06, while improving dynamic-KV programming-row utilization from 23.1% to 91.2%.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 388 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.28848",
+      "one_liner": "We present DeltaServe, a host-agnostic co-serving design that converts this idle inference capacity into LoRA fine-tuning throughput while preserving inference service-level objectives (SLOs)."
+    },
+    {
+      "arxiv_id": "2607.29613",
+      "one_liner": "We identify the root cause as a state approximation problem: without an explicit world modeling objective, the critic's representation cannot capture the temporal structure needed for accurate value estimation."
+    },
+    {
+      "arxiv_id": "2607.29405",
+      "one_liner": "This behavior stretches validation practice beyond component testing and one-shot input-output evaluation, because acceptable system behavior now depends on how decisions unfold over time and under changing environmental conditions."
+    },
+    {
+      "arxiv_id": "2607.28904",
+      "one_liner": "This paper presents a speculative Human-Computer Interaction design proposal for encouraging geopolitical reflexivity amongst tech workers at geopolitically relevant technology companies."
+    },
+    {
+      "arxiv_id": "2607.29173",
+      "one_liner": "To address this problem, we propose MERIT (MST-based Efficient Repair with In-place updaTes), an in-place update framework with three core techniques: (1) bounded search-based recovery that combines a deleted vertex's outgoing neighbors…"
+    },
+    {
+      "arxiv_id": "2607.29175",
+      "one_liner": "To address this limitation, we propose SyntheticAgentTraceQA, an execution- first framework for generating scalable supervision data for tool- augmented agents."
+    },
+    {
+      "arxiv_id": "2607.28879",
+      "one_liner": "We introduce RareSense, a rarity-aware similarity framework for sparse transactional anomaly data."
+    },
+    {
+      "arxiv_id": "2607.28840",
+      "one_liner": "Yet evaluation often remains model-centric: benchmark scores, task accuracy, or one-off qualitative reviews are treated as evidence of readiness."
+    }
+  ],
+  "paper_index": {
+    "2607.28666": {
+      "title": "The Checking Problem: What must be true before AI ships in a regulated firm",
+      "authors": [
+        "Prerit Ahuja"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28666",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2607.28858": {
+      "title": "A Unified Benchmark of Deep Learning Models for Multi-task 3D Brain Tumor Segmentation from Magnetic Resonance Imaging",
+      "authors": [
+        "Diego J. Torrejón",
+        "Luna Y. Hernández",
+        "Javier Sánchez"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28858",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2607.28848": {
+      "title": "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+      "authors": [
+        "Jiaxuan Chen",
+        "Jianshu She",
+        "Ye Yuan",
+        "Rajat Ghosh",
+        "Karan Gupta",
+        "Qirong Ho",
+        "Xue Liu",
+        "Oana Balmau"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28848",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2607.28879": {
+      "title": "RareSense: Rarity-Aware Similarity Search for Anomaly Retrieval in Transactional Data",
+      "authors": [
+        "Sidahmed Benabderrahmane",
+        "Talal Rahwan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28879",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.29055": {
+      "title": "Autonomous Repair for Multi-Agent Systems via Monte-Carlo Tree Search",
+      "authors": [
+        "Hanxiao Lu",
+        "Tianyi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29055",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2607.29090": {
+      "title": "What Is Missing in Surgical Risk Stratification and Outcome Prediction: A Scoping Review of End-to-End Machine Learning Approaches",
+      "authors": [
+        "Yizhi Dong",
+        "Yuhe Ke",
+        "Hairil Rizal Abdullah",
+        "Yucheng Xing",
+        "Kevan Kai Bing Teo",
+        "Ling Huang",
+        "Mengling Feng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29090",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.26497": {
+      "title": "BM25 Wins at Scale: A Scaling Study of Retrieval-Augmented Generation Paradigms",
+      "authors": [
+        "Pengyu Wang",
+        "Benfeng Xu",
+        "Shaohan Wang",
+        "Mingxuan Du",
+        "Xin Zeng",
+        "Huarui Wu",
+        "Lei Zhang",
+        "Licheng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.26497",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2607.28840": {
+      "title": "Benchmarks Are Not Validation: A System-Level View of Financial LLM Applications",
+      "authors": [
+        "Burak Payzun",
+        "İrem Demirtaş",
+        "Simona Scala",
+        "Elena Ferretti",
+        "Seçil Arslan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28840",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    "2607.29613": {
+      "title": "WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning",
+      "authors": [
+        "Senyu Fei",
+        "Xiaopeng Yu",
+        "Siyin Wang",
+        "Xianzhong Zhao",
+        "Jingjing Gong",
+        "Xipeng Qiu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29613",
+      "categories": [
+        "cs.RO",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2607.27087": {
+      "title": "Step-Attention Refinement of DINOv3 Features for Efficient Anterior Eye Segmentation",
+      "authors": [
+        "Philippe Baumstimler",
+        "Jean-Mathieu Gagnon",
+        "Sébastien Gagné",
+        "Mathieu Duchesneau",
+        "Clément Playout",
+        "Lama Séoud"
+      ],
+      "abs": "https://arxiv.org/abs/2607.27087",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28771": {
+      "title": "Do Medical Foundation Models Generalize on the African Brain?",
+      "authors": [
+        "Kaouther Mouheb",
+        "Gonzalo Esteban Mosquera Rojas",
+        "Juancito van Leeuwen",
+        "Stefan Klein",
+        "Esther E. Bron"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28771",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.28855": {
+      "title": "Learning Manifolds in High-D Point Embedding for Anisotropic Surface Approximation from Unstructured Point Clouds",
+      "authors": [
+        "Hongbo Li",
+        "Haikuan Zhu",
+        "Xiaohu Guo",
+        "Wenping Wang",
+        "Jing Hua",
+        "Zichun Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28855",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ]
+    },
+    "2607.28993": {
+      "title": "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts",
+      "authors": [
+        "Mingxin Wang",
+        "Bin Hu",
+        "Bin Qian",
+        "Kaitao Jiang",
+        "Haoning Wu",
+        "Feng Yan",
+        "Bowen Jing",
+        "Ruiyang Hao",
+        "Enyi Wang",
+        "Kangning Niu",
+        "Yandan Yang",
+        "Mu Xu",
+        "Yan Wang",
+        "Houde Liu",
+        "Tianlun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28993",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2607.29040": {
+      "title": "Rethinking Detection Calibration: A Coordinate and Direction Perspective",
+      "authors": [
+        "Juyong Lee",
+        "Seungjin Jung",
+        "Jungmin Lee",
+        "Sunju Lee",
+        "Jongwon Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29040",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.29122": {
+      "title": "A Frozen Pixel-Space Diffusion Model Can Guide Itself with Its Own Samples",
+      "authors": [
+        "Zixuan Fu",
+        "Chong Wang",
+        "Lanqing Guo",
+        "Kailai Zhou",
+        "Jiahao Nie",
+        "Bihan Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29122",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.29253": {
+      "title": "CBCT-IQ: A Publicly Available Annotated Cone-Beam CT Dataset for Image Quality Assessment and Benchmarking",
+      "authors": [
+        "Sepideh Hatamikia",
+        "Anna Breger",
+        "Clemens Karner",
+        "Birgit Pohn",
+        "Poorya MohammadiNasab",
+        "Martin Buschmann",
+        "Stephanie Nougaret",
+        "Laura Haddad",
+        "Ali Abbasian Ardakani",
+        "Afshin Mohammadi",
+        "Paul Apfaltrer",
+        "Wolfgang Birkfellner",
+        "Alfred Pohl",
+        "Ander Biguri",
+        "Gernot Kronreif",
+        "Carola-Bibiane Schönlieb",
+        "Tess Reynolds"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29253",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ]
+    },
+    "2607.29302": {
+      "title": "BWM: A Low-Cost High-Fidelity World Simulator for Robot Learning",
+      "authors": [
+        "BWM Team"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29302",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2607.29568": {
+      "title": "DynoDINO: Harnessing Dynamic Latent Information from DINO Features for Multi-Phase Medical Image Segmentation",
+      "authors": [
+        "Yu-Pu Hsu",
+        "Jen-Jee Chen",
+        "Yu-Chee Tseng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29568",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.29684": {
+      "title": "Toward Robust and 3D-Aware RGB-NIR Imaging in the Dark",
+      "authors": [
+        "Muyao Niu",
+        "Mingze Ma",
+        "Yifan Zhan",
+        "Qingtian Zhu",
+        "Zhihang Zhong",
+        "Wei Guo",
+        "Chang Wen Chen",
+        "Yinqiang Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29684",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.29169": {
+      "title": "ActFovea: Runtime Safeguarding for VLA Policies via Spatiotemporal Visual-Action Consistency",
+      "authors": [
+        "Wenda Yu",
+        "Tianshi Wang",
+        "Fengling Li",
+        "Xin Li",
+        "Jingjing Li",
+        "Lei Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29169",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2607.29482": {
+      "title": "Temporal Policy: History-Initialized Action Generation for Robotic Learning from Demonstration",
+      "authors": [
+        "Dylan Miller",
+        "Martin Jagersand"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29482",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.28691": {
+      "title": "Code Is the Body: Agent-Owned Software Bodies for Recursive Evolution and Descent",
+      "authors": [
+        "Roy Zhao",
+        "Zhenyu Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28691",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2607.28825": {
+      "title": "Building a Process-Modeling Tool using Agentic AI: An Experience Report on PM4Py-UCM",
+      "authors": [
+        "Daniel Amyot"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28825",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.29610": {
+      "title": "Educating the Agentic Engineer: Curricula, Collaboration, and Continuous Learning in the AI Era",
+      "authors": [
+        "Mamdouh Alenezi"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29610",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.28780": {
+      "title": "Optimizing Monetization Strategies for Generative AI Firms: Implications for Search Engagement",
+      "authors": [
+        "Veronica Rosendo-Rios",
+        "Paurav Shukla"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28780",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2607.28904": {
+      "title": "Design Concept: Scaffolding Geopolitical Reflection Among Tech Workers",
+      "authors": [
+        "Sydney Reis"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28904",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2607.29380": {
+      "title": "The Tragedy of the Cognitive Commons: How AI Could Disrupt the Regeneration of Professional Expertise",
+      "authors": [
+        "Nolan Lovett"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29380",
+      "categories": [
+        "cs.CY",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2607.29540": {
+      "title": "Triangulating Across U.S. Federal AI Transparency Regimes",
+      "authors": [
+        "Emma Lurie",
+        "Emma Fauser",
+        "Qing He",
+        "Danaé Metaxa",
+        "Sorelle A. Friedler"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29540",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.28941": {
+      "title": "Flexible Wearable Filtering Antenna With Stable Performance for IoT Devices",
+      "authors": [
+        "Runkai Song",
+        "Fan Qin",
+        "Wenchi Cheng",
+        "Steven Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28941",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29137": {
+      "title": "Bistatic Integrated Sensing and Communications with Flexible Intelligent Metasurfaces",
+      "authors": [
+        "Iván Alexander Morales Sandoval",
+        "Thushar Venkataramanaiah",
+        "Kuranage Roche Rayan Ranasinghe",
+        "Jiancheng An",
+        "Hyeon Seok Rou",
+        "Giuseppe Thadeu Freitas de Abreu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29137",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29150": {
+      "title": "Advancing Brain-Machine Interfaces: High Data Rate Battery-Free Implants",
+      "authors": [
+        "Aminolah Hasanvand",
+        "Ali Khaleghi",
+        "Cyril Beguet",
+        "Paul Wanda",
+        "Ilangko Balasingham"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29150",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29183": {
+      "title": "Frequency demodulation with magnetoelectric coreshells: A novel approach to enhanced bio-stimulation",
+      "authors": [
+        "Ram Prasadh Narayanan",
+        "Ali Khaleghi",
+        "Ilangko Balasingham"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29183",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29187": {
+      "title": "Safety Analysis of Metasurface-Based Near-field Wireless Power Transfer System for Deep Implant",
+      "authors": [
+        "Maoyuan Li",
+        "Ali Khaleghi",
+        "Ilangko Balasingham"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29187",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29076": {
+      "title": "Selective KV Cache Protection for Noise-Resilient LLM Inference on Analog Compute-In-Memory Systems",
+      "authors": [
+        "Yuannuo Feng",
+        "Wenyong Zhou",
+        "Yuang Ma",
+        "Yizhe Chen",
+        "Wenshuai Yao",
+        "Yuxin Xie",
+        "Ngai Wong",
+        "Wang Kang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29076",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2607.29173": {
+      "title": "MERIT: Efficient In-Place Deletion for Dynamic Graph-Based Approximate Nearest Neighbor Indexes",
+      "authors": [
+        "Zekai Wu",
+        "Jiabao Jin",
+        "Peng Cheng",
+        "Wangze Ni",
+        "Haoyang Li",
+        "Lei Chen",
+        "Junjie Yao",
+        "Jingkuan Song",
+        "Heng Tao Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29173",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2607.29542": {
+      "title": "Multi-User MIMO Enhancement using Metasurface Wavefront Bending (MWB)",
+      "authors": [
+        "Xiaolu Yang",
+        "Oscar Cespedes Vicente",
+        "Christophe Caloz"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29542",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.29175": {
+      "title": "Execution-First Synthetic Tool-Use Trace Generation for LLM Agents",
+      "authors": [
+        "Hafsa Ouajdi",
+        "Francesco Giannuzzo",
+        "Alaa Boukhary",
+        "Paolo Papotti",
+        "Gerard Conangla",
+        "Adam Elwood"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29175",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.29405": {
+      "title": "Beyond Component Testing: Validating Agentic AI Systems",
+      "authors": [
+        "Fabio Orazio Mirto",
+        "Luca D'Agati",
+        "Giuseppe Tricomi",
+        "Stefano Silvestri",
+        "Francesco Longo",
+        "Antonio Puliafito",
+        "Giovanni Merlino"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29405",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2607.29606": {
+      "title": "QASP: Query-Adaptive Robust Vector Search Policy",
+      "authors": [
+        "Hakan Ferhatosmanoglu",
+        "Kushal Kumar",
+        "Tal Wagner",
+        "Andy Warfield"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29606",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2607.29285": {
+      "title": "TRACT: Temporally Routed Action Chunks with Chronological Phase Authority for Contact-Rich Manipulation",
+      "authors": [
+        "Jiahao Liu",
+        "Kento Kawaharazuka",
+        "Tasuku Makabe",
+        "Kei Okada"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29285",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.29529": {
+      "title": "AuditCoder: Process-Auditable Code Generation through Responsibility-Preserving Task Graphs",
+      "authors": [
+        "Kangjie Huang",
+        "Hui Zhou",
+        "Chen Lyu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29529",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2607.28760": {
+      "title": "WaiT for the Signal: Simple Frequency-Aware Flow-Matching",
+      "authors": [
+        "Krunoslav Lehman Pavasovic",
+        "Théophane Vallaeys",
+        "Stéphane Mallat",
+        "Giulio Biroli",
+        "Luke Zettlemoyer",
+        "Brian Karrer",
+        "Jakob Verbeek"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28760",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2607.28869": {
+      "title": "From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI",
+      "authors": [
+        "James Bryan Williams"
+      ],
+      "abs": "https://arxiv.org/abs/2607.28869",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.29278": {
+      "title": "Training-Free Entity-Level Few-Shot Segmentation of Remote Sensing Images with Advection Refinement",
+      "authors": [
+        "Xueting Bai",
+        "Huan Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2607.29278",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

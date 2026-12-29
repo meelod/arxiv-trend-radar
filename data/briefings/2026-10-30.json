@@ -1,0 +1,943 @@
+{
+  "date": "2026-10-30",
+  "paper_count": 1029,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,029 new papers, with concentrated work on hidden states and base models",
+  "executive_overview": "1,029 papers were announced across 54 primary categories, led by cs.LG (214), cs.CV (199) and cs.RO (109). The other concentrated groups today are integrated sensing and wireless networks and Gaussian Splatting and view synthesis. The closest match to the listed interests is “ACTIVE: A Dynamic Pareto-Frontier-Based Unified Index for Dual-Vector Query”. 10 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Hidden states and base models",
+      "summary": "61 papers. Distinctive terms: hidden states, base models, languages, multilingual, voice. Closest to the center of the group: Prompts and probabilities in the linguistic assessment of language models: Evidence from… (2610.39923): “Testing models of various sizes using text-based focus markers like boldface and italics, we find universal above-chance performance for token probabilities.” Gold vs.~Translation: Are We Measuring Language, Knowledge, or Locality in Translated… (2610.38788): “We frame this as a proxy validity question and compare DeepL-translated MMLU proxies against six native benchmarks in seven pairings across five Nordic and Baltic languages, evaluating 29 models on each pairing.”",
+      "paper_ids": [
+        "2610.39923",
+        "2610.38788",
+        "2610.40516",
+        "2610.37683",
+        "2610.38076",
+        "2610.37688"
+      ],
+      "size": 61
+    },
+    {
+      "name": "Integrated sensing and wireless networks",
+      "summary": "39 papers. Distinctive terms: integrated sensing, wireless networks, channel, communication, receiver. Closest to the center of the group: An Efficient SIM Beamforming Scheme Based on Physical-Empowered Projected Gradient (2610.39219): “Based on this structure, we propose a gradient-based optimization framework that optimizes beamforming without explicitly estimating the SIM--UE channel.” Joint Antenna Position and Beamforming Optimization for Movable Antenna Enabled… (2610.38794): “In this paper, we investigate MA-enabled NF ISAC by jointly optimizing the transmit and receive antenna positions and the transmit beamforming to minimize a weighted sum of the integrated sidelobe level (ISL) and peak sidelobe level (PSL) of the 2D PSF…”",
+      "paper_ids": [
+        "2610.39219",
+        "2610.38794",
+        "2610.39011",
+        "2610.40107",
+        "2610.39533",
+        "2610.38213"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Gaussian Splatting and view synthesis",
+      "summary": "48 papers. Distinctive terms: Gaussian Splatting, view synthesis, reconstruction, diffusion, geometry. Closest to the center of the group: ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting (2610.39399): “To address this limitation, we propose ACD-GS, an Asymmetric Curvature-aware Densification framework for compact and geometry-aware 3D Gaussian optimization.” GradSplat: Gradients Inside the Forward Pass for Feed-Forward 3D Gaussian Splatting (2610.38951): “We show that refining the Gaussian shapes (scales and rotations) recovers nearly all of this improvement.”",
+      "paper_ids": [
+        "2610.39399",
+        "2610.38951",
+        "2610.38278",
+        "2610.37818",
+        "2610.38349",
+        "2610.40495"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Dexterous manipulation and tactile sensing",
+      "summary": "33 papers. Distinctive terms: dexterous manipulation, tactile sensing, contact, robotic, motion. Closest to the center of the group: Kinematic-Tactile Aligned Dexterous Retargeting with Contact Wrench Space Alignment (2610.39582): “To address this limitation, we present a hierarchical three-stage framework for kinematic-tactile aligned dexterous retargeting.” TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation (2610.40349): “We present TouchBridge, a hardware--software co-designed framework for human-to-robot data transformation.”",
+      "paper_ids": [
+        "2610.39582",
+        "2610.40349",
+        "2610.40210",
+        "2610.39044",
+        "2610.39560",
+        "2610.39076"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Coding agents and attack success",
+      "summary": "40 papers. Distinctive terms: coding agents, attack success, checks, tool, agentic. Closest to the center of the group: Soei: Structured Observability of Evidence and Intent for Multi-Agent AI Software… (2610.39468): “We study this in three parts.” Precedent or Intent? What Coding Agents Follow When Evolving Existing Code (2610.38244): “We investigate this question through bidirectional, controlled experiments in purpose-built repositories, followed by validation in real-world open-source repositories.”",
+      "paper_ids": [
+        "2610.39468",
+        "2610.38244",
+        "2610.38521",
+        "2610.40071",
+        "2610.38800",
+        "2610.37734"
+      ],
+      "size": 40
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.35751",
+      "title": "ACTIVE: A Dynamic Pareto-Frontier-Based Unified Index for Dual-Vector Query",
+      "plain_english": "To address these issues, we propose ACTIVE, a dynamic Pareto-frontier-based DVQ index that supports efficient construction and updates while maintaining high retrieval performance under varying query preferences. Extensive experiments show that, at comparable (or slightly below) search accuracy, ACTIVE improves insertion throughput by 1.20--1.43× over DEG, and deletion throughput by 1.64--2.06× over neighbor-reconnection-based repair and by 22.64--39.51× over reinsertion-based repair.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,029 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.37705",
+      "title": "Decorrelating the Advice Layer: A Calibrated Fragility Metric and Tested Mitigations for Synchronized Liquidation in Agentic Wealth Management",
+      "plain_english": "We build a multi-asset agent-based model of this layer, calibrated to measured model concentration, cross-model correlation, retail turnover and 33 years of real equity returns, and ask when the layer amplifies market declines and what prevents it. In historical replays, an agentic layer holding 10% of the market would have deepened the 2020 crash by about 858 basis points.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,029 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.39216",
+      "title": "PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference",
+      "plain_english": "Prefill is then compute-bound and benefits from aggressive GPU loading, while decode is I/O-bound and requires conservative PCIe transfers. On mainstream MoE models, PDScope achieves 2.5-10.3x higher prefill throughput and 2.1-6.1x higher decode throughput than existing systems, showing that phase-aware co-design unlocks efficient MoE inference under memory constraints and extends naturally to multi-batch settings.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,029 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.38809",
+      "title": "Tiered Cache Blocking and In-Kernel Task Dispatch for Long-Context Prefill Attention on CPU",
+      "plain_english": "To address this, we introduce TACPU, a high-performance attention kernel featuring tiered cache blocking and an in-kernel task dispatching mechanism designed for causal full-sequence prefilling. Integrated into SGLang, it reduces Time to First Token (TTFT) of Llama-3.1-8B by up to 1.74x while preserving model accuracy.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 1,029 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.39573",
+      "title": "Cybersecurity Practices in Industrial Automation and Control Systems: a Study of Croatian System Integrators",
+      "plain_english": "This paper explores how Croatian IACS system integrators perceive cybersecurity requirements, implementation challenges, and current practices in the industrial environments in which they operate.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,029 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.40039",
+      "title": "How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs",
+      "plain_english": "This paper presents an empirical measurement study across six representative VLMs, three real-world edge platforms, and ten multimodal benchmarks.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #3 of 1,029 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.38000",
+      "title": "Self-Labeled Preference Transfer for Steerable Robot Manipulation",
+      "plain_english": "We study whether learned preference control can transfer to new tasks whose demonstrations contain the desired behaviors but lack preference annotations. In real-world experiments, SPT increases preference following from 52.5% to 92.5% relative to naive finetuning across two task transfers.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,029 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2610.39803",
+      "title": "Optimal Contextual Pricing in Non-Stationary Environments",
+      "plain_english": "We study contextual dynamic pricing in a non-stationary environment. The algorithm achieves dynamic regret O((d^2+d^{3/2}\\sqrt{TV})\\log^2 T), where d is the context dimension.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,029 papers that day for Markets.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.40292",
+      "one_liner": "We present DolphinRouting, which learns this choice from end-to-end SLO feedback under a given P/D resource allocation."
+    },
+    {
+      "arxiv_id": "2610.37707",
+      "one_liner": "To address this, we propose Relevance-Guided Residual Calibration (RRC), a closed-form method for refining spectral weights using relevance judgments."
+    },
+    {
+      "arxiv_id": "2610.39807",
+      "one_liner": "We present InferD, a low-interaction honeypot framework organized around a single principle we call deception without inference: every request an adversary can observe is answered from static response pools, and nothing an adversary…"
+    },
+    {
+      "arxiv_id": "2610.36989",
+      "one_liner": "We present Megabike, a multi-agent simulator and serious game with interdependent arenas for common-pool resource management, cooperative survival and constitutional choice."
+    },
+    {
+      "arxiv_id": "2610.40124",
+      "one_liner": "We than compare how well models rank pool of items on the same queries, while changing only where the negatives comes from: the benchmark, a random draw, or the judged-incorrect retrievals of other models."
+    },
+    {
+      "arxiv_id": "2610.38034",
+      "one_liner": "Combined with Generalized Advantage Estimation and a bound on exploration noise, we show how the extended algorithm escapes the plateau and completes precise peg insertion within a training budget where PPO with identical exploration fails."
+    },
+    {
+      "arxiv_id": "2610.40579",
+      "one_liner": "We ask which retrieval conclusions hold for every admissible completion of an incomplete query."
+    },
+    {
+      "arxiv_id": "2610.38329",
+      "one_liner": "We present a case study of an LLM agent loop built for such accelerators."
+    }
+  ],
+  "paper_index": {
+    "2610.37683": {
+      "title": "Prompt-agnostic Language Models",
+      "authors": [
+        "Frederic Sadrieh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37683",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.37688": {
+      "title": "One Confidence Threshold, Unequal Coverage: Language Gaps in Typed Decision Interfaces and How Translating Inputs Reduces Them",
+      "authors": [
+        "Junwei Yao",
+        "Yongxi Zhou",
+        "Zike Yang",
+        "Zhijun Wang",
+        "Jianan Liu",
+        "Yanxian Chen",
+        "Wenbo Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37688",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.38034": {
+      "title": "Learning from Relative Action Credit for Escaping Local Minima",
+      "authors": [
+        "Giovanni Minelli",
+        "Giulio Turrisi",
+        "Lorenzo Amatucci",
+        "Victor Barasuol",
+        "Claudio Semini"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38034",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2610.38329": {
+      "title": "A Case Study of a Multi-Agent Kernel-Optimization Loop That Learns a New AI Accelerator",
+      "authors": [
+        "Byonggon Chun"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38329",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.AR",
+        "cs.PL"
+      ]
+    },
+    "2610.39803": {
+      "title": "Optimal Contextual Pricing in Non-Stationary Environments",
+      "authors": [
+        "Yiding Feng",
+        "Alireza Rezaeimoghadam"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39803",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.40292": {
+      "title": "DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving",
+      "authors": [
+        "Yishuo Yuan",
+        "Shaoyu Yang",
+        "Chunrong Fang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40292",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.40516": {
+      "title": "How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates",
+      "authors": [
+        "Max Neuwinger",
+        "Hanna Yukhymenko",
+        "Imanol Schlag"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40516",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.37707": {
+      "title": "Relevance-Guided Residual Calibration for Spectral Compression of Dense Retrieval Embeddings",
+      "authors": [
+        "Yongkang Li",
+        "Panagiotis Eustratiadis",
+        "Evangelos Kanoulas"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37707",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2610.38788": {
+      "title": "Gold vs.~Translation: Are We Measuring Language, Knowledge, or Locality in Translated Benchmarks?",
+      "authors": [
+        "Klaudia-Doris Thellmann",
+        "Bernhard Stadler",
+        "Dan Saattrup Nielsen",
+        "Michael Färber",
+        "Jens Lehmann"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38788",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.39923": {
+      "title": "Prompts and probabilities in the linguistic assessment of language models: Evidence from semantic focus-sensitivity",
+      "authors": [
+        "Robert Pasternak"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39923",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.40124": {
+      "title": "It Takes Two to Probe, Thousands to Retrieve: Putting Vision--Language Probes to the Retrieval Test",
+      "authors": [
+        "Ivana Beňová",
+        "Michal Gregor",
+        "Marián Šimko"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40124",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2610.37818": {
+      "title": "GOFish: Full Field-of-View Gaussian Splatting and Mesh Extraction",
+      "authors": [
+        "Allen Tu",
+        "Meher Gitika Karumuri",
+        "Shifan Zhu",
+        "Hailing Wang",
+        "Yen-Liang Lin",
+        "David Held",
+        "Matthias Zwicker",
+        "Tom Goldstein"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37818",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ]
+    },
+    "2610.38278": {
+      "title": "BudSplat: Feed-forward 3D Gaussian Splatting under a Rendering Budget",
+      "authors": [
+        "Muyu Xu",
+        "Fangneng Zhan",
+        "Yu Wei",
+        "Ling Shao",
+        "Shijian Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38278",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.38349": {
+      "title": "Aligning Misaligned Benchmarks for Single-View Novel View Synthesis",
+      "authors": [
+        "Yang-Che Tseng",
+        "Erqun Dong",
+        "Jeong-gi Kwak",
+        "Gopal Sharma",
+        "Shakiba Kheradmand",
+        "Stephan Garbin",
+        "Hossam Isack",
+        "Kwang Moo Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38349",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.39399": {
+      "title": "ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting",
+      "authors": [
+        "Houqiang Zhong",
+        "Tianchi Zhu",
+        "Qiang Hu",
+        "Xiaoyun Zhang",
+        "Li Song",
+        "Wenjun Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39399",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.40495": {
+      "title": "LucidLyra: Feed-Forward Generative 3D Scene Reconstruction and Joint Understanding via Multi-Task Distillation",
+      "authors": [
+        "Oliver Hahn",
+        "Rodrigo Marcuzzi",
+        "Sangeetha Grama Srinivasan",
+        "Alessandro Burzio",
+        "Sherwin Bahmani",
+        "Jiahui Huang",
+        "Stefan Roth",
+        "Shengyu Huang",
+        "Qunjie Zhou",
+        "Laura Leal-Taixé"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40495",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.40039": {
+      "title": "How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs",
+      "authors": [
+        "Huan Yang",
+        "Shiqi Jiang",
+        "Yu Mao",
+        "Chuanyue Xiong",
+        "Deyu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40039",
+      "categories": [
+        "cs.PF",
+        "cs.AR"
+      ]
+    },
+    "2610.39216": {
+      "title": "PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference",
+      "authors": [
+        "Enda Yu",
+        "Dezun Dong",
+        "Zhaoning Zhang",
+        "Xiaojian Yang",
+        "Weiling Yang",
+        "Shaonan Ma",
+        "Dongsheng Li",
+        "Yongwei Wu",
+        "Xiangke Liao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39216",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.35751": {
+      "title": "ACTIVE: A Dynamic Pareto-Frontier-Based Unified Index for Dual-Vector Query",
+      "authors": [
+        "Shengyuan Lin",
+        "Shufeng Gong",
+        "Zheng Wang",
+        "Feng Yao",
+        "Shifu Li",
+        "Yanfeng Zhang",
+        "Ge Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35751",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2610.40579": {
+      "title": "When Imputation Changes the Nearest Neighbor: Exact Certification of Similarity Retrieval for Incomplete Sensor Time Series",
+      "authors": [
+        "Jianru Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40579",
+      "categories": [
+        "cs.DB",
+        "cs.DS"
+      ]
+    },
+    "2610.38000": {
+      "title": "Self-Labeled Preference Transfer for Steerable Robot Manipulation",
+      "authors": [
+        "Kaiwen Hong",
+        "Shaoting Peng",
+        "Xiangyu Zeng",
+        "Pengcheng Wang",
+        "Boyuan Tian",
+        "Haonan Chen",
+        "Yifan Zhu",
+        "Yixiao Wang",
+        "Katherine Driggs-Campbell"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38000",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.39044": {
+      "title": "Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand",
+      "authors": [
+        "Arth Shukla",
+        "Kehlani Fay",
+        "Huaze Liu",
+        "Darin Djapri",
+        "Alexiy Buynitsky",
+        "Nicklas Hansen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39044",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.39560": {
+      "title": "SimTO-Robust: Automated Design of Soft Grippers Robust to Grasp Pose and Object Geometry",
+      "authors": [
+        "Kurt Enkera",
+        "Joshua Pinskier",
+        "Marcus Gallagher",
+        "David Howard"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39560",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.39582": {
+      "title": "Kinematic-Tactile Aligned Dexterous Retargeting with Contact Wrench Space Alignment",
+      "authors": [
+        "Xinyuan He",
+        "Ziheng Xu",
+        "Yueyuan Chen",
+        "Yufan Ye",
+        "Yuanshuo Tan",
+        "Huiming Pan",
+        "Jianjun Meng",
+        "Shuo Jiang",
+        "Peter B. Shull"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39582",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.40210": {
+      "title": "AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments",
+      "authors": [
+        "Xiaoyu Yang",
+        "Nan Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40210",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.37734": {
+      "title": "When Skills Tell Agents Not to Ask: A Large-Scale Study of Oversight Directives in Agent Skills",
+      "authors": [
+        "Timofey Sanko",
+        "Yuan Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37734",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2610.38521": {
+      "title": "Security Impact of Coding Agent's Memory Files",
+      "authors": [
+        "Thiago Santos de Moura",
+        "Selma Güler",
+        "Yannic Noller"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38521",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2610.39573": {
+      "title": "Cybersecurity Practices in Industrial Automation and Control Systems: a Study of Croatian System Integrators",
+      "authors": [
+        "Filip Katulić",
+        "Damir Sumina",
+        "Stjepan Groš",
+        "Tena Velki"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39573",
+      "categories": [
+        "cs.CR",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.39807": {
+      "title": "InferD: A Honeypot Framework for AI Inference Infrastructure",
+      "authors": [
+        "Hicham Hammouchi",
+        "Gabriele Lenzini"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39807",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2610.38244": {
+      "title": "Precedent or Intent? What Coding Agents Follow When Evolving Existing Code",
+      "authors": [
+        "Haichao Zhu",
+        "Geyang Xu",
+        "Zhaorui Yang",
+        "Jiyuan Wang",
+        "Qian Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38244",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.38800": {
+      "title": "When Relevant Code Is Wrong: Runtime-Aware Context for AI Coding Agents",
+      "authors": [
+        "Wesley K. G. Assunção",
+        "Ramesh Periyathambi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38800",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.39468": {
+      "title": "Soei: Structured Observability of Evidence and Intent for Multi-Agent AI Software Engineering",
+      "authors": [
+        "Mohammed Nayeem Khan",
+        "K S Sarun Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39468",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2610.40071": {
+      "title": "Agentic process evidence",
+      "authors": [
+        "Yuval Kainan",
+        "Carmit Hershman"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40071",
+      "categories": [
+        "cs.AI",
+        "cs.SE",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.36989": {
+      "title": "A Simulation Testbed for Self-Governing Human-Machine Institutions",
+      "authors": [
+        "Callum Berger",
+        "Jeremy Pitt",
+        "Stefan Sarkadi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.36989",
+      "categories": [
+        "cs.MA",
+        "cs.HC"
+      ]
+    },
+    "2610.38213": {
+      "title": "Two-Layer Microwave Linear Analog Computer (MiLAC)-Aided Multi-User MIMO Networks",
+      "authors": [
+        "Xiaohua Zhou",
+        "Tianyu Fang",
+        "Matteo Nerini",
+        "Yijie Mao",
+        "Bruno Clerckx"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38213",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.38794": {
+      "title": "Joint Antenna Position and Beamforming Optimization for Movable Antenna Enabled Near-Field ISAC Imaging",
+      "authors": [
+        "Luis Ebner",
+        "Alireza Navi",
+        "Mohamed-Amine Lahmeri",
+        "Sebastian Lotter",
+        "Lutz Lampe",
+        "Robert Schober"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38794",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.39011": {
+      "title": "Waveform Bandwidth and Frequency Diversity in FDA-MIMO Range-Angle Estimation: A CRLB Perspective",
+      "authors": [
+        "Guoqing Xia",
+        "Qu Luo",
+        "Yu Liu",
+        "Pei Xiao",
+        "Cicek Cavdar",
+        "Emil Björnson"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39011",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.39219": {
+      "title": "An Efficient SIM Beamforming Scheme Based on Physical-Empowered Projected Gradient",
+      "authors": [
+        "Yuzhi Yang",
+        "Hao Liu",
+        "Tianhao Guo",
+        "Jiancheng An",
+        "Lu Gan",
+        "Chau Yuen",
+        "Mérouane Debbah"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39219",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.39533": {
+      "title": "Beyond Diagonal RIS for Physical-Layer Security: Low-Complexity Solution in the Low-SNR Regime",
+      "authors": [
+        "Rawan Derbas",
+        "Hamad Yahya"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39533",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.40107": {
+      "title": "AFDM-ISAC Design Amalgamating FMCW Radar and Carrier Aggregation",
+      "authors": [
+        "Qu Luo",
+        "Qihao Peng",
+        "Zihuai Lin",
+        "Maged Elkashlan",
+        "Pei Xiao",
+        "Rahim Tafazolli",
+        "Lajos Hanzo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40107",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.37705": {
+      "title": "Decorrelating the Advice Layer: A Calibrated Fragility Metric and Tested Mitigations for Synchronized Liquidation in Agentic Wealth Management",
+      "authors": [
+        "Saurabh Kohli"
+      ],
+      "abs": "https://arxiv.org/abs/2610.37705",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.PM",
+        "q-fin.TR"
+      ]
+    },
+    "2610.38076": {
+      "title": "Prompt Lottery in LLM-as-a-Judge: Measuring and Mitigating Sensitivity to Syntactic Rephrasing",
+      "authors": [
+        "Ilija Subasic",
+        "Brett Levert",
+        "Andrew Rabinovich",
+        "Sajjad Pakdamansavoji",
+        "Zhao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38076",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.40349": {
+      "title": "TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation",
+      "authors": [
+        "Haozhe Zhang",
+        "Gu Zhang",
+        "Zirui Zou",
+        "Yuzheng Chen",
+        "Jinlong Wu",
+        "Zixuan Hu",
+        "Jianke Zhang",
+        "Yucheng Hu",
+        "Zhecheng Yuan",
+        "Huazhe Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.40349",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.38951": {
+      "title": "GradSplat: Gradients Inside the Forward Pass for Feed-Forward 3D Gaussian Splatting",
+      "authors": [
+        "Jingong Chen",
+        "Linlian Jiang",
+        "Guangyuan Li",
+        "Xinxin Zuo",
+        "Yang Wang",
+        "Chulwoo Pack",
+        "Kyle Gao",
+        "Kwanghee Won"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38951",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.38809": {
+      "title": "Tiered Cache Blocking and In-Kernel Task Dispatch for Long-Context Prefill Attention on CPU",
+      "authors": [
+        "Kwun Fung Lau",
+        "Frost Mitchell",
+        "Kanya Mo",
+        "Emani Ashok"
+      ],
+      "abs": "https://arxiv.org/abs/2610.38809",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.39076": {
+      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
+      "authors": [
+        "Li Guan",
+        "Rachael Granberry",
+        "Sahar Aseeri",
+        "Sahar Rostami",
+        "Taylor Niehues",
+        "Sai Dhanoosh Marri",
+        "Mia Huang",
+        "Dingtian Zhang",
+        "Ziyi Kou",
+        "Jason Pursel",
+        "Eric Whitmire",
+        "Vatsal Mehta",
+        "Ashish Deshpande",
+        "Tristan Trutna",
+        "Reed Belcher",
+        "Emelia Black",
+        "Julian Blake",
+        "Roger Boldu",
+        "Sean Bonaventure",
+        "Einar Boyovich",
+        "Jordan Brennan",
+        "Elizabeth Casillas",
+        "David Christensen",
+        "Tyler Christensen",
+        "Nicholas Colonnese",
+        "Stuart Dealey",
+        "Gaige DeHaven",
+        "Katie Doran",
+        "Chris Doughty",
+        "Robert Drury",
+        "Silvia Espino",
+        "Gabriel Geyne",
+        "Beth Goodrich",
+        "Kyra Gould",
+        "Joe Grisso",
+        "Susana Guerrero",
+        "Andrew Gwozdziowski",
+        "Monica Ha",
+        "Ehsan Hajiesmaili",
+        "Kate Healy",
+        "Rose Hope",
+        "Michael Hurst",
+        "Claire Ikemiya",
+        "Daisy Isibor",
+        "Rick James",
+        "Yashasvi Joginapally",
+        "Samuel Johnson",
+        "Tyler Jorgensen",
+        "Kristy Jost",
+        "Ben Kamath",
+        "Slava Karulin",
+        "Alexander Keener",
+        "Woo Kim",
+        "Alison Krauskopf",
+        "Ankit Kumar",
+        "Joshua Lang",
+        "Lizzy Li",
+        "Cameron Lynch",
+        "Daniel Ma",
+        "Hector Martinon",
+        "Christina Matos",
+        "Keagan McCurdy",
+        "Lee Mincey",
+        "Stuart Nezlek",
+        "Tiffany Nguyen",
+        "James O'Hara",
+        "Jason Osborne",
+        "Jacky Pai",
+        "Roham Pardakhtim",
+        "David Perek",
+        "Daniele Piazza",
+        "Alexandre Poulin",
+        "Harsha Prahlad",
+        "Nick Raines",
+        "Salwa Rasheed",
+        "Leah Resneck",
+        "Kevin Rhodes",
+        "Ergys Ristani",
+        "Douglas Roberts",
+        "Anik Sarker",
+        "Harrison Scarborough",
+        "Jonas Schmidtler",
+        "Brian Shieh",
+        "Benjamin Shuman",
+        "Garrett Simard",
+        "Forrest Smith",
+        "Udara Somarathna",
+        "Eliot Sosin",
+        "Jonathan Stewart",
+        "Kristine Strom",
+        "Adam Swett",
+        "Hal Talbot-Mantooth",
+        "Julia Tanner",
+        "Sai Sharan Thirunagari",
+        "Curtis Torrey",
+        "Simge Uzun",
+        "Eileen Wachs",
+        "Rylan Wasson",
+        "Henry Wei",
+        "Jesse White",
+        "Beau Woodbyrne",
+        "Antonio Woods",
+        "Noah Young",
+        "Chandler Yount",
+        "Joseph Zhang",
+        "Sean Keller"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39076",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.AR",
+        "cs.LG"
+      ]
+    }
+  }
+}

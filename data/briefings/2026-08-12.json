@@ -1,0 +1,860 @@
+{
+  "date": "2026-08-12",
+  "paper_count": 489,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "489 new papers, with concentrated work on breast cancer and foundation model",
+  "executive_overview": "489 papers were announced across 35 primary categories, led by cs.CV (122), cs.LG (84) and cs.CL (57). The other concentrated groups today are Gaussian Splatting and multi-view geometric and vision-language models and video understanding. The closest match to the listed interests is “The GenAI Catch-22: Use of Generative Artificial Intelligence in Norwegian Newsrooms During the 2025 Parliamentary Election”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Breast cancer and foundation model",
+      "summary": "39 papers. Distinctive terms: breast cancer, foundation model, clinical, imaging, medical. Closest to the center of the group: Foundation Model-Enabled Efficient Data Sampling (FEEDS): A label-efficient training… (2608.11076): “We present FEEDS (Foundation model-Enabled Efficient Data Sampling), a label- and compute-efficient learning strategy that uses vision foundation model embeddings to select the most informative and diverse unlabeled cases for expert annotation.” Longitudinal 3D Foundation Modeling for Neoadjuvant Breast Cancer Response Prediction… (2608.09991): “In this work, we present a longitudinal framework that combines a frozen 3D foundation encoder (Pillar-0) with our Temporal Dynamics Network (TDN) to predict treatment response from serial Dynamic Contrast-Enhanced (DCE) MRI acquired across four clinical…”",
+      "paper_ids": [
+        "2608.11076",
+        "2608.09991",
+        "2608.10429",
+        "2608.10649",
+        "2608.10002",
+        "2608.10001"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Gaussian Splatting and multi-view geometric",
+      "summary": "43 papers. Distinctive terms: Gaussian Splatting, multi-view geometric, latent representation, joint optimization, restoration. Closest to the center of the group: Visual Geometry Foundation-Aware Gaussians for Single-Frame Surround-View Driving… (2608.10682): “We argue that leveraging pretrained visual geometry priors strengthens upstream representations and alleviates the geometric ambiguity in sparse surround views.” Compact Feed-Forward 3D Gaussians via Saliency-Guided Primitive Merging (2608.10712): “We present a structure-aware merging pipeline that takes per-pixel primitives from any feed-forward method and consolidates them into a compact, content-adaptive Gaussian set while largely retaining visual quality at just \\frac{1}{20}^th of the Gaussians of a…”",
+      "paper_ids": [
+        "2608.10682",
+        "2608.10712",
+        "2608.10602",
+        "2608.10345",
+        "2608.10411",
+        "2608.10680"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Vision-language models and video understanding",
+      "summary": "40 papers. Distinctive terms: vision-language models, video understanding, VLMs, multimodal, scene understanding. Closest to the center of the group: When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs (2608.10489): “In this paper, we revisit VLM inference and present a new efficient guidance scheme that complements similarity-based guidance.” Where To Look? : Causal Tracing of Vision Encoders in VLM (2608.10758): “In this work, we investigate this question through causal tracing, and we observe that highly causal vision tokens often lie outside the target region.”",
+      "paper_ids": [
+        "2608.10489",
+        "2608.10758",
+        "2608.11167",
+        "2608.10864",
+        "2608.10908",
+        "2608.10835"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Reinforcement learning and agentic systems",
+      "summary": "44 papers. Distinctive terms: reinforcement learning, agentic systems, environment, AI agents, policy optimization. Closest to the center of the group: Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design (2608.10299): “To organize existing papers, we propose a progressive three-stage taxonomy that traces how the system gradually sheds human-engineered constraints.” Evo-Bench: Can Language Models Improve Agent Harness? (2608.09096): “To address these challenges, we introduce Evo-Bench, the first benchmark designed to evaluate models' intrinsic harness-evolving capabilities across Search, Office, and General agent domains.”",
+      "paper_ids": [
+        "2608.10299",
+        "2608.09096",
+        "2608.10357",
+        "2608.10090",
+        "2608.10499",
+        "2608.10333"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Role and interviews",
+      "summary": "32 papers. Distinctive terms: role, interviews, social, persona, political. Closest to the center of the group: When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews (2608.10412): “We report an empirical study of what actually happens when the interviewer is an off-the-shelf real-time multimodal LLM (MLLM).” Role of Personality in Conversational Information Seeking (2608.11164): “We examine personality as a controllable variable in conversational information seeking and study its effects on user behaviour and interaction quality.”",
+      "paper_ids": [
+        "2608.10412",
+        "2608.11164",
+        "2608.10503",
+        "2608.10672",
+        "2608.10329",
+        "2608.10186"
+      ],
+      "size": 32
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.10773",
+      "title": "The GenAI Catch-22: Use of Generative Artificial Intelligence in Norwegian Newsrooms During the 2025 Parliamentary Election",
+      "plain_english": "We explore these risks through a case study of GenAI in Norwegian Newsrooms during the 2025 parliamentary election campaign. We show how newsroom managers shared sociotechnical imaginaries resulting in unrealistically optimistic beliefs about the capabilities of the technology and the pace of development, leading to plans for audience-facing GenAI services collapsing and giving way to more mundane uses of GenAI tools…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 489 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.10194",
+      "title": "Context and Symmetry in Auditing: A Case Study of Skeleton Inference in Motion Capture",
+      "plain_english": "We argue that this is best done through a contextual audit, which we introduce as a method for auditing measurements within the context of the practices that produce them. We show how contextual auditing enables the interrogation of assumptions implicit in the audit process and allows auditors to be explicit about what serves as ground truth, which we define as verifiable measurements about the real world against which systems are evaluated.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 489 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.11047",
+      "title": "V-FiLLM: Verified Financial LLM Reasoning Benchmark",
+      "plain_english": "We introduce V-FiLLM, a framework that generates financial reasoning benchmarks from executable computation trees grounded in real tables, yielding items whose answers are correct by construction. We further show that lightweight LoRA fine-tuning on verified chain-of-thought traces improves accuracy from 81.1% to 85.6% on held-out problems and outperforms the base model by 5% points on FinQA (Chen et al., 2022a), s), suggesting that targeted, low-cost adaptation is a promising direction for…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 489 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.10037",
+      "title": "DOCSCHISEL: Adaptive Tool Documentation Optimization Framework for LLM Agents",
+      "plain_english": "To bridge this gap, we conduct a large-scale empirical study on tool documentation for LLM agents. Experimental results show that DocsChisel improves the task success rate of LLM agents by 95.89% over the original tool documentation and by 75.15%, on average, over existing baselines, while incurring limited optimization time and token overhead",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 489 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.10329",
+      "title": "Who Gets Heeded? An Obligation-Level Audit of Responsiveness in EPA Rulemaking",
+      "plain_english": "We introduce obligation-level responsiveness auditing, an auditable, AI-assisted framework for measuring whether public-comment engagement co-occurs with changes to specific regulatory obligations. A blind human audit of the outcome labels behind this finding preserves it under corrected labels and reveals that text-similarity methods are insufficient for distinguishing editorial from substantive regulatory change.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 489 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.10600",
+      "title": "BooST: Bridging Semantics and Motions for Efficient Skill Transfer",
+      "plain_english": "To address these challenges, we introduce BooST, a two-stage framework that explicitly bridges semantics and motions to satisfy all three desiderata. Extensive experiments across simulation and real-robot settings demonstrate that BooST achieves superior few-shot adaptation, cross-domain skill transfer, and robustness to dynamic visual distractors, while maintaining a lightweight yet expressive design suitable for real-world deployment.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 489 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.09988",
+      "title": "OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents",
+      "plain_english": "We present OpenPM, an auditable point-in-time evaluation framework for LLM portfolio-management agents.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 489 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.10268",
+      "title": "Toward Human Rights Benchmarking for LLMs: A Pilot Methodology",
+      "plain_english": "To this end, we report our efforts to develop a robust and scalable methodology for creating HumRightsBench: the first expert-validated, scenario-based benchmark for evaluating reasoning grounded in the obligation structure of international human rights law. Ultimately, we find that model accuracy scores range considerably across legal reasoning tasks (overall model performance ranges from 0.339 to 0.577, task min-max ranges from 0.025 to 0.774), which strongly implies that HumRightsBench is a capable instrument for advancing this emerging subfield of…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 489 papers that day for AI policy.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.10475",
+      "one_liner": "Using this framework, we develop metrics and baselines for quantifying rational and cooperative play."
+    },
+    {
+      "arxiv_id": "2608.10858",
+      "one_liner": "Rather than detecting machine involvement afterwards, we specify an auditability discipline built at production time: git sealing with an anchor lineage, hash-bound provenance, red-line gates that refuse non-compliant artifacts and log…"
+    },
+    {
+      "arxiv_id": "2608.10248",
+      "one_liner": "Aim: This study investigates the indicators practitioners recognize as signaling potential sources of fairness debt in AI-based software projects."
+    },
+    {
+      "arxiv_id": "2608.10545",
+      "one_liner": "However, simultaneous handovers saturate the backhaul, preventing full cache delivery within the mobility-imposed transfer window."
+    },
+    {
+      "arxiv_id": "2608.10506",
+      "one_liner": "We present a workload characterization study of 13 419 CNN configurations on two GPU platforms (RTX 5090 and RTX 3080) under GPU telemetry, revealing that energy, latency, and memory exhibit fundamentally distinct scaling behaviors: energy…"
+    },
+    {
+      "arxiv_id": "2608.10139",
+      "one_liner": "In this vision paper, we propose a novel architectural paradigm for accelerated AI query execution via a unified compiled execution strategy."
+    },
+    {
+      "arxiv_id": "2608.10636",
+      "one_liner": "We present DistilVDR, a 524M end-to-end VDR system distilled bilaterally from a single 8B vision-language teacher under a pointwise cosine alignment loss."
+    },
+    {
+      "arxiv_id": "2608.10416",
+      "one_liner": "We present a theoretical foundation for inverse-distance attention, from its Euclidean prototype (Resolver) to its non-Euclidean realization (Riemann GeoResolver)."
+    }
+  ],
+  "paper_index": {
+    "2608.10037": {
+      "title": "DOCSCHISEL: Adaptive Tool Documentation Optimization Framework for LLM Agents",
+      "authors": [
+        "You Lu",
+        "Kun Zhang",
+        "Bihuan Chen",
+        "Xin Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10037",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.10268": {
+      "title": "Toward Human Rights Benchmarking for LLMs: A Pilot Methodology",
+      "authors": [
+        "Savannah Thais",
+        "Wm. Matthew Kennedy",
+        "Abhigyan Acherjee",
+        "Matilda Wysocki",
+        "Malcolm Langford",
+        "Caitlin Kraft Buchman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10268",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.10333": {
+      "title": "MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale",
+      "authors": [
+        "Yuhang Yao",
+        "Zeyu Wang",
+        "Wanyi Chen",
+        "Tongyun Yang",
+        "Yuhang Han",
+        "Jie Xiao",
+        "Chengke Bao",
+        "Tianyi Zhao",
+        "Lynn Ai",
+        "Eric Yang",
+        "Tianyu Shi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10333",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.10357": {
+      "title": "Efficient Reinforcement Learning for Long-Horizon Tool-Use Agentic Tasks",
+      "authors": [
+        "Zelei Cheng",
+        "Amritansh Mishra",
+        "Sambit Sahu",
+        "William Campbell"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10357",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.10416": {
+      "title": "Riemann GeoResolver: A Non-Euclidean Attention Framework from Euclidean Resolver to Hyperbolic-Spherical Geometry",
+      "authors": [
+        "Liangchen Ge"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10416",
+      "categories": [
+        "cs.DS",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.10499": {
+      "title": "Exploration-Driven Personalized Federated Reinforcement Learning via Intrinsic Motivation",
+      "authors": [
+        "Md Rafid Islam",
+        "Rafsan Jany",
+        "Zahid Hasan",
+        "Ratun Rahman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10499",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.10506": {
+      "title": "CARB: A Characterization-Guided Framework for CNN Inference Cost Prediction and Deployment Screening",
+      "authors": [
+        "Linh Nguyen",
+        "Zhixin Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10506",
+      "categories": [
+        "cs.AR",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2608.10600": {
+      "title": "BooST: Bridging Semantics and Motions for Efficient Skill Transfer",
+      "authors": [
+        "Jusuk Lee",
+        "Daesol Cho",
+        "Jonghun Shin",
+        "Seungyeon Yoo",
+        "Jonghae Park",
+        "Taekbeom Lee",
+        "H. Jin Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10600",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.10835": {
+      "title": "UniProbe: A Learnable Token-Level Hallucination Detector for Large VLMs using Multi-Structural Internal Representations",
+      "authors": [
+        "Dvir Samuel",
+        "Guy Bar-Shalom",
+        "Fabrizio Frasca",
+        "Ethan Fetaya",
+        "Yftah Ziser",
+        "Gal Chechik",
+        "Haggai Maron"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10835",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.11167": {
+      "title": "MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-Level Alignment",
+      "authors": [
+        "Changhao Xiang",
+        "Shangyu Xing",
+        "Zhen Wu",
+        "Jianbing Zhang",
+        "Xinyu Dai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11167",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.11047": {
+      "title": "V-FiLLM: Verified Financial LLM Reasoning Benchmark",
+      "authors": [
+        "Alicia Larsen",
+        "Victoire Laurent",
+        "Aulia Kharis Rakhmasari",
+        "Lara Turgut",
+        "Nino Antulov-Fantulin"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11047",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "cs.LG"
+      ]
+    },
+    "2608.09096": {
+      "title": "Evo-Bench: Can Language Models Improve Agent Harness?",
+      "authors": [
+        "Lisheng Huang",
+        "Chen Yang",
+        "Hao Zhou",
+        "Huatong Song",
+        "Zongchao Chen",
+        "Ran Le",
+        "Yang Song",
+        "Wayne Xin Zhao",
+        "Tao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09096",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.09988": {
+      "title": "OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents",
+      "authors": [
+        "Xinying Cai",
+        "Minghao Guo",
+        "Jiahe Liu",
+        "Jiaojiao Han",
+        "Bangwei Guo",
+        "Yitao Long",
+        "Yuxuan Chen",
+        "Bohan Wu",
+        "Dimitris N. Metaxas",
+        "Raymond Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09988",
+      "categories": [
+        "cs.CE",
+        "cs.CL"
+      ]
+    },
+    "2608.10299": {
+      "title": "Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design",
+      "authors": [
+        "Qing Zong",
+        "Jiayu Liu",
+        "Junhao Shen",
+        "Zecong Tang",
+        "Linsi Wu",
+        "Yuxuan Liu",
+        "Rui Wang",
+        "Zhaowei Wang",
+        "Weiqi Wang",
+        "Cheng Qian",
+        "Xiusi Chen",
+        "Yangqiu Song"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10299",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.10672": {
+      "title": "Longitudinal Evidence That General-Purpose Chatbots Actively Foster Relational Engagement",
+      "authors": [
+        "Lisa Mühl",
+        "Jessica M. Szczuka"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10672",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.10908": {
+      "title": "Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences",
+      "authors": [
+        "Martina Ianaro",
+        "Guilherme Fernandes",
+        "Maurizio Gabbrielli",
+        "Joao Magalhaes"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10908",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2608.10636": {
+      "title": "DistilVDR: A Compact End-to-End Visual Document Retriever via Dual-Student Distillation",
+      "authors": [
+        "Zhuchenyang Liu",
+        "Ziyi Wang",
+        "Yao Zhang",
+        "Yu Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10636",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    "2608.09991": {
+      "title": "Longitudinal 3D Foundation Modeling for Neoadjuvant Breast Cancer Response Prediction from Serial DCE-MRI",
+      "authors": [
+        "Fidel Omar Tito Cruz",
+        "Neda Ghafouri",
+        "Zengyan Wang",
+        "Pegah Khosravi",
+        "Yu Tian",
+        "Chen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.09991",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2608.10001": {
+      "title": "Implicit representations are dead. Long live explicit primitives!",
+      "authors": [
+        "Nil Stolt-Ansó",
+        "Maik Dannecker",
+        "Wenqi Huang",
+        "Andras Jakab",
+        "Daniel Rueckert"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10001",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2608.10002": {
+      "title": "LoRCA: LoRA Cycle Adaptation for Histology to HiP-CT Translation with DINOv3",
+      "authors": [
+        "Yang Zhou",
+        "Edoardo Occhipinti",
+        "Banboye Kidzeru Elvis",
+        "Jishizhan Chen",
+        "Stathis Megas",
+        "Joseph Brunet",
+        "Joanna Purzycka",
+        "Theresa Urban",
+        "Hector Dejea",
+        "Sarah Amalia Teichmann",
+        "Menna R Clatworthy",
+        "Paul Tafforeau",
+        "Peter D Lee",
+        "Claire L Walsh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10002",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2608.10345": {
+      "title": "CasDeblurGS: Cascaded 2D-to-3D Multi-View Consistency for 3D Gaussian Splatting from Two Blurry Images",
+      "authors": [
+        "Haeyun Choi",
+        "Minhyuk Jang",
+        "I-Gil Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10345",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10429": {
+      "title": "Lesion-Aware Adaptive Fourier Neural Operator for CT-to-PSMA PET Synthesis in Prostate Cancer",
+      "authors": [
+        "Rashmi Bhaskara",
+        "Waleed M. Almutairi",
+        "Matthew Gopaulchan",
+        "Maram Musaad Alqurashi",
+        "Francis Asamoah",
+        "Alex Ocana",
+        "Clinton D. Bahler",
+        "Oluwaseyi M. Oderinde"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10429",
+      "categories": [
+        "cs.CV",
+        "physics.med-ph"
+      ]
+    },
+    "2608.10489": {
+      "title": "When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs",
+      "authors": [
+        "Congyang Ou",
+        "Ruike Song",
+        "Yang Zhou",
+        "Libo Sun",
+        "Haokui Zhang",
+        "Zhenbo Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10489",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10602": {
+      "title": "Gaussian Sculpting: End-to-End Controllable Surface Reconstruction via Field Optimization",
+      "authors": [
+        "Ke Jiaxin",
+        "Juncheng Liu",
+        "Yi Wang",
+        "Zhouhui Lian",
+        "Bin Liu",
+        "Shengfa Wang",
+        "Xiangjia He"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10602",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2608.10649": {
+      "title": "PolypVision: A Three-Stage Hierarchical Deep Learning Framework for Classification and Segmentation of Colorectal Polyps",
+      "authors": [
+        "Hamidreza Bolhasani",
+        "Hamidreza Rastad",
+        "Amir Mohammad Akbari",
+        "Mohammad Tashakoripour",
+        "Parnian Asadollahi",
+        "Ata Khodami",
+        "Mojgan Forootan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10649",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10682": {
+      "title": "Visual Geometry Foundation-Aware Gaussians for Single-Frame Surround-View Driving Reconstruction",
+      "authors": [
+        "Junhong Lin",
+        "Jinlong Wang",
+        "Xianda Guo",
+        "Yanlun Peng",
+        "Wei Zheng",
+        "Guoqing Liu",
+        "Hanli Wang",
+        "Tiesong Zhao",
+        "Wei Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10682",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10758": {
+      "title": "Where To Look? : Causal Tracing of Vision Encoders in VLM",
+      "authors": [
+        "Naren Kumar S",
+        "Tirth Bhatt",
+        "Mayank Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10758",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.11076": {
+      "title": "Foundation Model-Enabled Efficient Data Sampling (FEEDS): A label-efficient training strategy for pan-cancer, multi-tracer PET/CT datasets",
+      "authors": [
+        "Biratal Raj Wagle",
+        "Bashirul Azam Biswas",
+        "Grant Chau",
+        "Matthew E. Maeder",
+        "Muhammad Azeem Arshad",
+        "Michael S. Leapman",
+        "James B. Yu",
+        "Indrani Bhattacharya"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11076",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10545": {
+      "title": "ImpactHO: Importance-Aware KV Cache Transfer for Multi-User Edge LLM Handover",
+      "authors": [
+        "Minwoo Kim",
+        "Soochang Song",
+        "Namyoon Lee",
+        "Bang Chul Jung",
+        "Yongjune Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10545",
+      "categories": [
+        "cs.NI",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2608.10139": {
+      "title": "AI Query Compilation for Unified and Optimized Execution",
+      "authors": [
+        "Yeounoh Chung",
+        "Helena Caminal",
+        "Fatma Ozcan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10139",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.10248": {
+      "title": "Bias Smells in AI Software Development: Recognizing Potential Sources of Fairness Debt",
+      "authors": [
+        "Ronnie de Souza Santos",
+        "Cleyton Magalhaes",
+        "Rodrigo Spinola"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10248",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.11164": {
+      "title": "Role of Personality in Conversational Information Seeking",
+      "authors": [
+        "Abdisalam Abukar",
+        "Junchen Fu",
+        "Chengli Zhai",
+        "Joemon M. Jose"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11164",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.10186": {
+      "title": "The Deliberative Deficit: An Empirical Critique of LLMs in Democratic Discourse",
+      "authors": [
+        "Maurice Flechtner"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10186",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.10194": {
+      "title": "Context and Symmetry in Auditing: A Case Study of Skeleton Inference in Motion Capture",
+      "authors": [
+        "Emma Harvey",
+        "Emanuel Moss",
+        "Hauke Sandhaus",
+        "Abigail Z. Jacobs",
+        "Mona Sloane"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10194",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.10412": {
+      "title": "When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews",
+      "authors": [
+        "He Zhang",
+        "Kambinachi Chukwuma",
+        "ChanMin Kim",
+        "John M. Carroll"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10412",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2608.10773": {
+      "title": "The GenAI Catch-22: Use of Generative Artificial Intelligence in Norwegian Newsrooms During the 2025 Parliamentary Election",
+      "authors": [
+        "Mari Reisjå",
+        "Anders Sundnes Løvlie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10773",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.10858": {
+      "title": "Auditable AI-Assisted Research Writing: An Engineering Discipline with Pre-Registered Process Observation",
+      "authors": [
+        "Yang Zhou",
+        "Chengqun Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10858",
+      "categories": [
+        "cs.DL",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.10411": {
+      "title": "A second-order theory of texture for depth from focus",
+      "authors": [
+        "Sreekar Ranganathan",
+        "Ioannis Gkioulekas"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10411",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10503": {
+      "title": "Every Token Counts: Exact Likert-Scale Distributions for Measuring LLM Attitudes and Biases",
+      "authors": [
+        "Davood Wadi",
+        "Mohsen Ghodrat",
+        "Matthew Philp"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10503",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.10712": {
+      "title": "Compact Feed-Forward 3D Gaussians via Saliency-Guided Primitive Merging",
+      "authors": [
+        "Tim-Felix Faasch",
+        "Jochen Kall",
+        "Cyrill Stachniss"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10712",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10475": {
+      "title": "Evaluating Rational Contracting in Natural Language",
+      "authors": [
+        "Bhavyesh Sajja",
+        "Max Kleiman-Weiner",
+        "Roger Zimmermann",
+        "Tan Zhi-Xuan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10475",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.GT"
+      ]
+    },
+    "2608.10329": {
+      "title": "Who Gets Heeded? An Obligation-Level Audit of Responsiveness in EPA Rulemaking",
+      "authors": [
+        "Jianing Fan",
+        "Yue Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10329",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2608.10864": {
+      "title": "Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models",
+      "authors": [
+        "Kiet T. Nguyen",
+        "Hanbo Shim",
+        "Jinwoo Kim",
+        "Seunghoon Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10864",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.10090": {
+      "title": "CHORUS: Coverage-Guided Agentic RL and Policy Consolidation for Testbench Stimulus Generation",
+      "authors": [
+        "Hejia Zhang",
+        "Sheng Lu",
+        "Zhijing Wu",
+        "Yitong Ma",
+        "Zhongming Yu",
+        "Wentao Ni",
+        "Chia-Tung Ho",
+        "Jishen Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10090",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.10680": {
+      "title": "Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration",
+      "authors": [
+        "Qi Ming",
+        "Yuyang Wang",
+        "Mingjing Zhao",
+        "Yifan Xiao",
+        "Zhixin Guo",
+        "Zhiqiang Zhou",
+        "Peng Sun",
+        "Juan Fang",
+        "Fuqiang Yang",
+        "Xudong Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.10680",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

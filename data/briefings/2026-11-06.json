@@ -1,0 +1,841 @@
+{
+  "date": "2026-11-06",
+  "paper_count": 602,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "602 new papers, with concentrated work on Gaussian Splatting and camera poses",
+  "executive_overview": "602 papers were announced across 41 primary categories, led by cs.LG (140), cs.CV (110) and cs.RO (70). The other concentrated groups today are software engineering and Coding Agents and base station and integrated sensing. The closest match to the listed interests is “Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and camera poses",
+      "summary": "33 papers. Distinctive terms: Gaussian Splatting, camera poses, geometry, reconstruction, multi-view. Closest to the center of the group: AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification (2611.07709): “To address this, we introduce a spatially varying affine rectification model that corrects monocular disparity into consistent metric depth using regionally smooth, edge-aware fields.” Hierarchical Incremental Beta Splatting for Online Reconstruction (2611.08288): “We present Hierarchical Incremental Beta Splatting (HIBS), which brings beta kernels to incremental reconstruction.”",
+      "paper_ids": [
+        "2611.07709",
+        "2611.08288",
+        "2611.07902",
+        "2611.07049",
+        "2611.07573",
+        "2611.07873"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Software engineering and Coding Agents",
+      "summary": "40 papers. Distinctive terms: software engineering, Coding Agents, projects, check, rules. Closest to the center of the group: How Should Agents See Code? Rethinking Code Representations for Agentic Software… (2611.07286): “This paper investigates map-based code-representation workflows as a design variable in agentic software engineering, examining how different repository views change agents' retrieval behavior, task success, token use, and latency.” Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations (2611.08269): “We report a preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite.”",
+      "paper_ids": [
+        "2611.07286",
+        "2611.08269",
+        "2611.07307",
+        "2611.07483",
+        "2611.06946",
+        "2611.07297"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Base station and integrated sensing",
+      "summary": "29 papers. Distinctive terms: base station, integrated sensing, communication, power, signal-to-interference-plus-noise ratio. Closest to the center of the group: Uplink Enhancement for Low-Altitude UAVs via Active RISs Under Existing Cellular… (2611.07724): “Unlike existing studies with complicated active RIS optimizations, we conduct a detailed noise analysis to simplify the transmission design.” Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active… (2611.08331): “We build a multiport scattering model of a shared-aperture dipole array directly from method-of-moments simulations and use it to formulate a Cramer-Rao bound minimizing ISAC beamformer with multiuser SINR constraints, per-port active reflection constraints…”",
+      "paper_ids": [
+        "2611.07724",
+        "2611.08331",
+        "2611.07911",
+        "2611.07577",
+        "2611.07906",
+        "2611.07803"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Frontier models and AI systems",
+      "summary": "44 papers. Distinctive terms: frontier models, AI systems, LLM agents, harnesses, vulnerabilities. Closest to the center of the group: Trilemma: How Agents choose between Honesty, Confidentiality, and Task Completion (2611.08312): “We study deception and leakage of private information together in a simulated company Slack workspace.” Don't Prompt Your Agents. Equip Them: Skillware as a Modular Standard for Sovereign… (2611.07652): “In this work, we present Skillware, an open architectural framework and capability registry that formally separates what an agent wants to do from how that task is executed.”",
+      "paper_ids": [
+        "2611.08312",
+        "2611.07652",
+        "2611.08170",
+        "2611.07051",
+        "2611.07247",
+        "2611.07238"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Reinforcement learning and Markov Decision",
+      "summary": "36 papers. Distinctive terms: reinforcement learning, Markov Decision, RL, guarantees, value function. Closest to the center of the group: Finite-Time Convergence and Regret Guarantees for Neural Reinforcement Learning in POMDPs (2611.07069): “Our main contributions are threefold: i) We first establish a new finite-state MDP point-wise approximation error bound, which lays the foundation for our RL algorithm design and analysis in POMDPs; ii) By applying Temporal-Difference (TD) learning to…” Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and… (2611.07773): “We study learning in zero-sum games with delayed feedback.”",
+      "paper_ids": [
+        "2611.07069",
+        "2611.07773",
+        "2611.07078",
+        "2611.07589",
+        "2611.07561",
+        "2611.08240"
+      ],
+      "size": 36
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.08134",
+      "title": "Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure",
+      "plain_english": "This paper examines how infrastructure arrangements distribute that authority, and so shape who can evaluate AI systems independently.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 602 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.07579",
+      "title": "Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases",
+      "plain_english": "In the spirit of approximate query processing, we present PQR-Search, a k-ANN operator that guarantees \\Pr[Recall(q) < τ] \\le δ for every query and, for τ< 1, \\mathbb E[Recall(q)] \\ge τ. PQR-Search was 26× faster than FAISS exhaustive search in batch, faster than IVF with n_{\\rm probe} chosen afterwards to meet the target on every test query, and 27-76× faster than PUFFINN, which also guarantees per-query recall.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 602 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.08306",
+      "title": "GINGER: Spicing Up Graph-Based Vector Search",
+      "plain_english": "We present Ginger, a state-of-the-art open-source C++ library for graph-based approximate nearest neighbor search (ANNS). This lead grows to 2.9× over compact libraries on high-dimensional embeddings.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 602 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.07464",
+      "title": "FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance",
+      "plain_english": "We introduce FINCOSMOS, an open-world evaluation paradigm for agents doing financial work. Human experts attribute 88.33% of failures to the agents.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 602 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.06961",
+      "title": "Operationalizing Responsible AI in MLOps and ML Production: A Systematic Literature Review",
+      "plain_english": "This paper reports a systematic literature review of studies that operationalize Responsible AI in ML production.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 602 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.07953",
+      "title": "A Behavioural Framework for Predicting and Understanding Loss of Control in Frontier Artificial Intelligence Systems",
+      "plain_english": "We introduce a behavioural framework that decomposes loss-of-control risk into three factors: misaligned motive, harm-enabling capability, and monitoring evasion.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 602 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.08173",
+      "title": "Regret Bounds for Profit Maximization in Bilateral Trade: Learning the Best Posted-Price Mechanism",
+      "plain_english": "We study this problem from the perspective of a profit-maximizing broker in a regret minimization framework. At the end of each interaction, the learner only observes whether the trade occurred, and its goal is to achieve sublinear regret relative to the best fixed pair of prices in hindsight.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 602 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.08014",
+      "title": "Probabilistic Relevance Decisions for Semantic Retrieval",
+      "plain_english": "We compare dense-only BGE-M3 with TypeSafe Jev Noul and OpenAI Decisions Predicate scores on the official BEIR SciFact test benchmark. OpenAI returns many exact-zero scores, and secondary exact-tie randomization reveals ranking sensitivity without replacing deterministic primary results.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 602 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.07831",
+      "one_liner": "Drawing on the law of England and Wales and the United States, we examine the relevant law alongside the technical research needed to operationalize it."
+    },
+    {
+      "arxiv_id": "2611.07984",
+      "one_liner": "Drawing on social theory, social epistemology, and the philosophy of language, this article develops a sociotechnical account of that re-entry."
+    },
+    {
+      "arxiv_id": "2611.07140",
+      "one_liner": "Building on HIP-LLM, a hierarchical imprecise-probability assessment of single LLMs, we propose a framework combining it with a Bayesian network of the system's failure logic for multi-agent systems."
+    },
+    {
+      "arxiv_id": "2611.08399",
+      "one_liner": "We develop a phase analysis that quantifies how strongly mapping topology affects system performance across hardware configurations and how mapping optimization translates into latency gains."
+    },
+    {
+      "arxiv_id": "2611.08052",
+      "one_liner": "To understand the transformative potential of these platforms, this article asks two questions."
+    },
+    {
+      "arxiv_id": "2611.06989",
+      "one_liner": "We formalize this grain mismatch, derive seven requirements, and propose the Two-Ledger Model: a settlement ledger of FOCUS-conformant billing data joined to an attribution ledger of invocation-grain usage records built on OpenTelemetry…"
+    },
+    {
+      "arxiv_id": "2611.08156",
+      "one_liner": "While recent world-action models mostly scale the video backbone and its data, we argue that the choice of latent space is just as critical, and that the policy should be trained natively in that space."
+    },
+    {
+      "arxiv_id": "2611.07282",
+      "one_liner": "We study whether generative augmentation can improve the representation and classification of CVaR-labeled rare financial windows while retaining the complementary structure exposed by different financial representations."
+    }
+  ],
+  "paper_index": {
+    "2611.07069": {
+      "title": "Finite-Time Convergence and Regret Guarantees for Neural Reinforcement Learning in POMDPs",
+      "authors": [
+        "Jingjuan Huang",
+        "Zhiyao Zhang",
+        "Alvaro Velasquez",
+        "Nathaniel D. Bastian",
+        "Jia Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07069",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.07078": {
+      "title": "Optimistic Hedge in General-Sum Games: Fundamental Limits and Regret Bounds via Temporal Approximation",
+      "authors": [
+        "Yuval Dagan",
+        "Nadav Eisen",
+        "Liad Erez",
+        "Tomer Koren"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07078",
+      "categories": [
+        "cs.LG",
+        "cs.GT"
+      ]
+    },
+    "2611.07247": {
+      "title": "Goal Revelation as a Bridge Between Information-Theoretic Empowerment and Capability-Based Human Power",
+      "authors": [
+        "Jaime Ruiz-Serra",
+        "Tomáš Gavenčiak",
+        "Jobst Heitzig"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07247",
+      "categories": [
+        "cs.AI",
+        "cs.IT",
+        "cs.LG",
+        "math.IT"
+      ]
+    },
+    "2611.07282": {
+      "title": "Scenario Augmentation for Rare Financial Events via Multimodal Latent Diffusion",
+      "authors": [
+        "Mahdi Arab Loodaricheh",
+        "Anita Raja",
+        "Indranil SenGupta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07282",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.07561": {
+      "title": "Provable Zeroth-Order Safe Exploration for Reinforcement Learning from Human Feedback",
+      "authors": [
+        "Weiqin Chen",
+        "Xinmeng Huang",
+        "Dongsheng Ding",
+        "Santiago Paternain"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07561",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.07589": {
+      "title": "Learning and Steering in Incomplete-Information Games",
+      "authors": [
+        "Asrın Efe Yorulmaz",
+        "Tamer Başar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07589",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY",
+        "math.OC"
+      ]
+    },
+    "2611.07773": {
+      "title": "Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents",
+      "authors": [
+        "Emmanuel Esposito",
+        "Andrew Jacobsen",
+        "Hao Qiu",
+        "Alexander Ryabchenko",
+        "Mengxiao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07773",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2611.07953": {
+      "title": "A Behavioural Framework for Predicting and Understanding Loss of Control in Frontier Artificial Intelligence Systems",
+      "authors": [
+        "Yao Huang",
+        "Yichi Zhang",
+        "Yifan Wang",
+        "Yitong Sun",
+        "Haoyu Dong",
+        "Jifan Ma",
+        "Jinzhe Tu",
+        "Xiaojian Li",
+        "Sören Mindermann",
+        "Wei Xu",
+        "Yinpeng Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07953",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.08173": {
+      "title": "Regret Bounds for Profit Maximization in Bilateral Trade: Learning the Best Posted-Price Mechanism",
+      "authors": [
+        "Johannes Brüstle",
+        "Simone Di Gregorio",
+        "Federico Fusco",
+        "Stefano Leonardi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08173",
+      "categories": [
+        "cs.GT",
+        "cs.DS",
+        "cs.LG"
+      ]
+    },
+    "2611.08240": {
+      "title": "FewStepRL: Fine-tuning Few-step Diffusion Models with Reinforcement Learning",
+      "authors": [
+        "Haitao Lin",
+        "Minsi Ren",
+        "Yang Li",
+        "Xingtong Ge",
+        "Zheyuan Hu",
+        "Peiyan Hu",
+        "Tailin Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08240",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2611.07238": {
+      "title": "How Do AI Agents Waste Your Money?",
+      "authors": [
+        "Huimin Zeng",
+        "Yuxuan Lu",
+        "Jesse Cai",
+        "Eric Hanchen Jiang",
+        "Di Wu",
+        "Po-Nien Kung",
+        "Wenbo Hu",
+        "Ziyi Wang",
+        "Dakuo Wang",
+        "Jiaxin Pei",
+        "Kai-Wei Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07238",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.07464": {
+      "title": "FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance",
+      "authors": [
+        "Yupeng Cao",
+        "Xueqing Peng",
+        "Lingfei Qian",
+        "Haohang Li",
+        "Yangyang Yu",
+        "Anke Xu",
+        "Wenbo Cao",
+        "Yan Wang",
+        "Yuechen Jiang",
+        "Yuyan Wang",
+        "Zhuohan Xie",
+        "Yankai Chen",
+        "Zehan Li",
+        "Jimin Huang",
+        "Xue Liu",
+        "Jian-Yun Nie",
+        "Sophia Ananiadou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07464",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.CP"
+      ]
+    },
+    "2611.07049": {
+      "title": "Gaussians Can Subtract: Neural Dissolve Fields for Hybrid Scene Rendering",
+      "authors": [
+        "Yiyan Wang",
+        "Haohan Liu",
+        "Tetsuo Shibuya"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07049",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.07709": {
+      "title": "AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification",
+      "authors": [
+        "Tze Ho Elden Tse",
+        "Jizong Peng",
+        "Richard Chen",
+        "Angela Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07709",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.07873": {
+      "title": "PVDepth: Panoramic Video Depth Estimation via Geometry-Aware Spatiotemporal Adaptation",
+      "authors": [
+        "Chuanxin Song",
+        "Peixi Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07873",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.07902": {
+      "title": "XM4D: 4D Reconstruction through Certifiable Geometric Optimization",
+      "authors": [
+        "Haoyu Han",
+        "Jack Benarroch Jedlicki",
+        "Jiahui Lei",
+        "Heng Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07902",
+      "categories": [
+        "cs.CV",
+        "cs.RO",
+        "math.OC"
+      ]
+    },
+    "2611.08288": {
+      "title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
+      "authors": [
+        "Linus Franke"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08288",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.08399": {
+      "title": "Scaling Up Analog CIM: A Simulation Framework for Topology-Aware Mapping",
+      "authors": [
+        "Yuxin Ren",
+        "Danella Zhao",
+        "Huanrui Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08399",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.06989": {
+      "title": "The Two-Ledger Model: Transaction-Grain Cost Accounting for Multi-Agent AI Systems Across Clouds, Models, and Systems of Record",
+      "authors": [
+        "Vivek Acharya"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06989",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    "2611.08306": {
+      "title": "GINGER: Spicing Up Graph-Based Vector Search",
+      "authors": [
+        "Daniel Salwasser",
+        "Lars Gottesbüren",
+        "Laxman Dhulipala",
+        "Jakub Łącki",
+        "Guy Blelloch",
+        "Rajesh Jayaram",
+        "Tobias Rubel",
+        "Kshiteej Sheth",
+        "Amir Zandieh",
+        "Vahab Mirrokni"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08306",
+      "categories": [
+        "cs.IR",
+        "cs.DC"
+      ]
+    },
+    "2611.08170": {
+      "title": "The Promise of Strategic Agentic Scambaiting",
+      "authors": [
+        "Abhishek Satyam",
+        "Hossein Siadati",
+        "Haadi Jafarian",
+        "Sima Jafarikhah",
+        "Juntao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08170",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.06946": {
+      "title": "Beyond the Agent Harness: Boundary Criteria for Software-Factory Orchestration - A Single-Operator Case Study",
+      "authors": [
+        "Lei Hua"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06946",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.06961": {
+      "title": "Operationalizing Responsible AI in MLOps and ML Production: A Systematic Literature Review",
+      "authors": [
+        "Hinduja Nirujan",
+        "Siddhartha Paudel",
+        "Gouri Ginde"
+      ],
+      "abs": "https://arxiv.org/abs/2611.06961",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.07286": {
+      "title": "How Should Agents See Code? Rethinking Code Representations for Agentic Software Engineering",
+      "authors": [
+        "Melika Sepidband",
+        "Jiho Shin",
+        "Song Wang",
+        "Hadi Hemmati"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07286",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.07297": {
+      "title": "Code, Commits, and Complexity in the GenAI Era: A Longitudinal Study of Team-Based Capstone Projects",
+      "authors": [
+        "Asma Shakil",
+        "Claus Brabrand",
+        "Paul Denny"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07297",
+      "categories": [
+        "cs.CY",
+        "cs.SE"
+      ]
+    },
+    "2611.07307": {
+      "title": "Take It From Here: Evaluating Coding Agents On Project Takeover",
+      "authors": [
+        "Dingxian Wang",
+        "Zhe Fu",
+        "Jiaqi Deng",
+        "Chao Yin",
+        "Ganesh Prabhu",
+        "Karthik Gomadam Rajagopal",
+        "Darwin Yi",
+        "Huan Huo",
+        "Guandong Xu",
+        "Xianzhi Wang",
+        "Andrew Rabinovich",
+        "Zhao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07307",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2611.07652": {
+      "title": "Don't Prompt Your Agents. Equip Them: Skillware as a Modular Standard for Sovereign, Auditable, and Deterministic Capability Execution for Logical Systems",
+      "authors": [
+        "Vladimiros Peilivanidis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07652",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.08014": {
+      "title": "Probabilistic Relevance Decisions for Semantic Retrieval",
+      "authors": [
+        "Bahadır Tatar",
+        "Cevat Şener"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08014",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.07140": {
+      "title": "More Agents, More Reliable? System-Level Reliability of Multi-Agent LLMs under Operational-Profile Uncertainty",
+      "authors": [
+        "Burkay Tunçtürk",
+        "Koorosh Aslansefat",
+        "Yiannis Papadopoulos",
+        "Bao Nguyen"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07140",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2611.07831": {
+      "title": "Operationalizing NCII and CSAM Law in the Age of AI: Open Problems",
+      "authors": [
+        "Kimberly Mai",
+        "Cate Heine",
+        "Vinith M. Suriyakumar",
+        "Ashia C. Wilson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07831",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.07984": {
+      "title": "Technohybridism: Recursive Semantic Normalization in AI-Mediated Societies",
+      "authors": [
+        "Charalampos M. Liapis",
+        "Epameinondas Panagopoulos"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07984",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2611.08052": {
+      "title": "The Moving Frontier: How the National Justice Project Is Using Digital Technology to Expand Access to Justice",
+      "authors": [
+        "George Newhouse AM",
+        "Trisha Ramesh",
+        "Tiara de Silva"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08052",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.08134": {
+      "title": "Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure",
+      "authors": [
+        "Sumaya Nur Adan",
+        "Joanna Wiaterek",
+        "Nourhan Abdelrhim",
+        "Sydney Reis",
+        "Robert F. Trager",
+        "Benjamin Rosman",
+        "Marina Jirotka"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08134",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.07577": {
+      "title": "When Does Inter-BS Interference Hurt Sensing in ISAC? An Exact Fisher Information Analysis under Finite-Alphabet Interference",
+      "authors": [
+        "Kawon Han",
+        "Kaitao Meng",
+        "Fan Liu",
+        "Christos Masouros"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07577",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.07724": {
+      "title": "Uplink Enhancement for Low-Altitude UAVs via Active RISs Under Existing Cellular Infrastructure",
+      "authors": [
+        "Weicong Chen",
+        "Chao-Kai Wen",
+        "Wankai Tang",
+        "Yiping Zuo",
+        "Xiao Li",
+        "Shi Jin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07724",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.07803": {
+      "title": "Reliable Bistatic Ranging With Unreliable Communication Payloads",
+      "authors": [
+        "Fangping Yu",
+        "Fan Liu",
+        "Yifeng Xiong",
+        "Jie Yang",
+        "Lei Xie",
+        "Shi Jin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07803",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.07906": {
+      "title": "Spatial Reuse in Multi-Cell Pinching-Antenna Systems",
+      "authors": [
+        "Zhenqiao Cheng",
+        "Chongjun Ouyang",
+        "Zhiguo Ding"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07906",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.07911": {
+      "title": "Angle Estimation for Initial Access in True-Time-Delay Systems: Communication and Sensing Tradeoff",
+      "authors": [
+        "Carl Collmann",
+        "Ahmad Nimr",
+        "Gerhard Fettweis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07911",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.08331": {
+      "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
+      "authors": [
+        "Stylianos D. Asimonis",
+        "Christos Tselios",
+        "Dimitrios Tyrovolas",
+        "Ilias Politis",
+        "George K. Karagiannidis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08331",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2611.07579": {
+      "title": "Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases",
+      "authors": [
+        "Woong-Kee Loh",
+        "Suan Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07579",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.07483": {
+      "title": "Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+      "authors": [
+        "Xiaobo Chen",
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Chu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07483",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.07573": {
+      "title": "Integrating Learned Priors through Prior-Space Reparameterization for Physically Based Inverse Rendering",
+      "authors": [
+        "Hun Hwangbo",
+        "Minjun Park",
+        "Yongsung Kim",
+        "Wooseok Song",
+        "Jungmin Ko",
+        "Junghyun Hwang",
+        "Sungroh Yoon"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07573",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.08156": {
+      "title": "La-JEPA: Compact Robot Policies with Latent World Modeling",
+      "authors": [
+        "Mateo Clémente",
+        "George Z. Xue",
+        "Amin Abyaneh",
+        "Liheng Ma",
+        "Rui Heng Yang",
+        "Tongtong Cao",
+        "Zhanguang Zhang",
+        "Yingxue Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08156",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.08312": {
+      "title": "Trilemma: How Agents choose between Honesty, Confidentiality, and Task Completion",
+      "authors": [
+        "Johannes Taraz",
+        "Abhinav Kumar",
+        "Sahar Abdelnabi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08312",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2611.08269": {
+      "title": "Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations",
+      "authors": [
+        "Xiaobo Chen",
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Chu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.08269",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2611.07051": {
+      "title": "Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release",
+      "authors": [
+        "Ruifeng Ren",
+        "Gun Ahn"
+      ],
+      "abs": "https://arxiv.org/abs/2611.07051",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    }
+  }
+}

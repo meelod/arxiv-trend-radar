@@ -1,0 +1,819 @@
+{
+  "date": "2026-11-04",
+  "paper_count": 665,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "665 new papers, with concentrated work on robotic manipulation and robot policies",
+  "executive_overview": "665 papers were announced across 51 primary categories, led by cs.LG (147), cs.CV (145) and cs.CL (61). The other concentrated groups today are LLM agents and AI systems and medical image and external validation. The closest match to the listed interests is “Palimpsestic Accountability in the US Federal AI Inventories”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and robot policies",
+      "summary": "34 papers. Distinctive terms: robotic manipulation, robot policies, scene, success, demonstrations. Closest to the center of the group: Coordinating Humanoid Loco-Manipulation through Action-Conditioned Latent Foresight (2611.04839): “We present action-conditioned latent foresight, a latent world-action model (WAM) that evaluates proposed command sequences before execution.” HiLo-WAM: Decoupling Long-Horizon Task Evolution and Local Dynamics in World Action Models (2611.05023): “We propose HiLo-WAM, which decouples long-horizon task evolution from local visual dynamics while jointly modeling their interaction with robot actions.”",
+      "paper_ids": [
+        "2611.04839",
+        "2611.05023",
+        "2610.39528",
+        "2611.04870",
+        "2611.05113",
+        "2611.05080"
+      ],
+      "size": 34
+    },
+    {
+      "name": "LLM agents and AI systems",
+      "summary": "43 papers. Distinctive terms: LLM agents, AI systems, safety, teams, act. Closest to the center of the group: Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent… (2611.04556): “In this work we investigate three such capabilities - persuasion, deception, and coercion - across five realistic evaluation environments and a variety of agents instantiated with frontier language models.” Can Benign Skills Induce Misaligned Behavior in LLM Agents? (2611.04299): “We study this risk, which we call skill-induced behavioral misalignment: adding benign skills may cause an agent to execute external actions that violate safety requirements.”",
+      "paper_ids": [
+        "2611.04556",
+        "2611.04299",
+        "2611.04456",
+        "2611.03946",
+        "2611.04783",
+        "2611.04321"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Medical image and external validation",
+      "summary": "36 papers. Distinctive terms: medical image, external validation, clinical, Dice, segmentation. Closest to the center of the group: Can saliency maps flag chest radiograph classifier errors at a new hospital? An external… (2611.05011): “We trained a convolutional network and a vision transformer on NIH ChestX-ray14 and evaluated 303,768 decisions per model at the training hospital and at two external sites, in the USA and Vietnam, with radiologist-consensus labels.” From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical… (2611.05192): “We analyse this across latent and pixel paradigms, model sizes (131M-952M) and two radiology datasets (RadImageNet, BraTS), and ask which aspects of transfer support generation.”",
+      "paper_ids": [
+        "2611.05011",
+        "2611.05192",
+        "2611.04257",
+        "2611.05231",
+        "2611.04219",
+        "2611.04405"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Pretrained language and question answering",
+      "summary": "47 papers. Distinctive terms: pretrained language, question answering, activation, values, parameters. Closest to the center of the group: Typological Feature Induction as a Benchmark for Inductive Metalinguistic Reasoning (2611.04421): “We introduce typological feature induction (TFI) which targets the former step.” Say Less, Mean Better: Training-Free Verbosity Control for Language Models (2611.04107): “We introduce MinimalLM, a training-free framework for reliable verbosity control that combines uncertainty-aware, length-dependent stop-token adjustment with structural completeness guardrails.”",
+      "paper_ids": [
+        "2611.04421",
+        "2611.04107",
+        "2611.04968",
+        "2611.03966",
+        "2611.05344",
+        "2611.03756"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Differential equations and convex optimization",
+      "summary": "48 papers. Distinctive terms: differential equations, convex optimization, dimension, dynamics, moment. Closest to the center of the group: Finite Spectral Depth Controls Gaussian Entrance Rank and Avoidance of the First… (2611.05022): “In this paper, we study continuous-time dynamics that applies a finite number of Newton-Schulz iterations to the normalized matrix gradient (Muon).” A Random Matrix Analysis of Symmetric Tensor Unfolding (2611.05137): “We study a fundamental problem in machine learning: partial recovery of a planted signal \\boldsymbol{v} \\in \\mathbb{S}^{n-1} from a spiked tensor $\\boldsymbol{\\mathsf{X}} = λ\\, \\boldsymbol{v}^{\\otimes p} + \\boldsymbol{\\mathsf{Z}}, where…”",
+      "paper_ids": [
+        "2611.05022",
+        "2611.05137",
+        "2611.04955",
+        "2611.03964",
+        "2611.03872",
+        "2611.05211"
+      ],
+      "size": 48
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.04153",
+      "title": "Palimpsestic Accountability in the US Federal AI Inventories",
+      "plain_english": "We linked entries across three releases of the US Federal AI Use Case Inventory (2023--2025), compared answers only where both releases required them, and analyzed governance accounts through a dual deductive-inductive approach, guided by the Algorithmic Decision-Making Adapted for the Public Sector (ADMAPS) framework.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 665 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.03927",
+      "title": "Modular and Efficient Approximate Nearest Neighbors Search with Vectorium and kANNolo",
+      "plain_english": "We present Vectorium and kANNolo, two open-source Rust libraries that split this design space into a data-management layer and an indexing layer. Since every combination is specialized at compile time, this modularity adds no run-time overhead, and the resulting indexes reach state-of-the-art performance: our Product Quantization matches Faiss in accuracy at competitive speed, our RaBitQ and HNSW match or outperform their reference…",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 665 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.03946",
+      "title": "We Ran a Research Sprint With AI. The AI Worked. The Research Didn't",
+      "plain_english": "We argue that how AI use is structured matters alongside access.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 665 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.05376",
+      "title": "From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence",
+      "plain_english": "As AI moves into the physical world, attention has settled on one kind of intelligent individual, the embodied robot; we argue that the era of Physical AI holds a second kind of equal importance, the person augmented by AI.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 665 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.04546",
+      "title": "Are LLM Assistants Regulatory Ready? Answers from regenold's 2026 EU AI Act Q&A Challenge",
+      "plain_english": "We introduce the EU AI Act Q&A Benchmark, an expert-curated benchmark of 110 open-ended questions about the EU AI Act (Regulation (EU) 2024/1689). These results show that specialist development alone does not guarantee better performance and highlight the critical importance of LLM assistant evaluation in regulatory affairs.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 665 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.04278",
+      "title": "Unmitigated? How are the world's largest companies responding to AI risks?",
+      "plain_english": "We investigated what outsiders can observe: whether companies publicly acknowledge AI risks. General-purpose AI developers acknowledged AI misalignment (15%) far less often than discrimination (85%).",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 665 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.04144",
+      "title": "HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference",
+      "plain_english": "In this paper, we propose HyPAIC, a PAIC architecture incorporating HBF to overcome these memory constraints. For small model inference, HyPAIC increases the maximum number of concurrent tasks sustaining at least 50 decode TPS per task by up to 4x, enhancing user experience and productivity.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 665 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.05275",
+      "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
+      "plain_english": "In this work, we present Route Anything, a unified framework for studying model and policy routing across general-purpose AI systems. More importantly, routing raises efficiency by 8.82x on average compared with the reference model.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 665 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.04979",
+      "one_liner": "We study this question through the minimum achievable evaluation loss (MAEL), defined as the lowest evaluation loss reached during training under fixed model-size and data-budget constraints."
+    },
+    {
+      "arxiv_id": "2611.04408",
+      "one_liner": "In this paper, we present a comprehensive predictive control plane framework, called Halley, that reads each resource's next state and acts before the failure occurs."
+    },
+    {
+      "arxiv_id": "2611.04206",
+      "one_liner": "We investigate this shift through a census of 4,790 research papers (three SE conferences; 2018--2026) and free-form responses from 244 SE researchers discussing the future of the SE research community (ICSE 2026 FoSE survey)."
+    },
+    {
+      "arxiv_id": "2611.03710",
+      "one_liner": "In this paper, we present te-comp, the first complete MLIR-based compiler that takes a standard model in .tflite or .safetensors format and emits all C source files needed for deployment: the inference engine (kernels, weight arrays…"
+    },
+    {
+      "arxiv_id": "2611.04794",
+      "one_liner": "Building on this insight, we present Bevy, an MoE inference system based on runahead inference for concurrent requests."
+    },
+    {
+      "arxiv_id": "2611.03985",
+      "one_liner": "We ask how much of that predictability survives a test that rules out look-ahead, memorization and selection."
+    },
+    {
+      "arxiv_id": "2611.04321",
+      "one_liner": "We formalize this as role drift, a turn-level breach of an agent's role contract."
+    },
+    {
+      "arxiv_id": "2611.03993",
+      "one_liner": "We ask when, and through which decision process, LLM assistants use founders' gender and ethnicity."
+    }
+  ],
+  "paper_index": {
+    "2611.03756": {
+      "title": "Language Models Can Benefit from Domain-Specific Inductive Biases",
+      "authors": [
+        "Damien Teney",
+        "Liangze Jiang",
+        "Zachary Shinnick",
+        "Hemanth Saratchandran",
+        "Simon Lucey"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03756",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.03872": {
+      "title": "Learning Almost Complex and Complex Structures",
+      "authors": [
+        "Edward Hirst",
+        "Tancredi Schettini Gherardini",
+        "Tomás S. R. Silva",
+        "Jakob Stein"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03872",
+      "categories": [
+        "math.CV",
+        "cs.LG"
+      ]
+    },
+    "2611.03946": {
+      "title": "We Ran a Research Sprint With AI. The AI Worked. The Research Didn't",
+      "authors": [
+        "Anush Sankaran",
+        "Arijit Banerjee"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03946",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.03964": {
+      "title": "Ermakov--Based embeddings as a parameter-free layer for physics-informed neural networks",
+      "authors": [
+        "Roberto Bernal-Jaquez",
+        "Roberto Romero Huerta",
+        "Alexander Schaum"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03964",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.03966": {
+      "title": "Stacking-Based Weighting for Large Language Bayes in M-Open Settings",
+      "authors": [
+        "Anant Bhide",
+        "Akarsh Gupta",
+        "Edmond Cunningham",
+        "Justin Domke"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03966",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.03985": {
+      "title": "Thinking Fast, Trading Late: System One Decision Models vs the Market",
+      "authors": [
+        "Amir Dehkordi",
+        "Alireza Kargarzadeh",
+        "Nariman Khaledian",
+        "Navid Parvini",
+        "Sid Ghatak",
+        "Arman Khaledian"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03985",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "q-fin.ST"
+      ]
+    },
+    "2611.04955": {
+      "title": "Deep Neural Operator Learning for stochastic heat equations and applications",
+      "authors": [
+        "Hengrong Du",
+        "Qi Feng",
+        "Weinan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04955",
+      "categories": [
+        "cs.LG",
+        "math.AP",
+        "math.PR"
+      ]
+    },
+    "2611.05011": {
+      "title": "Can saliency maps flag chest radiograph classifier errors at a new hospital? An external validation study",
+      "authors": [
+        "Aashish Chapagai",
+        "Angad Singh Gurtatta",
+        "Erik Cambria"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05011",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "eess.IV"
+      ]
+    },
+    "2611.05022": {
+      "title": "Finite Spectral Depth Controls Gaussian Entrance Rank and Avoidance of the First Gradient-Flow Saddle",
+      "authors": [
+        "Yanlin Long"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05022",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2611.05080": {
+      "title": "CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation",
+      "authors": [
+        "Po-Yi Wu",
+        "Djengo Cyun-Jyun Fang",
+        "Dian Cheng",
+        "Tsung-Wei Ke"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05080",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2611.05137": {
+      "title": "A Random Matrix Analysis of Symmetric Tensor Unfolding",
+      "authors": [
+        "Tom Szwagier",
+        "Xiaoyi Mai",
+        "José Henrique de Morais Goulart"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05137",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR"
+      ]
+    },
+    "2611.05211": {
+      "title": "Physics-informed traditional and generative Mori-Zwanzig-reduced models for multiscale systems",
+      "authors": [
+        "Emily Williams",
+        "Saad Qadeer",
+        "Amanda Howard",
+        "Panos Stinis"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05211",
+      "categories": [
+        "math.NA",
+        "cs.LG",
+        "cs.NA"
+      ]
+    },
+    "2611.05344": {
+      "title": "A Circuit for In-Context Learning",
+      "authors": [
+        "Andrew Gao",
+        "William Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05344",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.03993": {
+      "title": "Whose startup does the AI back? An algorithm audit of reputation and demographic signals in LLM-assisted crowdfunding",
+      "authors": [
+        "Mirza Samad Ahmed Baig",
+        "Syeda Anshrah Gillani"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03993",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.ET"
+      ]
+    },
+    "2611.04107": {
+      "title": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models",
+      "authors": [
+        "Mahmoud Alyosify",
+        "Mirna Imbabi",
+        "Eman Elkhamisi",
+        "Rahatara Ferdousi"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04107",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.04421": {
+      "title": "Typological Feature Induction as a Benchmark for Inductive Metalinguistic Reasoning",
+      "authors": [
+        "Chen Zhang",
+        "Seth Aycock",
+        "Yusuke Miyao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04421",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.04968": {
+      "title": "Who is the Pronoun Pro? Comparing LLMs and Humans at Number-Disambiguation of 'they'",
+      "authors": [
+        "Carlos Hartmann"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04968",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2611.05376": {
+      "title": "From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence",
+      "authors": [
+        "Hao Fei"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05376",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.04219": {
+      "title": "Reliability-Role Collaborative Learning for Semi-Supervised Cardiac Image Segmentation",
+      "authors": [
+        "Zhongrui Xie",
+        "Wenfeng Zhang",
+        "Wei Hu",
+        "Ruitao Xie",
+        "Wenjie Wang",
+        "Zhouyun Xie",
+        "Yi Zhang",
+        "Tao Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04219",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.04257": {
+      "title": "ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation",
+      "authors": [
+        "Yunfei Zhu",
+        "Wenfeng Zhang",
+        "Pan Zeng",
+        "Xin Huang",
+        "Tao Jia",
+        "Weiting Shao",
+        "Wei Hu",
+        "Jianming Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04257",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.04405": {
+      "title": "DR-LiteNet: A Lightweight Explainable Hybrid CNN Framework for Imbalanced Diabetic Retinopathy Grading via Adaptive SMOTE Fusion",
+      "authors": [
+        "Nishi Kanta Paul",
+        "Md Shihabul Islam Shovo",
+        "Audrija Chowdhury",
+        "Israt Jahan Esha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04405",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.05192": {
+      "title": "From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation",
+      "authors": [
+        "Efthymios Georgiou",
+        "Ioannis Kakogeorgiou",
+        "Sarah Brüningk"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05192",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.05275": {
+      "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
+      "authors": [
+        "Pengfei Zhou",
+        "Yixing Ma",
+        "Hexin Wang",
+        "Weidong Tang",
+        "Zhenglin Wan",
+        "Wangbo Zhao",
+        "Yang You"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05275",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.04144": {
+      "title": "HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference",
+      "authors": [
+        "Minho Ha",
+        "Myunghyun Rhee",
+        "Euiseok Kim",
+        "Hoshik Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04144",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2611.03927": {
+      "title": "Modular and Efficient Approximate Nearest Neighbors Search with Vectorium and kANNolo",
+      "authors": [
+        "Silvio Martinico",
+        "Franco Maria Nardini",
+        "Cosimo Rulli",
+        "Rossano Venturini"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03927",
+      "categories": [
+        "cs.IR",
+        "cs.DB"
+      ]
+    },
+    "2610.39528": {
+      "title": "PRIME W0: Physical Priors from World Models for Embodied Manipulation",
+      "authors": [
+        "Huabin Peng",
+        "Fagang Jin",
+        "Yancong Wei",
+        "Tengfei Ma",
+        "Chuhang Liu",
+        "Chao Yu",
+        "Liqing Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.39528",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.03710": {
+      "title": "te-comp: A Complete MLIR Compiler Generating Self-Contained C Inference Engines for MCUs",
+      "authors": [
+        "Van Chan Ngo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.03710",
+      "categories": [
+        "cs.PL",
+        "cs.RO"
+      ]
+    },
+    "2611.04839": {
+      "title": "Coordinating Humanoid Loco-Manipulation through Action-Conditioned Latent Foresight",
+      "authors": [
+        "Ju Dong",
+        "Xinyu Xiao",
+        "Yiming Zhou",
+        "Tianshuo Yang",
+        "Xuerong Liu",
+        "Lei Zhang",
+        "Jian Chen",
+        "Haocheng Zhao",
+        "Yu Fu",
+        "Yujie Wei",
+        "Diwen Zheng",
+        "Alois Christian Knoll",
+        "Angela P. Schoellig",
+        "Ping Luo",
+        "Jianwei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04839",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05023": {
+      "title": "HiLo-WAM: Decoupling Long-Horizon Task Evolution and Local Dynamics in World Action Models",
+      "authors": [
+        "Xingyu Wang",
+        "Yanjiang Guo",
+        "Zhijing Ding",
+        "Jiaxin Fang",
+        "Zeyu Lai",
+        "Jiayu Dong",
+        "Weikang Wan",
+        "Jianyu Chen",
+        "Yuxiang Gao",
+        "Mengdi Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05023",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05113": {
+      "title": "HLO-AMP: Hierarchical Loco-Manipulation from Object-Aware Motion Priors",
+      "authors": [
+        "Jean-Pierre Sleiman",
+        "Bilal Hammoud",
+        "He Li",
+        "Jonathan Foster",
+        "Sylvain Bertrand",
+        "Jessica K. Hodgins",
+        "Farbod Farshidian"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05113",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.04299": {
+      "title": "Can Benign Skills Induce Misaligned Behavior in LLM Agents?",
+      "authors": [
+        "Xuanye Zhang",
+        "Yongsen Zheng",
+        "Kaiyu Zhou",
+        "Bowen Shen",
+        "Haoran Ou",
+        "Zhuqin Xu",
+        "Tianwei Zhang",
+        "Kwok-Yan Lam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04299",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.04206": {
+      "title": "Are We Just Applying LLMs? What SE Research Studies, Underexplores, and Could Do Next in the LLM Era",
+      "authors": [
+        "Zeinadsadat Saghi",
+        "Sadra Sabouri",
+        "Souti Chattopadhyay"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04206",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.04456": {
+      "title": "How Agent Skills Evolve: A Large-Scale Empirical Study of Skills on GitHub",
+      "authors": [
+        "Jinjun Huang",
+        "Jialun Cao",
+        "Junxiao Han",
+        "Zhonghao Jiang",
+        "Shing-Chi Cheung",
+        "Zhongxin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04456",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2611.04783": {
+      "title": "Who Is Doing the Thinking? Characterising Human Agency in First-Year Students' AI Interactions",
+      "authors": [
+        "Ali Shakiba",
+        "Thomas Chaffey"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04783",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2611.04979": {
+      "title": "Scaling Laws For Data-Constrained Dense Retrieval",
+      "authors": [
+        "Bowen Fu",
+        "Jingtao Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04979",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.04321": {
+      "title": "ATC: Agent Trajectory Control for Role-Contract Enforcement in Black-Box Multi-Agent Systems",
+      "authors": [
+        "Maisha Maliha",
+        "Vishal Pramanik",
+        "Sumit Kumar Jha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04321",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.04546": {
+      "title": "Are LLM Assistants Regulatory Ready? Answers from regenold's 2026 EU AI Act Q&A Challenge",
+      "authors": [
+        "Marco Virgolin",
+        "Thomas Haszprunar",
+        "Maximilian Regenold"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04546",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.04556": {
+      "title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
+      "authors": [
+        "Chandler Smith",
+        "Qi Guo",
+        "Cecilia Elena Tilli",
+        "Sophia Hatz",
+        "David Demitri Africa",
+        "Patricia Paskov",
+        "Christian Schroeder de Witt",
+        "Philip Torr",
+        "Lewis Hammond"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04556",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2611.04153": {
+      "title": "Palimpsestic Accountability in the US Federal AI Inventories",
+      "authors": [
+        "Dipto Das",
+        "Syed Ishtiaque Ahmed",
+        "Aditya Vashistha",
+        "Shion Guha"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04153",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2611.04278": {
+      "title": "Unmitigated? How are the world's largest companies responding to AI risks?",
+      "authors": [
+        "Alexander K. Saeri",
+        "Jess Graham",
+        "Michael Noetel",
+        "Peter Slattery",
+        "Kun Zhao",
+        "Eunice Zhang",
+        "Erin Howard",
+        "Neil Thompson"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04278",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2611.04408": {
+      "title": "Halley: A Predictive Control Plane for Optical AI Data Center Networks",
+      "authors": [
+        "Manav Mishra",
+        "Krishna M. Sivalingam"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04408",
+      "categories": [
+        "cs.NI",
+        "cs.DC"
+      ]
+    },
+    "2611.04870": {
+      "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
+      "authors": [
+        "Travis Davies",
+        "Wentao Ma",
+        "Lihao Guo",
+        "Tengfei Ma",
+        "Xiaowen Chang",
+        "Jiafeng Xu",
+        "Shilong Wang",
+        "Yiqi Deng",
+        "Shaowen He",
+        "Xiaoqi Li",
+        "Qian Zhu",
+        "Ran Cheng",
+        "Hao Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04870",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.05231": {
+      "title": "Diagnosis by Composition: Learning the Visual Vocabulary of Radiological Diagnosis",
+      "authors": [
+        "Kaihua Hou",
+        "Wei Liu",
+        "Yi Huang",
+        "Hao Zhang",
+        "Haibo Jin",
+        "Yifei Sun",
+        "Yuan gao",
+        "Zuoou Li",
+        "Ling Zhang",
+        "Ahmed Alaa",
+        "Geoffrey H. Tison",
+        "Xu Han",
+        "Ke Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.05231",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.04794": {
+      "title": "Accelerating Offloading-Based MoE Inference by Interleaving Concurrent Requests",
+      "authors": [
+        "Hongseung Yu",
+        "In Gim",
+        "Kyunghan Lee",
+        "Lin Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2611.04794",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    }
+  }
+}

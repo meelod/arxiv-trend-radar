@@ -1,0 +1,818 @@
+{
+  "date": "2026-08-25",
+  "paper_count": 884,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "884 new papers, with concentrated work on LLM Agents and Agentic AI",
+  "executive_overview": "884 papers were announced across 55 primary categories, led by cs.CV (176), cs.LG (157) and cs.CL (127). The other concentrated groups today are Gaussian Splatting and view synthesis and upper bound and quantum. The closest match to the listed interests is “Retrieval Needs Multivectors: An Exponential Separation”. 19 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "LLM Agents and Agentic AI",
+      "summary": "42 papers. Distinctive terms: LLM Agents, Agentic AI, frontier models, skills, execution. Closest to the center of the group: Agentic Security: A Systematization of Tools, Failure Modes, and Design Laws for… (2608.21423): “We introduce a four-dimensional Integration Friction Index that separates one-time engineering cost from recurring organisational, legal, and maintenance cost.” Rebuild Dossier: Mechanically-Enforced Specs for Agentic App Rebuilds, and What… (2608.23616): “We present rebuild-dossier, an open-source tool that locks an application's real interface - its exact inputs and outputs - before any code is written, then enforces one-test-at-a-time building through automated checks, not written instructions alone.”",
+      "paper_ids": [
+        "2608.21423",
+        "2608.23616",
+        "2608.23628",
+        "2608.22793",
+        "2608.23282",
+        "2608.23564"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Gaussian Splatting and view synthesis",
+      "summary": "35 papers. Distinctive terms: Gaussian Splatting, view synthesis, reconstruction, rendering, camera. Closest to the center of the group: GaussVid: Sparse-View Gaussian Splatting with 3D-Aware Video Diffusion Priors (2608.21849): “In this work, we propose a novel 3D-aware video restoration framework designed to enhance the quality of sparse 3DGS reconstruction.” Seeing the Unseen: Semantic-in-Gaussian for Sparse-View 3D Generalization (2608.22740): “Toaddress these challenges, we propose SeeU (Seeing the Unseen), a novel G-3DGS framework.”",
+      "paper_ids": [
+        "2608.21849",
+        "2608.22740",
+        "2608.21828",
+        "2608.22465",
+        "2608.22344",
+        "2608.23549"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Upper bound and quantum",
+      "summary": "34 papers. Distinctive terms: upper bound, quantum, protocol, privacy, blockchain. Closest to the center of the group: Obscura-PQ: Post-Quantum Privacy-Preserving Protocol for the Algorand Blockchain Using… (2608.22645): “To address these challenges, we present Obscura-PQ, a decentralized, non-custodial post-quantum privacy protocol that verifies natively on the Algorand blockchain.” A Lightweight and Post-Quantum Secure Framework for IEC 61869-9 Sampled Value… (2608.22123): “This paper presents an experimentally validated security framework that combines lightweight per-frame authentication for operational SV traffic with post-quantum-capable key establishment protocol.”",
+      "paper_ids": [
+        "2608.22645",
+        "2608.22123",
+        "2608.23396",
+        "2608.22360",
+        "2608.21974",
+        "2608.22954"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Dynamical systems and gradient descent",
+      "summary": "60 papers. Distinctive terms: dynamical systems, gradient descent, finite, exact, numerical. Closest to the center of the group: Recovering Weighted Tangent Geometry from a Single-Scale Score Field (2608.22334): “We ask whether score values at a single Gaussian noise scale suffice to locate an unknown junction and recover its branch directions and relative probability masses.” Partial-Moment PINNs for Caldeira--Leggett Parameter Learning in Quantum Brownian Motion (2608.23093): “We study parameter recovery in the Caldeira--Leggett (quantum Brownian) oscillator from partial moment traces.”",
+      "paper_ids": [
+        "2608.22334",
+        "2608.23093",
+        "2608.22361",
+        "2608.21588",
+        "2608.22112",
+        "2608.21660"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Vision-Language Models and video object segmentation",
+      "summary": "43 papers. Distinctive terms: Vision-Language Models, video object segmentation, VLMs, visual tokens, multimodal. Closest to the center of the group: Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while… (2608.21819): “We find that many visible objects omitted from captions can still be identified from the model's internal image representations before generation, and that these representations reveal more omitted objects than the model's word predictions during caption…” ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language… (2608.22996): “Building on this finding, we propose ENCORE, an entropy-guided framework with two components: At inference, an Entropy-based Cropping Strategy (ECS) evaluates a small set of candidate crops and selects the one with minimal entropy, preserving contiguous…”",
+      "paper_ids": [
+        "2608.21819",
+        "2608.22996",
+        "2608.21762",
+        "2608.23253",
+        "2608.23518",
+        "2608.22883"
+      ],
+      "size": 43
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.21494",
+      "title": "Retrieval Needs Multivectors: An Exponential Separation",
+      "plain_english": "In this work, following Jayaram's work, we provide the first explicit family of query and document sets, together with their relevance matrices, for which single-vector embeddings that rank all relevant documents above irrelevant ones require exponential size, whereas polynomial-size multi-vector embeddings suffice. In contrast, multi-vector models consistently outperform their single-vector counterparts and improve substantially with fine-tuning, closely aligning with our theoretical predictions.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 884 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.22980",
+      "title": "Hypergraph Embedding Indexing for Efficient Dense Vector Retrieval",
+      "plain_english": "In this work, we propose the Hypergraph Embedding Index (HEI), a framework that instead organizes documents according to combinations of highly activated latent embedding dimensions.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 884 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.23308",
+      "title": "FIDES: A Concordance Protocol for LLM-Generated Trading Strategies",
+      "plain_english": "We present FIDES, a measurement protocol that treats them as three views to be reconciled rather than one deliverable to be graded. First, concordance does not predict profit: only 2 of 40 strategies beat buy-and-hold, and a plain sma(50,200) rule outperforms every model's mean Sharpe.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 884 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.23416",
+      "title": "The Axiomatic Trader: Latent Regularity, Information Budgets, and the Canonical Form of a Quantitative Investment System",
+      "plain_english": "This paper does three things.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 884 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.22660",
+      "title": "Evaluation in the Age of AI: Output as Evidence of Learning",
+      "plain_english": "This paper examines the ethical challenges of educational evaluation in the age of AI from a university-level perspective.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 884 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.21537",
+      "title": "Counterfactual, Per-Decision Bias Auditing for Automated Hiring: Localizing and Explaining Disparate Impact in Applicant Tracking Systems",
+      "plain_english": "We present the AI Bias Firewall (AIBF), a method that audits an applicant tracking system one decision at a time.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 884 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.22582",
+      "title": "Hybrid Panels: Toward Human-AI Collaboration in Survey Research",
+      "plain_english": "A promising AI-enabled survey infrastructure for which we build a first pilot is a hybrid panel.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 884 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.22768",
+      "title": "The Loop-Gain Matrix: Coupled Rebalancing Feedback and the Blind Spots of Scalar Stability Monitoring",
+      "plain_english": "Recent work measures the self-reinforcement of a leveraged fund's daily close rebalancing through a scalar loop gain and treats cross-asset spillovers as bias. In the 2026 Korean single-stock LETF episode we detect transmission from the SK Hynix complex into Samsung Electronics' closing price (DiD z=-2.82; exact randomization p=0.0055 against 182 control pairs), scaling with the sender's rebalancing capital; conservatively, about 41% of Samsung's closing…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 884 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.21496",
+      "one_liner": "Increasing search changes which errors matter, so a precise evaluation at one computation budget can leave another budget unresolved."
+    },
+    {
+      "arxiv_id": "2608.21702",
+      "one_liner": "We trace it to a conceptual gap: similarity captures only associational relations, whereas the documents that matter are linked to the query causally."
+    },
+    {
+      "arxiv_id": "2608.23145",
+      "one_liner": "We present the first LLM-powered multi-agent system for autonomous fault management across millions of optical links in production AIDCs."
+    },
+    {
+      "arxiv_id": "2608.23282",
+      "one_liner": "We present AgentGuardUtil, our entry to CAR-bench Track~1, which treats the AI planer (LLM) as a fallible proposer inside a grounded verify-and-revise loop."
+    },
+    {
+      "arxiv_id": "2608.21910",
+      "one_liner": "We present PRISM, a prediction-guided runtime framework that jointly selects model variants and CPU allocations for containerized edge microservices."
+    },
+    {
+      "arxiv_id": "2608.22478",
+      "one_liner": "We propose a conditional latent diffusion framework for generating joint 30-step trajectories of implied volatility surfaces and underlying returns."
+    },
+    {
+      "arxiv_id": "2608.21918",
+      "one_liner": "To address these limitations, we propose a continuous, data-driven optimization paradigm built upon a unified ReAct-based infrastructure that reconciles a broad optimization scope with operational stability."
+    },
+    {
+      "arxiv_id": "2608.21646",
+      "one_liner": "This paper presents a systematic performance and power characterization of diverse TinyML applications on microcontrollers (MCUs), spanning neural network models, software libraries, operating systems, and hardware architectures."
+    }
+  ],
+  "paper_index": {
+    "2608.21423": {
+      "title": "Agentic Security: A Systematization of Tools, Failure Modes, and Design Laws for LLM-Driven Penetration Testing",
+      "authors": [
+        "Israt Moyeen Noumi",
+        "Tarannum Ahmed Nowshin",
+        "Md. Mehedi Hasan Nipu",
+        "Mohammad Sakib Mahmood",
+        "Md. Jakir Hossain",
+        "M. F. Mridha"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21423",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR",
+        "cs.MA"
+      ]
+    },
+    "2608.21494": {
+      "title": "Retrieval Needs Multivectors: An Exponential Separation",
+      "authors": [
+        "Mihir Agarwal",
+        "Viraj Agrawal",
+        "Sabyasachi Basu",
+        "Ankit Garg",
+        "Kirankumar Shiragur"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21494",
+      "categories": [
+        "cs.IR",
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2608.21588": {
+      "title": "Neural Network Field Theory at Finite Width",
+      "authors": [
+        "Christian Ferko",
+        "Aaron Mutchler"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21588",
+      "categories": [
+        "hep-th",
+        "cond-mat.dis-nn",
+        "cs.LG"
+      ]
+    },
+    "2608.21646": {
+      "title": "Power-Performance Characterization of TinyML Systems",
+      "authors": [
+        "Yujie Zhang",
+        "Dhananjaya Wijerathne",
+        "Zhaoying Li",
+        "Tulika Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21646",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.21660": {
+      "title": "Variational Structure at the Edge of Stability",
+      "authors": [
+        "Eric Regis"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21660",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.22112": {
+      "title": "Symbolic Neural ODEs: Learning interpretable models from time-series data",
+      "authors": [
+        "Nibodh Boddupalli",
+        "Jeff Moehlis"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22112",
+      "categories": [
+        "cs.LG",
+        "cs.SY",
+        "eess.SY",
+        "math.DS",
+        "stat.ML"
+      ]
+    },
+    "2608.22361": {
+      "title": "Dataset Complexity Shapes Finite-Distance Loss Geometry in Neural Networks",
+      "authors": [
+        "Jaeyong Bae",
+        "Hawoong Jeong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22361",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG"
+      ]
+    },
+    "2608.23093": {
+      "title": "Partial-Moment PINNs for Caldeira--Leggett Parameter Learning in Quantum Brownian Motion",
+      "authors": [
+        "Krishna Bhatia"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23093",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ]
+    },
+    "2608.22582": {
+      "title": "Hybrid Panels: Toward Human-AI Collaboration in Survey Research",
+      "authors": [
+        "Julia Romberg",
+        "Tobias Gummer",
+        "Gabriella Lapesa",
+        "Tanja Kunz",
+        "Claudia Wagner"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22582",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2608.23564": {
+      "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+      "authors": [
+        "Deyao Hong",
+        "Yizhe Chi",
+        "Wenyi Li",
+        "Xiaoqiu Wang",
+        "Mingju Gao",
+        "Kaisen Yang",
+        "Bingxiang He",
+        "Youjie Zheng",
+        "Calvin Xiao",
+        "Qinhuai Na"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23564",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.21828": {
+      "title": "Towards Alias-Free 4D Gaussian Representations with Motion-Aware Filtering",
+      "authors": [
+        "Ankit Dhiman",
+        "Kunal A Kathare",
+        "Pranav Vignesh",
+        "Lokesh R Boregowda",
+        "Venkatesh Babu Radhakrishnan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21828",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.21849": {
+      "title": "GaussVid: Sparse-View Gaussian Splatting with 3D-Aware Video Diffusion Priors",
+      "authors": [
+        "Xinhui Liu",
+        "Can Wang",
+        "Wei Jiang",
+        "Wei Wang",
+        "Dong Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21849",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.22344": {
+      "title": "Fast and Compact 3D Gaussian Splatting with Polarized Opacity Prior",
+      "authors": [
+        "Zi-Ming Wang",
+        "Kai-Wen Duan",
+        "Kowei Huang",
+        "Akihiro Sugimoto",
+        "Shang-Hong Lai"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22344",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.22465": {
+      "title": "M^3ISR: A Multi-Modal Multi-View Benchmark for 3D/4D Gaussian Splatting and Feedforward Compression",
+      "authors": [
+        "Xinhui Liu",
+        "Lei Liu",
+        "Zhenghao Chen",
+        "Lebin Zhou",
+        "Wei Wang",
+        "Wei Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22465",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.22740": {
+      "title": "Seeing the Unseen: Semantic-in-Gaussian for Sparse-View 3D Generalization",
+      "authors": [
+        "Zeyang Bai",
+        "Yunpeng Wang",
+        "Yunbiao Wang",
+        "Jun Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22740",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.22883": {
+      "title": "FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding",
+      "authors": [
+        "Hengjie Zhu",
+        "Dayan Wu",
+        "Zihao Zhang",
+        "Xinze Liu",
+        "Jingxuan Yu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ding Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22883",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.22996": {
+      "title": "ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language Understanding",
+      "authors": [
+        "Yuanhao Sun",
+        "Huawei Ji",
+        "Jiaxin Ding",
+        "Luoyi Fu",
+        "Xinbing Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22996",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.23253": {
+      "title": "E2S-Pruner: Progressive Two-Stage Evidence Fusion for Visual Token Pruning in Vision-Language Models",
+      "authors": [
+        "Taoyu Qian",
+        "Qi Wang",
+        "Daqian Shi",
+        "Yuanhao Jiang",
+        "Shang Gao",
+        "Hualong Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23253",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.23518": {
+      "title": "Investigating Relational Reasoning in VLMs",
+      "authors": [
+        "Adhithya Laxman Ravi Shankar Geetha",
+        "Aulia Kharis Rakhmasari",
+        "Haleema Ramzan",
+        "Xander Yap"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23518",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.23549": {
+      "title": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
+      "authors": [
+        "Khiem Vuong",
+        "Deva Ramanan",
+        "Srinivasa Narasimhan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23549",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.21910": {
+      "title": "PRISM: Predictive Runtime In-place Scaling and Model Selection for Edge Microservices",
+      "authors": [
+        "Uwe Gropengießer",
+        "Thomas Reuter",
+        "Dominik Schön",
+        "Osama Abboud",
+        "Xun Xiao",
+        "Max Mühlhäuser"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21910",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2608.21537": {
+      "title": "Counterfactual, Per-Decision Bias Auditing for Automated Hiring: Localizing and Explaining Disparate Impact in Applicant Tracking Systems",
+      "authors": [
+        "Jay Barach"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21537",
+      "categories": [
+        "cs.CY",
+        "cs.CR"
+      ]
+    },
+    "2608.21974": {
+      "title": "A Loss-Robust Disturbance Certificate for Minimal-Receiver Quantum Key Distribution",
+      "authors": [
+        "Roberto Di Pietro"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21974",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.22123": {
+      "title": "A Lightweight and Post-Quantum Secure Framework for IEC 61869-9 Sampled Value Communication",
+      "authors": [
+        "S. M. Suhail Hussain",
+        "Arman Ahmad",
+        "Mohammad Tayyab",
+        "Shaik Mullapathi Farooq"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22123",
+      "categories": [
+        "cs.CR",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2608.22360": {
+      "title": "MCSI: A Masked Commutative Supersingular Isogeny Key Exchange with Blinded Ephemeral Keys",
+      "authors": [
+        "Furkan Cifci",
+        "Osman Emre Donder",
+        "Reyyan Cifci"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22360",
+      "categories": [
+        "cs.CR",
+        "math.NT"
+      ]
+    },
+    "2608.22645": {
+      "title": "Obscura-PQ: Post-Quantum Privacy-Preserving Protocol for the Algorand Blockchain Using Lattice-Based Linkable Ring Signatures",
+      "authors": [
+        "Navid Azimi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22645",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2608.22954": {
+      "title": "Rational Dolev--Yao Attackers: Decidable Incentive-Aware Verification of Security Protocols in Strategic Logic",
+      "authors": [
+        "Ioana Boureanu",
+        "R. Ramanujam"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22954",
+      "categories": [
+        "cs.CR",
+        "cs.GT"
+      ]
+    },
+    "2608.23308": {
+      "title": "FIDES: A Concordance Protocol for LLM-Generated Trading Strategies",
+      "authors": [
+        "Arther Tian",
+        "Alex Ding",
+        "Simon Wu",
+        "Aaron Chan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23308",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2608.23396": {
+      "title": "A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation",
+      "authors": [
+        "Narendra Kumar Dewangan",
+        "Mounira Msahli"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23396",
+      "categories": [
+        "cs.CR",
+        "cs.NI"
+      ]
+    },
+    "2608.23282": {
+      "title": "From Natural Language Policies to Executable Obligations: A Verification Harness for Dependable In-Car LLM Agents",
+      "authors": [
+        "Radouane Bouchekir",
+        "Damir Safin",
+        "Tomas Bueno Momcilovic"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23282",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.22980": {
+      "title": "Hypergraph Embedding Indexing for Efficient Dense Vector Retrieval",
+      "authors": [
+        "Kishore Konda"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22980",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2608.21918": {
+      "title": "OptiMAS: Automatically Optimize Multi-Agent System",
+      "authors": [
+        "Yuxin Cheng",
+        "Chang Liu",
+        "Hanxin Yu",
+        "Haochen Tan",
+        "Taiqiang Wu",
+        "Weiqiang Jin",
+        "Jie Ran",
+        "Kaibo Wang",
+        "Xiaoguang Li",
+        "Haoli Bai",
+        "Graziano Chesi",
+        "Ngai Wong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21918",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2608.23145": {
+      "title": "First Demonstration of Multi-Agent LLM System for Million-Scale Optical Link Management in Global Production AIDCs",
+      "authors": [
+        "Jingyi Su",
+        "Yihao Zhang",
+        "Dianxuan Fu",
+        "Leiyan Fei",
+        "Juan Wang",
+        "Mengfan Dai",
+        "Qing Liu",
+        "Xiong Wu",
+        "Yufeng Jiang",
+        "Cheng Chen",
+        "Bowen Zhang",
+        "Peilong Wang",
+        "Xi Chen",
+        "Zonglong He",
+        "Hongchen Yu",
+        "Zhicheng Ye",
+        "Weisheng Hu",
+        "Qunbi Zhuge"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23145",
+      "categories": [
+        "cs.MA",
+        "physics.optics"
+      ]
+    },
+    "2608.22660": {
+      "title": "Evaluation in the Age of AI: Output as Evidence of Learning",
+      "authors": [
+        "Md Zarzees Uddin Shah Chowdhury",
+        "Samin Rahman Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22660",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.22768": {
+      "title": "The Loop-Gain Matrix: Coupled Rebalancing Feedback and the Blind Spots of Scalar Stability Monitoring",
+      "authors": [
+        "Jihwan Woo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22768",
+      "categories": [
+        "physics.soc-ph",
+        "eess.SP",
+        "q-fin.TR"
+      ]
+    },
+    "2608.21762": {
+      "title": "Learning to Look Again: Loss-Gap Supervision for Free-form Crop Routing in Vision-Language Models",
+      "authors": [
+        "Jinchang Zhu",
+        "Rong Fu",
+        "Yi Ding",
+        "Chenghao Wu",
+        "Ying Liu",
+        "Menglin Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21762",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2608.23628": {
+      "title": "Callability Is Not Operability: Controlled Interface Interventions for LLM Agents",
+      "authors": [
+        "Zihao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23628",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.22793": {
+      "title": "TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents",
+      "authors": [
+        "Wenhao Wu",
+        "Menghao Zhang",
+        "Xin Wang",
+        "Zhi Wang",
+        "Kun Shao",
+        "Jian Luan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22793",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.21496": {
+      "title": "The geometry of AI validation: From structural blindness to reusable audits",
+      "authors": [
+        "Ricardo Fitas"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21496",
+      "categories": [
+        "cs.LG",
+        "math.ST",
+        "stat.ML",
+        "stat.TH"
+      ]
+    },
+    "2608.23416": {
+      "title": "The Axiomatic Trader: Latent Regularity, Information Budgets, and the Canonical Form of a Quantitative Investment System",
+      "authors": [
+        "Jiayu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23416",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM"
+      ]
+    },
+    "2608.22478": {
+      "title": "Arbitrage-Aware Probabilistic Multi-Step Forecasting of Implied Volatility Surfaces: Joint Generation of Surface-Return Trajectories Using Latent Diffusion",
+      "authors": [
+        "Dominik Manuel Buchegger",
+        "Lukas Gonon"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22478",
+      "categories": [
+        "q-fin.MF",
+        "cs.LG"
+      ]
+    },
+    "2608.23616": {
+      "title": "Rebuild Dossier: Mechanically-Enforced Specs for Agentic App Rebuilds, and What Model-Tier Failures Reveal",
+      "authors": [
+        "Parker Fawcett"
+      ],
+      "abs": "https://arxiv.org/abs/2608.23616",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.21702": {
+      "title": "From Association to Causation: Improving Retrieval Precision of Retrieval-Augmented Generation via Causal Relations and an Attention Mechanism",
+      "authors": [
+        "Jing Liu",
+        "Yongxing Qi",
+        "Muchen Jiang",
+        "Chengnan Hu",
+        "Qingqing Peng",
+        "Haoming Wang",
+        "Yuqing Wang",
+        "Yang Yu",
+        "Xu Zhang",
+        "Ting Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21702",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.21819": {
+      "title": "Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination",
+      "authors": [
+        "Jihyung Ko",
+        "Eunji Jung",
+        "Hyeongsub Kim",
+        "Ziseok Lee",
+        "Jae Won Cho",
+        "Sanghyun Jo",
+        "Kyungsu Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.21819",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.22334": {
+      "title": "Recovering Weighted Tangent Geometry from a Single-Scale Score Field",
+      "authors": [
+        "Ziqi Zhao",
+        "Run Xu",
+        "Chuanzheng Shi",
+        "Yu Chen",
+        "Qingjian Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2608.22334",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    }
+  }
+}

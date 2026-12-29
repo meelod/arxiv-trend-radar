@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-16",
+  "paper_count": 784,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "784 new papers, with concentrated work on scene geometry and Gaussian Splatting",
+  "executive_overview": "784 papers were announced across 52 primary categories, led by cs.CV (199), cs.LG (125) and cs.RO (93). The other concentrated groups today are inverse kinematics and object interaction and remote sensing and Earth observation. The closest match to the listed interests is “TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making”. 18 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Scene geometry and Gaussian Splatting",
+      "summary": "55 papers. Distinctive terms: scene geometry, Gaussian Splatting, reconstruction, camera, multi-view. Closest to the center of the group: PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views (2612.23577): “In this paper, we present PivotSplat, a geometrically accurate feed-forward 3DGS method designed for dense-view images.” StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos (2612.24275): “To this end, we propose StepGauss, which reconstructs evolving 3D scenes within a unified foreground-background decomposition framework by modeling a temporally fine-grained 3D background.”",
+      "paper_ids": [
+        "2612.23577",
+        "2612.24275",
+        "2612.24706",
+        "2612.25145",
+        "2612.23760",
+        "2612.23980"
+      ],
+      "size": 55
+    },
+    {
+      "name": "Inverse kinematics and object interaction",
+      "summary": "33 papers. Distinctive terms: inverse kinematics, object interaction, motion, robotic, humanoid. Closest to the center of the group: Σ_0: From Human Interaction and Motion to Humanoid Loco-Manipulation (2612.23701): “We present Σ_0, a vision-language-action framework that learns an interaction prior through hand-action prediction and a coordination prior by jointly reconstructing observed skeletal motion and forecasting its future evolution.” Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid… (2612.23185): “We present Human, Meta-Human, Humanoid, a three-stage framework for monocular video.”",
+      "paper_ids": [
+        "2612.23701",
+        "2612.23185",
+        "2612.24003",
+        "2612.24864",
+        "2612.24500",
+        "2612.23722"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Remote sensing and Earth observation",
+      "summary": "42 papers. Distinctive terms: remote sensing, Earth observation, imagery, spatial, foundation models. Closest to the center of the group: Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images (2612.24041): “To address these problems, we propose Frequency-Aware Spatial Alignment (FASA), which serves as a plug-in enhancement for FPN.” ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote… (2612.24190): “Based on this observation, we propose ReDAT, a Reasoning-Enriched Description-Anchored Transfer paradigm for OVRSIS.”",
+      "paper_ids": [
+        "2612.24041",
+        "2612.24190",
+        "2612.21923",
+        "2612.24482",
+        "2612.24348",
+        "2612.23991"
+      ],
+      "size": 42
+    },
+    {
+      "name": "LLM inference and batch size",
+      "summary": "37 papers. Distinctive terms: LLM inference, batch size, GPU, workloads, bandwidth. Closest to the center of the group: PACE: PCIe Arbitration for Co-located GPU Execution (2612.23957): “We present PACE, PCIe Arbitration for Co-located Execution, which divides PCIe bandwidth across concurrent GPU applications.” Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM (2612.24477): “This paper presents an in-depth characterization of a real CXL-PCM device, with comparisons to DDR-DRAM, DDR-PCM (Optane), and CXL-DRAM.”",
+      "paper_ids": [
+        "2612.23957",
+        "2612.24477",
+        "2612.23636",
+        "2612.23559",
+        "2612.22987",
+        "2612.24012"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Question answering and English",
+      "summary": "39 papers. Distinctive terms: question answering, English, languages, answers, Gemma. Closest to the center of the group: AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled… (2612.24203): “We introduce Ambiguity and Uncertainty Benchmarking Wiki (AUB-Wiki), a benchmark of referentially ambiguous questions generated deterministically from Wikidata without any language model in the loop.” NL2KS: Generating Kripke Structures from Natural Language (2612.24695): “We study whether large language models (LLMs) can take over this step, and how to measure it exactly: a model checker cannot tell whether a model is the one a text describes, but bisimulation with a reference model can.”",
+      "paper_ids": [
+        "2612.24203",
+        "2612.24695",
+        "2612.24604",
+        "2612.25092",
+        "2612.24159",
+        "2612.24932"
+      ],
+      "size": 39
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.23566",
+      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+      "plain_english": "In this paper, inspired by how human financial teams reach daily decisions, we propose TradingTeam, a multi-agent trading system that jointly addresses external market dynamism and internal logic fidelity through dynamic multi-agent instantiation and programmatic orchestration over a financial intermediate representation (IR). Experiments on five widely used trading benchmarks demonstrate that TradingTeam outperforms existing multi-agent trading systems, highlighting its potential for autonomous financial trading.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 784 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.24037",
+      "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+      "plain_english": "It demonstrates its analytical value through application of the framework to five commercial tools.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 784 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.24451",
+      "title": "A Multi-Node Performance Evaluation of Shared Edge AI Inference",
+      "plain_english": "This paper experimentally evaluates a multi-node Edge AI architecture in which three roadside units (RSUs) concurrently offload object detection sharing a Zone Processor (ZP) connected through Wi-Fi 6E. Latency component analysis shows that inference execution and the resulting queue waiting account for more than 95% of the end-to-end latency, whereas transmission contributes only a small and nearly constant fraction.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 784 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.24657",
+      "title": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+      "plain_english": "We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. At matched standard point-code budgets, it performs 15-74% fewer random I/Os than PipeANN.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 784 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.23219",
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "plain_english": "We propose CoCo-Alpha, a continual co-evolving framework that formulates alpha mining as a long-horizon agentic task with partially observable Markov decision processes and trains a single LLM agent through interaction with the stock markets. On unseen test seeds in the CSI500 market, CoCo-Alpha-4B, trained from Qwen3-4B-Thinking, achieves an annualized excess return (AER) of 0.582 within the evolution window and retains an AER of 0.407 with an information ratio (IR) of 3.657 out of the window, where all single- and multi-agent…",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 784 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.24138",
+      "title": "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
+      "plain_english": "We use refusal displacement to describe a child responding to an AI system's safety refusal by continuing the same request or conversation with another AI system.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 784 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.23417",
+      "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "plain_english": "We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 784 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.22988",
+      "title": "Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving",
+      "plain_english": "We present Episod, an asynchronous reverse-proxy gateway in Rust that routes multi-turn requests to the replica holding their cached KV state. In live HTTP/SSE socket benchmarks against a local inference engine, Episod adds 1 ms of proxy latency while reducing Turn 2 and Turn 3 TTFT by 47.5% and 54.5%.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 784 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.20517",
+      "one_liner": "We propose DriCo, which uses coordination drift to learn and revise a shared team-level context."
+    },
+    {
+      "arxiv_id": "2612.23467",
+      "one_liner": "We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project."
+    },
+    {
+      "arxiv_id": "2612.23021",
+      "one_liner": "This study examines whether explicit questionnaire scores in LLMs reflect human-like latent psychological structures and predict implicit decision biases."
+    },
+    {
+      "arxiv_id": "2612.23701",
+      "one_liner": "We present Σ_0, a vision-language-action framework that learns an interaction prior through hand-action prediction and a coordination prior by jointly reconstructing observed skeletal motion and forecasting its future evolution."
+    },
+    {
+      "arxiv_id": "2612.23034",
+      "one_liner": "We study how a completed price tape reduces the calibration required to choose an accurate bounded rate execution schedule."
+    },
+    {
+      "arxiv_id": "2612.24621",
+      "one_liner": "This paper examines 27 years (1999-2026) of program-level participation and assessment data from Robofest, an international pre-college robotics competition built around full robot autonomy, student self-efficacy and self-actualization…"
+    },
+    {
+      "arxiv_id": "2612.22987",
+      "one_liner": "We present AdapLLM, which coordinates the three strategies through a novel layer-wise asynchronous weight-loading framework, deployment-aware planning, and runtime execution adaptation."
+    },
+    {
+      "arxiv_id": "2612.21445",
+      "one_liner": "This paper presents WaOps, an LLM-based system for investigations and operations, deployed at WhatsApp, which serves more than three billion people through more than a hundred distributed services."
+    }
+  ],
+  "paper_index": {
+    "2612.22987": {
+      "title": "Adaptive Execution for Out-of-Core LLM Inference",
+      "authors": [
+        "Jiawei Luo",
+        "Di Wu",
+        "Simon Dobson",
+        "Blesson Varghese"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22987",
+      "categories": [
+        "cs.PF",
+        "cs.LG"
+      ]
+    },
+    "2612.22988": {
+      "title": "Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving",
+      "authors": [
+        "Hemanth HM"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22988",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.23021": {
+      "title": "The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models",
+      "authors": [
+        "Ana Jovančević",
+        "Anarosa Alves Franco Brandão",
+        "Thais Rodrigues Neubauer",
+        "Renato Otávio de Sá Freire",
+        "Philip Warncke",
+        "Sarajane Marques Peres",
+        "Fabio Gagliardi Cozman",
+        "Ivana Pedović",
+        "Michael Quayle"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23021",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.23034": {
+      "title": "Completed Price Tapes Reduce Decision Complexity in AMM Execution",
+      "authors": [
+        "Jinrui Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23034",
+      "categories": [
+        "q-fin.TR",
+        "cs.GT",
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2612.23219": {
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "authors": [
+        "Gaochen Wu",
+        "Yuehan Jin",
+        "Junhui Liu",
+        "Dingbin Huang",
+        "Hengyu Zhang",
+        "Yu Lei",
+        "Min Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23219",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.CL"
+      ]
+    },
+    "2612.23417": {
+      "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "authors": [
+        "Namhyoung Kim",
+        "Jiwon Park",
+        "Yosep Na",
+        "Jae Wook Song"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23417",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.PM",
+        "q-fin.ST"
+      ]
+    },
+    "2612.24159": {
+      "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+      "authors": [
+        "Amit Sagtani",
+        "Saloni Garg"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24159",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.24203": {
+      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "authors": [
+        "Azza Jenane",
+        "Nassim Walha",
+        "Florian Buettner"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24203",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.24695": {
+      "title": "NL2KS: Generating Kripke Structures from Natural Language",
+      "authors": [
+        "Andrea Capone",
+        "Angelo Ciaramella",
+        "Francesco Noviello",
+        "Vadim Malvone",
+        "Aniello Murano"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24695",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.24932": {
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "authors": [
+        "Hao Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24932",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.25092": {
+      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+      "authors": [
+        "Anastasiia Barkina",
+        "Arsenii Varaksin",
+        "Dmitrii Koptev",
+        "Dmitrii Rovnyago",
+        "Vitalii Antipovich"
+      ],
+      "abs": "https://arxiv.org/abs/2612.25092",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.23467": {
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yilmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23467",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.23566": {
+      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+      "authors": [
+        "Shaolei Zhang",
+        "Shiqi Meng",
+        "Ju Fan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23566",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.24604": {
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "authors": [
+        "Adel Moumen",
+        "Eeshan Gunesh Dhekane",
+        "Dan Busbridge",
+        "Tatiana Likhomanenko",
+        "Zakaria Aldeneh",
+        "Jie Chi",
+        "Maureen de Seyssel"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24604",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.21923": {
+      "title": "GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency",
+      "authors": [
+        "Xiao Ling",
+        "Yuxin Zhu",
+        "Qinghong Sheng",
+        "Yihui Wang",
+        "Jun Li",
+        "Bo Wang",
+        "Xiang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21923",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.23577": {
+      "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views",
+      "authors": [
+        "Yibin Zhao",
+        "Yihan Pan",
+        "Wenli Yang",
+        "Jun Nan",
+        "Jianjun Yi",
+        "Fei Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23577",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.23760": {
+      "title": "Invers3R: Streaming Scene-scale Inverse Rendering",
+      "authors": [
+        "Jinnyeong Kim",
+        "Yonghee Oh",
+        "Hoon-Gyu Chung",
+        "Seung-Hwan Baek"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23760",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.23980": {
+      "title": "ReScene: Editable Cinematic Transfer from a Reference Scene",
+      "authors": [
+        "Seunghyun Shin",
+        "Sangeyl Lee",
+        "Seungho Park",
+        "Wooseok Jeon",
+        "Hae-Gon Jeon"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23980",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.23991": {
+      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
+      "authors": [
+        "Kan Wei",
+        "Jiahui Cui",
+        "Enze Zhu",
+        "Yichang Luo",
+        "Haoran Zhou",
+        "Lei Wang",
+        "Xinyu Zhao",
+        "Gemine Vivone",
+        "Jing Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23991",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.24041": {
+      "title": "Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images",
+      "authors": [
+        "Changyu Gu",
+        "Ying Fu",
+        "Linwei Chen",
+        "Lin Gu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24041",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.24190": {
+      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+      "authors": [
+        "Ziyi Wang",
+        "Maonan Wang",
+        "Ziyao Wang",
+        "Hongyang Zhang",
+        "Xianping Ma",
+        "Man On Pun"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24190",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.24275": {
+      "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos",
+      "authors": [
+        "Zitong Huang",
+        "Ziwei Chen",
+        "Jinbao Wang",
+        "Feng Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24275",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.24348": {
+      "title": "AdaHSS: Learning What to Measure for Hyperspectral Segmentation",
+      "authors": [
+        "Ziqing Zhao",
+        "Ming-Fei Li",
+        "Ling-An Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24348",
+      "categories": [
+        "cs.CV",
+        "physics.optics"
+      ]
+    },
+    "2612.24482": {
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "authors": [
+        "Filip Wolf",
+        "Blaž Rolih",
+        "Luka Čehovin Zajc"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24482",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.24706": {
+      "title": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
+      "authors": [
+        "Jianan Zou",
+        "Haihong Xiao",
+        "Jiayi Kong",
+        "Junhui Hou",
+        "Wenping Wang",
+        "Ying He"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24706",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2612.23559": {
+      "title": "Differential Architecture: A Workload Characterization-Driven Approach to GPU Product Differentiation",
+      "authors": [
+        "Haiyue Ma",
+        "August Ning",
+        "David Wentzlaff"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23559",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.23957": {
+      "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+      "authors": [
+        "Aditya K Kamath",
+        "Arvind Krishnamurthy",
+        "Simon Peter"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23957",
+      "categories": [
+        "cs.OS",
+        "cs.AR"
+      ]
+    },
+    "2612.24012": {
+      "title": "Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters",
+      "authors": [
+        "Renzo Andri",
+        "Ahmet Caner Yüzügüler",
+        "Donato Francesco Falcone",
+        "Lukas Cavigelli"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24012",
+      "categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2612.24477": {
+      "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+      "authors": [
+        "Yanjing Wang",
+        "Lizhou Wu",
+        "Hanzhi Xun",
+        "Yang Ou",
+        "Zicong Wang",
+        "Dezun Dong",
+        "Wei Chen",
+        "Zhiguang Chen",
+        "Yinjin Fu",
+        "Mingche Lai",
+        "Nong Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24477",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.24657": {
+      "title": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+      "authors": [
+        "Kejing Lu",
+        "Zhenpeng Pan",
+        "Yoshiharu Ishikawa",
+        "Chuan Xiao",
+        "Ye Yuan",
+        "Jianbin Qin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24657",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.AR",
+        "cs.IR"
+      ]
+    },
+    "2612.23636": {
+      "title": "PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU",
+      "authors": [
+        "Donghyeon Kim",
+        "Dongho Ham",
+        "Jeongho Kwak"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23636",
+      "categories": [
+        "cs.DC",
+        "cs.NI"
+      ]
+    },
+    "2612.24451": {
+      "title": "A Multi-Node Performance Evaluation of Shared Edge AI Inference",
+      "authors": [
+        "Raphael Walcher",
+        "Dragi Kimovski",
+        "Kurt Horvath"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24451",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2612.23185": {
+      "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+      "authors": [
+        "Weijie Shen",
+        "Yitian Liu",
+        "Zhixuan Liang",
+        "Yiming Meng",
+        "Yusen Qin",
+        "Yichao Yan",
+        "XiaoKang Yang",
+        "Feng Yang",
+        "Lei Xu",
+        "Xinping Guan",
+        "Yao Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23185",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.23701": {
+      "title": "Σ_0: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+      "authors": [
+        "Zerong Guan",
+        "Xuhua Song",
+        "Duo Liu",
+        "Erxin Guo",
+        "Jiaxu Kang",
+        "Feifan Wen",
+        "Shuo Yang",
+        "Weili Guan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23701",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.23722": {
+      "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+      "authors": [
+        "Yicheng Ma",
+        "Xidan Zhang",
+        "Hongze Ke",
+        "Muyang Shi",
+        "Yiyang Liu",
+        "Huixu Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.23722",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.24003": {
+      "title": "Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction",
+      "authors": [
+        "Yatao Leng",
+        "Yitao Zhang",
+        "Jingtong Zhang",
+        "Xiyan Huang",
+        "Feiyu Zhao",
+        "Chenxi Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24003",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.24500": {
+      "title": "SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability",
+      "authors": [
+        "Chiel de Dood",
+        "Albert Gassol Puigjaner",
+        "Kostas Alexis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24500",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.24621": {
+      "title": "27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions",
+      "authors": [
+        "Chan-Jin Chung",
+        "Joshua Siegel",
+        "Shannan Palonis",
+        "Elmer Santos",
+        "Vijay John",
+        "Christopher Cartwright"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24621",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.24864": {
+      "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+      "authors": [
+        "Wenrui Xie",
+        "Ziyu Wan",
+        "Jialong Li",
+        "Davide Tateo",
+        "Maj Stenmark",
+        "Lin Zhao",
+        "Volker Krueger"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24864",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.21445": {
+      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "authors": [
+        "Aravindan Ilango",
+        "Miriam Pena",
+        "Iurii Chuiko",
+        "Hanlong Zheng",
+        "Mike McCall",
+        "Aparup Banerjee",
+        "Syamla Bandla"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21445",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2612.20517": {
+      "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems",
+      "authors": [
+        "Sangeun Park",
+        "Guhyeon Kang",
+        "Minhae Kwon"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20517",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2612.24037": {
+      "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+      "authors": [
+        "Natasha Chan",
+        "Virginia N. L. Franqueira"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24037",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.24138": {
+      "title": "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
+      "authors": [
+        "G. Jake Chanenson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.24138",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.25145": {
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "authors": [
+        "Mehar Khurana",
+        "Nikhil Keetha",
+        "Khiem Vuong",
+        "Marcel Schreiber",
+        "Tarasha Khurana",
+        "Deva Ramanan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.25145",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "date": "2026-08-21",
+  "paper_count": 369,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "369 new papers, with concentrated work on reinforcement learning and motion planning",
+  "executive_overview": "369 papers were announced across 41 primary categories, led by cs.CV (64), cs.LG (63) and cs.CL (43). The other concentrated groups today are LLM judge and AI agents and LLM Agents and reinforcement learning. The closest match to the listed interests is “Mapping General-Purpose AI Governance in Twenty AI Middle-Power Jurisdictions”. 8 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Reinforcement learning and motion planning",
+      "summary": "40 papers. Distinctive terms: reinforcement learning, motion planning, manipulation, robotic, contact. Closest to the center of the group: Learning the Right Abstraction: Neural Reduced Dynamics for Complex Robot Control (2608.19375): “We develop a neural reduced dynamics (NRD) framework that separates the state the model propagates from what can be supplied as an input or recovered analytically, trains policies entirely inside the frozen learned model, and validates them back in the…” HiTac-WAM: A Hierarchical Tactile World Action Model for Contact-Rich Robot Manipulation (2608.19574): “We present HiTac-WAM, a hierarchical tactile world action model that forecasts a sequence of future tactile states for each candidate action chunk before execution.”",
+      "paper_ids": [
+        "2608.19375",
+        "2608.19574",
+        "2608.19372",
+        "2608.19977",
+        "2608.19776",
+        "2608.16853"
+      ],
+      "size": 40
+    },
+    {
+      "name": "LLM judge and AI agents",
+      "summary": "35 papers. Distinctive terms: LLM judge, AI agents, text generation, does, individual. Closest to the center of the group: Remember, Verify, or Ask? Evaluating Memory Decisions at Reuse Time (2608.19564): “We study the memory-clarification boundary: whether interaction-derived information should be persisted, used only in the current context, re-verified, or clarified with the user.” Interrupting the Loop: Periodic Subject Changes Raise Judged Surprise and Connection in… (2608.19893): “We dismantle a cognitively inspired generation loop over 24 conditions on three base models.”",
+      "paper_ids": [
+        "2608.19564",
+        "2608.19893",
+        "2608.20116",
+        "2608.18041",
+        "2608.19437",
+        "2608.20202"
+      ],
+      "size": 35
+    },
+    {
+      "name": "LLM Agents and reinforcement learning",
+      "summary": "22 papers. Distinctive terms: LLM Agents, reinforcement learning, agentic, reuse, repositories. Closest to the center of the group: PRAXIS: Graph-Grounded Tacit Knowledge for Domain Coding Agent (2608.19784): “We identify the root cause as the agent's lack of tacit knowledge, including domain-specific business rules, interface contracts, and operational conventions that developers internalize through practice but never document.” From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding… (2608.20195): “We conduct a behaviour-grounded study of agent-documentation interaction across two public datasets: 557 agentic coding sessions from SWE-chat, yielding 94,813 development events including 3,033 documentation interactions; and 33,097 agentic pull requests…”",
+      "paper_ids": [
+        "2608.19784",
+        "2608.20195",
+        "2608.17034",
+        "2608.19741",
+        "2608.20318",
+        "2608.20274"
+      ],
+      "size": 22
+    },
+    {
+      "name": "LLM serving and execution",
+      "summary": "33 papers. Distinctive terms: LLM serving, execution, scheduling, program, libraries. Closest to the center of the group: Garbage Collection and Energy Consumption in Java: A Controlled Study Across Workloads… (2608.19520): “This study presents a controlled empirical evaluation of Serial, Parallel, and G1 garbage collection across three Java applications, three workload intensities, and two JDK distributions: OpenJDK and Oracle JDK.” REST API Testing with Verified LLM-Inferred Dependencies and Response-Driven Refinement (2608.17546): “In this paper, we propose APIPilot}, an execution-validated framework for REST API testing.”",
+      "paper_ids": [
+        "2608.19520",
+        "2608.17546",
+        "2608.18180",
+        "2608.20167",
+        "2608.19626",
+        "2608.19629"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Pose estimation and trajectory prediction",
+      "summary": "34 papers. Distinctive terms: pose estimation, trajectory prediction, segmentation, strategy, manual. Closest to the center of the group: Flow Matching Meets 3D Curvilinear Structure Segmentation in Medical Imaging (2608.19965): “We present 3D-CurvSegFlow, a flow matching-based model for 3D curvilinear structure segmentation.” Unified and Efficient Point-Line Local Features (2608.19894): “We introduce a Unified Efficient Points and Lines (UPAL) feature extractor that jointly extracts keypoints, line segments, and feature descriptors within a single lightweight architecture.”",
+      "paper_ids": [
+        "2608.19965",
+        "2608.19894",
+        "2608.19817",
+        "2608.20056",
+        "2608.20093",
+        "2608.19536"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.19278",
+      "title": "Mapping General-Purpose AI Governance in Twenty AI Middle-Power Jurisdictions",
+      "plain_english": "This paper investigates which GPAI-relevant provisions these AI middle-powers have enacted, mapping twenty jurisdictions including the European Union at the level of the individual provision, across four governance areas that trace the accountability chain for the model layer: systemic risk assessment, evaluation and verification… We find that jurisdictions converge on form, but diverge on force.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 369 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.20041",
+      "title": "A three-dimensional typology of agency for advanced AI systems",
+      "plain_english": "Based on established theoretical positions in philosophy, ethics, legal theory and sociology, we develop a typology of agency for frontier AI systems consisting of three dimensions: the nature of agency (moral or legal), its mode (individual or collective) and its locus (human or non-human).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 369 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.19509",
+      "title": "An Agentic RAG and Evaluation Framework for Assurance Case Generation: Industrial Use Case for the EU Cyber Resilience Act Compliance",
+      "plain_english": "To address this, we introduce an automated framework for generating Assurance Cases (ACs) using an agentic Retrieval-Augmented Generation grounded in a formal Claim-Argument-Evidence logic. The proposed Natural Language Inference (NLI) evaluator achieves 0.88 accuracy, which provides robust evidence grounding and traceability, while expert-validated plausibility (3.06) supports interpretable justifications.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 369 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.20425",
+      "title": "Who Delegates to AI? Evidence from Agent Configurations in Github",
+      "plain_english": "We introduce a distinct tier of exposure, delegated exposure, which records whether a worker has committed a task to AI by embedding it into a structured workflow.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 369 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.19557",
+      "title": "When Do LLM Agents Help? Deadline-Aware Mixed-Criticality Task Scheduling at the Autonomous-Vehicle Edge",
+      "plain_english": "We study deadline-aware, mixed-criticality scheduling on heterogeneous MEC servers, where time-critical (TC) tasks must be protected at a controlled cost to best-effort traffic, and ask whether a multi-agent LLM control layer improves on a strong heuristic.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 369 papers that day for Agents.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.19677",
+      "title": "CacheRoute: Planned Prefix-Affinity Routing for Large-Scale LLM Serving",
+      "plain_english": "Cache-blind balancing disperses that reuse; fixed affinity preserves it but can overload a server. Served KV-cache hit rate rises from 64.1+/-1.3% under cache-blind balancing to 93.2+/-0.5%.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 369 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.19490",
+      "title": "Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation",
+      "plain_english": "In this paper, we propose a self-supervised method that generates online interaction rollouts from the zero-shot VLA as additional training data for finetuning.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 369 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2608.19662",
+      "title": "ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents",
+      "plain_english": "We introduce ReCache, a framework for independently caching resource representations while reducing their inference-time computational and memory overhead. The complete framework reduces allocated KV-tensor memory by 92.43% and accelerates attention by 1.423×.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 369 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.19216",
+      "one_liner": "This paper introduces bounded sovereignty: partial technical and contractual access across the data, model, infrastructure, and interaction layers of the AI stack."
+    },
+    {
+      "arxiv_id": "2608.19375",
+      "one_liner": "We develop a neural reduced dynamics (NRD) framework that separates the state the model propagates from what can be supplied as an input or recovered analytically, trains policies entirely inside the frozen learned model, and validates…"
+    },
+    {
+      "arxiv_id": "2608.17034",
+      "one_liner": "We find that this allows the model to solve problems it previously could not, that the model is able to switch autonomously (and find a new strategy that beats our human heuristic baseline on one task), and that this incurs an up to an 18x…"
+    },
+    {
+      "arxiv_id": "2608.20208",
+      "one_liner": "We present RoMAN-Flow (Robotic Manipulation with Autoregressive Normalizing Flows), an offline reinforcement learning framework that makes AR-NF policies practical for robotic manipulation by addressing this sampling bottleneck in both…"
+    },
+    {
+      "arxiv_id": "2608.19659",
+      "one_liner": "We present FleetSieve, which selects measurements according to their expected effect on a resource-coupled, SLO-aware fleet decision."
+    },
+    {
+      "arxiv_id": "2608.19674",
+      "one_liner": "Instead, we argue for a pragmatic approach to flexible combinations of testing, *specification*, and proof, that provides more effective feedback loops for both AI and human development."
+    },
+    {
+      "arxiv_id": "2608.19616",
+      "one_liner": "Yet reliance is usually studied one user at a time."
+    },
+    {
+      "arxiv_id": "2608.20231",
+      "one_liner": "This confuses an accounting role with a biological species."
+    }
+  ],
+  "paper_index": {
+    "2608.19216": {
+      "title": "Bounded Sovereignty and the Control Tax: Pricing AI Oversight When the Deployer Does Not Own the Model",
+      "authors": [
+        "Zhen Wen Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19216",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.17034": {
+      "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+      "authors": [
+        "Kenneth Ge"
+      ],
+      "abs": "https://arxiv.org/abs/2608.17034",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.19659": {
+      "title": "FleetSieve: Decision-Critical Profiling for SLO-Aware LLM Fleet Configuration",
+      "authors": [
+        "Huang Cheng",
+        "Scott Zhang",
+        "Aubert Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19659",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2608.19677": {
+      "title": "CacheRoute: Planned Prefix-Affinity Routing for Large-Scale LLM Serving",
+      "authors": [
+        "Huang Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19677",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2608.19965": {
+      "title": "Flow Matching Meets 3D Curvilinear Structure Segmentation in Medical Imaging",
+      "authors": [
+        "Sidi Mohamed Sid'El Moctar",
+        "Nicolas Vitry",
+        "Hélène Bouvrais"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19965",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ]
+    },
+    "2608.20202": {
+      "title": "MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use",
+      "authors": [
+        "Mengru Wang",
+        "Haozhe Luo",
+        "Zhenqian Xu",
+        "Zhixiang Cui",
+        "Haoming Xu",
+        "Qu Yang",
+        "Jizhan Fang",
+        "Junfeng Fang",
+        "Ningyu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20202",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2608.20318": {
+      "title": "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement",
+      "authors": [
+        "Yizhe Chi",
+        "Wenyi Li",
+        "Deyao Hong",
+        "Xiaoqiu Wang",
+        "Mingju Gao",
+        "Kaisen Yang",
+        "Bingxiang He",
+        "Youjie Zheng",
+        "Calvin Xiao",
+        "Qinhuai Na"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20318",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.18041": {
+      "title": "Language Has Two Parameters: Narrative-Induced Semantic Plasticity and Phase-Sensitive Interpretation",
+      "authors": [
+        "Hollis Robbins"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18041",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.19437": {
+      "title": "Are LLMs becoming similarly creative? Evidence from three years of models",
+      "authors": [
+        "Nirav Patel",
+        "Josiah Crossman",
+        "Eva Aggarwal",
+        "Emily Wenger"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19437",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.19662": {
+      "title": "ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents",
+      "authors": [
+        "Yichu Fang",
+        "Sitong Wei",
+        "Haozhe Hu",
+        "Xiaoyu Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19662",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.20116": {
+      "title": "When Text and Numbers Disagree: Evidence Arbitration in Large Language Models",
+      "authors": [
+        "Mattia Carletti",
+        "Edward Phillips",
+        "Fredrik K. Gustafsson",
+        "Patitapaban Palo",
+        "Lei Clifton",
+        "Danielle Belgrave",
+        "Xiao Gu",
+        "David A. Clifton"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20116",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.19817": {
+      "title": "Core-KAN: Continuous Vision Kernels with Kolmogorov-Arnold Networks",
+      "authors": [
+        "Lan Guo",
+        "Mengling Li",
+        "Haoran Li",
+        "Jun Shen",
+        "Yuanbo Jiang",
+        "Qingguo Zhou",
+        "Binbin Yong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19817",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.19894": {
+      "title": "Unified and Efficient Point-Line Local Features",
+      "authors": [
+        "François Costa",
+        "Raphael Kreft",
+        "Eckhard Goedeke",
+        "Felix Möller",
+        "Hardik Shah",
+        "Ramanathan Rajaraman",
+        "Shaohui Liu",
+        "Rémi Pautrat",
+        "Marc Pollefeys"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19894",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20056": {
+      "title": "Gravity-aware partially calibrated absolute pose estimation from affine- or rotation-covariant features",
+      "authors": [
+        "Marcus Valtonen Örnhag",
+        "Alberto Jaenal",
+        "Stefan Adalbjörnsson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20056",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20208": {
+      "title": "RoMAN-Flow: Taming Autoregressive Normalizing Flows for Offline Reinforcement Learning in Robotic Manipulation",
+      "authors": [
+        "Shaoxuan Wang",
+        "Guangting Zheng",
+        "Rui Huang",
+        "Zhipeng Tang",
+        "Sha Zhang",
+        "Jiajun Deng",
+        "Yanyong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20208",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.19557": {
+      "title": "When Do LLM Agents Help? Deadline-Aware Mixed-Criticality Task Scheduling at the Autonomous-Vehicle Edge",
+      "authors": [
+        "Reza Zakerian"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19557",
+      "categories": [
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    "2608.16853": {
+      "title": "FlexWorm: Primitive-augmented Hybrid Contact-motion Planning for Suction-based Multi-segment Deformable Robots",
+      "authors": [
+        "Zili Tang",
+        "Tiecheng Guo",
+        "Qinyue Zhang",
+        "Meng Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16853",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.19375": {
+      "title": "Learning the Right Abstraction: Neural Reduced Dynamics for Complex Robot Control",
+      "authors": [
+        "Harry Zhang",
+        "Dan Negrut"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19375",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.19574": {
+      "title": "HiTac-WAM: A Hierarchical Tactile World Action Model for Contact-Rich Robot Manipulation",
+      "authors": [
+        "Chao Xue",
+        "Chaofan Zhang",
+        "Wenxuan Ma",
+        "Guocai Yao",
+        "Shaowei Cui",
+        "Shuo Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19574",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.19977": {
+      "title": "Learning Highly Dynamic Skills Transition for Quadruped Jumping Through Constrained Space",
+      "authors": [
+        "Zeren Luo",
+        "Jiahui Zhang",
+        "Yimin Han",
+        "Ji Ma",
+        "Minghao Lu",
+        "Ioannis Havoutis",
+        "Peng Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19977",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.18180": {
+      "title": "Reproducibility is Not Enough: Artifact Verifiability in Decentralized-Build Package Ecosystems",
+      "authors": [
+        "Oreofe Solarin",
+        "Kelechi Kalu",
+        "James C. Davis",
+        "Paschal Amusuo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.18180",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2608.17546": {
+      "title": "REST API Testing with Verified LLM-Inferred Dependencies and Response-Driven Refinement",
+      "authors": [
+        "Tu Nguyen",
+        "Thanh Nguyen",
+        "Huy Nguyen",
+        "Viet Nguyen",
+        "Tien N. Nguyen",
+        "Vu Nguyen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.17546",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.19509": {
+      "title": "An Agentic RAG and Evaluation Framework for Assurance Case Generation: Industrial Use Case for the EU Cyber Resilience Act Compliance",
+      "authors": [
+        "Fariz Ikhwantri",
+        "Iker Lasa Ojanguren",
+        "Dusica Marijan",
+        "Maria I. Maslioukova",
+        "José Arias Marin",
+        "Pavlos Kosmides"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19509",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.19520": {
+      "title": "Garbage Collection and Energy Consumption in Java: A Controlled Study Across Workloads and JDKs",
+      "authors": [
+        "Rahil Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19520",
+      "categories": [
+        "cs.SE",
+        "cs.PF"
+      ]
+    },
+    "2608.19626": {
+      "title": "Auditing and Decomposing Feedback-Driven Evolution in LLM Test Generation under the Oracle Problem",
+      "authors": [
+        "Yunhao Liang",
+        "Chengguang Gan",
+        "Ruixuan Ying",
+        "Hanjun Wei",
+        "Zhe Cui",
+        "Shiwen Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19626",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.19674": {
+      "title": "Escaping the Quicksand: A Call to Arms",
+      "authors": [
+        "Peter Sewell",
+        "Jean Pichon-Pharabod"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19674",
+      "categories": [
+        "cs.PL",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.20167": {
+      "title": "BreakGuard: Towards Detecting Dependency Breaking Changes with LLM-Generated Tests",
+      "authors": [
+        "Rachna Raj",
+        "Benoit Baudry",
+        "Diego Elias Costa"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20167",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.20195": {
+      "title": "From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation",
+      "authors": [
+        "Zhijun Gao",
+        "Jing Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20195",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.19278": {
+      "title": "Mapping General-Purpose AI Governance in Twenty AI Middle-Power Jurisdictions",
+      "authors": [
+        "Josephine Schwab",
+        "Nathan Naidoo",
+        "Ferruccio Barazzutti",
+        "Sheryn Lee",
+        "Caio Vieira Machado"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19278",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.19616": {
+      "title": "Modeling AI Overreliance as a Complex Adaptive System",
+      "authors": [
+        "Ahana Biswas"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19616",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.20231": {
+      "title": "Growth Without Us: Machine Consumers, Corporate Circularity, and the Decoupling of GDP from Humanity after AGI",
+      "authors": [
+        "Sahil Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20231",
+      "categories": [
+        "physics.soc-ph",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.20093": {
+      "title": "HandMvNet: Real-Time 3D Hand Pose Estimation Using Multi-View Cross-Attention Fusion",
+      "authors": [
+        "Muhammad Asad Ali",
+        "Nadia Robertini",
+        "Didier Stricker"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20093",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.20425": {
+      "title": "Who Delegates to AI? Evidence from Agent Configurations in Github",
+      "authors": [
+        "Hyeongjae Lee",
+        "Jihyang Cheon",
+        "Lanu Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20425",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.19776": {
+      "title": "CoToGrasp: Contact-Topology-Conditioned Dexterous Grasp Synthesis via Canonical Workspace Learning",
+      "authors": [
+        "Julien Merand",
+        "Boris Meden",
+        "Liming Chen",
+        "Mathieu Grossard"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19776",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.20274": {
+      "title": "Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents",
+      "authors": [
+        "Yiyang Feng",
+        "Biddut Sarker Bijoy",
+        "Niranjan Balasubramanian",
+        "Jiawei Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20274",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2608.19893": {
+      "title": "Interrupting the Loop: Periodic Subject Changes Raise Judged Surprise and Connection in Base Language Models",
+      "authors": [
+        "Roberto I. Ono Filho"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19893",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.19741": {
+      "title": "One Success Isn't Reliability: Thinkingbox, a Sandbox and Benchmark for Agents in Stateful Business Workflows",
+      "authors": [
+        "Zhuochun Li",
+        "Youngmin Ko",
+        "Ali Keramati",
+        "Tuhin Kundu",
+        "Liang-Chun Tsai",
+        "Nicola Ferri",
+        "Mirco Milletari",
+        "Jiaxiang Liu",
+        "Susana Palmaz Lopez Pelaez",
+        "Yuepeng Wang",
+        "Vadim Smolyakov",
+        "Xiang Jiang",
+        "Kjartan Olafsson",
+        "Tommy Guy"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19741",
+      "categories": [
+        "cs.CL",
+        "cs.DB"
+      ]
+    },
+    "2608.19490": {
+      "title": "Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation",
+      "authors": [
+        "Prachi Garg",
+        "Steve Xing",
+        "Prahit Yaugand",
+        "Saurabh Gupta",
+        "Derek Hoiem"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19490",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2608.19372": {
+      "title": "The Missing Touch: Sensing and Displaying Localized Contact Geometry Brings Teleoperation Closer to Human Dexterity",
+      "authors": [
+        "Rohan Kota",
+        "Gregory Reardon",
+        "J. Edward Colgate"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19372",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.19784": {
+      "title": "PRAXIS: Graph-Grounded Tacit Knowledge for Domain Coding Agent",
+      "authors": [
+        "Xue Jiang",
+        "Tianyu Zhang",
+        "Lingwei Wu",
+        "Ziyu Wang",
+        "Yuan Sui",
+        "Hao Zhu",
+        "Wenpin Jiao",
+        "Zhi Jin",
+        "Ge Li",
+        "Yihong Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19784",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.20041": {
+      "title": "A three-dimensional typology of agency for advanced AI systems",
+      "authors": [
+        "Willem Fourie"
+      ],
+      "abs": "https://arxiv.org/abs/2608.20041",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.19564": {
+      "title": "Remember, Verify, or Ask? Evaluating Memory Decisions at Reuse Time",
+      "authors": [
+        "Baichuan Li",
+        "Junyi Yao",
+        "Zihao Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19564",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.19536": {
+      "title": "CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration",
+      "authors": [
+        "Eunsoo Im",
+        "Gyeonggwan Lee",
+        "Seunghwan Hong",
+        "Junghun Suh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19536",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2608.19629": {
+      "title": "Optimality and Trade-offs in Fast BFT SMR (Extended Version)",
+      "authors": [
+        "Neil Giridharan",
+        "Minh Tung Nguyen",
+        "Ittai Abraham",
+        "Allen Clement",
+        "Natacha Crooks",
+        "Pierre Sutra"
+      ],
+      "abs": "https://arxiv.org/abs/2608.19629",
+      "categories": [
+        "cs.DC"
+      ]
+    }
+  }
+}

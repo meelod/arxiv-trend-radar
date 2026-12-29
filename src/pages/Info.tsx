@@ -34,12 +34,13 @@ export default function Info() {
 
       <Section id="daily" title="Daily">
         <p>
-          <b>Top picks</b> are the papers whose titles and abstracts are closest in meaning to the site owner&apos;s
-          interests, best match first. No more than three come from any one interest. <b>Also worth a look</b> is the next
+          <b>Top picks</b> are the papers whose titles and abstracts are closest in meaning to a short{' '}
+          <a href={`${REPO}/blob/main/interests.txt`} target="_blank" rel="noopener noreferrer" className={link}>list of interests</a>,
+          best match first. Each pick names the interest it matched, and no more than three come from any one. <b>Also worth a look</b> is the next
           set in the same ranking.
         </p>
         <p>
-          <b>AI policy</b> shows that day&apos;s papers from the AI policy topic. <b>What the day was about</b> groups
+          <b>AI policy</b> shows more of that day&apos;s papers from the AI policy topic. <b>What the day was about</b> groups
           related papers and names each group after its most distinctive phrases, so some names read awkwardly.
         </p>
         <p>

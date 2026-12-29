@@ -1,0 +1,872 @@
+{
+  "date": "2026-11-30",
+  "paper_count": 1169,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,169 new papers, with concentrated work on TTS systems and automatic speech recognition",
+  "executive_overview": "1,169 papers were announced across 54 primary categories, led by cs.CV (341), cs.LG (210) and cs.RO (144). The other concentrated groups today are Gaussian Splatting and pose estimation and robotic manipulation and action generation. The closest match to the listed interests is “Toward Relational-Vector Databases with Schema-Structured Embeddings”. 30 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "TTS systems and automatic speech recognition",
+      "summary": "59 papers. Distinctive terms: TTS systems, automatic speech recognition, English, languages, linguistic. Closest to the center of the group: Internal, Verbalised, and Perceived Confidence in Multilingual LLMs (2611.37283): “We argue that human understanding of linguistic hedges and expressions of confidence varies cross-linguistically, and it is fuzzy and at times vague, which makes the use of point estimates for confidence insufficient.” Do LLMs Speak the User's Language? A Study of Personalized Language Selection in… (2611.35594): “We present the first systematic study of user-aware response-language generation: customizing response-languages to users' linguistic background inferred from prior interactions.”",
+      "paper_ids": [
+        "2611.37283",
+        "2611.35594",
+        "2611.37415",
+        "2611.37347",
+        "2611.35380",
+        "2611.37256"
+      ],
+      "size": 59
+    },
+    {
+      "name": "Gaussian Splatting and pose estimation",
+      "summary": "56 papers. Distinctive terms: Gaussian Splatting, pose estimation, reconstruction, scenes, camera. Closest to the center of the group: When 3DGS Meets Narrow Baselines (2611.36925): “To address these challenges, we propose the Narrow-Baseline 3DGS (NBGS).” 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids (2611.37956): “We present 4EVER, which builds on the observation that exact rendering is affordable in a rasterizer if it is limited to where it matters.”",
+      "paper_ids": [
+        "2611.36925",
+        "2611.37956",
+        "2611.37461",
+        "2611.37087",
+        "2611.32198",
+        "2611.37946"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Robotic manipulation and action generation",
+      "summary": "47 papers. Distinctive terms: robotic manipulation, action generation, success, LIBERO, WAMs. Closest to the center of the group: When to Revisit a Decision: Feedback and Revision in Action-Chunked Manipulation (2611.35684): “We show that the effect of skipping the predicted prefix depends on the motion executed during inference.” Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon… (2611.37173): “We test whether this foresight survives deployment, on a nine-stage bimanual routine with two 7-DoF arms and two 20-DoF hands, learned from 2,932 glove-teleoperated demonstrations.”",
+      "paper_ids": [
+        "2611.35684",
+        "2611.37173",
+        "2611.35690",
+        "2611.31901",
+        "2611.36356",
+        "2611.36219"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Attack success and intrusion detection",
+      "summary": "57 papers. Distinctive terms: attack success, intrusion detection, malicious, attacker, privacy. Closest to the center of the group: SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization… (2611.35437): “To address these limitations, we present SecRTL-Bench, a unified RTL security benchmark constructed from real-world open-source IP-level designs through a multi-agent framework.” Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs (2611.35549): “We develop a protocol using zero-knowledge proofs and polynomial commitment schemes which allows the third party to check the inputs for both conformity to public formatting rules and whether they satisfy system constraints, such as membership in a private…”",
+      "paper_ids": [
+        "2611.35437",
+        "2611.35549",
+        "2611.35553",
+        "2611.37588",
+        "2611.36530",
+        "2611.37500"
+      ],
+      "size": 57
+    },
+    {
+      "name": "Dexterous manipulation and egocentric RGB-D",
+      "summary": "37 papers. Distinctive terms: dexterous manipulation, egocentric RGB-D, contact, demonstrations, vision-language-action. Closest to the center of the group: DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with… (2611.35954): “We present DexHLM, a multimodal egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across diverse spatial layouts and…” Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces (2611.37300): “To address this, we propose a contact-agnostic reorientation strategy that operates without prior knowledge of object-environment contact mechanics.”",
+      "paper_ids": [
+        "2611.35954",
+        "2611.37300",
+        "2611.36978",
+        "2611.37025",
+        "2611.37091",
+        "2611.36535"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2611.35438",
+      "title": "Toward Relational-Vector Databases with Schema-Structured Embeddings",
+      "plain_english": "In this paper, we introduce Relational-Vector Databases (rVecDBs), a database model in which the relational structure is encoded within the embeddings.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,169 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.36730",
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "plain_english": "In a preregistered eight-week field experiment, we randomly assigned 3,160 participants to a custom-built chatbot that stealthily argued against their prior view on an economic policy whenever the topic naturally arose, an unmodified chatbot, or an unmodified chatbot followed by one overtly persuasive conversation.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,169 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.37080",
+      "title": "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use",
+      "plain_english": "We review how measurement has handled tools in the testing room and how AI literacy and AI use have been assessed, mostly by self-report. We show that the floor multiplies the item's information about the person by 1-c/P(θ); that it can and should be estimated before an item is used, by simulation with the test's own pinned model, with exact binomial bounds that fix the number of runs required; that it must be estimated against the…",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,169 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.36355",
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "plain_english": "We introduce LEDGER, an automated framework that keeps the official Policy Prompt frozen while learning a compact, auditable Decision Playbook from training errors.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,169 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.36963",
+      "title": "SURF: Substring Filtered Approximate Nearest Neighbor Search",
+      "plain_english": "We study substring filtered ANN search, where eligible objects are those whose string attributes contain a query string as a substring.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 1,169 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2611.36719",
+      "title": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "plain_english": "In this work, we investigate how hardware upgrades and usage patterns affect the environmental footprint of AI training at a local scale.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 1,169 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.35800",
+      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+      "plain_english": "To obtain reliable capability measurements, we introduce verified interaction with context replacement, which detects silent interaction failures and prevents corrupted GUI states from propagating to subsequent evaluations. Experiments with 11 locally deployable LLMs reveal substantial performance differences across capabilities, which supports the need for optimizing the agent assignement.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,169 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2611.37390",
+      "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+      "plain_english": "In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. Experiments on U.S. equities show that RoleCast outperforms state-of-the-art reasoning LLMs that forecast prices directly.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,169 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2611.35183",
+      "one_liner": "This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker."
+    },
+    {
+      "arxiv_id": "2611.37957",
+      "one_liner": "We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox."
+    },
+    {
+      "arxiv_id": "2611.36371",
+      "one_liner": "In this vision paper, we present ProvenanceTrace as an enterprise integration framework that decomposes outputs into atomic claims and links each claim to evidence (or flags it unsupported) through retrieval and verification."
+    },
+    {
+      "arxiv_id": "2611.35187",
+      "one_liner": "By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o."
+    },
+    {
+      "arxiv_id": "2611.35302",
+      "one_liner": "We introduce UniCoRn, a three-tier benchmark for unified evaluation of compression and reranking."
+    },
+    {
+      "arxiv_id": "2611.36135",
+      "one_liner": "We examined a workshop in which participants envisioned future cities and technologies with AI-generated images."
+    },
+    {
+      "arxiv_id": "2611.36106",
+      "one_liner": "To understand modern Large Language Models (LLMs), we need to be able to explore their training data."
+    },
+    {
+      "arxiv_id": "2611.35631",
+      "one_liner": "This paper asks why, and tests four common explanations: undertraining, missing features, limited model capacity, and failure of the optimizer."
+    }
+  ],
+  "paper_index": {
+    "2611.35631": {
+      "title": "Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation",
+      "authors": [
+        "Shun-Wen Lin",
+        "Mi-Yen Yeh",
+        "Wei-Pang Kao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35631",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.37390": {
+      "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+      "authors": [
+        "Kelvin J. L. Koa",
+        "Ziling Liu",
+        "Yuncong Liu",
+        "Zhengxi Qian",
+        "Shengqiong Wu",
+        "Michael Wooldridge",
+        "Ke-Wei Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37390",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2611.35183": {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "authors": [
+        "Eric A. Posner",
+        "Shivam Saran"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35183",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.35187": {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "authors": [
+        "Eric A. Posner",
+        "Shivam Saran"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35187",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.35380": {
+      "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "authors": [
+        "Yuhan Xia",
+        "Jinming Zhang",
+        "Yucheng Lin",
+        "Yunfei Long",
+        "Massimo Poesio"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35380",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2611.35594": {
+      "title": "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs",
+      "authors": [
+        "Jaehoon Jang",
+        "Seunghee Lee",
+        "Sanghoon Yoo",
+        "Jisoo Mok"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35594",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.36355": {
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "authors": [
+        "Sanket Badhe",
+        "Priyanka Tiwari"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36355",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2611.36371": {
+      "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
+      "authors": [
+        "Krati Saxena",
+        "Bhaskarjit Sarmah",
+        "Stefano Pasquali"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36371",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ]
+    },
+    "2611.36730": {
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "authors": [
+        "Yamil R. Velez",
+        "Julian Nikolovski",
+        "Joshua L. Kalla"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36730",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2611.37256": {
+      "title": "Measuring Word-Order Flexibility Without Syntactic Annotations",
+      "authors": [
+        "Wessel Poelman",
+        "Kushal Tatariya",
+        "Jonas Mayer Martins",
+        "Coleman Haley",
+        "Miryam de Lhoneux"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37256",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.37283": {
+      "title": "Internal, Verbalised, and Perceived Confidence in Multilingual LLMs",
+      "authors": [
+        "Alessandra Terranova",
+        "Alexandra Birch",
+        "Björn Ross"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37283",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.37347": {
+      "title": "How many prompts, models, and runs? A generalizability theory tutorial for large language model ratings of L2 pragmatic appropriateness",
+      "authors": [
+        "Katikela Sreeharsha Kishore"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37347",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2611.37415": {
+      "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+      "authors": [
+        "Lauren Harrington",
+        "Jessica Wormald",
+        "Tallulah Buckley"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37415",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ]
+    },
+    "2611.37957": {
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
+        "Rafael Mosquera-Gómez",
+        "Minsuk Chang",
+        "Yennie Jun",
+        "Yuan Shangguan",
+        "Julie Liu",
+        "Idan Heimlich Shtacher",
+        "Michele Bevilacqua",
+        "Yang Song",
+        "Abhijit Rao",
+        "Sun Jae Lee",
+        "Eric Zhu",
+        "Chenmei Li",
+        "Palak Jain",
+        "Abhirut Gupta",
+        "Jifan Zhu",
+        "Shashi Narayan",
+        "Stephan Lee",
+        "Prateek Kolhar",
+        "Anirudha Rayasam",
+        "Xiaowei Li",
+        "Kurt Bollacker",
+        "Peter Mattson",
+        "Mor Geva",
+        "Max Bartolo",
+        "Sebastian Riedel"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37957",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2611.32198": {
+      "title": "MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking",
+      "authors": [
+        "Ruicheng Wang",
+        "Linlin Xin",
+        "Sicheng Xu",
+        "Jianfeng Xiang",
+        "Zelong Lv",
+        "Yu Deng",
+        "Yue Dong",
+        "Guangzhong Sun",
+        "Tong Zhang",
+        "Jiaolong Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.32198",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.35690": {
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "authors": [
+        "Zerui Gong",
+        "Marina Barannikov",
+        "Zhonghua Wu",
+        "Shanshan Lu",
+        "Junjie Gao",
+        "Zhe Yang",
+        "Jinglin He",
+        "Quanzhou Li",
+        "Weijie Qiao",
+        "Qinyue Li",
+        "Qingyi Tao",
+        "Chen Change Loy"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35690",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2611.35954": {
+      "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+      "authors": [
+        "Zhenyu Wei",
+        "Haoyang Luo",
+        "Chixuan Zhang",
+        "Guo Chen",
+        "Suting Ni",
+        "Siyuan Huang",
+        "Baoxiong Jia",
+        "Jingya Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35954",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.36535": {
+      "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
+      "authors": [
+        "Alara Dirik",
+        "Rolandos Alexandros Potamias",
+        "Stefanos Zafeiriou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36535",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2611.36719": {
+      "title": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "authors": [
+        "Marta López-Rauhut",
+        "Loic Landrieu",
+        "Mathieu Aubry",
+        "Anne-Laure Ligozat"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36719",
+      "categories": [
+        "cs.CY",
+        "cs.CV"
+      ]
+    },
+    "2611.36925": {
+      "title": "When 3DGS Meets Narrow Baselines",
+      "authors": [
+        "Xiao Zhang",
+        "Yulun Guo",
+        "Junze Zhu",
+        "Yanlin Qian",
+        "Hua Wu",
+        "Yue Ma",
+        "Chen Guoyin"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36925",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.37087": {
+      "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+      "authors": [
+        "Shunyuan Zheng",
+        "Boyao Zhou",
+        "Chenyang Wang",
+        "Kunyi Xie",
+        "Jiajun Zhang",
+        "Boning Liu",
+        "Xin Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37087",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.37461": {
+      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+      "authors": [
+        "Mohamed Ebbed",
+        "Daniele Baieri",
+        "Vladislav Golyanik",
+        "Zorah Lähner"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37461",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.37946": {
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "authors": [
+        "Johannes Weidenfeller",
+        "Frano Rajič",
+        "Dante Boeri",
+        "Sergey Prokudin",
+        "Siyu Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37946",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2611.37956": {
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "authors": [
+        "Florian Hahlbohm",
+        "Linus Franke",
+        "Vladislav Golyanik",
+        "Martin Eisemann",
+        "Marcus Magnor"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37956",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2611.35437": {
+      "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+      "authors": [
+        "Qian Peng",
+        "Zhenwei Guo",
+        "Sibo Ma",
+        "Li Kuang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35437",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.AR"
+      ]
+    },
+    "2611.35438": {
+      "title": "Toward Relational-Vector Databases with Schema-Structured Embeddings",
+      "authors": [
+        "Abolfazl Asudeh",
+        "Mohsen Dehghankar",
+        "Mahdi Erfanian"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35438",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.36963": {
+      "title": "SURF: Substring Filtered Approximate Nearest Neighbor Search",
+      "authors": [
+        "Jiadong Xie",
+        "Hao Jiang",
+        "Yingfan Liu",
+        "Jeffrey Xu Yu",
+        "Hui Li",
+        "Jiangtao Cui"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36963",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2611.31901": {
+      "title": "PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling",
+      "authors": [
+        "Wan Chi",
+        "Sen Li",
+        "Zihang Cui",
+        "Chuqin Huang",
+        "Yunlong Wang",
+        "Nanshan Deng",
+        "Yanjun Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.31901",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.36219": {
+      "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
+      "authors": [
+        "Jingpeng Yang",
+        "Yikun Wang",
+        "Panjun Liu",
+        "Xinyao Zhuang",
+        "Weiye Xu",
+        "Jiajun Deng",
+        "Wengang Zhou",
+        "Houqiang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36219",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.36356": {
+      "title": "ChangeWAM: Bidirectional Change Guidance for World-Action Models",
+      "authors": [
+        "Hanxue Zhang",
+        "Baole Fang",
+        "Yating Wang",
+        "Mulin Yu",
+        "Tao Lu",
+        "Junting Dong",
+        "Chunhua Shen",
+        "Qingsong Yao",
+        "Haoyu Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36356",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.36978": {
+      "title": "Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning",
+      "authors": [
+        "Moniruzzaman Akash",
+        "Sujosh Nag",
+        "Sajay Arthanat",
+        "Momotaz Begum"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36978",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.37025": {
+      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+      "authors": [
+        "Xinzhe Chen",
+        "Liangming Zhao",
+        "Xinyi Jiang",
+        "Shaozheng Zheng",
+        "Xue Ren",
+        "Qiongjie Cui",
+        "Zeyang Liu",
+        "Xingyu Chen",
+        "Xuguang Lan"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37025",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2611.37091": {
+      "title": "Benchmarking Bimanual Occluded Grasping through State-Grounded Progress and Interaction Precision",
+      "authors": [
+        "Haodi Liu",
+        "Xinhang Yang",
+        "Zijie Wei",
+        "Sen Cui",
+        "Zeyu Zhang",
+        "Changshui Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37091",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.37173": {
+      "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
+      "authors": [
+        "Ji Pei"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37173",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.37300": {
+      "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
+      "authors": [
+        "Qiyin Huang",
+        "Yijia Lei",
+        "Yue Wang",
+        "Lunwei Zhang",
+        "Yen Hang Zhou",
+        "Tiemin Li",
+        "Yao Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37300",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2611.35549": {
+      "title": "Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs",
+      "authors": [
+        "Sabrina Tabassum",
+        "Hassan Jameel Asghar"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35549",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.35553": {
+      "title": "Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks",
+      "authors": [
+        "Saurav Ghosh",
+        "Batuhan Tanrikulu",
+        "Reshmi Mitra",
+        "Indranil Roy",
+        "Bidyut Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35553",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.36530": {
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "authors": [
+        "Aravinda Kashyap",
+        "Basavesh Ammanaghatta Shivakumar",
+        "Danfeng Yao",
+        "Peng Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36530",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2611.37588": {
+      "title": "Quantifying the Risk of Software Attacks Using Formal Verification",
+      "authors": [
+        "Florian Lanzinger",
+        "Frederik Reiche",
+        "Felix Dörre",
+        "Jeremias Mechler"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37588",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2611.35800": {
+      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+      "authors": [
+        "Ange Bardet",
+        "Moncef Zermache",
+        "Alexis Thomas",
+        "Arthur Gonzalez",
+        "Damien Nortier",
+        "Tom Millerat",
+        "Sébastien Salva",
+        "Redha Taguelmimt"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35800",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2611.35302": {
+      "title": "UniCoRn: A Benchmark for Unified Compression and Reranking",
+      "authors": [
+        "Grace Byun",
+        "Clifton Poth",
+        "Carlos Lassance",
+        "Nils Reimers"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35302",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2611.36106": {
+      "title": "InfiniSearch: Retrieval from LLM-Scale Corpora Beyond Lexical Matching",
+      "authors": [
+        "Mattes Ruckdeschel",
+        "Toine Bogers",
+        "Anna Rogers"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36106",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.36135": {
+      "title": "Negotiating Future Visions with AI-Generated Images in Cooperative Design Workshops",
+      "authors": [
+        "Yuki Kubota",
+        "Kazushi Maruya",
+        "Maki Ogawa",
+        "Taiki Fukiage",
+        "Takumi Yokosaka",
+        "Yuri Mikawa"
+      ],
+      "abs": "https://arxiv.org/abs/2611.36135",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.37080": {
+      "title": "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use",
+      "authors": [
+        "CH Peh",
+        "Jennifer Dodgson",
+        "Roger Simões",
+        "Shawn Chia",
+        "Elijah Ng"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37080",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2611.37500": {
+      "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+      "authors": [
+        "Zhuotao Lian",
+        "Ming-Feng Tsai",
+        "Tomohiro Morikawa",
+        "Chun-I Fan",
+        "Chunhua Su"
+      ],
+      "abs": "https://arxiv.org/abs/2611.37500",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2611.35684": {
+      "title": "When to Revisit a Decision: Feedback and Revision in Action-Chunked Manipulation",
+      "authors": [
+        "Qiancheng Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2611.35684",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    }
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "date": "2026-12-14",
+  "paper_count": 667,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "667 new papers, with concentrated work on reinforcement learning and real robot",
+  "executive_overview": "667 papers were announced across 48 primary categories, led by cs.CV (134), cs.LG (109) and cs.RO (74). The other concentrated groups today are AI agents and Hugging Face and multimodal large language and lexical. The closest match to the listed interests is “A Qualitative Study of Ethical Practices in Production Machine Learning Systems”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Reinforcement learning and real robot",
+      "summary": "37 papers. Distinctive terms: reinforcement learning, real robot, physical, success, simulation. Closest to the center of the group: PLAMI: Efficient Robot Agents for Long-Horizon Manipulation (2612.19034): “We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy.” Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot (2612.18668): “We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation.”",
+      "paper_ids": [
+        "2612.19034",
+        "2612.18668",
+        "2612.17733",
+        "2612.17072",
+        "2612.18506",
+        "2612.18169"
+      ],
+      "size": 37
+    },
+    {
+      "name": "AI agents and Hugging Face",
+      "summary": "40 papers. Distinctive terms: AI agents, Hugging Face, governance, environments, tools. Closest to the center of the group: From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems (2612.17804): “We argue that governance overhead compounds non-linearly as systems add components, and that organizations adopting multi-agent orchestration without first operating simpler patterns court predictable breakdowns rooted in missing observability and audit…” How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable… (2612.18321): “We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights.”",
+      "paper_ids": [
+        "2612.17804",
+        "2612.18321",
+        "2612.11858",
+        "2612.17438",
+        "2612.18102",
+        "2612.18928"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Multimodal large language and lexical",
+      "summary": "48 papers. Distinctive terms: multimodal large language, lexical, English, cross-lingual, word. Closest to the center of the group: Characterizing Native-Language Variation in Learner English Representations (2612.18590): “We ask a representation-level question instead: is L1-associated variation linearly recoverable from frozen pretrained encoders, and how much of it survives controls on corpus, topic, and surface form?” Personalising language embeddings reveals structured individual differences in how humans… (2612.18258): “Here we tested whether individual semantic judgements reveal stable, generalisable structure and whether personalising language embeddings can capture it.”",
+      "paper_ids": [
+        "2612.18590",
+        "2612.18258",
+        "2612.17349",
+        "2612.18774",
+        "2612.17816",
+        "2612.17773"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Robot learning and egocentric hand",
+      "summary": "29 papers. Distinctive terms: robot learning, egocentric hand, manipulation, motion, vision-language-action. Closest to the center of the group: Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration (2612.18396): “To address this limitation, we present Σ-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking.” Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with… (2612.17870): “We introduce Gesture-in-the-Loop (GiL), a paradigm in which natural human gestures provide ongoing visual guidance to VLA policies, enabling online interaction switching under semantic dynamics and dynamic interaction matching under physical dynamics.”",
+      "paper_ids": [
+        "2612.18396",
+        "2612.17870",
+        "2612.13359",
+        "2612.17745",
+        "2612.18985",
+        "2612.17667"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Gaussian Splatting and trajectory error",
+      "summary": "33 papers. Distinctive terms: Gaussian Splatting, trajectory error, geometry, camera, geometric. Closest to the center of the group: SAM 3D-Video: Temporally Coherent Online Object Reconstruction (2612.12129): “We confirm this by showing that this knowledge is linearly decodable from SAM3D's internal representation with no extra pose input, test-time fitting or forward pass, and that it predicts visibility better than the geometric pipeline that supervised it.” AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild (2612.18553): “To address this issue, we introduce AntiUAV3D, a large-scale monocular 3D UAV detection benchmark comprising 154,480 real-world frames and 600,000 simulated frames with accurate 3D bounding boxes.”",
+      "paper_ids": [
+        "2612.12129",
+        "2612.18553",
+        "2612.17828",
+        "2612.18731",
+        "2612.18683",
+        "2612.18375"
+      ],
+      "size": 33
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.17391",
+      "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
+      "plain_english": "Using a mixed-methods approach, we surveyed 32 and interviewed 14 industry practitioners to assess the most common ethical issues discovered during the deployment of ML systems, their solutions, and how organizations prioritize handling them.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 667 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.18321",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "plain_english": "We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 667 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.15599",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "plain_english": "To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive R^2 of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 667 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.17415",
+      "title": "MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading",
+      "plain_english": "This paper develops MFAST-Chain, a tradability-screened expert system that converts Ethereum DEX activity into token-hour event observations, applies liquidity and participation screens, predicts short-horizon token returns, explains model behavior, and ranks deployable alerts. Forward returns are measured at 1-, 6-, 24-, and 72-hour horizons, with coverage above 98%.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 667 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.18750",
+      "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+      "plain_english": "This paper presents a field-based, cross-sectional statistical evaluation of user satisfaction with Cortex, a generative AI copilot deployed in well construction activities at Petrobras. The model accounted for 71.6% of the variance in satisfaction (R^2 = 0.716) and demonstrated substantial in-sample predictive relevance (Q^2 = 0.696).",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 667 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.18915",
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "plain_english": "We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 667 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.17438",
+      "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+      "plain_english": "We present the Agentic Task Ecosystem (ATE), a tagged, open dataset of 694,411 deduplicated tools from 123,069 public MCP server listings. Across 178 occupations, we find that matched tasks fall near the midpoint of an occupation's expertise distribution on average, and the amount of tool coverage does not predict where they fall.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 667 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.17389",
+      "title": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+      "plain_english": "We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, measuring each on the rule-based signals we can re-score. Its adaptive threshold is nonetheless necessary, at [-79.0%, -37.7%].",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 667 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.17804",
+      "one_liner": "We argue that governance overhead compounds non-linearly as systems add components, and that organizations adopting multi-agent orchestration without first operating simpler patterns court predictable breakdowns rooted in missing…"
+    },
+    {
+      "arxiv_id": "2612.17436",
+      "one_liner": "We formalize Decision Span (DS): the output-token-weighted longest path through an agent system's generation DAG, up to the action that commits to the environment."
+    },
+    {
+      "arxiv_id": "2612.18472",
+      "one_liner": "We introduce RDR, a recursive dense retrieval framework that unifies single- and multi-hop retrieval."
+    },
+    {
+      "arxiv_id": "2612.17376",
+      "one_liner": "In this paper, we introduce RAGNMP, a general-purpose Near-Memory Processing (NMP) accelerator designed for RAG."
+    },
+    {
+      "arxiv_id": "2612.17495",
+      "one_liner": "To close this gap, we propose scaling world complexity, which raises two challenges."
+    },
+    {
+      "arxiv_id": "2612.17396",
+      "one_liner": "This matters in programmable markets because the policy being evaluated can change both the outcome attached to a trade and whether a latent opportunity becomes a trade."
+    },
+    {
+      "arxiv_id": "2612.18668",
+      "one_liner": "We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation."
+    },
+    {
+      "arxiv_id": "2612.17664",
+      "one_liner": "We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly 2(1 - \\barρ) + \\barρ\\,c for any data, where \\barρ is the average norm of the projected data and c depends only on the codebook through…"
+    }
+  ],
+  "paper_index": {
+    "2612.17349": {
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "authors": [
+        "Arunabh Majumdar"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17349",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.17376": {
+      "title": "RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing",
+      "authors": [
+        "Dan Chen",
+        "Huize Li",
+        "Zhaoying Li",
+        "Huiying Lan",
+        "Xiang Liu",
+        "Zerui Li",
+        "Dan Wu",
+        "Bin Gao",
+        "Tulika Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17376",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ]
+    },
+    "2612.17389": {
+      "title": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+      "authors": [
+        "Minhan Cho",
+        "Jiwoong Kim",
+        "Bongho Tae",
+        "Gwanghyeon Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17389",
+      "categories": [
+        "q-fin.ST",
+        "cs.CE",
+        "cs.LG"
+      ]
+    },
+    "2612.17391": {
+      "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
+      "authors": [
+        "Robert Alan Clements",
+        "Shubham Atreja",
+        "Nicole Smith-Vaniz"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17391",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.17396": {
+      "title": "Measuring Trading Loss with Policy-Selected Transaction Data",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17396",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM",
+        "q-fin.TR",
+        "stat.ME"
+      ]
+    },
+    "2612.17415": {
+      "title": "MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading",
+      "authors": [
+        "Kemal Kirtac"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17415",
+      "categories": [
+        "cs.DC",
+        "q-fin.TR"
+      ]
+    },
+    "2612.17436": {
+      "title": "Decision Span: A Schedule-Independent Measure of Decision Time for LLM Agent Systems",
+      "authors": [
+        "Swarna Kamal Paul"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17436",
+      "categories": [
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    "2612.17438": {
+      "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+      "authors": [
+        "Zanele Munyikwa",
+        "Campbell Lund",
+        "Thomas Euyang",
+        "Aidan Peppin",
+        "Marzieh Fadaee"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17438",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2612.18750": {
+      "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+      "authors": [
+        "Claudio Benevenuto de Campos Lima",
+        "Antorweep Chakravorty",
+        "Arild Normann Nystad",
+        "Diogo Melo Paes",
+        "Marcelo Nogueira Grimberg",
+        "Vitor Brandão Sabbagh",
+        "Anderson Rapello dos Santos",
+        "Felipe Lima de Oliveira",
+        "Antonio Carlos da Silva",
+        "Claudia Evelyn Escobar Montecino"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18750",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY",
+        "cs.IR"
+      ]
+    },
+    "2612.15599": {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "authors": [
+        "Nicole Meister",
+        "Hannah Cha",
+        "Mohammed Alsobay",
+        "Alexandra Chouldechova",
+        "P. Alex Dow",
+        "Carlos Guestrin",
+        "Jennifer Wortman Vaughan",
+        "Hanna Wallach",
+        "Tatsunori Hashimoto",
+        "Solon Barocas"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15599",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2612.17495": {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "authors": [
+        "Dongkeun Yoon",
+        "Sagnik Das",
+        "Wei Zhu",
+        "Shabnam Ghadar",
+        "Peng Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17495",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.17733": {
+      "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+      "authors": [
+        "Rahath Malladi",
+        "Rajesh K. Gupta",
+        "Tauhidur Rahman"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17733",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.17816": {
+      "title": "Answer likelihood and person-specific recall after a training context change",
+      "authors": [
+        "Rory Garland"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17816",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.18258": {
+      "title": "Personalising language embeddings reveals structured individual differences in how humans represent meaning",
+      "authors": [
+        "Fabian Schneider",
+        "Helen Blank"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18258",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.18396": {
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "authors": [
+        "Sheng Yin",
+        "Rui Li",
+        "Jiabao Tang",
+        "Yingzhu Wang",
+        "Hanfang Liang",
+        "Qingyao Xu",
+        "Zibo Zhou",
+        "Jiayue Du",
+        "Weixin Li",
+        "Yue Hu",
+        "Yunhong Wang",
+        "Siheng Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18396",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.18506": {
+      "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
+      "authors": [
+        "Chen Yang",
+        "Yueci Deng",
+        "Zhiyuan Hong",
+        "Xudong Han",
+        "Jian Chen",
+        "Jietao Chen",
+        "Kui Jia",
+        "Guiliang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18506",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2612.18590": {
+      "title": "Characterizing Native-Language Variation in Learner English Representations",
+      "authors": [
+        "Haein Jeon"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18590",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.18472": {
+      "title": "Recursive Dense Retrieval",
+      "authors": [
+        "Justus-Jonas Erker",
+        "Indraneil Paul",
+        "Nishchay Yadav",
+        "Nils Reimers",
+        "Goran Glavaš",
+        "Iryna Gurevych"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18472",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2612.18774": {
+      "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+      "authors": [
+        "Boris Ruf",
+        "Marcin Detyniecki"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18774",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.18915": {
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "authors": [
+        "Enrico Santus",
+        "Ioana Baldini"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18915",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.12129": {
+      "title": "SAM 3D-Video: Temporally Coherent Online Object Reconstruction",
+      "authors": [
+        "Artur Jesslen",
+        "Berke Ceylan",
+        "León Begiristain",
+        "Adam Kortylewski"
+      ],
+      "abs": "https://arxiv.org/abs/2612.12129",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.17667": {
+      "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+      "authors": [
+        "Jikai Wang",
+        "Tianrui Wang",
+        "Justin Yue",
+        "Bowen Wen",
+        "Ziqian Wang",
+        "Kuan Fang",
+        "Hang Qiu",
+        "Xiaochen Liu",
+        "Yu Xiang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17667",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.17745": {
+      "title": "LAXE: Learning a Unified Latent Action Space across Embodiments",
+      "authors": [
+        "Xinxuan Lu",
+        "Zhe Wang",
+        "Shanlin Sun",
+        "Yuanhao Zhai",
+        "Wenyi Wu",
+        "Mengmeng Xu",
+        "Wei Liu",
+        "Charless Fowlkes"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17745",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.17828": {
+      "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+      "authors": [
+        "Mahmoud Chick Zaouali",
+        "Todd Charter",
+        "Homayoun Najjaran"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17828",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.18375": {
+      "title": "Edge-based Pose Optimization for 3D Foundation Models Revisited",
+      "authors": [
+        "Mattia D'Urso",
+        "Leonardo Monchieri",
+        "Francesco Di Sario",
+        "Linfei Pan",
+        "Daniel Barath",
+        "Marc Pollefeys",
+        "Friedrich Fraundorfer"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18375",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.18553": {
+      "title": "AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild",
+      "authors": [
+        "Shuai Tang",
+        "Muye Li",
+        "Jiale Wang",
+        "Shenghui Huang",
+        "Hai Wu",
+        "Qingyao Wu",
+        "Ke Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18553",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.18683": {
+      "title": "Photometric Stereo Prior Boosted Sparse Multi-View Stereo",
+      "authors": [
+        "Jilong Zhang",
+        "Songyun Yang",
+        "Yufei Han",
+        "Zhanyu Ma",
+        "Heng Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18683",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.18731": {
+      "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+      "authors": [
+        "Jonghoon Lee",
+        "Seong Hyeon Park",
+        "Byungwoo Jeon",
+        "Doosan Baek",
+        "Jinil Kim",
+        "Jinwoo Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18731",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.18985": {
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "authors": [
+        "Weiyang Jin",
+        "Haoyu Wu",
+        "Songchun Zhang",
+        "Jun-hao Zhuang",
+        "Yaowei Li",
+        "Zihan Su",
+        "Yuming Li",
+        "Haoran Li",
+        "Xinyu Lian",
+        "Xiaoxiao Ma",
+        "Sihan Xu",
+        "Shuai Liu",
+        "Haoyang Huang",
+        "Zeyue Xue",
+        "Nan Duan",
+        "Xihui Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18985",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.19034": {
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19034",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.13359": {
+      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+      "authors": [
+        "Hok Wai Tsui",
+        "Yinhuai Wang",
+        "Ping Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.13359",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.17072": {
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Shanghang Zhang",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17072",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.17870": {
+      "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+      "authors": [
+        "Deng Liang",
+        "Jiayin Deng",
+        "Gongxin Yao",
+        "Ji Ge",
+        "Yongsheng Zhao",
+        "Ziyi Yang",
+        "Han Gao",
+        "Lei Zhao",
+        "Baoping Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17870",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.18169": {
+      "title": "Beyond Task Success in Language-Conditioned Robotics",
+      "authors": [
+        "Margareta A. Kulcsar",
+        "Ege Gursoy",
+        "Raffaella Bernardi",
+        "Alessandro Suglia",
+        "Stefania Bracci",
+        "Joao Cavalcanti Santos",
+        "Vincent Bonnet",
+        "Ludovic Righetti",
+        "Nicolas Mansard"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18169",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.18102": {
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "authors": [
+        "Yiyang Chen",
+        "Longfei Chen",
+        "Junjie Li",
+        "Zihan Wang",
+        "Keyun Luo",
+        "Jiaming Wang",
+        "Long Wang",
+        "XiaoFeng Wang",
+        "Chao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18102",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.18321": {
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18321",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.LO"
+      ]
+    },
+    "2612.11858": {
+      "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+      "authors": [
+        "Zongmin Wang",
+        "Yun Peng",
+        "Lingxiao Jiang",
+        "Zhenchang Xing",
+        "David Lo",
+        "Jiakun Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11858",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.17664": {
+      "title": "Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction",
+      "authors": [
+        "Mariano Tepper",
+        "Tommaso Teofili",
+        "Thomas Veasey"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17664",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.17804": {
+      "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+      "authors": [
+        "Rudrendu Kumar Paul",
+        "Sourav Nandy"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17804",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2612.17773": {
+      "title": "The Semantic Structure of Frame-Based Embedding Spaces",
+      "authors": [
+        "Bach Phan-Tat"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17773",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.18928": {
+      "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+      "authors": [
+        "Suhib Bani Melhem",
+        "Muhammed Golec",
+        "Abdulmalik Alwarafy",
+        "Yaser Khamayseh"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18928",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.DC",
+        "cs.NI"
+      ]
+    },
+    "2612.18668": {
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "authors": [
+        "Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li",
+        "Chen Liao",
+        "Daqin Luo",
+        "Zihao Mao",
+        "Baiyu Pan",
+        "Xiao Ren",
+        "Jiyuan Wang",
+        "Yiming Wang",
+        "Xiongwei Zhao",
+        "Yu Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18668",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    }
+  }
+}

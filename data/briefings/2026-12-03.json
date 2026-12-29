@@ -1,0 +1,874 @@
+{
+  "date": "2026-12-03",
+  "paper_count": 789,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "789 new papers, with concentrated work on action models and robotic manipulation",
+  "executive_overview": "789 papers were announced across 45 primary categories, led by cs.CV (245), cs.LG (132) and cs.RO (98). The other concentrated groups today are Gaussian Splatting and feed-forward reconstruction and retrieval-augmented generation and LLM Judges. The closest match to the listed interests is “ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval”. 24 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Action models and robotic manipulation",
+      "summary": "41 papers. Distinctive terms: action models, robotic manipulation, contact, demonstrations, interaction. Closest to the center of the group: RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos (2612.03019): “We introduce RobotZero, a world model built on a pretrained video diffusion backbone.” DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation (2612.03165): “We introduce DexUnison, a simulation benchmark comprising 100 tabletop tasks across diverse application settings, covering sustained in-hand manipulation and independent finger actuation within functional activities.”",
+      "paper_ids": [
+        "2612.03019",
+        "2612.03165",
+        "2612.03290",
+        "2612.03374",
+        "2612.02556",
+        "2612.02685"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Gaussian Splatting and feed-forward reconstruction",
+      "summary": "44 papers. Distinctive terms: Gaussian Splatting, feed-forward reconstruction, geometry, scene, rendering. Closest to the center of the group: TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering (2612.03164): “We show the resulting mixture variance \\hat{U}=\\mathbb{E}[c^2]-\\mathbb{E}[c]^2 is exactly the disagreement of a weighted ensemble of per-ray scene hypotheses -- the 3DGS analogue of deep-ensemble predictive variance -- giving 3DGS a parameter-free…” LoopT^3: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS… (2612.03196): “To this end, we propose LoopT^3, a linear-time feed-forward 3DGS method that uses a looped test-time training (TTT) network as a neural optimizer to refine the Gaussians iteratively.”",
+      "paper_ids": [
+        "2612.03164",
+        "2612.03196",
+        "2612.03104",
+        "2612.03163",
+        "2612.03061",
+        "2612.03790"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Retrieval-augmented generation and LLM Judges",
+      "summary": "46 papers. Distinctive terms: retrieval-augmented generation, LLM Judges, document, RAG, labels. Closest to the center of the group: VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses (2612.03227): “Finally, we compare BLOOM-176B and an in-house model using each training corpus in turn.” Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a… (2612.02824): “We present an open-source, extensible reimplementation of Coh-Metrix and its adaptation to German.”",
+      "paper_ids": [
+        "2612.03227",
+        "2612.02824",
+        "2612.01863",
+        "2612.01130",
+        "2612.01747",
+        "2612.02306"
+      ],
+      "size": 46
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "27 papers. Distinctive terms: coding agents, software engineering, execution traces, workflow, research. Closest to the center of the group: ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers? (2612.03381): “We introduce ReproBoundary, a benchmark of 47 paper-reproduction tasks from seven AI conferences, constructed through a human-LLM-assisted pipeline that fixes execution requirements, resource budgets, and evaluation protocols.” Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts (2612.03504): “Therefore, we introduce COS (Code as Orchestration System), which expresses the coordination of each task as a script that specifies agent invocation, control flow, and information exchange and is executed directly by a runtime, making the orchestration…”",
+      "paper_ids": [
+        "2612.03381",
+        "2612.03504",
+        "2612.04234",
+        "2612.03493",
+        "2612.03971",
+        "2612.04118"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Integrated sensing and channel estimation",
+      "summary": "27 papers. Distinctive terms: integrated sensing, channel estimation, wireless, communication, power. Closest to the center of the group: On Multi-Band Fusion Strategies for Extended Target Sensing in ISAC (2612.04038): “In this paper, we investigate multi-band fusion strategies for extended target sensing in a bistatic MIMO-OFDM ISAC system.” Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free… (2612.02994): “This paper investigates joint channel estimation and data detection (JCD) for asynchronous CF-mMIMO systems.”",
+      "paper_ids": [
+        "2612.04038",
+        "2612.02994",
+        "2612.03492",
+        "2612.03625",
+        "2612.03042",
+        "2612.03602"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.02602",
+      "title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
+      "plain_english": "We present ColPiPNN, a native multi-vector graph index. On MSMARCOv2 (7.95B tokens), which no unmodified baseline can index within our memory or 12hr limit, ColPiPNN builds in 18.6 min on one machine and serves 7500 QPS at 90% recall.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 789 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.03035",
+      "title": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
+      "plain_english": "When may employers direct workers to cooperate in AI training, and what remedies are available if the direction is unlawful?",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 789 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.03748",
+      "title": "Restricted (Over)view: Audit of Google's and Bing's AI Summaries in the Context of Switzerland's \"10 Million Initiative\"",
+      "plain_english": "We conducted a longitudinal audit of AI summaries on a real vote: the Swiss \"10 million initiative\" of June 14, 2026.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 789 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.03596",
+      "title": "ENCORE: Private Retrieval Beyond Vector Similarity",
+      "plain_english": "This paper presents ENCORE, a two-stage PR protocol that selects candidates with quantized embedding vectors and reranks them with a cross-encoder; the client fetches the records of both stages through private information retrieval (PIR). With two bits, the first-stage database is 12.6-13.0 times smaller than at full precision, and ENCORE reaches 94-109% of the nDCG@10 of non-private exhaustive search on the seven text corpora.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 789 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.04020",
+      "title": "When EU courts ask for explanations, is XAI fit for purpose?",
+      "plain_english": "Using worked examples of individual decisions, we argue that widely used and promising local post-hoc explanations can meet these requirements for simple models but not for complex ones. To address this, we derive four requirements from the judgment: an explanation must (1) concern the individual decision, (2) reveal the logic actually applied to the person's data, (3) be intelligible to them, and (4) enable them to contest the outcome.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 789 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.00847",
+      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "plain_english": "A compensation account suggests greater AI news use where institutional journalism is weaker, whereas a diffusion account predicts greater use where AI readiness and national income are higher. In a held-out 2026 confirmation sample, weekly AI news use was higher in countries with lower press freedom (OR = 0.82, 95% CI [0.74, 0.92]), while contrary to the diffusion account, AI news use was lower or flat where AI readiness and income are higher.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 789 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.02874",
+      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+      "plain_english": "We introduce MLP Cache, a post-hoc cache that stores compact local predictors of a frozen MLP without retraining the backbone. On an A100, batch-one decoding is 1.09-1.15x faster against a baseline that runs each decode step as one CUDA graph.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 789 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.03064",
+      "title": "Rewind-HNSW: Memory-Efficient Rewindable HNSW",
+      "plain_english": "We present Rewind-HNSW, a memory-efficient, multi-version HNSW index that retains high query performance. Rewind-HNSW uses on average 86.9% less memory than prior approaches on various datasets, while retaining high performance for querying the latest index version.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 789 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.02987",
+      "one_liner": "To this end, we propose PACER (Prefetching And Caching of Experts under Read disturb)."
+    },
+    {
+      "arxiv_id": "2612.03623",
+      "one_liner": "We compare three RAG pipelines within Web-to-Table, an evaluation framework in which all pipelines share entity matching, evidence-only extraction and deterministic data fusion, and differ mainly in their retrieval strategy."
+    },
+    {
+      "arxiv_id": "2612.02724",
+      "one_liner": "This article examines how generative technologies become embedded within the institutional and creative contexts of cultural production."
+    },
+    {
+      "arxiv_id": "2612.02517",
+      "one_liner": "This work explores the use of Large Language Models (LLMs) as autonomous agents for mobile task execution through a non-invasive visual perception-based approach."
+    },
+    {
+      "arxiv_id": "2612.03493",
+      "one_liner": "We present Agent Control as Code (ACaC), an implementation-independent declarative specification, compiler contract, and lifecycle for cross-plane agent governance."
+    },
+    {
+      "arxiv_id": "2612.02884",
+      "one_liner": "We ask where spread stalls from tool creation to colleague execution, and what bounds such experiments."
+    },
+    {
+      "arxiv_id": "2612.03736",
+      "one_liner": "In this paper, we present a scalable tokenization framework for transformer-based modeling of payment transaction data."
+    },
+    {
+      "arxiv_id": "2612.02734",
+      "one_liner": "This paper proposes Verifiable Software Development and Operations (VSDO), a design framework for embedding verifiability into software development processes."
+    }
+  ],
+  "paper_index": {
+    "2612.01130": {
+      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "authors": [
+        "Bhavya Yajush Awasthi",
+        "Amit Khaparde"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01130",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.02602": {
+      "title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
+      "authors": [
+        "Kishen N Gowda",
+        "Laxman Dhulipala",
+        "Lars Gottesbüren",
+        "Rajesh Jayaram",
+        "Tobias Rubel",
+        "Richard Wen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02602",
+      "categories": [
+        "cs.IR",
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2612.02874": {
+      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+      "authors": [
+        "Huzheng Yang",
+        "Yiqiao Huang",
+        "Qingqiao Hu",
+        "Dongdi Zhao",
+        "Jiaxing Zhang",
+        "Di Fu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02874",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.03035": {
+      "title": "Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning",
+      "authors": [
+        "Yuki Okamura",
+        "Tomoya Yamashita",
+        "Miho Ikeda",
+        "Masanobu Kii"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03035",
+      "categories": [
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2612.04020": {
+      "title": "When EU courts ask for explanations, is XAI fit for purpose?",
+      "authors": [
+        "Mara Seyfert",
+        "Vongai Mitchell Makuwaza",
+        "Gunnar König",
+        "Timo Freiesleben",
+        "Emmanouil Bougiakiotis",
+        "Michèle Finck",
+        "Ulrike von Luxburg",
+        "Kristof Meding"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04020",
+      "categories": [
+        "cs.LG",
+        "cs.CY"
+      ]
+    },
+    "2612.01747": {
+      "title": "Sublanguage Alignment: A Linguistically-Grounded Evaluation Method for Domain-Specific Text Generation",
+      "authors": [
+        "Justin Hofenbitzer",
+        "Jacqueline Lammert",
+        "Bernhard Haller",
+        "Martin Boeker",
+        "Diego Frassinelli"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01747",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.01863": {
+      "title": "Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability",
+      "authors": [
+        "Kirill Zhgutov",
+        "Vasiliy Alekseev",
+        "Konstantin Vorontsov"
+      ],
+      "abs": "https://arxiv.org/abs/2612.01863",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "math.PR"
+      ]
+    },
+    "2612.02306": {
+      "title": "FairSummEval: Unified Evaluator for Fairness in Abstractive Multi-document Summarization",
+      "authors": [
+        "Olubusayo Olabisi",
+        "Yufei Tao",
+        "Ameeta Agrawal"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02306",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.02824": {
+      "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
+      "authors": [
+        "Daniel Baumartz",
+        "Maxim Konca",
+        "Alexander Mehler",
+        "Mevlüt Bagci",
+        "Felix Voll",
+        "Quentin Weinbrenner"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02824",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.03623": {
+      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+      "authors": [
+        "Thu-Huong Vu",
+        "Christian Bizer"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03623",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2612.03019": {
+      "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+      "authors": [
+        "Jiayi Wu",
+        "Hadi Alzayer",
+        "Botao He",
+        "Zihao He",
+        "Cornelia Fermuller",
+        "Jia-Bin Huang",
+        "Furong Huang",
+        "Ruoshi Liu",
+        "Yiannis Aloimonos"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03019",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.03061": {
+      "title": "GRACE: Generalizable Reconstruction Across Cameras and Environments",
+      "authors": [
+        "Ximeng Li",
+        "Zhiqiang Lou",
+        "Yihan Wang",
+        "Hualie Jiang",
+        "Rui Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03061",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.03104": {
+      "title": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+      "authors": [
+        "Youchen Xie",
+        "Yuefan Shen",
+        "Kui Wu",
+        "Chen Li",
+        "Chenhui Li",
+        "Changbo Wang",
+        "Jiancong Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03104",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.03164": {
+      "title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
+      "authors": [
+        "Teng Wang",
+        "Teng Yan",
+        "Zhiyuan Huang",
+        "Zhaoyu Yang",
+        "Zhenchao Qi",
+        "Bingzhuo Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03164",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.03165": {
+      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+      "authors": [
+        "Zhongjin Luo",
+        "Haiyang Sun",
+        "Naiyu Fang",
+        "Zhenwei Wu",
+        "Shuhan Fang",
+        "Zhoujian Li",
+        "Siyuan Huang",
+        "Jianbo Liu",
+        "Hongsheng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03165",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.03196": {
+      "title": "LoopT^3: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction",
+      "authors": [
+        "Xujie Song",
+        "Haowei Sun",
+        "Jun Gao",
+        "Xintao Yan",
+        "Jiawei Wang",
+        "Henry X. Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03196",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.03736": {
+      "title": "Scalable Tokenization of Transactional Payment Data for Generative AI Modeling",
+      "authors": [
+        "Ngoc Minh Tran",
+        "Arjun Dussa",
+        "Stephen P. Flinter",
+        "James Conway"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03736",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.03790": {
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+      "authors": [
+        "Yijing Guo",
+        "Yujiao Shi",
+        "Xuying Zhang",
+        "Modi Jin",
+        "Haoran Li",
+        "Yanwen Ma",
+        "Ming-Ming Cheng",
+        "Haoyang Huang",
+        "Nan Duan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03790",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.02987": {
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "authors": [
+        "Geraldo F. Oliveira",
+        "Ahmet Caner Yüzügüler",
+        "Renzo Andri",
+        "Arash Tavakkol",
+        "Mohammad Sadrosadati",
+        "Onur Mutlu",
+        "Lukas Cavigelli"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02987",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.03064": {
+      "title": "Rewind-HNSW: Memory-Efficient Rewindable HNSW",
+      "authors": [
+        "Victor Harry Shea",
+        "Qi Chen",
+        "Baotong Lu",
+        "Qianxi Zhang",
+        "Tianzheng Wang",
+        "Kaisong Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03064",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.02517": {
+      "title": "Towards Autonomous Mobile Testing with LLM-Guided Non-Invasive Interaction",
+      "authors": [
+        "Davi Freitas",
+        "Breno Miranda",
+        "Juliano Iyoda"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02517",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2612.02685": {
+      "title": "Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning",
+      "authors": [
+        "Zhaoda Du",
+        "Michael Bowman",
+        "Xiaoli Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02685",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.03290": {
+      "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+      "authors": [
+        "Xiwen Chen",
+        "Zelin Li",
+        "Zhiruo Zhou",
+        "Yinghao Wang",
+        "Xiaojun Zhu",
+        "Houde Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03290",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.03374": {
+      "title": "UA-WAM: Unified Action Representation For World Action Model",
+      "authors": [
+        "Dong Fang",
+        "Youjun Wu",
+        "Feixuan Huang",
+        "Yuxiang Gao",
+        "Rui Zhang",
+        "Yunlong Wang",
+        "Yuanxin Zhong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03374",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.03596": {
+      "title": "ENCORE: Private Retrieval Beyond Vector Similarity",
+      "authors": [
+        "Yunki Kim",
+        "Sunpill Kim",
+        "Hyunjung Son",
+        "Jae Hong Seo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03596",
+      "categories": [
+        "cs.CR",
+        "cs.IR"
+      ]
+    },
+    "2612.02734": {
+      "title": "Verifiable Software Development & Operations",
+      "authors": [
+        "Takaaki Higashi",
+        "Kai Otsuki"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02734",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.03381": {
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "authors": [
+        "Suping Sun",
+        "Yelin Chen",
+        "Fanjin Zhang",
+        "Shu Zhao",
+        "Jie Tang",
+        "Juanzi Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03381",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.03971": {
+      "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering",
+      "authors": [
+        "Spyridon Alvanakis Apostolou",
+        "Helena Holmström Olsson",
+        "Jan Bosch"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03971",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.04118": {
+      "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+      "authors": [
+        "Sergey Zeltyn",
+        "Iftach Shoham",
+        "Dany Moshkovich",
+        "Ido Levy",
+        "Inna Skarbovsky",
+        "Roy Abitbol",
+        "Segev Shlomov"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04118",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.04234": {
+      "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+      "authors": [
+        "Ding Lin Lee",
+        "Jiaxin Dai",
+        "Ivonne Wijaya",
+        "Fang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04234",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.03042": {
+      "title": "Detection-Driven CSI-AoI Effective Capacity Maximization for ISAC Systems Using FBC",
+      "authors": [
+        "Peina Zhao",
+        "Jingqing Wang",
+        "Wenchi Cheng",
+        "Liping Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03042",
+      "categories": [
+        "cs.IT",
+        "cs.IR",
+        "math.IT"
+      ]
+    },
+    "2612.03504": {
+      "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+      "authors": [
+        "Xuanwei Hu",
+        "Ziyin Qiu",
+        "Hanjun Wang",
+        "Rui Wang",
+        "Yiran Zhao",
+        "Jing Kong",
+        "Yanchen Deng",
+        "Bo An"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03504",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2612.00847": {
+      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "authors": [
+        "Cuihua Shen",
+        "Chaeeun Ko",
+        "Jaeho Cho",
+        "Richard Fletcher"
+      ],
+      "abs": "https://arxiv.org/abs/2612.00847",
+      "categories": [
+        "cs.SI",
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2612.02724": {
+      "title": "Algorithmic entrenchment: the embedding of AI in cultural production",
+      "authors": [
+        "Mauricio Figueroa"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02724",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.03748": {
+      "title": "Restricted (Over)view: Audit of Google's and Bing's AI Summaries in the Context of Switzerland's \"10 Million Initiative\"",
+      "authors": [
+        "Giovanni Astante",
+        "Corinna Hertweck",
+        "Lucas G. Uberti-Bona Marin",
+        "Aleksandra Urman",
+        "Oliver Marsh",
+        "Angela Müller",
+        "Anikó Hannák"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03748",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.02994": {
+      "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
+      "authors": [
+        "Gangle Sun",
+        "Xiayang Chen",
+        "Yuqi Chen",
+        "Xinrui Li",
+        "Ruoguang Li",
+        "Wenjin Wang",
+        "Guangjie Han",
+        "Shi Jin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02994",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.03492": {
+      "title": "Environment-Aware Near-Field Channel Estimation in XL-MIMO ISAC Systems: Exploiting Channel Knowledge Maps and Wireless Sensing",
+      "authors": [
+        "Yuan Guo",
+        "Siyao Zhang",
+        "Yilong Chen",
+        "Zixiang Ren",
+        "Xianghao Yu",
+        "Derrick Wing Kwan Ng",
+        "Jie Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03492",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.03602": {
+      "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+      "authors": [
+        "Mohamed Ababsa",
+        "Soheyb Ribouh",
+        "Yassin El Hillali",
+        "Atika Rivenq"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03602",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.03625": {
+      "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
+      "authors": [
+        "Hediyeh Soltanizadeh",
+        "Ardavan Rahimian"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03625",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2612.04038": {
+      "title": "On Multi-Band Fusion Strategies for Extended Target Sensing in ISAC",
+      "authors": [
+        "Lorenzo Bezzetto",
+        "Mario H. Castaneda Garcia",
+        "Richard A. Stirling-Gallacher",
+        "Giuseppe Caire"
+      ],
+      "abs": "https://arxiv.org/abs/2612.04038",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2612.02556": {
+      "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+      "authors": [
+        "Yangkun Zhu",
+        "Yifan Zhu",
+        "Chengyu Lin",
+        "Jiaqi Quan",
+        "Zilong Xie",
+        "Wensi Huang",
+        "Yang Li",
+        "Minghao Liu",
+        "Jinda Du",
+        "Xingyu Ji",
+        "Yao Mu",
+        "Tutian Tang",
+        "Haoxiang Ma",
+        "Junhao Cai",
+        "Dong Wei",
+        "Guixing Chen",
+        "Xiaoxu Xu",
+        "Yuan Xie",
+        "Fengming Shi",
+        "Wenqiang Xu",
+        "Xueyue Zhu",
+        "Yifu Yuan",
+        "Ce Hao",
+        "Jinhui Ye",
+        "Shiquan Wang",
+        "Cewu Lu",
+        "Qiaojun Yu",
+        "Weinan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02556",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.03493": {
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03493",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2612.03163": {
+      "title": "CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting",
+      "authors": [
+        "Yizhao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03163",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.03227": {
+      "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+      "authors": [
+        "Ming Zhang",
+        "Changhao Jiang",
+        "Yifei Cao",
+        "Yujiong Shen",
+        "Shunhua Zhao",
+        "Yuhui Wang",
+        "Jiayi Chen",
+        "Yueyuan Huang",
+        "Zhenghao Xiang",
+        "Mingxu Chai",
+        "Maxm Pan",
+        "Tao Gui",
+        "Qi Zhang",
+        "Xuanjing Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.03227",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.02884": {
+      "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program",
+      "authors": [
+        "Wooyoung Kim",
+        "Jui Park",
+        "Hosang Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.02884",
+      "categories": [
+        "cs.CY",
+        "cs.MA"
+      ]
+    }
+  }
+}

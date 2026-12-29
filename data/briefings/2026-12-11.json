@@ -1,0 +1,888 @@
+{
+  "date": "2026-12-11",
+  "paper_count": 732,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "732 new papers, with concentrated work on video diffusion and camera motion",
+  "executive_overview": "732 papers were announced across 53 primary categories, led by cs.CV (189), cs.LG (119) and cs.RO (84). The other concentrated groups today are LLM Serving and MoE Inference and robotic manipulation and Vision-Language-Action Models. The closest match to the listed interests is “Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts”. 20 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Video diffusion and camera motion",
+      "summary": "51 papers. Distinctive terms: video diffusion, camera motion, reconstruction, scene, geometry. Closest to the center of the group: WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors (2612.16406): “We present WorldWithin, a native 3D scene generator in world space with video diffusion priors.” Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision (2612.16999): “We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional…”",
+      "paper_ids": [
+        "2612.16406",
+        "2612.16999",
+        "2612.16782",
+        "2612.16144",
+        "2612.16838",
+        "2612.17158"
+      ],
+      "size": 51
+    },
+    {
+      "name": "LLM Serving and MoE Inference",
+      "summary": "38 papers. Distinctive terms: LLM Serving, MoE Inference, GPU, throughput, workloads. Closest to the center of the group: Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving (2612.16457): “We present Unison, an SLO-aware network scheduler for scaling that dynamically reallocates bandwidth to maximize joint TTFT and TPOT attainment.” BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving (2612.16196): “We present BraidKV, which places KV by how fast each request must load it rather than how soon the KV will be reused.”",
+      "paper_ids": [
+        "2612.16457",
+        "2612.16196",
+        "2612.16214",
+        "2612.16178",
+        "2612.15982",
+        "2612.17137"
+      ],
+      "size": 38
+    },
+    {
+      "name": "Robotic manipulation and Vision-Language-Action Models",
+      "summary": "32 papers. Distinctive terms: robotic manipulation, Vision-Language-Action Models, VLA, success, semantic reasoning. Closest to the center of the group: Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models (2612.15996): “We propose Edge-Expert VLA (EE-VLA), an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras.” GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for… (2612.16438): “To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement.”",
+      "paper_ids": [
+        "2612.15996",
+        "2612.16438",
+        "2612.15208",
+        "2612.11628",
+        "2612.16918",
+        "2612.07033"
+      ],
+      "size": 32
+    },
+    {
+      "name": "AI agents and software engineering",
+      "summary": "36 papers. Distinctive terms: AI agents, software engineering, tool, coding, calls. Closest to the center of the group: Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An… (2612.15607): “We describe four practices that emerged: (i) encoding traditional delivery roles (refinement, sizing, status reporting, traceability) as role-specialised agents, and subsequently retiring rather than automating the ceremonies those agents revealed to be…” EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations… (2612.16826): “We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility.”",
+      "paper_ids": [
+        "2612.15607",
+        "2612.16826",
+        "2612.16953",
+        "2612.15769",
+        "2612.16865",
+        "2612.15548"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Robot learning and Unitree G1",
+      "summary": "27 papers. Distinctive terms: robot learning, Unitree G1, success, demonstrations, humanoid. Closest to the center of the group: Informing the Base Policy with Manipulator State for Coordinated Quadrupedal… (2612.16279): “We propose to inform the base policy with the manipulator state from two complementary perspectives: (i) a compact five-dimensional arm-to-base message, comprising the remaining end-effector displacement, its magnitude, and the arm's manipulability, which…” Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware (2612.16584): “We present Asynchronous Sim-Real Co-training (ASRC), a framework that enables continuous, on-policy sim-real learning under limited real hardware.”",
+      "paper_ids": [
+        "2612.16279",
+        "2612.16584",
+        "2612.16207",
+        "2612.16126",
+        "2612.16936",
+        "2612.16642"
+      ],
+      "size": 27
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.17306",
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "plain_english": "Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.16472",
+      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
+      "plain_english": "This article asks whether a polity committed to democratic representation should require that the values embedded in AI political decision-making be weighted to reflect the diversity of its demos' values.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.16546",
+      "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+      "plain_english": "This paper presents a Systematisation of Knowledge comparing Shadow IT and Shadow AI across organisational, security, and governance literature. Finally, we highlight open questions concerning how AI-use instances can be monitored, assured, and governed, particularly how organisations can achieve sufficient execution-path visibility to assess consequential AI activity without disproportionate monitoring or privacy intrusion.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 732 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.16898",
+      "title": "Multidimensional Scaling by Stochastic Gradient Descent",
+      "plain_english": "We first develop SGD stress minimization for metric MDS of vector data and show that it matches or improves on the embedding quality of SMACOF while running substantially faster.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 732 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.16198",
+      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
+      "plain_english": "Using an enhanced Design Science Research approach this study designs a new adaptive tri-agent agentic AI artefact featuring unique complexity-based routing model that stochastically switches internal capabilities between specialized agents, managed by a Multi-Agent Reinforcement Learning. Empirical results from automated evaluations and industry workshops show the artefact achieves a 96% reduction in computational inference costs compared to monolithic models (a result first reported in Sheikh & Miah, 2026).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #4 of 732 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.15546",
+      "title": "Sycophancy or Information Extraction? Evidence from Real-world Human-GAI Interactions",
+      "plain_english": "This study examines sentiment adaptation between human users and generative artificial intelligence (GAI) in financial markets, using proprietary data from a leading GAI platform in China.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 732 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.16196",
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "plain_english": "We present BraidKV, which places KV by how fast each request must load it rather than how soon the KV will be reused. Across two agentic workloads and three models, BraidKV reduces GPU stall time by up to 90.7% and improves mean TTFT by 1.1-5.9× compared with state-of-the-art systems.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.16128",
+      "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
+      "plain_english": "In this paper, we introduce an information transmission framework to model and analyze informed trading.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 732 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.15899",
+      "one_liner": "Using the MASK honesty benchmark and Epoch AI's compute archive, I construct an effective-capability index fitted to seventeen large language models."
+    },
+    {
+      "arxiv_id": "2612.16914",
+      "one_liner": "We introduce StackEvolve, a multi-agent framework for continuous full-stack LLM system evolution."
+    },
+    {
+      "arxiv_id": "2612.16584",
+      "one_liner": "We present Asynchronous Sim-Real Co-training (ASRC), a framework that enables continuous, on-policy sim-real learning under limited real hardware."
+    },
+    {
+      "arxiv_id": "2612.16465",
+      "one_liner": "We propose ECO, a single-kernel execution scheme built on spatial EU partitioning in SP-MoE (SP-MoE + ECO, denoted SP-ECO) that uses dedicated communication EUs to remove dispatch stalls and tile imbalance with zero critical-path overhead."
+    },
+    {
+      "arxiv_id": "2612.15861",
+      "one_liner": "Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment."
+    },
+    {
+      "arxiv_id": "2612.15725",
+      "one_liner": "We present CoRefact, a compute-efficient claim extraction method that resolves coreferences across prose and tables, so that every claim stands on its own regardless of the format it came from."
+    },
+    {
+      "arxiv_id": "2612.16502",
+      "one_liner": "We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a…"
+    },
+    {
+      "arxiv_id": "2612.16088",
+      "one_liner": "We present Alcor, a CPU-assisted hot-expert offloading system for EP MoE decoding."
+    }
+  ],
+  "paper_index": {
+    "2612.15548": {
+      "title": "Plausible but Not Valid: Why Negotiation Evaluation Needs Counterparties That Respond",
+      "authors": [
+        "Anusha Acharya",
+        "Milind Sunil Shah"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15548",
+      "categories": [
+        "cs.CY",
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2612.15546": {
+      "title": "Sycophancy or Information Extraction? Evidence from Real-world Human-GAI Interactions",
+      "authors": [
+        "Xiumin Martin",
+        "Yalin Song",
+        "Da Xu",
+        "Jian Xue"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15546",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.15899": {
+      "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+      "authors": [
+        "Janelle Knox-Hayes"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15899",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16196": {
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "authors": [
+        "Qijing Li",
+        "Chiheng Lou",
+        "Wencong Lin",
+        "Hao Wang",
+        "Ying Zhang",
+        "Kaiqiang Xu",
+        "Kai Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16196",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.16207": {
+      "title": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+      "authors": [
+        "Tongye Xu",
+        "Yumeng Liu",
+        "Yijun Fan",
+        "Jian Deng",
+        "Haojian Lu",
+        "Yiyi Liao",
+        "Rong Xiong",
+        "Yue Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16207",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2612.16898": {
+      "title": "Multidimensional Scaling by Stochastic Gradient Descent",
+      "authors": [
+        "Daniel Hangan",
+        "Stephen Kobourov",
+        "Jacob Miller"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16898",
+      "categories": [
+        "cs.LG",
+        "cs.HC"
+      ]
+    },
+    "2612.16953": {
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "authors": [
+        "Vishesh Narayan",
+        "Faizan Wajid",
+        "Ashok Agrawala"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16953",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DL",
+        "cs.ET",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2612.15725": {
+      "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+      "authors": [
+        "Jyotin Goel",
+        "Krati Saxena",
+        "Bhaskarjit Sarmah",
+        "Stefano Pasquali"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15725",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.07033": {
+      "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+      "authors": [
+        "Zixuan Huang",
+        "Yanxiang Ma",
+        "Jianyuan Guo",
+        "Jiaqi Liu",
+        "Leyang Wang",
+        "Jiahang Bai",
+        "Ze Chen",
+        "Kaixin Liu",
+        "Erjin Zhou",
+        "Chang Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07033",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.15996": {
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "authors": [
+        "Sohyun An",
+        "Jieyu Lin",
+        "Anxhelo Diko",
+        "Ziyun Li",
+        "Vikas Natesh",
+        "Gianmarco Ottavi",
+        "Ennio Salemi",
+        "Cho-Jui Hsieh",
+        "Yuchen Cui",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Stefano Ambrogio"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15996",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.16144": {
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "authors": [
+        "Yijiang Liu",
+        "Jie Fan",
+        "Takehiko Nagakura"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16144",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.16406": {
+      "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "authors": [
+        "Zeyi Zheng",
+        "Xinyang Li",
+        "Peng Wang",
+        "Yan-Pei Cao",
+        "Ran Yi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16406",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.16438": {
+      "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "authors": [
+        "Haijier Chen",
+        "Shoujian Zhang",
+        "Xiaoquan Sun",
+        "Bo Chen",
+        "Ziyi Ding",
+        "Jiahui Chen",
+        "Jiarun Zhu",
+        "Huanzhang Hu",
+        "Dongchen Zheng",
+        "Mingqi Yuan",
+        "Jiayu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16438",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.16782": {
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "authors": [
+        "Chinmay Talegaonkar",
+        "Roman Shapovalov",
+        "Andrea Vedaldi",
+        "Tom Monnier"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16782",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.15208": {
+      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+      "authors": [
+        "Jianyu Wang",
+        "Qian Ye",
+        "Xinlin Wang",
+        "Siran Xianyu",
+        "Zhen Wang",
+        "Lu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15208",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2612.16918": {
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "authors": [
+        "Weiyu Zhao",
+        "Haozhe Xie",
+        "Shuo Yang",
+        "Sizhe Zhao",
+        "Huan Wang",
+        "Shuigen Wang",
+        "Qinglin Liu",
+        "Chenyang Wang",
+        "Shengping Zhang",
+        "Xiangyang Ji"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16918",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.16999": {
+      "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "authors": [
+        "Ahmed Bourouis",
+        "Savas Ozkan",
+        "Alaa Eddine Mazouz",
+        "Andrea Maracani",
+        "Van-Tam Nguyen",
+        "Mete Ozay"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16999",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.17158": {
+      "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+      "authors": [
+        "Pradyumna YM",
+        "Yuxuan Xue",
+        "Xianghui Xie",
+        "István Sárándi",
+        "Gerard Pons-Moll"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17158",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.17137": {
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "authors": [
+        "Hakam Atassi",
+        "Noa Zilberman",
+        "Amro Awad"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17137",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.15982": {
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "authors": [
+        "Youhe Jiang",
+        "Ziming Mao",
+        "Jiayi Nie",
+        "Zeyu Cao",
+        "Taiyi Wang",
+        "Haoran Wu",
+        "Hanzhang Shen",
+        "Rika Antonova",
+        "Robert Mullins",
+        "Yi Xu",
+        "Binhang Yuan",
+        "Fangcheng Fu",
+        "Aakanksha Chowdhery",
+        "Adnan Aziz",
+        "Ion Stoica",
+        "Eiko Yoneki"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15982",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.16088": {
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "authors": [
+        "Tian Pan",
+        "Xingxing Liu",
+        "Ziyang Yang",
+        "Jingliang Liu",
+        "Yi Xie",
+        "Bin Guo",
+        "Zhongliang Zhou",
+        "Mao Miao",
+        "Hao Wang",
+        "Yi Liu",
+        "Mingfei Ma",
+        "Yongzhan He",
+        "Peilong Wang",
+        "Zhenyu Hou",
+        "Dou Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16088",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.16178": {
+      "title": "Edro: Microsecond-Scale Memory Bandwidth Control on Shared GPUs",
+      "authors": [
+        "Xiayang Jin",
+        "Yawen Wang",
+        "Francis Y. Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16178",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.16214": {
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "authors": [
+        "Yifei Liu",
+        "Junbin Pan",
+        "Juntong Wu",
+        "Junyi Chen",
+        "Haiyuan Zhao",
+        "Xiaoxu Chen",
+        "Weihang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16214",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.16457": {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "authors": [
+        "Junjie Chen",
+        "Yang Li",
+        "Huijun Shen",
+        "Hongyu Wang",
+        "Xiaoqian Liu",
+        "Anqi Shen",
+        "Bang Li",
+        "Jianfeng Tan",
+        "Guo Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16457",
+      "categories": [
+        "cs.DC",
+        "cs.NI"
+      ]
+    },
+    "2612.16865": {
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "authors": [
+        "Ziting Wang",
+        "Mengying Xu",
+        "Zheng Wang",
+        "Yunyang Liu",
+        "Zuhao Yang",
+        "Yanyu Chen",
+        "Rui Lin",
+        "Xinghan Ren",
+        "Yichu Chen",
+        "Chengyi Zhang",
+        "Zhongyi Liu",
+        "Zili Wang",
+        "Keming Wu",
+        "Chuanjie Gong",
+        "Xiaoying Tan",
+        "Luning Wang",
+        "Cong Wang",
+        "Ran Bai",
+        "Zhenghai Zhang",
+        "Wei Liu",
+        "Yang Ren",
+        "Xun Xue",
+        "Gao Cong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16865",
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2612.11628": {
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "authors": [
+        "Bin Wang",
+        "Xinyi Chen",
+        "Mengchen Ma",
+        "Pingrui Zhang",
+        "Weipeng Zhong",
+        "Xiaoxu Xu",
+        "Jingli Lin",
+        "Shuai Yang",
+        "Jiafei Cao",
+        "Jingbo Wang",
+        "Kailin Li",
+        "Weinan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.11628",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.16126": {
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "authors": [
+        "Aneesh Muppidi",
+        "Lars Ankile",
+        "John Hua Yao",
+        "Ajay Sridhar",
+        "Brian Kim",
+        "Chelsea Finn"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16126",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.16279": {
+      "title": "Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation",
+      "authors": [
+        "Siyuan Li",
+        "Qinqin Xiao",
+        "Zhiyong Lu",
+        "Xingyu Dai",
+        "Peng Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16279",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.16584": {
+      "title": "Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware",
+      "authors": [
+        "Liangzhi Shi",
+        "Yinghan Wang",
+        "Yitao Wang",
+        "Bingwen Wei",
+        "Hongzhi Zang",
+        "Jiakai Zhou",
+        "Yajun Gao",
+        "Xinlei Chen",
+        "Tongtong Cao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16584",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.16642": {
+      "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+      "authors": [
+        "Meilin Suo",
+        "Jun Xie",
+        "Junliang Zhang",
+        "Huanxu Lin",
+        "Yangguang Sun",
+        "Zechen Bai",
+        "XiaoGuang Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16642",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.16936": {
+      "title": "MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift",
+      "authors": [
+        "Ali Younes",
+        "Vignesh Prasad",
+        "Davide Tateo",
+        "Georgia Chalvatzaki"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16936",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.16502": {
+      "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+      "authors": [
+        "Kudakwashe Dube"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16502",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.LO"
+      ]
+    },
+    "2612.15607": {
+      "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
+      "authors": [
+        "Remo H. Jansen",
+        "Sarah Kellerman",
+        "Barry Owens",
+        "Anthony Siggers",
+        "Kiara McFadden"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15607",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.15769": {
+      "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "authors": [
+        "Shray Mathur",
+        "Esther H. R. Tsai",
+        "Kevin G. Yager"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15769",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2612.15861": {
+      "title": "Personal Agent Market with Verification",
+      "authors": [
+        "Tong Zhang",
+        "Yijing Peng",
+        "Yun Peng",
+        "Tao Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.15861",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "econ.TH"
+      ]
+    },
+    "2612.16198": {
+      "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
+      "authors": [
+        "Rafsun Sheikh",
+        "Shah J Miah"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16198",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2612.16472": {
+      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
+      "authors": [
+        "Paul Saproza"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16472",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.17306": {
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "authors": [
+        "Augusto Camargo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.17306",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2612.16128": {
+      "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
+      "authors": [
+        "Yuan Zhao",
+        "Atah Abdi",
+        "Ali Abdi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16128",
+      "categories": [
+        "eess.SP",
+        "q-fin.ST",
+        "q-fin.TR"
+      ]
+    },
+    "2612.16838": {
+      "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+      "authors": [
+        "Guoqing Zheng",
+        "Zhanfeng Liao",
+        "Jiajun Zhang",
+        "Yunqi Gao",
+        "Xiaowen Zhang",
+        "Zhouchang Chen",
+        "Wei Min",
+        "Haijiang Sun",
+        "Yebin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16838",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.16914": {
+      "title": "StackEvolve: How Much Faster Can AI Make State-of-the-Art LLM Systems?",
+      "authors": [
+        "Haoyu Zheng",
+        "Zhengyu Chen",
+        "Huaisheng Zhu",
+        "Teng Xiao",
+        "Jingang Wang",
+        "Wenqiao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16914",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16465": {
+      "title": "SP-ECO: Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding",
+      "authors": [
+        "Peng Chen",
+        "Yong Li",
+        "Jiarui Liu",
+        "Ling Tang",
+        "Hailiang Zhao",
+        "Xianliang Chen",
+        "Kan Liu",
+        "Tao Lan",
+        "Shuiguang Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16465",
+      "categories": [
+        "cs.DC",
+        "cs.OS"
+      ]
+    },
+    "2612.16826": {
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "authors": [
+        "Nicholas Kluge Corrêa",
+        "Anna Höpfner",
+        "Aniket Sen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16826",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.16546": {
+      "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+      "authors": [
+        "Tooba Aamir",
+        "Mohan Baruwal Chhetri",
+        "Marthie Grobler",
+        "Shahroz Tariq",
+        "Chandra Thapa"
+      ],
+      "abs": "https://arxiv.org/abs/2612.16546",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CY"
+      ]
+    }
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "date": "2026-09-04",
+  "paper_count": 489,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "489 new papers, with concentrated work on Gaussian Splatting and video diffusion",
+  "executive_overview": "489 papers were announced across 50 primary categories, led by cs.CV (98), cs.LG (85) and cs.CL (64). The other concentrated groups today are sign language and compare model and differential privacy and federated learning. The closest match to the listed interests is “Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and video diffusion",
+      "summary": "39 papers. Distinctive terms: Gaussian Splatting, video diffusion, reconstruction, geometric, scenes. Closest to the center of the group: Rethinking 3D Noise: Learning 3D-Aware Video Priors via Optimization-Free Morphological… (2609.03657): “We propose 3D Morphological Perturbations as an optimization-free regularizer that preserves spatial consistency.” Sparse auto-regressive modeling for scene generation from multi-view images (2609.03931): “We introduce SPAR3S, a sparse voxel-aligned 3D latent generative model for conditional scene completion without requiring ground-truth 3D data for supervision.”",
+      "paper_ids": [
+        "2609.03657",
+        "2609.03931",
+        "2609.04174",
+        "2609.03349",
+        "2609.03341",
+        "2609.03534"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Sign language and compare model",
+      "summary": "42 papers. Distinctive terms: sign language, compare model, low-resource, speech, next-token prediction. Closest to the center of the group: Typological Feature Prediction with Large Language Models: An In-Context Learning Approach (2609.03775): “Given LLMs' abilities in meta-linguistic reasoning and in providing rationales, we investigate LLMs' performance in typological feature prediction via an in-context learning approach with linguistic data from URIEL+ and Glottolog.” Lost in Reordering: Structural Sensitivity of Multilingual LLMs under… (2609.03511): “We investigate the structural sensitivity of multilingual LLMs using two linguistically grounded perturbation settings in Hindi and Malayalam: constrained constituent reordering and active-passive voice transformation.”",
+      "paper_ids": [
+        "2609.03775",
+        "2609.03511",
+        "2609.03814",
+        "2609.03410",
+        "2609.03273",
+        "2609.03370"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Differential privacy and federated learning",
+      "summary": "32 papers. Distinctive terms: differential privacy, federated learning, private, cryptographic, threat. Closest to the center of the group: Privacy, Robustness, and Fairness Trade-offs in Federated Intrusion Detection: Geometric… (2609.03420): “In this paper, we study how these requirements interact in class-imbalanced federated NIDS and introduce geometric indistinguishability as a conceptual lens for a regime in which privacy-induced dispersion in client updates can make minority-class signals…” NACRE: Rethinking Confidential Containers through Native Architectural Support (2609.03849): “This paper presents NACRE, a RISC-V hardware-software co-design for native confidential containers.”",
+      "paper_ids": [
+        "2609.03420",
+        "2609.03849",
+        "2609.03789",
+        "2609.02967",
+        "2609.03064",
+        "2609.03815"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Normalizing flow and differential equations",
+      "summary": "42 papers. Distinctive terms: normalizing flow, differential equations, bound, numerical, spectral. Closest to the center of the group: Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter… (2609.03762): “(2025), whose fixed-point algorithm we identify as unit-step RGD on a totally geodesic submanifold, thereby extending the dimension-independent guarantee to that setting verbatim.” Spectral Convergence of Random Feature Method in Multiple Dimensions (2609.03401): “We first prove spectral convergence of the random feature method (RFM) for multidimensional targets in Sobolev, Gevrey, ultra-analytic, and bandlimited classes.”",
+      "paper_ids": [
+        "2609.03762",
+        "2609.03401",
+        "2609.03325",
+        "2609.03801",
+        "2609.03504",
+        "2609.03626"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Robotic manipulation and robot policies",
+      "summary": "23 papers. Distinctive terms: robotic manipulation, robot policies, success, VLA, Vision-Language-Action. Closest to the center of the group: Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World… (2609.03927): “In this survey, we present a unified perspective on robot learning by organizing the existing methods along three complementary axes: understanding through representation learning, acting through VLA models, and reasoning through world models.” WISE: World-model-guided Imagination Scheduling for Efficient Post-training of… (2609.03681): “We introduce WISE (World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models), a unified framework that coordinates when and how world-model imagination is used during policy refinement.”",
+      "paper_ids": [
+        "2609.03927",
+        "2609.03681",
+        "2609.04193",
+        "2609.03565",
+        "2609.04070",
+        "2609.03715"
+      ],
+      "size": 23
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.03927",
+      "title": "Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models",
+      "plain_english": "In this survey, we present a unified perspective on robot learning by organizing the existing methods along three complementary axes: understanding through representation learning, acting through VLA models, and reasoning through world models.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 489 papers that day for Robotics.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.03456",
+      "title": "The Psychological Costs of Artificial Intelligence Adoption in Software Engineering",
+      "plain_english": "We carried out a case study in a large software development services company, one year after the company launched its AI adoption.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 489 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.04218",
+      "title": "A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability",
+      "plain_english": "First, we present a defect-class taxonomy grounded in five AI agent permission and governance modules, separating defects structurally detectable by static analysis from those requiring semantic review. An independent-session re-test with blind scoring does not replicate that contrast: the conditions differ by one strict hit in 24 (6/24 against 5/24), the structured aggregate again 25% and the unstructured 0% not recurring (Sec.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 489 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.04168",
+      "title": "Para-Pipe: Exploiting Hierarchical Operator Parallelism of ML Computational Graphs on SoCs",
+      "plain_english": "This paper introduces Para-Pipe, a hierarchical mapping framework that integrates intra- and inter-stage operator parallelism within a pipelined architecture. More importantly, throughput-optimized configurations under Para-Pipe on Amlogic SoC show an average energy efficiency improvement of 11.0% over purely pipelined strategies and 23.3% relative to non-pipelined parallel execution.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 489 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.03178",
+      "title": "Open Problems in AI Risk Modeling: Insights from a Workshop on the Technical Foundations of AI Risk Modeling",
+      "plain_english": "We investigate the design of robust risk models to assess societal risks posed by advanced AI systems, an emerging area in AI governance.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 489 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.03553",
+      "title": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+      "plain_english": "We introduce PolicyCast, a dataset and multi-agent simulation testbed built from 1,260 AI policies and 711 expert analyses, in which language model agents predict policy passage, affected stakeholders, and benefit or harm from evidence dated before each decision, while official legislative records, researched cases, and assessments… Multi-round dialogue yields no consistent macro-F1 gain, and in a controlled replay of 121 accepted proposals on DeepSeek-V3 recipients, a partner's full persuasive pitch raises action adoption from 5.8% to 35.5%, whereas merely naming the action as an available option reaches 40.5%.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 489 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.03672",
+      "title": "Convolution Sum-Product Queries",
+      "plain_english": "We study query evaluation for an extension of sum-product queries (SPQ) that allows atoms with linear combinations of variables (e.g. A(2X+3Y-Z, Y+Z)), which we call convolution sum-product queries (CSPQs).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 489 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.04017",
+      "title": "A Black Box for Agentic Processes: Blockchain-Anchored Evidence for AI Agent Communication, Human Oversight, and GRC Audits",
+      "plain_english": "These workflows create a new auditability problem: organizations must reconstruct what happened, when it happened, which agent or human was involved, which control or policy applied, and whether records were modified afterwards.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 489 papers that day for AI policy.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.03853",
+      "one_liner": "Taking a user-centered design perspective, this paper presents a work-in-progress conceptual framework that bridges Computer Science approaches to formal algorithmic fairness with normative and Social Science fairness approaches regarding…"
+    },
+    {
+      "arxiv_id": "2609.03079",
+      "one_liner": "We present LeanStream, a streaming speculate-and-refine framework for efficient on-device LLM inference."
+    },
+    {
+      "arxiv_id": "2609.03681",
+      "one_liner": "We introduce WISE (World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models), a unified framework that coordinates when and how world-model imagination is used during policy refinement."
+    },
+    {
+      "arxiv_id": "2609.03712",
+      "one_liner": "We present Aker, an approximate cache for disk-based ANNS."
+    },
+    {
+      "arxiv_id": "2609.03591",
+      "one_liner": "In this work, we release 1,500 hours of diverse bimanual manipulation demonstrations covering everyday household tasks, and use this comprehensive corpus to train XR-2, a powerful vision-language-action (VLA) model."
+    },
+    {
+      "arxiv_id": "2609.03715",
+      "one_liner": "We introduce MINERVA (MINimal Efficient Robotic Vision-Action policy), a family of deliberately compact visuomotor policies designed to measure this task-specific capacity floor."
+    },
+    {
+      "arxiv_id": "2609.03230",
+      "one_liner": "This study presents the first benchmarking analysis of off-the-shelf LLM performance for requirement quality evaluation."
+    },
+    {
+      "arxiv_id": "2609.03753",
+      "one_liner": "Inspired by this principle, we introduce SimSkill, a self-evolving agent built around the Simulation of Urban MObility (SUMO) traffic simulator."
+    }
+  ],
+  "paper_index": {
+    "2609.02967": {
+      "title": "Privacy-Preserving Topology-Guided Safety for LLM-Based Multi-Agent Systems via Federated Graph Learning",
+      "authors": [
+        "Jinxi Yu",
+        "Eric Hanchen Jiang",
+        "Levina Li",
+        "Dong Liu",
+        "Zhi Zhang",
+        "Wenxiao Zhao",
+        "Yanxuan Yu",
+        "Kai-Wei Chang",
+        "Ying Nian Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.02967",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2609.03064": {
+      "title": "Differentially private federated learning with Byzantine-robust aggregation: A cross-domain framework for secure model training in banking and healthcare systems",
+      "authors": [
+        "Srikumar Nayak"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03064",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2609.03401": {
+      "title": "Spectral Convergence of Random Feature Method in Multiple Dimensions",
+      "authors": [
+        "Pingbing Ming",
+        "Hao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03401",
+      "categories": [
+        "math.NA",
+        "cs.AI",
+        "cs.LG",
+        "cs.NA",
+        "math.ST",
+        "stat.TH"
+      ]
+    },
+    "2609.03420": {
+      "title": "Privacy, Robustness, and Fairness Trade-offs in Federated Intrusion Detection: Geometric Indistinguishability at the Aggregation Interface",
+      "authors": [
+        "Adrita Rahman Tory",
+        "ABM Shawkat Ali",
+        "Md Abu Layek",
+        "Khondokar Fida Hasan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03420",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.03504": {
+      "title": "Restricted Eigenvalues Beyond Gaussian Width: Threshold Occupancy under Heavy Tails",
+      "authors": [
+        "Shi Fu",
+        "Huibo Xu",
+        "Qixin Zhang",
+        "Dacheng Tao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03504",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.03626": {
+      "title": "Residual neural networks overcome the curse of dimensionality for semilinear heat equations",
+      "authors": [
+        "Ilkhom Mukhammadiev",
+        "Diyora Salimova"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03626",
+      "categories": [
+        "math.NA",
+        "cs.LG",
+        "cs.NA",
+        "math.AP",
+        "math.PR"
+      ]
+    },
+    "2609.03762": {
+      "title": "Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size",
+      "authors": [
+        "A. Afham"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03762",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "quant-ph"
+      ]
+    },
+    "2609.03931": {
+      "title": "Sparse auto-regressive modeling for scene generation from multi-view images",
+      "authors": [
+        "Thomas Lucas",
+        "Maxime Pietrantoni",
+        "Philippe Weinzaepfel",
+        "Wonjune Cho",
+        "Bardienus Pieter Duisterhof",
+        "Vincent Leroy",
+        "Jerome Revaud"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03931",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.04168": {
+      "title": "Para-Pipe: Exploiting Hierarchical Operator Parallelism of ML Computational Graphs on SoCs",
+      "authors": [
+        "Yujie Zhang",
+        "Huiying Lan",
+        "Ehsan Aghapour",
+        "Zhiyuan Ning",
+        "Peng Zan",
+        "Weidong Shao",
+        "Anuj Pathania",
+        "Tulika Mitra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04168",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2609.03273": {
+      "title": "Contextual Tamil Spelling and Grammar Correction Using Progressively Fine-Tuned Sequence-to-Sequence Transformers",
+      "authors": [
+        "Karthikeyan A",
+        "Jaya Nirmala S",
+        "Sangeetha Sivanesan",
+        "Indhu R",
+        "Pranav Kumar",
+        "Bharat Jude Johnson",
+        "Vishnu Ram"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03273",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03370": {
+      "title": "FrameBench:A Language Understanding Benchmark Based on Frame Semantics",
+      "authors": [
+        "Chihiro Yano",
+        "Ryohei Sasano"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03370",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03410": {
+      "title": "To What Extent Do Large Language Models Understand Bangla Idioms?",
+      "authors": [
+        "Mousumi Akter",
+        "Md. Faiyaz Abdullah Sayeedi",
+        "Nurul Labib Sayeedi",
+        "Swakkhar Shatabda"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03410",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03511": {
+      "title": "Lost in Reordering: Structural Sensitivity of Multilingual LLMs under Semantics-Preserving Perturbations",
+      "authors": [
+        "Karthika Nhayakkat",
+        "Rajat Verma",
+        "Maharaj Brahma",
+        "Vetcha Gnana Mahesh",
+        "Maunendra Sankar Desarkar",
+        "Ganesh Ramakrishnan",
+        "Rohit Saluja"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03511",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03775": {
+      "title": "Typological Feature Prediction with Large Language Models: An In-Context Learning Approach",
+      "authors": [
+        "Qianwen Wang",
+        "York Hay Ng",
+        "Aditya Khan",
+        "En-Shiun Annie Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03775",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03814": {
+      "title": "Evaluating Criterion-Conditioned Behaviour of Large Language Models in Content Moderation",
+      "authors": [
+        "Danting Zhang",
+        "Bei Peng",
+        "Robert Loftin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03814",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.03341": {
+      "title": "PointGT: Simultaneous Geometry and Texture Editing for Point-Based Representations",
+      "authors": [
+        "Yanshu Zhang",
+        "George Shramko",
+        "Pratul P. Srinivasan",
+        "Ke Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03341",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2609.03349": {
+      "title": "P-CORE: Self-Supervised Surface Consistency for Point-Based Neural Editing",
+      "authors": [
+        "Yanshu Zhang",
+        "Shichong Peng",
+        "Mehran Aghabozorgi",
+        "Alireza Moazeni",
+        "Ke Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03349",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2609.03534": {
+      "title": "TruncGradGS: Improved 3D Gaussian Splatting via Truncated Gradient Updates",
+      "authors": [
+        "Theo Morales",
+        "Nhat-Quynh Le-Pham",
+        "Robin Atkins",
+        "Binh-Son Hua"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03534",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ]
+    },
+    "2609.03657": {
+      "title": "Rethinking 3D Noise: Learning 3D-Aware Video Priors via Optimization-Free Morphological Perturbations",
+      "authors": [
+        "Onat Şahin",
+        "Mohammad Altillawi",
+        "George Eskandar",
+        "Carlos Carbone",
+        "Ziyuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03657",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.04070": {
+      "title": "Continuous Actions from Discrete Minds: Latent-Aligned Planning for End-to-End Autonomous Driving",
+      "authors": [
+        "Ruoyu Yao",
+        "Yusen Xie",
+        "Qingzhao Liu",
+        "Pei Liu",
+        "Zewei Yang",
+        "Yipeng Zhu",
+        "Xiaolong Wang",
+        "Jun Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04070",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.04174": {
+      "title": "Zero-Shot Novel Depth Synthesis Using 3D Foundation Models Scene Representations",
+      "authors": [
+        "Denis M. Akola",
+        "David F. Fouhey"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04174",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.03712": {
+      "title": "Aker: Density-Aware Approximate Caching for Vector Search (Extended Version)",
+      "authors": [
+        "Sukjoon Oh",
+        "Minki Kang",
+        "Dohyun Kim",
+        "Baotong Lu",
+        "Jing Liu",
+        "Qianxi Zhang",
+        "Qi Chen",
+        "Youjip Won"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03712",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.03591": {
+      "title": "Scaling Bimanual Household Manipulation from 1,500 hours of Demonstrations to On-Policy Corrections",
+      "authors": [
+        "Jiafeng Xu",
+        "Qi Li",
+        "Yan Shen",
+        "Yiyu Ren",
+        "Travis Davies",
+        "Shaowen He",
+        "Ze Wang",
+        "Yifan Yang",
+        "Ran Cheng",
+        "Hao Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03591",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.03715": {
+      "title": "MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO?",
+      "authors": [
+        "Kohei Sendai",
+        "Tatsuya Matsushima",
+        "Yusuke Iwasawa"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03715",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.03927": {
+      "title": "Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models",
+      "authors": [
+        "Shaunak A. Mehta",
+        "Ananya Hazarika",
+        "Haochen Zhang",
+        "Fan Yang",
+        "Ryo Moriyama",
+        "Wenkai Li",
+        "Yash Patel",
+        "Kanata Suzuki"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03927",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.04193": {
+      "title": "GIFT: Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation",
+      "authors": [
+        "Yupeng Zheng",
+        "Xiang Li",
+        "Songen Gu",
+        "Yuhang Zheng",
+        "Shuai Tian",
+        "Weize Li",
+        "Linbo Wang",
+        "Chaoyue Li",
+        "Qichao Zhang",
+        "Haoran Li",
+        "Zhongpu Xia",
+        "Ya-Qin Zhang",
+        "Shuicheng Yan",
+        "Dongbin Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04193",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.03789": {
+      "title": "Beyond the Trust Boundary: A Critical Reassessment of the FIDO2 Threat Model",
+      "authors": [
+        "Aditya Mitra",
+        "Kolluru Sai Abhiram",
+        "Sibi Chakkaravarthy Sethuraman",
+        "Anitha S"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03789",
+      "categories": [
+        "cs.CR",
+        "cs.ET"
+      ]
+    },
+    "2609.03815": {
+      "title": "Inferring Hidden User Models from the Behavior of Personalized LLM Agents",
+      "authors": [
+        "Haoyang Li",
+        "Yaxin Xiao",
+        "Qingqing Ye",
+        "Huadi Zheng",
+        "Haibo Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03815",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.03849": {
+      "title": "NACRE: Rethinking Confidential Containers through Native Architectural Support",
+      "authors": [
+        "Linke Song",
+        "Wenhao Wang",
+        "Weijie Liu",
+        "Rui Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03849",
+      "categories": [
+        "cs.CR",
+        "cs.OS"
+      ]
+    },
+    "2609.04017": {
+      "title": "A Black Box for Agentic Processes: Blockchain-Anchored Evidence for AI Agent Communication, Human Oversight, and GRC Audits",
+      "authors": [
+        "Arslan Brömme"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04017",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.03230": {
+      "title": "Two Truths and A Lie? Benchmarking Off-the-Shelf LLMs for Requirements Quality Assessment: Performance, False Alarms, and Misses",
+      "authors": [
+        "Jannatul Shefa",
+        "Alejandro Salado",
+        "Paul Wach",
+        "Taylan G. Topcu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03230",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.03456": {
+      "title": "The Psychological Costs of Artificial Intelligence Adoption in Software Engineering",
+      "authors": [
+        "Adam Alami",
+        "Elda Paja",
+        "Abhishek Tiwari"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03456",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.03178": {
+      "title": "Open Problems in AI Risk Modeling: Insights from a Workshop on the Technical Foundations of AI Risk Modeling",
+      "authors": [
+        "Krystal Jackson",
+        "Deepika Raman",
+        "Jakub Kryś",
+        "Sean P. Fillingham",
+        "Jack Kengott",
+        "Andrew J. Lohn",
+        "Nada Madkour",
+        "Henry Papadatos",
+        "James Sykes",
+        "Anna Katariina Wisakanto",
+        "Malcolm Murray"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03178",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.03853": {
+      "title": "Bridging Formal and Perceived Fairness: Development of an Interdisciplinary Framework in Algorithmic Decision-Making",
+      "authors": [
+        "Maike Lindermayr",
+        "Mattia Cerrato",
+        "Luisa Hübner",
+        "Johannes Kraus"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03853",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.03325": {
+      "title": "Generalized Hankel/Toeplitz matrix for array signal processing",
+      "authors": [
+        "Wenchong Huang",
+        "Kunpeng Li",
+        "Ping Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03325",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2609.03753": {
+      "title": "SimSkill: A Self-Evolving LLM Agent for Skill and Knowledge Accumulation in Traffic Simulation",
+      "authors": [
+        "Qi Liu",
+        "Qinzheng Wang",
+        "Can Li",
+        "Yiming Bie",
+        "Wanjing Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03753",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2609.03672": {
+      "title": "Convolution Sum-Product Queries",
+      "authors": [
+        "Kyle Deeds",
+        "Timo Camillo Merkl",
+        "Dan Suciu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03672",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.03565": {
+      "title": "Toward Physically Grounded JEPA World Models for Goal-Conditioned Robotic Planning",
+      "authors": [
+        "Muyuan Liu",
+        "Yue Huang",
+        "Zheng Liang",
+        "Xiang Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03565",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.03801": {
+      "title": "DCCQ: From Ordered Bernoulli Levels to Critical-Line Geometry: Integer Quantization, Bernoulli Residual Phase, and Prime-Power Spectra",
+      "authors": [
+        "Y. Kenan Yılmaz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03801",
+      "categories": [
+        "cs.LG",
+        "math.NT"
+      ]
+    },
+    "2609.03079": {
+      "title": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
+      "authors": [
+        "Renyuan Liu",
+        "Yuyang Leng",
+        "Kaiyan Liu",
+        "Yuzhou Zhong",
+        "Shaohan Hu",
+        "Chun-Fu",
+        "Chen",
+        "Peijun Zhao",
+        "Heechul Yun",
+        "Shuochao Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03079",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.03681": {
+      "title": "WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models",
+      "authors": [
+        "Chenhao Zhang",
+        "Hanyu Zhao",
+        "Zihan Que",
+        "Hang Cheng",
+        "Tengfei Pan",
+        "Long Zeng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03681",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.04218": {
+      "title": "A Governance Methodology Layer for AI-Assisted Software Development: Defect Taxonomy, Controlled Ablation, and a Test of Process-Over-Capability",
+      "authors": [
+        "Sungjin Kwon"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04218",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.03553": {
+      "title": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+      "authors": [
+        "Linh Le",
+        "Melanie Bui",
+        "My Chiffon Nguyen",
+        "Zachary Schlosser",
+        "David Williams-King"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03553",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    }
+  }
+}

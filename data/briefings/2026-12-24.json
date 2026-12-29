@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-24",
+  "paper_count": 720,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "720 new papers, with concentrated work on robotic manipulation and reinforcement learning",
+  "executive_overview": "720 papers were announced across 49 primary categories, led by cs.CV (144), cs.LG (138) and cs.RO (91). The other concentrated groups today are LLM Serving and KV Cache and LLM agents and frontier models. The closest match to the listed interests is “SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing”. 7 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and reinforcement learning",
+      "summary": "47 papers. Distinctive terms: robotic manipulation, reinforcement learning, success, simulation, robot policies. Closest to the center of the group: Selection, Not Compression: Adaptive Context Management for Embodied Agents in… (2612.39037): “To this end, we introduce Selective Key Information Management (SKIM), an adaptive framework that constructs compact decision states for frozen embodied agents.” Agent-Guided Reinforcement Learning for Robot Policy Improvement (2612.38679): “We introduce a novel framework that turns this prior into action-level guidance for reinforcement learning.”",
+      "paper_ids": [
+        "2612.39037",
+        "2612.38679",
+        "2612.38769",
+        "2612.35449",
+        "2612.35592",
+        "2612.38369"
+      ],
+      "size": 47
+    },
+    {
+      "name": "LLM Serving and KV Cache",
+      "summary": "39 papers. Distinctive terms: LLM Serving, KV Cache, GPUs, execution, throughput. Closest to the center of the group: Characterizing and Optimizing LLM Serving on Chiplet GPUs (2612.39729): “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient…” Orchestration Is Not Enough: Rethinking Energy-Efficient Compute for RAN (2612.38697): “We ask whether orchestration alone is sufficient for energy-efficient RAN compute.”",
+      "paper_ids": [
+        "2612.39729",
+        "2612.38697",
+        "2612.38927",
+        "2612.39579",
+        "2612.38926",
+        "2612.39342"
+      ],
+      "size": 39
+    },
+    {
+      "name": "LLM agents and frontier models",
+      "summary": "42 papers. Distinctive terms: LLM agents, frontier models, agentic, pass rate, Hugging Face. Closest to the center of the group: SkillSpector: A Pre-Publication Security Control for Agent Skills (2612.38115): “We present SkillSpector, a pre-publication security scanner for agent skills.” Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction (2612.38704): “Drawing on existing work, we propose nine domain-agnostic UX criteria for trust between agents: Declarable, Traceable, Reconstructable, Revisable, Non-Amplifying, Bounded Authority, Least-Disclosure, Ethics and Scope, and Negotiation vs.”",
+      "paper_ids": [
+        "2612.38115",
+        "2612.38704",
+        "2612.39625",
+        "2612.39179",
+        "2612.38990",
+        "2612.38017"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Video generation and camera poses",
+      "summary": "43 papers. Distinctive terms: video generation, camera poses, scene, view, frames. Closest to the center of the group: WorldVerse: Any Views To Compose, One World To Traverse (2612.39578): “We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs.” PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model (2612.37847): “We formulate multi-segment text-guided world generation and present PAVE, a training-free framework that bridges text-guided image inpainting and a frozen video world model through virtual 3D anchors.”",
+      "paper_ids": [
+        "2612.39578",
+        "2612.37847",
+        "2612.38305",
+        "2612.38455",
+        "2612.38470",
+        "2612.39658"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Native speakers and low-resource languages",
+      "summary": "38 papers. Distinctive terms: native speakers, low-resource languages, multilingual, English, word. Closest to the center of the group: LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European… (2612.38906): “We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context.” How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge… (2612.39187): “Unlike benchmarks expecting translated answers or probing country-cued customs, we introduce a native-speaker-validated benchmark of objectively divergent facts pairing English with German, French, Hindi, and Turkish.”",
+      "paper_ids": [
+        "2612.38906",
+        "2612.39187",
+        "2612.37883",
+        "2612.38076",
+        "2612.35812",
+        "2612.39126"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.37911",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "plain_english": "We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each… SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 720 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.38810",
+      "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+      "plain_english": "We ask when trained workers shared across two domains make automation economically viable.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 720 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.39489",
+      "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+      "plain_english": "We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 720 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.37948",
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "plain_english": "We present SLICE, a portable inference framework that separates where computation can stop, what must be preserved there, and when the application preserves it. With SRAM activations under injected power failures (one checkpoint per inference), it writes 88-116x fewer NVM words than Lupe and 322-3,409x fewer than TAILS, HAWAII, and SONIC, and with failure warnings, writes stay proportional to failures with almost no repeated work.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 720 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.38665",
+      "title": "Generative AI in diplomacy: Evidence from the United Nations",
+      "plain_english": "We examine the extent to which generative AI is used in diplomatic statements at the United Nations.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 720 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2612.39410",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "plain_english": "We present E-LongRAG, a post-retrieval filtering pipeline that separates coarse retrieval from prompt construction. An optional 50% cascade pre-pruning step further cuts prompt length by 81% and reduces cross-encoder latency by 30%.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 720 papers that day for Retrieval.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2612.38609",
+      "title": "PRISM: Dynamic Pricing System for Vector Retrieval Services",
+      "plain_english": "To address these challenges, we propose PRISM, a dynamic pricing system that separates offline-profileable system information from unobservable marketplace demand learned online and integrates both to jointly optimize retrieval configurations and prices for each query. Extensive experiments show that PRISM consistently outperforms baselines, improving average reward by 32.45%-94.56%, reducing cumulative regret by 72.69%-83.16%, and decreasing end-to-end pricing latency by 26.53%-42.42% compared with the state-of-the-art VTHB.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 720 papers that day for Retrieval.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2612.38926",
+      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
+      "plain_english": "On a dual-socket DDR4 host (448 GiB RAM; 107.6 GB/s measured single-node, 145.5 GB/s theoretical dual-socket) with two Tesla P40 GPUs (48 GB VRAM) and a 1 GbE TCP external-table server, we run a pre-registered falsification campaign under 0 bit-diff gates, same-day ABBA timing, and 13-gram-deduplicated evaluation sets. Third, structured approximations succeed: restoring compressed long-range state reaches code KL 0.0486 (125/128 top-1), a LogSumExp gradient surface cuts layer-20 time by 15.1-28.5% (code top-1 99.22%, +1 hit; Japanese -6 hits), and a 4-layer causal core with one 128-strided head breaks the…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 720 papers that day for AI inference.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.38679",
+      "one_liner": "We introduce a novel framework that turns this prior into action-level guidance for reinforcement learning."
+    },
+    {
+      "arxiv_id": "2612.39128",
+      "one_liner": "To address these challenges, we propose HBFound, a cross-layer framework that rebuilds the foundations of HBF from unique 3D NAND flash device characteristics up to the LLM serving system."
+    },
+    {
+      "arxiv_id": "2612.38115",
+      "one_liner": "We present SkillSpector, a pre-publication security scanner for agent skills."
+    },
+    {
+      "arxiv_id": "2612.38090",
+      "one_liner": "We propose Task-aware Selection with Kernels (TASK), a scalable framework that selects training cases using kernel similarities."
+    },
+    {
+      "arxiv_id": "2612.38596",
+      "one_liner": "We present KVQSA, a zero-backbone-training framework for retrofitting lightweight Query-Selective Attention (QSA) block-routing heads onto frozen dense and hybrid LLMs."
+    },
+    {
+      "arxiv_id": "2612.38696",
+      "one_liner": "To fill the research gap, we empirically investigate the prevalence of policy updates, types of policy modifications, and the contributors involved in maintenance."
+    },
+    {
+      "arxiv_id": "2612.37936",
+      "one_liner": "This work evaluates the Mapper algorithm from Topological Data Analysis (TDA) as a text segmentation strategy for Retrieval-Augmented Generation (RAG) over Spanish-language documents that lack explicit structure."
+    },
+    {
+      "arxiv_id": "2612.39079",
+      "one_liner": "To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG."
+    }
+  ],
+  "paper_index": {
+    "2612.38704": {
+      "title": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
+      "authors": [
+        "Josiah Obeka",
+        "Dana Y. Lee",
+        "Teganmosibineba O. Jegede",
+        "Ananth Gundabattula"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38704",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2612.37948": {
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "authors": [
+        "Bobby Labonite",
+        "Gonzalo Hartstein",
+        "Sepehr Tabrizchi",
+        "Arman Roohi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37948",
+      "categories": [
+        "cs.LG",
+        "cs.AR"
+      ]
+    },
+    "2612.38017": {
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "authors": [
+        "Ahmed Elmokashfi",
+        "Usama Ahmed"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38017",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.38090": {
+      "title": "TASK: Scalable Task-Aware Training Set Selection with Kernels",
+      "authors": [
+        "Youhui Ye",
+        "Liang Shi",
+        "Lanxin Xiang",
+        "Xueying Liu",
+        "Feng Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38090",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2612.38926": {
+      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
+      "authors": [
+        "Daichi Watanabe"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38926",
+      "categories": [
+        "cs.LG",
+        "cs.DC",
+        "cs.PF"
+      ]
+    },
+    "2612.38927": {
+      "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
+      "authors": [
+        "Euijun Chung",
+        "Jae Hyung Ju",
+        "Junhyeok Park",
+        "Moinuddin Qureshi",
+        "Hyesoon Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38927",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.39079": {
+      "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+      "authors": [
+        "Tendai Mukande",
+        "Blessed Ziyambe",
+        "Ruvimbo Maud Munetsi",
+        "Noel O'Connor"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39079",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.39658": {
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "authors": [
+        "Sanjeev Manivannan",
+        "Vinay Chennamolla",
+        "Sharanya Gupta Shathavelli",
+        "Ashish Reddy Tummuri"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39658",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IT",
+        "cs.LG",
+        "math.IT"
+      ]
+    },
+    "2612.39729": {
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "authors": [
+        "Chihan Cui",
+        "Yang Zhou",
+        "Ming Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39729",
+      "categories": [
+        "cs.DC",
+        "cs.AR",
+        "cs.LG",
+        "cs.OS"
+      ]
+    },
+    "2612.35812": {
+      "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
+      "authors": [
+        "Sukannya Purkayastha",
+        "Goran Glavaš"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35812",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.37883": {
+      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
+      "authors": [
+        "Amina Imam Abubakar",
+        "Falalu Ibrahim Lawan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37883",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.37936": {
+      "title": "Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation",
+      "authors": [
+        "Yilber Díaz Morera",
+        "Julián Bojaca Mejía",
+        "Fernando Díaz Morera",
+        "Emiliano Rodríguez Arango"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37936",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2612.38076": {
+      "title": "ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages",
+      "authors": [
+        "Xiulin Yang",
+        "Catherine Arnett",
+        "Ethan Gotlieb Wilcox"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38076",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.38596": {
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "authors": [
+        "Zixing Wang",
+        "Zhuo Chen",
+        "Di Chai",
+        "Leye Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38596",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.38665": {
+      "title": "Generative AI in diplomacy: Evidence from the United Nations",
+      "authors": [
+        "Magnus Lundgren",
+        "Julian Walterskirchen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38665",
+      "categories": [
+        "econ.GN",
+        "cs.CL",
+        "cs.CY",
+        "q-fin.EC"
+      ]
+    },
+    "2612.38906": {
+      "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+      "authors": [
+        "Tapio Nojonen",
+        "Maria Barrett",
+        "Jonathan Burdge",
+        "Federica Gamba",
+        "Filip Ginter",
+        "Marko Hlavatý",
+        "Jenna Kanerva",
+        "Věra Kloudová",
+        "Veronika Laippala",
+        "Anna Lokrantz",
+        "Lucie Poláková",
+        "Sampo Pyysalo",
+        "Georgios Stampoulidis",
+        "Daniel Zautner"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38906",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.38990": {
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "authors": [
+        "Snehasis Mukhopadhyay",
+        "Basil Labib",
+        "Sai Sasank Y",
+        "Jayat Joshi",
+        "Varun Agrawal"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38990",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.39126": {
+      "title": "Multilingual LLM Judges Reward Agreement with the Prompt's Language",
+      "authors": [
+        "Hyunjung Byun",
+        "Minkyoung Kim",
+        "Yoonhyuk Choi",
+        "Beakcheol Jang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39126",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.39187": {
+      "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
+      "authors": [
+        "Katharina Sommer",
+        "Fabian Karl",
+        "Florian Matthes"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39187",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.39410": {
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "authors": [
+        "Pranav Vinodh"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39410",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.39625": {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao",
+        "Xuanang Gao",
+        "Zhangxuan Gu",
+        "Yuan Guo",
+        "Weitong Huang",
+        "Jianrong Jiang",
+        "Runze Li",
+        "Changle Qu",
+        "Shuheng Shen",
+        "Xinyan Shi",
+        "Minghao Tang",
+        "Qiao Tong",
+        "Guoqing Wang",
+        "Wei Wang",
+        "Xiaofeng Wu",
+        "Hexiong Yang",
+        "Changshuo Zhang",
+        "Yunzhu Zhang",
+        "Beitong Zhou",
+        "Jing Zhou",
+        "Shiwen Cui",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Yanrui Du",
+        "Yue Fang",
+        "Zichun Guo",
+        "Chunya Liu",
+        "Yuxuan Liu",
+        "Jianan Ma",
+        "Hongliang Mao",
+        "Yuqi Qing",
+        "Shuo Shao",
+        "Wujun Shi",
+        "Yuhao Sun",
+        "Qiwen Wang",
+        "Ming Wen",
+        "Jialin Wu",
+        "Zhuoer Xu",
+        "Zihan Yan",
+        "Kun Yang",
+        "Sibo Yi",
+        "Shenglin Yin",
+        "Yitong Zhang",
+        "Zhe Zhao",
+        "Jinzhen Lin",
+        "Nanjun Yu",
+        "Wenliang Zeng",
+        "Lianrun Zhang",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39625",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.37847": {
+      "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+      "authors": [
+        "Cheng Yang",
+        "Chen Shi",
+        "Li Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37847",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.38305": {
+      "title": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+      "authors": [
+        "Xuezhen Wang",
+        "Yapeng Meng",
+        "Li Ma",
+        "Yuguo Chen",
+        "Xiangru Chen",
+        "Yihan Lin",
+        "Zheyu Yang",
+        "Pedro V. Sander",
+        "Rong Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38305",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.38455": {
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "authors": [
+        "Weijie Wang",
+        "Donny Y. Chen",
+        "Zeyu Zhang",
+        "Duochao Shi",
+        "Akide Liu",
+        "Biao Wu",
+        "Jianfei Cai",
+        "Bohan Zhuang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38455",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.38470": {
+      "title": "RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception",
+      "authors": [
+        "Jeongtae Kim",
+        "Giyong Moon",
+        "Chanyoung Lee",
+        "Soonmin Hwang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38470",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.39578": {
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "authors": [
+        "Yuxue Yang",
+        "Chenjie Cao",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Yuyang Yin",
+        "Junta Wu",
+        "Lue Fan",
+        "Chunchao Guo",
+        "Tengfei Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39578",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.39128": {
+      "title": "HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure",
+      "authors": [
+        "Weikai Xu",
+        "Meng Li",
+        "Yuan Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39128",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2612.39342": {
+      "title": "Evaluating Energy and Performance on a MareNostrum Partition Based on NVIDIA Grace",
+      "authors": [
+        "Majesa Trimmel",
+        "Fabio Banchelli",
+        "David Vicente",
+        "Bibek Chapagain",
+        "Filippo Spiga",
+        "Filippo Mantovani",
+        "Marta Garcia-Gasulla"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39342",
+      "categories": [
+        "cs.DC",
+        "cs.AR",
+        "cs.PF"
+      ]
+    },
+    "2612.38697": {
+      "title": "Orchestration Is Not Enough: Rethinking Energy-Efficient Compute for RAN",
+      "authors": [
+        "Yihao Shen",
+        "Xiaoxiao Chen",
+        "Shan Cao",
+        "Zhiyuan Jiang",
+        "Sheng Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38697",
+      "categories": [
+        "cs.NI",
+        "cs.DC"
+      ]
+    },
+    "2612.39579": {
+      "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+      "authors": [
+        "Zhuofan Zhao",
+        "Yang Xu",
+        "Hongli Xu",
+        "Yonghai Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39579",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.38609": {
+      "title": "PRISM: Dynamic Pricing System for Vector Retrieval Services",
+      "authors": [
+        "Xueya Zhang",
+        "Guoxin Kang",
+        "Lei Wang",
+        "Wanling Gao",
+        "Zhouning Tan",
+        "Jianfeng Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38609",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.35449": {
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "authors": [
+        "Sharpa",
+        ":",
+        "Shuai Chen",
+        "Yiming Chen",
+        "Yiyang Chen",
+        "Zhongxi Chen",
+        "Zhijie Deng",
+        "Xiaoyang Du",
+        "Haotian He",
+        "Xiao Huang",
+        "Jiachun Jin",
+        "Jiacheng Li",
+        "Yaping Li",
+        "Zhanhui Lin",
+        "Xiangcheng Liu",
+        "Zhihong Liu",
+        "Haonan Wang",
+        "Yiqing Wang",
+        "Xiaoqian Wu",
+        "Ziheng Xi",
+        "Xiao Xia",
+        "Wei Xiao",
+        "Congsheng Xu",
+        "Yi Yang",
+        "Mingzhe Ye",
+        "Wenchao Yue",
+        "Qi Zhang",
+        "Zhisheng Zheng",
+        "Jianbo Zhou",
+        "Zetong Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35449",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.35592": {
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "authors": [
+        "Zhilong Zhang",
+        "Yihao Sun",
+        "Longfei Li",
+        "Hao Luo",
+        "Da Peng",
+        "Yucheng Wang",
+        "Guanghao Li",
+        "Juncheng Mu",
+        "Heyuan Yao",
+        "Yang Yu",
+        "Ceyuan Yang",
+        "Qian Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35592",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.38369": {
+      "title": "HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation",
+      "authors": [
+        "Boyang Cai",
+        "Shihang Weng",
+        "Qiwei Liang",
+        "Zhengtu Liang",
+        "Xiangyu Chen",
+        "Wenjie Zhang",
+        "Yu Yan",
+        "Jiawei Li",
+        "Xinping Huang",
+        "Renjing Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38369",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.38679": {
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "authors": [
+        "Weijun Dong",
+        "Carl Qi",
+        "Mingyuan Zhang",
+        "Manikantan Nambi",
+        "Lillian J. Ratliff",
+        "Jeroen Vanbaar",
+        "Dylan Randle",
+        "Jose Barreiros"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38679",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.38769": {
+      "title": "ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency",
+      "authors": [
+        "Aniket Roy",
+        "Yichi Zhang",
+        "Van Thanh Le",
+        "Sriram Narayanan",
+        "Rajnish Gupta",
+        "Ziyu Jiang",
+        "Yu-Kai Huang",
+        "Zaid Tasneem",
+        "Manmohan Chandraker"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38769",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.39037": {
+      "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+      "authors": [
+        "Jiaji Rao",
+        "Shengbang Liu",
+        "Yixian Zhang",
+        "Xinyu Shi",
+        "Chang Ge",
+        "Yuyang Yan",
+        "Yufan Chen",
+        "Zhilong Wan",
+        "Wenbo Li",
+        "Wenhao Tang",
+        "Yang Zhao",
+        "Gongyue Teng",
+        "Feng Gao",
+        "Ziyu Xiong",
+        "Guanghui Ren",
+        "Maoqing Yao",
+        "Yu Wang",
+        "Wenbo Ding",
+        "Chao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39037",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.38115": {
+      "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+      "authors": [
+        "Nir Paz",
+        "Keshav Pradeep",
+        "Narendran Raghavan",
+        "Ashley Nikirk",
+        "Yashraj Basavaraj Patil",
+        "Mohit Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38115",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.39179": {
+      "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+      "authors": [
+        "Malvika Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39179",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2612.38696": {
+      "title": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study",
+      "authors": [
+        "Ko Hamada",
+        "Sota Nakashima",
+        "Masanari Kondo",
+        "Yasutaka Kamei"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38696",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.37911": {
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37911",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ]
+    },
+    "2612.38810": {
+      "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+      "authors": [
+        "Somyajit Chakraborty"
+      ],
+      "abs": "https://arxiv.org/abs/2612.38810",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "math.OC"
+      ]
+    },
+    "2612.39489": {
+      "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+      "authors": [
+        "Santiago Di Paolo",
+        "Agustín Muñoz González",
+        "Juan Pablo Pinasco"
+      ],
+      "abs": "https://arxiv.org/abs/2612.39489",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "math.PR"
+      ]
+    }
+  }
+}

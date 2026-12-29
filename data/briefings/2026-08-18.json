@@ -1,0 +1,919 @@
+{
+  "date": "2026-08-18",
+  "paper_count": 980,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "980 new papers, with concentrated work on image analysis and foundation models",
+  "executive_overview": "980 papers were announced across 54 primary categories, led by cs.CV (214), cs.LG (196) and cs.CL (90). The other concentrated groups today are robotic manipulation and action generation and coding agents and attack success. The closest match to the listed interests is “Position: AI Governance Needs ISO-like Interoperability Protocols, Not Just Laws”. 32 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Image analysis and foundation models",
+      "summary": "58 papers. Distinctive terms: image analysis, foundation models, clinical, segmentation, clinically. Closest to the center of the group: Comprehensive Benchmarking of Deep Learning Architectures for Lung Cancer Histopathology (2608.15915): “This study presents a two-stage deep learning framework for multi-class tissue classification and pixel-level histopathological region segmentation, accompanied by a systematic comparison of state-of-the-art architectures at each stage.” Can Unsupervised Methods Outperform Supervised Deep Learning When Ground Truth Is Sparse?… (2608.16855): “Effective treatment depends on detection at an early screening stage.”",
+      "paper_ids": [
+        "2608.15915",
+        "2608.16855",
+        "2608.14778",
+        "2608.15537",
+        "2608.15004",
+        "2608.15019"
+      ],
+      "size": 58
+    },
+    {
+      "name": "Robotic manipulation and action generation",
+      "summary": "45 papers. Distinctive terms: robotic manipulation, action generation, VLA, success, embodied. Closest to the center of the group: τ_0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time… (2608.16885): “We introduce τ_0-VLA, a hierarchical robot foundation model that formulates high-level subtask generation as a compute-scalable inference problem through world-model-guided test-time computation.” PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation (2608.15026): “We present PACE, a credit-assignment framework for post-training on long-horizon manipulation, centered on a phase-progress-aware critic.”",
+      "paper_ids": [
+        "2608.16885",
+        "2608.15026",
+        "2608.15816",
+        "2608.16503",
+        "2608.14822",
+        "2608.16889"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Coding agents and attack success",
+      "summary": "56 papers. Distinctive terms: coding agents, attack success, LLM-based, tools, bug. Closest to the center of the group: DDBench: A Benchmark for Agentic Debugging on Distributed Systems (2608.14863): “We introduce DDBench, a code-repair benchmark of 60 historical bugs mined from 13 open-source distributed systems, partitioned into three reasoning-scope tiers.” Kozuchi Agent: A Language-Agnostic Open-Weight Agent for Software Repair (2608.15579): “We present Kozuchi Agent, a language-agnostic open-weight repair agent and CI-operated evaluation pipeline.”",
+      "paper_ids": [
+        "2608.14863",
+        "2608.15579",
+        "2608.14680",
+        "2608.16742",
+        "2608.16411",
+        "2608.16187"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Retrieval-augmented generation and embedding models",
+      "summary": "60 papers. Distinctive terms: retrieval-augmented generation, embedding models, English, corpus, relevance. Closest to the center of the group: L3Cube-IndicQuest v2: A Large-Scale Multilingual Benchmark for Evaluating Factual… (2608.15535): “We present L3Cube-IndicQuest v2, a large-scale gold-standard multilingual question-answering benchmark for evaluating the India-specific factual knowledge of Large Language Models (LLMs).” BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice… (2608.15547): “To address this, we propose a structure-aware RAG framework that models Bengali textbooks as hierarchical graphs and uses a contrastively trained graph neural network to retrieve a small set of relevant passages.”",
+      "paper_ids": [
+        "2608.15535",
+        "2608.15547",
+        "2608.16203",
+        "2608.16621",
+        "2608.14886",
+        "2608.15879"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Decoder-only and intervention",
+      "summary": "45 papers. Distinctive terms: decoder-only, intervention, causal, internal, states. Closest to the center of the group: Automatic or Controlled? Repetition Priming Reveals Divergent Processing in Base LLMs… (2608.14681): “We find that base models exhibit automatic processing: they show immediate facilitation that remains stable across lags, partially survives context removal, and correlates with attention to prior occurrences.” When Do Explanations Help In-Context Learning? A Comparative Study of Natural Language… (2608.16627): “Therefore, we provide a comparative evaluation across six benchmarks and four instruction-tuned models, studying how NLE source (human-written when available, self-generated explanations, generated by an external LLM) and NLE selection (random vs…”",
+      "paper_ids": [
+        "2608.14681",
+        "2608.16627",
+        "2608.15507",
+        "2608.16647",
+        "2608.16085",
+        "2608.15323"
+      ],
+      "size": 45
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.14568",
+      "title": "Position: AI Governance Needs ISO-like Interoperability Protocols, Not Just Laws",
+      "plain_english": "In this position paper, we argue that \\textbf{AI governance must be built not on laws alone, but on ISO-like interoperability protocols that enable standardized, machine-readable risk communication across borders}.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 980 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.15417",
+      "title": "An Evaluation Framework for National AI Regulation",
+      "plain_english": "This paper develops an evaluation framework for the documented design and implementation readiness of national AI policy.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 980 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.14648",
+      "title": "Stop Indexing at Full Precision: Revisiting Clustering for Vector Embeddings",
+      "plain_english": "We propose an indexing pipeline in which these techniques are applied before clustering, and we focus on how they affect storage footprint, clustering time, and the quality of the resulting centroids for vector search tasks. Our results reveal that using full-precision vectors for clustering is excessive, as even 1-bit codes can achieve near-optimal clustering quality (within 1% of ideal) while reducing storage requirements by 60x and delivering attractive performance gains (Figure 1).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 980 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.16470",
+      "title": "A Regulatory Placebo? The Systemic Failure of Mandatory GenAI Labeling",
+      "plain_english": "We examine the worldwide trend of mandatory labeling of generative artificial intelligence(GenAI) as a reactive, symbolic form of legislation triggered by technological panic and institutional responses.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 980 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.15889",
+      "title": "Resource-Efficient QUBO Formulation for Anchored Currency Arbitrage",
+      "plain_english": "We build on these previous works by introducing realistic constraints such as beginning cycles from a held currency and accounting for per-transaction trading fees. We show that this formulation requires fewer logical variables (qubits) than previous QUBO encodings in the literature.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 980 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.14609",
+      "title": "Understanding AI Anxiety in the Workplace: A Multimethod Investigation Using Fear Acquisition Theory and the Technology Acceptance Model",
+      "plain_english": "Across two studies, we examine AI job replacement anxiety as a response that emerges through vicarious exposure to narratives emphasizing AI agency and human control loss, rather than through direct personal experience of job displacement.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 980 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.15326",
+      "title": "The Benchmark Trap: Structures of Power and Injustice in AI Evaluations",
+      "plain_english": "Benchmarks standardise the assessment of systems and facilitate the creation of leaderboards that reward state-of-the-art performance with prestige, citations, trust, and institutional influence.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 980 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.16885",
+      "title": "τ_0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation",
+      "plain_english": "We introduce τ_0-VLA, a hierarchical robot foundation model that formulates high-level subtask generation as a compute-scalable inference problem through world-model-guided test-time computation.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 980 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.12104",
+      "one_liner": "We argue that this framing is insufficient: certain configurations of actors, systems, and institutions render AI accountability conceptually unachievable regardless of effort."
+    },
+    {
+      "arxiv_id": "2608.16526",
+      "one_liner": "Objective: We provide agile teams with an actionable compliance instrument: an evaluated guideline that operationalizes EU AI Act obligations as activities integrable into existing agile practice."
+    },
+    {
+      "arxiv_id": "2608.11891",
+      "one_liner": "This paper assesses India's foundation-model ecosystem and examines whether apparent capability gaps in public benchmark evidence may also reflect gaps in evaluation maturity."
+    },
+    {
+      "arxiv_id": "2608.16155",
+      "one_liner": "We introduce REFLEX, a framework that replaces those unobservable quantities with three measurable features of dealer behavior: how strongly trading volume responds to tighter quotes, how sharply the dealer's objective bends around its…"
+    },
+    {
+      "arxiv_id": "2608.14967",
+      "one_liner": "Position papers - including our own - argued this makes elastic optical wide-area capacity necessary for cross-site AI inference."
+    },
+    {
+      "arxiv_id": "2608.16157",
+      "one_liner": "We present FreeToken, an edge-native MoE serving system that treats a personal machine not as a small GPU, but as a unified, elastic inference platform."
+    },
+    {
+      "arxiv_id": "2608.16491",
+      "one_liner": "We present FROG, a GPU index that aims to approximate a proximity graph constructed directly over query-specific valid objects."
+    },
+    {
+      "arxiv_id": "2608.15181",
+      "one_liner": "In this paper, we introduce a socio-economic framework that complements these safeguards by transferring and absorbing the residual financial consequences of AI adoption through insurance."
+    }
+  ],
+  "paper_index": {
+    "2608.14568": {
+      "title": "Position: AI Governance Needs ISO-like Interoperability Protocols, Not Just Laws",
+      "authors": [
+        "Azmine Toushik Wasi",
+        "Mst Rafia Islam",
+        "Mahfuz Ahmed Anik",
+        "Taki Hasan Rafi",
+        "Md Manjurul Ahsan",
+        "Dong-Kyu Chae"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14568",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.GT",
+        "cs.HC"
+      ]
+    },
+    "2608.14609": {
+      "title": "Understanding AI Anxiety in the Workplace: A Multimethod Investigation Using Fear Acquisition Theory and the Technology Acceptance Model",
+      "authors": [
+        "Jaroslaw Grobelny",
+        "Mateusz Klakus",
+        "Kacper Szymański",
+        "Teresa Chirkowska-Smolak"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14609",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.14648": {
+      "title": "Stop Indexing at Full Precision: Revisiting Clustering for Vector Embeddings",
+      "authors": [
+        "Leonardo Kuffo",
+        "Peter Boncz"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14648",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.14680": {
+      "title": "When Agentic Executions Fail: Detecting and Localizing Runtime Faults from Telemetry",
+      "authors": [
+        "Chenkai Zhang",
+        "Yiran Li",
+        "Yifang Tian",
+        "Michalis Bachras",
+        "Hans-Arno Jacobsen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14680",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.14681": {
+      "title": "Automatic or Controlled? Repetition Priming Reveals Divergent Processing in Base LLMs, Instruct LLMs, and Humans",
+      "authors": [
+        "Jinglei Ren",
+        "Yuyue Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14681",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.15019": {
+      "title": "DualMiT-Net: Local-Global Transformer-Convolutional Fusion for Breast Mass Segmentation in Mammographic Regions of Interest",
+      "authors": [
+        "Alibek Kamiluly",
+        "Milana Muratova",
+        "Yash Patel",
+        "Fan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15019",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2608.15507": {
+      "title": "Do Language Models Consistently Encode the Current Year?",
+      "authors": [
+        "Suze van Adrichem",
+        "Aditi Bhaskar",
+        "Diyi Yang",
+        "Christopher Potts",
+        "Jing Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15507",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.15535": {
+      "title": "L3Cube-IndicQuest v2: A Large-Scale Multilingual Benchmark for Evaluating Factual Knowledge of Large Language Models Across Indic Languages",
+      "authors": [
+        "Rinit Jain",
+        "Tirthraj Mahajan",
+        "Advait Joshi",
+        "Raviraj Joshi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15535",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2608.15889": {
+      "title": "Resource-Efficient QUBO Formulation for Anchored Currency Arbitrage",
+      "authors": [
+        "Eric A. F. Reinhardt",
+        "Adam J. Hauser"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15889",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ]
+    },
+    "2608.16085": {
+      "title": "Behaviour Is an Incomplete Measure of Reasoning Development: Cross-surface pre-arrival accessibility and the limits of developmental inference in a recurrent-depth reasoner",
+      "authors": [
+        "Simon Lam-Muir"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16085",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2608.14886": {
+      "title": "Where Does Retrieval Fail? Evaluating RAG Architectures for Agricultural Advisory",
+      "authors": [
+        "Khan Raiyan Ibne Reza",
+        "Sanjana Aktar Maria",
+        "Sumaiya Tabassum Nimi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14886",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.15323": {
+      "title": "When Do Concepts Become Functionally Sufficient During Language-Model Training?",
+      "authors": [
+        "Raphael Bernas",
+        "Paul G. Chevalier",
+        "Fanny Jourdan",
+        "Céline Hudelot"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15323",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.15547": {
+      "title": "BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice Questions in a Low-Resource Language",
+      "authors": [
+        "Abu Tarabin Surzo",
+        "A. K. M. Nihalul Kabir",
+        "Sm Azmain Faysal",
+        "Ariana Haque Ami",
+        "Lawrence Amlan Gomes",
+        "Farig Sadeque"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15547",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.15879": {
+      "title": "When Less Is Enough: Context Selection and Prompting Strategies for Bengali News Headline Generation",
+      "authors": [
+        "Muhammad Ashad Kabir",
+        "Kawsar Ahmed",
+        "Md. Osama"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15879",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.16203": {
+      "title": "INSPIRE: A Benchmark for Instruction-Aware Speech Retrieval",
+      "authors": [
+        "Chen-An Li",
+        "Hung-yi Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16203",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2608.16627": {
+      "title": "When Do Explanations Help In-Context Learning? A Comparative Study of Natural Language Explanation Types and Faithfulness",
+      "authors": [
+        "Mahdi Dhaini",
+        "Adam Dejl",
+        "Juraj Vladika",
+        "Volkan Özer",
+        "Barbara Plank",
+        "Gjergji Kasneci"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16627",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.14822": {
+      "title": "Imagining Recovery: Inference-Time Counterfactual Realignment for Vision-Language-Action Models",
+      "authors": [
+        "Yanyan Zhang",
+        "Disheng Liu",
+        "Kai Ye",
+        "Chaoda Song",
+        "Xinpeng Li",
+        "Mohsen Hariri",
+        "Vikash Singh",
+        "Yu Yin",
+        "Vipin Chaudhary"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14822",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2608.15004": {
+      "title": "FZ-VLM: A Two Stage Florence-Zephyr Vision Language Model Framework for Pulmonary Nodule Characterization and Clinical Decision Making",
+      "authors": [
+        "Pramit Dutta",
+        "Jenita Manokaran",
+        "Richa Mittal",
+        "Ryan Appleby",
+        "Eranga Ukwatta"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15004",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.15537": {
+      "title": "EA-LiteUNet: An Edge-Adaptive and Resource-Efficient U-Net for Boundary-Sensitive Dermoscopic Image Segmentation",
+      "authors": [
+        "Wang Jiangtao",
+        "Nur Intan Raihana Ruhaiyem",
+        "Fu Panpan",
+        "Yang Yu",
+        "Huang Yan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15537",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.15915": {
+      "title": "Comprehensive Benchmarking of Deep Learning Architectures for Lung Cancer Histopathology",
+      "authors": [
+        "Hadi Hasan",
+        "Safaa Salman",
+        "Lama Sleem",
+        "Ralph Mouawad",
+        "Ali Chehab"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15915",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2608.16855": {
+      "title": "Can Unsupervised Methods Outperform Supervised Deep Learning When Ground Truth Is Sparse? A Case Study of Bronchovascular Bundle Segmentation in Low-Dose CT",
+      "authors": [
+        "Anna Mrukwa",
+        "Marek Socha",
+        "Aleksandra Suwalska",
+        "Agata Durawa",
+        "Malgorzata Jelitto",
+        "Katarzyna Dziadziuszko",
+        "Edyta Szurowska",
+        "Pawel Bozek",
+        "Michal Marczyk",
+        "Witold Rzyman",
+        "Rafal Dziadziuszko",
+        "Joanna Polanska"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16855",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.14967": {
+      "title": "When Does Distributed AI Inference Need More Wide-Area Bandwidth? A Co-Design Evaluation of Optical, Packet, and Software Levers",
+      "authors": [
+        "Prasanna C"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14967",
+      "categories": [
+        "cs.DC",
+        "cs.NI"
+      ]
+    },
+    "2608.16157": {
+      "title": "FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution",
+      "authors": [
+        "Shuo Yang",
+        "Xiaoze Fan",
+        "Melissa Pan",
+        "Haocheng Xi",
+        "Zhe Wang",
+        "Shanlin Sun",
+        "Kurt Keutzer",
+        "Song Han",
+        "Matei Zaharia",
+        "Chenfeng Xu",
+        "Ion Stoica"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16157",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2608.16621": {
+      "title": "Cost Scales with Change, Not Corpus Size: Incrementally Maintaining an Evolving Semantic Substrate",
+      "authors": [
+        "Yusuke Takahashi",
+        "Kyle Wild",
+        "Asako Uraki"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16621",
+      "categories": [
+        "cs.AI",
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2608.15026": {
+      "title": "PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation",
+      "authors": [
+        "Chengye Song",
+        "Jiawei Zhang",
+        "Rui Song",
+        "Shengqi Wang",
+        "Xiangrong Zhang",
+        "Ziyi Wang",
+        "Huanbin Zhou",
+        "Hongzhou Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15026",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.15816": {
+      "title": "ViTaR: Visuo-Tactile Residual Adaptation for Foundation VLA Manipulation",
+      "authors": [
+        "Yi Wang",
+        "Renjun Wu",
+        "Jinyan Liu",
+        "Xuesong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15816",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.16503": {
+      "title": "NebulaVLA: A Dual-Frequency Vision-Language-Action Model With Guide Action for Robotic Manipulation",
+      "authors": [
+        "Cong Zhao",
+        "Shuai Tian",
+        "Xu Zhang",
+        "Baocheng Ni",
+        "Xinguo Song",
+        "Xueying Sun",
+        "Shu Jiang",
+        "Shouchang Yang",
+        "Bo Tang",
+        "Jin Deng",
+        "Ge Zhu",
+        "YongCheng Wang",
+        "Jin Xu",
+        "Ri Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16503",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2608.16885": {
+      "title": "τ_0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation",
+      "authors": [
+        "Xiaowei Cai",
+        "Yunuo Cai",
+        "Bingao Chen",
+        "Jingxiao Chen",
+        "Zhi Chen",
+        "Siyuan Feng",
+        "Tengyu Hou",
+        "Jingshun Huang",
+        "Han Jiang",
+        "Runkun Ju",
+        "Dong Li",
+        "Mingxiang Li",
+        "Shaowei Li",
+        "Xinchen Li",
+        "Yifan Li",
+        "Yi Liu",
+        "Zhongyuan Liu",
+        "Jianlan Luo",
+        "Junwen Miao",
+        "Ruiqi Ni",
+        "Buqing Nie",
+        "Mingjie Pan",
+        "Xinlin Ren",
+        "Jianheng Song",
+        "Jiaxu Wang",
+        "Peiqi Wang",
+        "Sen Wang",
+        "Xiaoyan Wang",
+        "Dafeng Wei",
+        "Dongming Wu",
+        "Pengwei Xie",
+        "Pu Yang",
+        "Hangjian Ye",
+        "Xiangyu Yue",
+        "Jinyu Zhang",
+        "Qinglin Zhang",
+        "Xueyong Zhao",
+        "Pengfei Zhou",
+        "Yue Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16885",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2608.16187": {
+      "title": "Securing AI-Generated Code: A Just-in-Time Vulnerability Detection and Remediation Pipeline",
+      "authors": [
+        "Mikhail Surikov"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16187",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2608.15579": {
+      "title": "Kozuchi Agent: A Language-Agnostic Open-Weight Agent for Software Repair",
+      "authors": [
+        "Mehdi Bahrami",
+        "Kosaku Kimura",
+        "Satoshi Munakata",
+        "Satoshi Nakashima",
+        "Yu Ishikawa",
+        "Kosuke Maeda",
+        "Nao Soma",
+        "Kenichi Kobayashi",
+        "Keisuke Miyazaki",
+        "Keizo Kato",
+        "Shigeki Fukuta",
+        "Tatsuo Kumano",
+        "Nobutaka Imamura",
+        "Kevin Musgrave",
+        "Shahbaz Abdul Khader",
+        "Kwun Ho Ngan",
+        "Joe Townsend",
+        "Fayas Asharindavida",
+        "Matthieu Parizy",
+        "Akira Sakai",
+        "Yuma Ichikawa",
+        "Yang Zhao",
+        "Michiaki Takizawa",
+        "Taku Fukui",
+        "Hiroki Ohtsuji",
+        "Wei-Peng Chen",
+        "Hiromichi Kobashi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15579",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.ET",
+        "cs.PL"
+      ]
+    },
+    "2608.16411": {
+      "title": "Towards Risk-free AI Agent Deployment",
+      "authors": [
+        "Yintong Huo",
+        "Rangeet Pan",
+        "Abhik Roychoudhury"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16411",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.16526": {
+      "title": "Operationalizing the EU AI Act in Agile Software Development: A Guideline-Based Approach",
+      "authors": [
+        "Dennis Schrader",
+        "Eva-Maria Schön",
+        "Henning Fritzemeier",
+        "Michael Neumann"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16526",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2608.16742": {
+      "title": "TDD-Agent: Test-Driven Reasoning for Code Generation",
+      "authors": [
+        "Hongyue Yu",
+        "Kefan Li",
+        "Jiakun Li",
+        "Hongzheng Chai",
+        "Yuan Yuan",
+        "Rui He",
+        "Junyi Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16742",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2608.15181": {
+      "title": "Insurance as AI Risk Infrastructure: A Generative-Agent Simulation of AI Adoption",
+      "authors": [
+        "Yixuan Yuan",
+        "Dedai Wei",
+        "Chudong Qian",
+        "Jielin Feng",
+        "Ziyue Lin",
+        "Yuheng Zhao",
+        "He Cao",
+        "Erasmo Purificato",
+        "Xinwu Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15181",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2608.11891": {
+      "title": "Benchmark-Based Comparative Assessment of Publicly Benchmarked Indian Foundation Models: A Capability and Evaluation-Maturity Framework",
+      "authors": [
+        "Avinash Agarwal",
+        "Vridhi Jain"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11891",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.12104": {
+      "title": "No One to Blame: A Framework of Constitutive AI Unaccountability",
+      "authors": [
+        "Long Hoang Nguyen",
+        "Eva Späthe",
+        "Sebastian Lins",
+        "Ali Sunyaev"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12104",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.15326": {
+      "title": "The Benchmark Trap: Structures of Power and Injustice in AI Evaluations",
+      "authors": [
+        "Jason Branford",
+        "Angelie Kraft"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15326",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.15417": {
+      "title": "An Evaluation Framework for National AI Regulation",
+      "authors": [
+        "Kaushik Sanjay Prabhakar",
+        "Tarun Adarsh R S",
+        "Amal Dhivyan Gregory",
+        "Sreeparvathy Sajeev",
+        "Utkarsh Tomar",
+        "Avyay M Casheekar"
+      ],
+      "abs": "https://arxiv.org/abs/2608.15417",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.16470": {
+      "title": "A Regulatory Placebo? The Systemic Failure of Mandatory GenAI Labeling",
+      "authors": [
+        "Jingyi Chen",
+        "Chaofan Bu",
+        "Shibo Yan",
+        "Xuesong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16470",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.16889": {
+      "title": "Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory",
+      "authors": [
+        "Bingxin Xu",
+        "Yuzhang Shang",
+        "Emilio Ferrara"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16889",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2608.16647": {
+      "title": "Every Coin Has Two Sides: On the Dual Nature of Generalization in On-Policy Distillation of Large Language Models",
+      "authors": [
+        "Zhaoyi Li",
+        "Deyang Kong",
+        "Yuan Wei",
+        "Evan Yang",
+        "Ranran Shen",
+        "Mahardika Krisna Ihsani",
+        "Ming Yang",
+        "Wei Zhang",
+        "Chuan Hao",
+        "Jian Yang",
+        "Ran Tao",
+        "Bryan Dai",
+        "Shikun Zhang",
+        "Wei Ye",
+        "Ying Wei",
+        "Defu Lian"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16647",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.14863": {
+      "title": "DDBench: A Benchmark for Agentic Debugging on Distributed Systems",
+      "authors": [
+        "Yibo Yan",
+        "Huijuan Wang",
+        "Junzhou He",
+        "Yizhuo Liang",
+        "Shaoyu Wang",
+        "Huanchen Sun",
+        "Seo Jin Park"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14863",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2608.16155": {
+      "title": "REFLEX: Reflexive Equilibrium Fixed-point Learning for Endogenous eXchanges",
+      "authors": [
+        "Vignesh Nagarajan",
+        "Shriraghav Ashok"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16155",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "cs.GT"
+      ]
+    },
+    "2608.16491": {
+      "title": "FROG: Efficient Range-Filtering Approximate Nearest Neighbor Search on GPUs",
+      "authors": [
+        "Xiaokun Cui",
+        "Pengbo Liu",
+        "Jiadong Xie",
+        "Yingfan Liu",
+        "Hui Li",
+        "Jeffrey Xu Yu",
+        "Jiangtao Cui"
+      ],
+      "abs": "https://arxiv.org/abs/2608.16491",
+      "categories": [
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2608.14778": {
+      "title": "AMPLIFAI: A Multiphase CT Dataset for Benchmarking Clinical Reasoning in LI-RADS Assessment of Liver Lesions",
+      "authors": [
+        "Pranav Kulkarni",
+        "Nikhil Shah",
+        "Amritansh Suryavanshi",
+        "Jana G. Delfino",
+        "James Tonascia",
+        "Jade Wong-You-Cheong",
+        "Barton Lane",
+        "Joseph Chirico",
+        "Jeffrey D. Hirsch",
+        "Ang Li",
+        "Heng Huang",
+        "Florence X. Doo"
+      ],
+      "abs": "https://arxiv.org/abs/2608.14778",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    }
+  }
+}

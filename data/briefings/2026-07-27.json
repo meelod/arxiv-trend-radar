@@ -1,0 +1,770 @@
+{
+  "date": "2026-07-27",
+  "paper_count": 329,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "329 new papers, with concentrated work on AI agents and reinforcement learning",
+  "executive_overview": "329 papers were announced across 40 primary categories, led by cs.LG (60), cs.CV (52) and cs.CL (27). The other concentrated groups today are vision-language models and visual information and robot manipulation and robotic. The closest match to the listed interests is “Incentives and Market Structure in Intent-Based Exchanges: Evidence from a Solver-Reward Reform”. 5 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "AI agents and reinforcement learning",
+      "summary": "40 papers. Distinctive terms: AI agents, reinforcement learning, agentic, coding, persistent. Closest to the center of the group: How Do AI Coding Agents Contribute to Software Development? an Empirical Study of Agentic… (2607.21832): “Using the AIDev dataset, we first analyze how differences in merge rates between agentic and human generated PRs vary over time.” Dynamic Capability Scoping for Enterprise AI Agents: A Synthetic Dataset and Three-Source… (2607.22445): “We argue that capability scoping must follow a dynamic least-privilege principle and be treated as a prevention mechanism before a detection one.”",
+      "paper_ids": [
+        "2607.21832",
+        "2607.22445",
+        "2607.22465",
+        "2607.21635",
+        "2607.21835",
+        "2607.21757"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Vision-language models and visual information",
+      "summary": "44 papers. Distinctive terms: vision-language models, visual information, answer, document, chain-of-thought. Closest to the center of the group: Similarity All The Way Up: Multilingual Generalization in LLMs Relies on Language-Level… (2607.22699): “Strikingly, we show LLMs' latent representations largely recover the hierarchical structure of the Indo-European language family tree -- grouping languages that are members of the same subfamily closely together in representation space.” From Isolated Tasks to Structured Capabilities: A Multilayer Taxonomy for Large Language… (2607.22182): “We introduce a multi-layer taxonomy of 14 capability domains and 91 subskills across Primitive, Constructed, and Integrative layers.”",
+      "paper_ids": [
+        "2607.22699",
+        "2607.22182",
+        "2607.22657",
+        "2607.21961",
+        "2607.21962",
+        "2607.22376"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Robot manipulation and robotic",
+      "summary": "27 papers. Distinctive terms: robot manipulation, robotic, motion, simulation, compliant. Closest to the center of the group: Robot-Factored World Models via Robot Rendering (2607.22535): “We propose robot-factored world models (RoFacto), which move two robot-specific factors outside the world model to separate action realization from scene-response prediction.” ViTacWorld: Scaling Visuo-Tactile World Models for Contact-Rich Robot Manipulation (2607.22530): “We present ViTacWorld, an action-conditioned visuo-tactile world model for scalable contact-rich robot manipulation.”",
+      "paper_ids": [
+        "2607.22535",
+        "2607.22530",
+        "2607.21725",
+        "2607.22020",
+        "2607.22119",
+        "2607.22434"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Medical image and diffusion models",
+      "summary": "36 papers. Distinctive terms: medical image, diffusion models, segmentation, imaging, reconstruction. Closest to the center of the group: Diffusion Models in Medical Image Inpainting: Challenges, Solution Taxonomy, and Future… (2607.21904): “This survey presents a systematic review of diffusion-based methods for medical image inpainting, covering the main architectures, applications, datasets, and evaluation strategies reported across 60 studies.” RadSight: Towards Perceptually Reliable Multimodal Radiology Image Understanding (2607.22293): “We therefore introduce Perception-Bench, a large-scale benchmark comprising 1.13 million samples that assesses medical MLLMs across six dimensions: attribute judgment, spatial grounding, spatial understanding, disease prediction, anomaly detection, and report…”",
+      "paper_ids": [
+        "2607.21904",
+        "2607.22293",
+        "2607.21787",
+        "2607.22332",
+        "2607.22053",
+        "2607.21840"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Wireless systems and communication systems",
+      "summary": "20 papers. Distinctive terms: wireless systems, communication systems, channel, radio, CSI. Closest to the center of the group: Baseband-Free Wideband MU-MIMO OFDM via Stacked Intelligent Metasurfaces (2607.21900): “This paper proposes a novel baseband-free wideband MU-MIMO OFDM transmitter architecture enabled by two cascaded stacked intelligent metasurfaces (SIMs).” Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction (2607.22111): “Conventional common-phase-error (CPE) compensation applies a single phase rotation per OFDM symbol and becomes inadequate when the phase trajectory varies significantly within the symbol duration.”",
+      "paper_ids": [
+        "2607.21900",
+        "2607.22111",
+        "2607.22509",
+        "2607.22134",
+        "2607.22131",
+        "2607.22170"
+      ],
+      "size": 20
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.21955",
+      "title": "Incentives and Market Structure in Intent-Based Exchanges: Evidence from a Solver-Reward Reform",
+      "plain_english": "Using daily solver shares over 395 days, we find the reform reallocated trading value by order size.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 329 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.21608",
+      "title": "From Obligation to Specification: A Survey on Validating EU AI Act Requirements in RE",
+      "plain_english": "We present a mixed-method exploratory study with expert interviews (N=10) and an online survey (N=15) to assess organizational preparedness for EU AI Act-oriented RE and perceptions of LLM-based, agentic closed-loop validation tools, with participants spanning RE, data science, development, and compliance roles. Our results show that, although the EU AI Act is viewed as highly relevant, structured mechanisms to capture regulatory obligations, propagate updates into projects, and maintain lifecycle-wide traceability and evidence are often missing.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 329 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2607.22604",
+      "title": "The Fallacy of Sustainable Generative AI: Limitations in EU Environmental Regulation of Data Centres and Paths Forward",
+      "plain_english": "This paper argues that current PUE and WUE reporting frameworks illustrate what we term the \"efficiency paradox,\" according to which positive scores require retrofitting larger AI data centres at the expense of energy supply and people's water access. We make three policy proposals to show how this strategy can be formalised in practice: (i) measures to reveal and certify efficiency improvements, (ii) documentation of trade-offs in PUE and WUE improvements and, (iii) a monitoring framework of their diminishing returns and countereffects over…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 329 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2607.22038",
+      "title": "Sparse by Command: Task-Conditional Compute Skipping for Multi-Task Inference Accelerators",
+      "plain_english": "We present a HW/SW co-designed approach in which a lightweight gating network, trained jointly with the backbone, predicts per-tile binary execution masks conditioned on the task input. On-device latency decreases by 51-59%, from 9.12 ms to 3.74-4.44 ms (2.1-2.4x speedup), with energy per inference dropping from 263 to 108-128mJ.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 329 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2607.22465",
+      "title": "ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI",
+      "plain_english": "To mitigate these issues, we present ORACLE. Extensive evaluation on SWE-bench, BIRD, and Terminal-Bench 2.0 agentic tasks shows that ORACLE improves the accuracy-cost frontier by up to 7 percentage points, while ORACLE with DISC improves program throughput by up to 1.8x over state-of-the-art scheduling baselines.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 329 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2607.22242",
+      "title": "Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads",
+      "plain_english": "We profile 19 AI tools across GPU and CPU and find that 11 are GPU-preferred, 4 are ambiguous, 1 is CPU-preferred due to PCIe transfer dominance, and 3 are device-neutral, establishing that blanket GPU-first scheduling is suboptimal. Across 13 scenarios spanning serial execution, parallel contention, and memory-constrained execution, the agentic scheduler reaches the brute-force optimal mapping in all 13 scenarios, matching the best classical baseline on mapping accuracy while avoiding bandit-style exploration over complete…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #3 of 329 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2607.21781",
+      "title": "MosaicJoin: Compact Semantic Sketches for Value-Level Join Discovery",
+      "plain_english": "We present MosaicJoin, a value-level semantic join discovery method that balances this trade-off. Extensive experiments show that MosaicJoin outperforms previously published methods across all benchmarks while running up to 66 times faster than other value-level methods.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 329 papers that day for Retrieval.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2607.22319",
+      "title": "Towards Trustworthy and Cost-Efficient Data Integration: From Naïve RAG to Agentic RAG",
+      "plain_english": "Building on this trajectory, we explore the shift toward Agentic RAG, where autonomous multi-agent systems adaptively plan, retrieve, refine, and reason for complex integration tasks.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 329 papers that day for Agents.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.21648",
+      "one_liner": "In this paper, we propose a new framework that leverages the power of Generative AI to convert textual prompts into realistic and diverse sequences of human body movements, enabling the robot to observe multiple variations of how a single…"
+    },
+    {
+      "arxiv_id": "2607.21835",
+      "one_liner": "This paper presents ToolGuardian, a policy-driven framework for securing agent-tool interactions through pre-admission vetting and task-aware runtime authorization."
+    },
+    {
+      "arxiv_id": "2607.21670",
+      "one_liner": "In this work, we identify three desiderata for action tokenization - high compression, total decodability, and an ordered token space - and introduce Ordered Action Tokenization (OAT), a learned action tokenizer that satisfies all three."
+    },
+    {
+      "arxiv_id": "2607.21725",
+      "one_liner": "Instead, we show that these capabilities can be decomposed into a general language-conditioned policy/control agent and a high-level agent manager/orchestrator."
+    },
+    {
+      "arxiv_id": "2607.21824",
+      "one_liner": "We show that the more consequential risks lie one layer down, in the protocol between agents and commerce services."
+    },
+    {
+      "arxiv_id": "2607.22389",
+      "one_liner": "To tackle this challenge, we propose HiKV, a novel algorithm-hardware co-design that exploits KV cache redundancy through hierarchical importance awareness."
+    },
+    {
+      "arxiv_id": "2607.21635",
+      "one_liner": "We argue that personal-agent evaluation requires a different protocol: replaying the same temporal intervention across different persistent user-conditioned states and measuring how failures propagate across agent components."
+    },
+    {
+      "arxiv_id": "2607.22529",
+      "one_liner": "We identify agent skills as a powerful middle ground to reconcile this tension: each skill ensures deep, verifiable execution in a specific scenario, while dynamic routing across skills maintains open-ended task variety."
+    }
+  ],
+  "paper_index": {
+    "2607.21608": {
+      "title": "From Obligation to Specification: A Survey on Validating EU AI Act Requirements in RE",
+      "authors": [
+        "T. Y. Emmy Lai",
+        "Sven Giesselbach",
+        "Matthias Koch",
+        "Héctor Allende-Cid"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21608",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2607.21635": {
+      "title": "Toward User-Conditioned Evaluation of Personal LLM Agents under Temporal Interventions",
+      "authors": [
+        "Pin Qian",
+        "Su Wang",
+        "Yihang Chen",
+        "Qiaolin Yu",
+        "Xiaoyuan Wang",
+        "Zhitong Guo",
+        "Zhicheng Wang",
+        "Junxian You"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21635",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2607.21670": {
+      "title": "Ordered Action Tokens for Visuomotor Policy Learning",
+      "authors": [
+        "Chaoqi Liu",
+        "Yue Zhao",
+        "Haonan Chen",
+        "Xiaoshen Han",
+        "Jiawei Gao",
+        "Ehsan Adeli",
+        "Yilun Du"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21670",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.21832": {
+      "title": "How Do AI Coding Agents Contribute to Software Development? an Empirical Study of Agentic Pull Requests",
+      "authors": [
+        "Iren Mazloomzadeh",
+        "Mohammad Mehdi Morovati",
+        "Foutse Khomh"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21832",
+      "categories": [
+        "cs.SE",
+        "cs.LG"
+      ]
+    },
+    "2607.22119": {
+      "title": "One Hand Watches The Other: Dynamic Multi-Agent Cooperation for Sample-Efficient Bimanual Manipulation in Dynamic Environments",
+      "authors": [
+        "Jan Ole von Hartz",
+        "Abhinav Valada",
+        "Joschka Boedecker"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22119",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.22389": {
+      "title": "HiKV: Hierarchical Importance-Aware KV Cache with Hardware Acceleration for LLM Decoding",
+      "authors": [
+        "Chao Fang",
+        "Jun Yin",
+        "Man Shi",
+        "Marian Verhelst"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22389",
+      "categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2607.21904": {
+      "title": "Diffusion Models in Medical Image Inpainting: Challenges, Solution Taxonomy, and Future Directions",
+      "authors": [
+        "Arthur Dantas Mangussi",
+        "Joana Cristo Santos",
+        "Ricardo Cardoso Pereira",
+        "Ana Carolina Lorena",
+        "Mário A. T. Figueiredo",
+        "Pedro Henriques Abreu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21904",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2607.21961": {
+      "title": "On Improving Faithfulness of Podcasts from Documents",
+      "authors": [
+        "Soumya Dutta",
+        "Tejas Indulal Dhamecha",
+        "Pannaga Shivaswamy"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21961",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2607.21962": {
+      "title": "Ground Truth First: A Longitudinal Evaluation Instrument for Agent Memory, and the Tenure Crossover in Memory-Architecture Rankings",
+      "authors": [
+        "Quentin Spencer"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21962",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2607.22182": {
+      "title": "From Isolated Tasks to Structured Capabilities: A Multilayer Taxonomy for Large Language Models",
+      "authors": [
+        "Shixin Fang",
+        "Jiachen Wo",
+        "Wenjuan Qin",
+        "Sihang Jiang",
+        "Yanghua Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22182",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2607.22529": {
+      "title": "Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills",
+      "authors": [
+        "Siyuan Huang",
+        "Pengyu Cheng",
+        "Haotian Liu",
+        "Tao Chen",
+        "Yihao Liu",
+        "Jingwei Ni",
+        "Shijie Zhou",
+        "Ziyi Yang",
+        "Gangwei Jiang",
+        "Mengyu Zhou",
+        "Yu Cheng",
+        "Xiaoxi Jiang",
+        "Guanjun Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22529",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2607.21840": {
+      "title": "Toward High-Fidelity 3D Point-Cloud Learning for Brain Folding Morphology Prediction Using Trans-Unet",
+      "authors": [
+        "Geran Zhao",
+        "Xiaotian Li",
+        "Poorya Chavoshnejad",
+        "Mir Jalil Razavi",
+        "Akbar Solhtalab",
+        "Lijun Yin",
+        "Guifang Fu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21840",
+      "categories": [
+        "cs.CV",
+        "eess.IV",
+        "stat.ME",
+        "stat.ML"
+      ]
+    },
+    "2607.22053": {
+      "title": "A Smooth Phase-Separation Model for Weak-Boundary Segmentation of Homogeneous Structures",
+      "authors": [
+        "Zihan Li",
+        "Jiebao Sun",
+        "Fanghui Song",
+        "Zhichang Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22053",
+      "categories": [
+        "cs.CV",
+        "math-ph",
+        "math.MP"
+      ]
+    },
+    "2607.22293": {
+      "title": "RadSight: Towards Perceptually Reliable Multimodal Radiology Image Understanding",
+      "authors": [
+        "Jianqin Liu",
+        "Weiwei Cao",
+        "Wanxing Chang",
+        "Ruifeng Yuan",
+        "Bowen Shi",
+        "Zhilin Zheng",
+        "Xianjie Zhang",
+        "Ling Zhang",
+        "Peng Wang",
+        "Jianpeng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22293",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.22332": {
+      "title": "SLIP: Segmentation with Low-latency Interactive Prompting for 3D Medical Images",
+      "authors": [
+        "Baptiste Podvin",
+        "Alexandre Ancel",
+        "Flavio Milana",
+        "Chiara Innocenzi",
+        "Davide Arrigo",
+        "Federico Espinola Schulze",
+        "Guido Torzilli",
+        "Jacques Marescaux",
+        "Daniel George",
+        "Alexandre Hostettler",
+        "Toby Collins"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22332",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.22038": {
+      "title": "Sparse by Command: Task-Conditional Compute Skipping for Multi-Task Inference Accelerators",
+      "authors": [
+        "Afzal Ahmad",
+        "Gaoyu Mao",
+        "Shoubo Hu",
+        "Hui-Ling Zhen",
+        "Mingxuan Yuan",
+        "Xinyu Chen",
+        "Wei Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22038",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ]
+    },
+    "2607.22242": {
+      "title": "Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads",
+      "authors": [
+        "Tianxi Lu",
+        "Sherief Reda"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22242",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2607.21781": {
+      "title": "MosaicJoin: Compact Semantic Sketches for Value-Level Join Discovery",
+      "authors": [
+        "Grace Fan",
+        "Eden Wu",
+        "Majid Daliri",
+        "Juliana Freire"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21781",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ]
+    },
+    "2607.22319": {
+      "title": "Towards Trustworthy and Cost-Efficient Data Integration: From Naïve RAG to Agentic RAG",
+      "authors": [
+        "Chuangtao Ma",
+        "Arijit Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22319",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ]
+    },
+    "2607.21648": {
+      "title": "Learning Diverse Humanoid Tasks via Synthetic Video Scenarios without Real World Data",
+      "authors": [
+        "Yun-Hao Tsai",
+        "Cong-Thanh Vu",
+        "Yen-Chen Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21648",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.21725": {
+      "title": "Addressing the Orchestration Gap in Generalist Robots via Physical Agency",
+      "authors": [
+        "Liane Galanti",
+        "Dhruv Shah",
+        "Tri Dao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21725",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.22020": {
+      "title": "Embodying Multi-Hand Manipulation Policies by Searching the Assignment and Null Spaces",
+      "authors": [
+        "Yorai Shaoul",
+        "Jiaoyang Li",
+        "Maxim Likhachev"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22020",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.22434": {
+      "title": "Robot Learning to Communicate through Projected Visual Abstractions",
+      "authors": [
+        "Danyang Yan",
+        "Boyuan Wang",
+        "Jiaxun Liu",
+        "Boyuan Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22434",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2607.21824": {
+      "title": "Protocol-Level Attacks on Agentic Commerce Platforms: A Cross-Platform Taxonomy, AIP-Bench, and Unified Defense",
+      "authors": [
+        "Yedidel Louck"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21824",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.21835": {
+      "title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+      "authors": [
+        "Arun Ravindran",
+        "Saurabh Deochake"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21835",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2607.21955": {
+      "title": "Incentives and Market Structure in Intent-Based Exchanges: Evidence from a Solver-Reward Reform",
+      "authors": [
+        "Ruiyang Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21955",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2607.22445": {
+      "title": "Dynamic Capability Scoping for Enterprise AI Agents: A Synthetic Dataset and Three-Source Permission Architecture",
+      "authors": [
+        "Halil Burak Noyan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22445",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2607.21757": {
+      "title": "Co-design of LLM-based preference agents: participation may drive overtrust",
+      "authors": [
+        "Michael J. Fell"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21757",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2607.22111": {
+      "title": "Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction",
+      "authors": [
+        "Sawatsakorn Chaiyasoonthorn",
+        "Ura Klongklaew",
+        "Phichai Youplao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22111",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.22131": {
+      "title": "Innovation-Domain Decision-Directed Phase Tracking for Wiener Phase Noise in Fast Rayleigh Fading",
+      "authors": [
+        "Ura Klongklaew",
+        "Nithiroth Pornsuwancharoen",
+        "Phichai Youplao"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22131",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.22134": {
+      "title": "PHY Authentication for Ambient IoTs in Near-Field XL-MIMO Backscatter Communication Systems",
+      "authors": [
+        "Fikiri Salum Uledi",
+        "Hafsa Ahmad",
+        "Muhammad Bilal Janjua",
+        "Cagri Ozgenc Etemoglu",
+        "Huseyin Arslan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22134",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.22170": {
+      "title": "Group-Connected Riemannian Manifold Optimization for Reciprocal BD-RIS",
+      "authors": [
+        "Marko Fidanovski",
+        "Thushar Venkataramanaiah",
+        "Eduard Jorswieck",
+        "Giuseppe Thadeu Freitas de Abreu"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22170",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.22509": {
+      "title": "Microwave Linear Analog Computers (MiLACs) for Communications: Opportunities and Challenges",
+      "authors": [
+        "Matteo Nerini",
+        "Bruno Clerckx"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22509",
+      "categories": [
+        "cs.IT",
+        "eess.SP",
+        "math.IT"
+      ]
+    },
+    "2607.21900": {
+      "title": "Baseband-Free Wideband MU-MIMO OFDM via Stacked Intelligent Metasurfaces",
+      "authors": [
+        "Zheao Li",
+        "Jiancheng An",
+        "Chau Yuen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21900",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2607.22657": {
+      "title": "Between Suppression and Collapse: Evaluating Narrative Unlearning with LENS",
+      "authors": [
+        "Viktoriia Makovska",
+        "George Fletcher"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22657",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2607.22699": {
+      "title": "Similarity All The Way Up: Multilingual Generalization in LLMs Relies on Language-Level Similarity Structures",
+      "authors": [
+        "Supantho Rakshit",
+        "Adele Goldberg",
+        "Henry Conklin"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22699",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2607.22376": {
+      "title": "A Factorial Study of Synthetic Data Generation for Low-Resource Machine Translation using Grammar Books",
+      "authors": [
+        "Varun Ghat Ravikumar",
+        "Sina Ahmadi",
+        "Lena Jäger",
+        "Rico Sennrich"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22376",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2607.21787": {
+      "title": "Risk-Routed Implicit Boundary Refinement for Robust Ultrasound Image Segmentation",
+      "authors": [
+        "Jingguo Qu",
+        "Xinyang Han",
+        "Xiang Wang",
+        "Yuqi Yang",
+        "Tonghuan Xiao",
+        "Sheng Ning",
+        "Jing Qin",
+        "Ann Dorothy King",
+        "Winnie Chiu-Wing Chu",
+        "Jing Cai",
+        "Michael Ying"
+      ],
+      "abs": "https://arxiv.org/abs/2607.21787",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2607.22604": {
+      "title": "The Fallacy of Sustainable Generative AI: Limitations in EU Environmental Regulation of Data Centres and Paths Forward",
+      "authors": [
+        "Daria Onitiu",
+        "Sandra Wachter",
+        "Brent Mittelstadt"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22604",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.22535": {
+      "title": "Robot-Factored World Models via Robot Rendering",
+      "authors": [
+        "Byungjun Kim",
+        "Taeksoo Kim",
+        "Hyunsoo Cha",
+        "Hanbyul Joo"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22535",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2607.22530": {
+      "title": "ViTacWorld: Scaling Visuo-Tactile World Models for Contact-Rich Robot Manipulation",
+      "authors": [
+        "Yunao Huang",
+        "Shiyu Sang",
+        "Suting Ni",
+        "Haotao Lu",
+        "Shijie Wu",
+        "Rui Lv",
+        "Ziyang Guo",
+        "Ye Shi",
+        "Jingya Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22530",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2607.22465": {
+      "title": "ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI",
+      "authors": [
+        "Ritik Raj",
+        "Souvik Kundu",
+        "Dheemanth Joshi",
+        "Tushar Krishna"
+      ],
+      "abs": "https://arxiv.org/abs/2607.22465",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    }
+  }
+}

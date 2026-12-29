@@ -1,0 +1,819 @@
+{
+  "date": "2026-08-14",
+  "paper_count": 465,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "465 new papers, with concentrated work on formal specifications and contract",
+  "executive_overview": "465 papers were announced across 44 primary categories, led by cs.CV (96), cs.LG (93) and cs.CL (53). The other concentrated groups today are object detection and image classification and fluid antenna and simulation. The closest match to the listed interests is “A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Formal specifications and contract",
+      "summary": "35 papers. Distinctive terms: formal specifications, contract, implementation, trusted, program. Closest to the center of the group: TopoIntent: Compiling Security Intent into Executable, Compliance-Checked Network… (2608.13389): “We present TopoIntent, a system that compiles security intent into executable, compliance-checked network topologies.” Smart Contract Invariants Protect Against Cybercriminals (2608.13191): “We devise anoriginal experimental protocol to 1) study how invariants would have protected against past real-world attacks and 2) whether state-of-the-art automated tools can find them.”",
+      "paper_ids": [
+        "2608.13389",
+        "2608.13191",
+        "2608.13107",
+        "2608.13522",
+        "2608.13574",
+        "2608.13077"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Object detection and image classification",
+      "summary": "40 papers. Distinctive terms: object detection, image classification, scene, spatial, segmentation. Closest to the center of the group: DiCoR: Decoupled Referent Disambiguation and Contour Recalibration for Efficient… (2608.12980): “To bridge this gap, we propose DiCoR, a decoupled referent disambiguation and contour recalibration framework built on an efficient JFS pipeline.” Geometry-Grounded Unified 3D Perception for Autonomous Driving (2608.13147): “In this paper, we present a Geometry-grounded Unified 3D Perception (GeoUP) framework that adapts the reconstruction-oriented latent of VGGT to calibrated, streaming multi-camera driving scenes.”",
+      "paper_ids": [
+        "2608.12980",
+        "2608.13147",
+        "2608.12714",
+        "2608.13183",
+        "2608.13135",
+        "2608.08874"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Fluid antenna and simulation",
+      "summary": "22 papers. Distinctive terms: fluid antenna, simulation, sensing, communication, wireless. Closest to the center of the group: RSMA-Enabled ISAC Networks with Fluid Antenna Systems: Stochastic Geometry Analysis and… (2608.12517): “In this paper, we investigate the downlink performance of multi-cell RSMA-enabled ISAC networks in which base stations (BSs), communication users, and sensing targets are spatially distributed according to independent Poisson point processes (PPPs).” Antenna Positioning and Beamforming Optimization in MA Enabled Secure ISAC Systems: A… (2608.12870): “This paper proposes an movable antenna (MA)-enabled secure ISAC system that utilizes the spatial degrees of freedom of MA to mitigate these risks.”",
+      "paper_ids": [
+        "2608.12517",
+        "2608.12870",
+        "2608.13471",
+        "2608.13436",
+        "2608.13270",
+        "2608.12882"
+      ],
+      "size": 22
+    },
+    {
+      "name": "Gradient descent and upper bound",
+      "summary": "45 papers. Distinctive terms: gradient descent, upper bound, prove, sample, class. Closest to the center of the group: Active-Trace Complexity Bounds for Moreau--Yosida Unadjusted Langevin Sampling (2608.13467): “We study the Moreau--Yosida unadjusted Langevin algorithm (MYULA) for the nonsmooth composite target \\[ π(dx)\\propto \\exp\\{-f(x)-g(x)\\}\\,dx, \\qquad x\\in\\mathbb R^d, \\] where \\(f\\) is \\(m\\)-strongly convex with \\(L_f\\)-Lipschitz gradient and \\(g\\) is convex…” A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization (2608.12665): “In this paper, the analysis of this algorithm is extended, offering a two-fold contribution.”",
+      "paper_ids": [
+        "2608.13467",
+        "2608.12665",
+        "2608.13133",
+        "2608.13201",
+        "2608.13514",
+        "2608.12757"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Retrieval-augmented generation and inference cost",
+      "summary": "36 papers. Distinctive terms: retrieval-augmented generation, inference cost, agent memory, answer, F1. Closest to the center of the group: LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level… (2608.12990): “We present LycheeMemory V2, an efficient long-term memory framework that replaces turn-level consolidation with semantic segment-level consolidation.” The Embedder's Dilemma: LLMs Are Better, but at What Cost? (2608.12875): “We answer this with a controlled, cost-aware comparison of ten LLMs across six families and 26 embedding models (118M to 14B parameters) on 37 tasks spanning classification, semantic textual similarity (STS), clustering, pair classification, and retrieval.”",
+      "paper_ids": [
+        "2608.12990",
+        "2608.12875",
+        "2608.12419",
+        "2608.13200",
+        "2608.13160",
+        "2608.11644"
+      ],
+      "size": 36
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2608.12812",
+      "title": "A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs",
+      "plain_english": "We present a systematic empirical evaluation of seven prominent vector database systems: FAISS, Qdrant, Milvus, Weaviate, Chroma, pgvector, and LanceDB. On SIFT1M, FAISS achieves the highest single-node throughput (866 QPS) but lacks database operational features; Weaviate provides the best out-of-the-box recall (> 99%); Qdrant offers the best latency among full databases (4.55~ms median); and LanceDB trades retrieval quality for substantially…",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 465 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.12352",
+      "title": "Why AI Governance Frameworks Are Hard to Adopt: A Role-Based Stress Test of the NIST AI RMF",
+      "plain_english": "This paper examines that problem through a role-based stress test of the NIST Artificial Intelligence Risk Management Framework (AI RMF) in consumer lending. We apply a 4 × 2 × 3 design across four organizational roles, two AI deployments, and three governance hard cases, producing 120 scored responses.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 465 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2608.13574",
+      "title": "Agentao: A Policy-Governed Runtime Harness for Embeddable Tool-Using LLM Agents",
+      "plain_english": "This paper presents Agentao, a governed local-first runtime for tool-using LLM agents.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 465 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.12841",
+      "title": "AQuA: Recursively Self-Improving Quantitative Trading Research Agents",
+      "plain_english": "We study recursive self-improvement at the level of quantitative-investment research: whether an autonomous system can use evidence from earlier experiments to improve the hypotheses and candidates proposed in later iterations.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 465 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.13022",
+      "title": "Applied and Filtered: An End-to-End Algorithmic Fairness Audit of A Public Employment Agency",
+      "plain_english": "We present, to our knowledge, the first independent end-to-end fairness audit of a semi-automated hiring system operated by Barcelona Activa, a public employment agency using the third-party TalentClue platform for candidate search and shortlisting. Candidates aged 55 and over are entirely absent from the pipeline despite comprising 15.6% of Barcelona's labor force.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 465 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.13369",
+      "title": "Credible, Not Always Correct: How Reddit Users Verify AI-Generated Legal Advice",
+      "plain_english": "This article presents evidence that the practical force of AI-generated legal advice depends not on its accuracy but on the social production of its credibility.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 465 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.12350",
+      "title": "From Caveman to Expert Analyst: Energy Consumption of Variable LLM Tasks",
+      "plain_english": "Research on the ability of demand-side management to address these challenges has been more limited. Specifically, the practice that maintains the highest degree of similarity with the baseline reduces electricity demand in the range of 4 to 35%, an amount equal to the annual electricity requirement of up to 7,200 US households.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 465 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2608.12669",
+      "title": "From Fair Representation to Just Recognition in Generative AI",
+      "plain_english": "The underlying problem, we argue, is therefore not simply misrepresentation but misrecognition. Drawing on political theory, especially Nancy Fraser's account of participatory parity, we show how moving from representational fairness to recognitional justice provides better conceptual and normative tools for governing central fairness challenges in generative AI.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 465 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2608.13678",
+      "one_liner": "We address these challenges by separating behavior learning from temporal composition."
+    },
+    {
+      "arxiv_id": "2608.12372",
+      "one_liner": "We review evidence that cognitive alignment improves understandability and trustworthiness, and provide new survey data showing that many users find cognitive alignment \"essential\" when an AI's rationale for a judgment or action is…"
+    },
+    {
+      "arxiv_id": "2608.11644",
+      "one_liner": "We present guided table retrieval, a four-phase pipeline that combines deterministic grounding via hash-based predictors, structural exploration of join-graph reachability, LLM-powered disambiguation of sources and targets, and algorithmic…"
+    },
+    {
+      "arxiv_id": "2608.12569",
+      "one_liner": "We propose TTT-Embed (Test-Time Tuning of Embeddings), a framework that distills ranking rewards into a lightweight, learned vector within the output embedding space of a frozen model."
+    },
+    {
+      "arxiv_id": "2608.12346",
+      "one_liner": "By mapping current alignment techniques to the possibility and actual cases of misuse, we show that the quest for a \"perfectly aligned\" model inadvertently also provides malicious actors with an ever-improving tool for informational…"
+    },
+    {
+      "arxiv_id": "2608.13315",
+      "one_liner": "We study a large language model (LLM) service in which a provider chooses a per-token price and a default reasoning-token allocation, while a user may accept the default, customize the allocation, or exit."
+    },
+    {
+      "arxiv_id": "2608.13096",
+      "one_liner": "We present FlowLOB, a conditional flow-matching generator of LOB trajectories, trained on multiple Hong Kong Exchange (HKEX) symbols at three sampling frequencies (0.1s, 1s, 10s) in tick-relative representation that transfers to unseen…"
+    },
+    {
+      "arxiv_id": "2608.13263",
+      "one_liner": "We present vToken, a lightweight token-level virtualization layer that decouples logical token liveness from physical block placement. vToken maintains a stable logical token view through token-table indirection and realizes physical…"
+    }
+  ],
+  "paper_index": {
+    "2608.12346": {
+      "title": "Position: The Alignment Community is Unintentionally Building a Censor's Toolkit",
+      "authors": [
+        "Sarah Ball",
+        "Phil Hackemann"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12346",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.12350": {
+      "title": "From Caveman to Expert Analyst: Energy Consumption of Variable LLM Tasks",
+      "authors": [
+        "Diego Manya",
+        "Ethan I. Thorpe",
+        "Ji Zhang",
+        "Myranda Shirk",
+        "Jiamian He",
+        "Angel Hsu",
+        "Michael P. Vandenbergh"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12350",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2608.12352": {
+      "title": "Why AI Governance Frameworks Are Hard to Adopt: A Role-Based Stress Test of the NIST AI RMF",
+      "authors": [
+        "Joseph R. Simons",
+        "David A. Broniatowski"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12352",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2608.12372": {
+      "title": "Position: We Need Practical AI Alignment Methods to Mirror Human Reasoning",
+      "authors": [
+        "Vijay Keswani",
+        "Breanna K. Nguyen",
+        "Cyrus Cousins",
+        "Vincent Conitzer",
+        "Walter Sinnott-Armstrong",
+        "Jana Schaich Borg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12372",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2608.12419": {
+      "title": "LoKiFormer: Locality-aware Attention with Decoupled Knowledge Memory for Efficient Large Language Model Pretraining",
+      "authors": [
+        "Qiuwu Chen",
+        "Zimo Liu",
+        "Yuchen Li",
+        "Ying Sun",
+        "Yifan Zhang",
+        "Zhijie Qiu",
+        "Zeng You",
+        "Ryan Dong",
+        "Simeng Ma",
+        "Yaofo Chen",
+        "Mingkui Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12419",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.12665": {
+      "title": "A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization",
+      "authors": [
+        "Frank E. Curtis",
+        "Lingjun Guo",
+        "Daniel P. Robinson"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12665",
+      "categories": [
+        "math.OC",
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2608.13096": {
+      "title": "FlowLOB: Efficient and Controllable Limit Order Book Generation with Flow Matching",
+      "authors": [
+        "Zhuohan Wang",
+        "Andreea Bacalum",
+        "Ollie Olby",
+        "Carmine Ventre",
+        "Namid Stillman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13096",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2608.13133": {
+      "title": "Statistical Properties of Robust Learning under Distributional Shifts",
+      "authors": [
+        "Zhiyi Li",
+        "Xiaojie Mao",
+        "Yunbei Xu",
+        "Ruohan Zhan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13133",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    "2608.13201": {
+      "title": "Sinkhorn Linearization and the Spectral Proxy: Unifying the Statistical and Algorithmic Theory of Feature-Parameterized Inverse Optimal Transport via a Single Spectral Sandwich",
+      "authors": [
+        "Han Dong",
+        "Jiaming Li",
+        "Yongqiang Gong",
+        "Ruixi Li",
+        "Yin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13201",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC",
+        "math.ST",
+        "stat.TH"
+      ]
+    },
+    "2608.13315": {
+      "title": "Keep, Customize, or Exit: Default Design and Token Pricing in LLM Reasoning Services",
+      "authors": [
+        "Ahmet Bugra Gundogan",
+        "Yigit Turkmen",
+        "Melih Bastopcu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13315",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2608.13467": {
+      "title": "Active-Trace Complexity Bounds for Moreau--Yosida Unadjusted Langevin Sampling",
+      "authors": [
+        "Yuchen Xin",
+        "Zhihua Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13467",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2608.13514": {
+      "title": "Bagging Robustly Learns VC Classes with Linear Sample Complexity",
+      "authors": [
+        "Omar Montasser"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13514",
+      "categories": [
+        "stat.ML",
+        "cs.DS",
+        "cs.LG"
+      ]
+    },
+    "2608.12875": {
+      "title": "The Embedder's Dilemma: LLMs Are Better, but at What Cost?",
+      "authors": [
+        "Adnan El Assadi",
+        "Niklas Muennighoff",
+        "Jinhyuk Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12875",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.13160": {
+      "title": "Better Decomposition, Free Aggregation: A Synthesizer-Folding Framework for Multilingual Multi-Hop Question Answering",
+      "authors": [
+        "Yilin Wang",
+        "Yuchun Fan",
+        "Weidong Bao",
+        "Zili Wei",
+        "Shi Feng",
+        "Tong Xiao",
+        "Zhengtao Yu",
+        "Jingbo Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13160",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.08874": {
+      "title": "AeroReformer2: Spoken-Query Referring Segmentation for Aerial Images",
+      "authors": [
+        "Rui Li",
+        "Chenxi Duan",
+        "Haoyang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.08874",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.12714": {
+      "title": "Towards Sparsely Annotated Open-World Object Detection",
+      "authors": [
+        "HeeJu Han",
+        "AJeong Kim",
+        "Jinsun Park"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12714",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.13135": {
+      "title": "Predicting Signed Distance Functions for Visual Instance Segmentation",
+      "authors": [
+        "Emil Brissman",
+        "Joakim Johnander",
+        "Michael Felsberg"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13135",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.13263": {
+      "title": "vToken: Token-Level Virtualization for Reclaimable KV Caches",
+      "authors": [
+        "Yuanhang Gao",
+        "Xiangrui Yang",
+        "Yuanfeng Chen",
+        "Hongjia Chen",
+        "Qianru Lv",
+        "Wenfei Wu",
+        "Dongsheng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13263",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.OS"
+      ]
+    },
+    "2608.11644": {
+      "title": "Guided Table Retrieval for Structured Data Search",
+      "authors": [
+        "Alekh Jindal",
+        "Jyoti Pandey",
+        "Christina Pavlopoulou",
+        "Ronith PR",
+        "Sharath Prakash",
+        "Shi Qiao",
+        "Shivani Tripathi",
+        "Wangda Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.11644",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2608.13191": {
+      "title": "Smart Contract Invariants Protect Against Cybercriminals",
+      "authors": [
+        "Sofia Bobadilla",
+        "Humaira Afrin",
+        "Angela Novelli",
+        "Martin Monperrus"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13191",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2608.13389": {
+      "title": "TopoIntent: Compiling Security Intent into Executable, Compliance-Checked Network Topologies",
+      "authors": [
+        "Xiaokang Qu",
+        "Jianliang Ma",
+        "Zao Fan",
+        "Tianshu Chu",
+        "Tianlong Fan",
+        "Linyuan Lü"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13389",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.NI"
+      ]
+    },
+    "2608.12569": {
+      "title": "Test-Time Optimization of Query Embeddings with Ranking Aware Reward Maximization",
+      "authors": [
+        "Tianyu Chen",
+        "Jiaxing Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12569",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.12812": {
+      "title": "A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs",
+      "authors": [
+        "Ashen Rashmiks",
+        "Tiroshan Madushanka"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12812",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2608.13022": {
+      "title": "Applied and Filtered: An End-to-End Algorithmic Fairness Audit of A Public Employment Agency",
+      "authors": [
+        "Gemma Galdón-Clavell"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13022",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.13369": {
+      "title": "Credible, Not Always Correct: How Reddit Users Verify AI-Generated Legal Advice",
+      "authors": [
+        "Rebecca Owens",
+        "Yusuf Mücahit Çetinkaya",
+        "Stergios Aidinlis",
+        "Dhyey Mehta",
+        "Tuğrulcan Elmas"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13369",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.12517": {
+      "title": "RSMA-Enabled ISAC Networks with Fluid Antenna Systems: Stochastic Geometry Analysis and Low-Complexity Resource Allocation",
+      "authors": [
+        "Abdelhamid Salem",
+        "Hana Shamata",
+        "Salma Elkawafi",
+        "Khaled M. Rabie",
+        "Xingwang Li",
+        "Turki Essa Alharbi",
+        "Mohammed S. Alzaidi"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12517",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.13270": {
+      "title": "Exploiting Phase Noise for Sensing Privacy in ISAC Systems",
+      "authors": [
+        "Musa Furkan Keskin",
+        "Kawon Han",
+        "Henk Wymeersch",
+        "Christos Masouros"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13270",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.13436": {
+      "title": "Low-Complexity Channel Parameter Estimation for Coprime HRIS-Assisted MIMO Systems",
+      "authors": [
+        "Jean C. S. Ferreira",
+        "Melryllin G. O. Sousa",
+        "Fazal-E Asim"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13436",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.13471": {
+      "title": "On-Off Digital Noise Modulation with Fluid Antenna Systems over κ-μ Fading Channels",
+      "authors": [
+        "Daniel C. Araújo",
+        "André A. dos Anjos",
+        "Hugerles S. Silva",
+        "Constantinos Psomas",
+        "Robson D. Vieira"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13471",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.13107": {
+      "title": "Meshlib: In-Process Policy Enforcement for Sidecar-less Service Meshes",
+      "authors": [
+        "Habib Mostafaei",
+        "Tom van Liempd"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13107",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2608.13574": {
+      "title": "Agentao: A Policy-Governed Runtime Harness for Embeddable Tool-Using LLM Agents",
+      "authors": [
+        "Bo Jin",
+        "Qiang Jiao",
+        "Xin Tong"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13574",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    "2608.13147": {
+      "title": "Geometry-Grounded Unified 3D Perception for Autonomous Driving",
+      "authors": [
+        "Longfei Xu",
+        "Xiaohui Wang",
+        "Zehao Huang",
+        "Han Li",
+        "Ya Yang",
+        "Naiyan Wang",
+        "Si Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13147",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.12669": {
+      "title": "From Fair Representation to Just Recognition in Generative AI",
+      "authors": [
+        "Severin Engelmann",
+        "Daniel Susser"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12669",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2608.13183": {
+      "title": "A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources",
+      "authors": [
+        "Brunó B. Englert",
+        "Gijs Dubbelman"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13183",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.12841": {
+      "title": "AQuA: Recursively Self-Improving Quantitative Trading Research Agents",
+      "authors": [
+        "Jiacheng Guo",
+        "Suozhi Huang",
+        "Yunlong Gao",
+        "Zihao Li",
+        "Jason Ge",
+        "Shushu Liang",
+        "Xu Kuang",
+        "Mengdi Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12841",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2608.12980": {
+      "title": "DiCoR: Decoupled Referent Disambiguation and Contour Recalibration for Efficient Referring Remote Sensing Image Segmentation",
+      "authors": [
+        "Ziyang Gao",
+        "Zhizhuo Jiang",
+        "Jingjing Chang",
+        "Yixin Yang",
+        "Yuwen Pan",
+        "Yong-Qiang Mao",
+        "Yu Liu",
+        "Hai-Bao Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12980",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2608.12757": {
+      "title": "Difference-of-Convex Regularization for Graph Learning by Differentiable Programming",
+      "authors": [
+        "Liping Tao",
+        "Chee Wei Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12757",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ]
+    },
+    "2608.13678": {
+      "title": "Composing Learned Robot Behaviors with Temporal Logic at Runtime",
+      "authors": [
+        "Moritz Zoellner",
+        "Anastasios Manganaris",
+        "Ahmed H. Qureshi",
+        "Rohan Paleja"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13678",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2608.12990": {
+      "title": "LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation",
+      "authors": [
+        "Dongfang Li",
+        "Zixuan Liu",
+        "Junmai Wang",
+        "Jiahe Huang",
+        "Fuhao Li",
+        "Lin Zhang",
+        "Bonian Jia",
+        "Baotian Hu",
+        "Min Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12990",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2608.12870": {
+      "title": "Antenna Positioning and Beamforming Optimization in MA Enabled Secure ISAC Systems: A Gradient-Based Meta Learning Approach",
+      "authors": [
+        "Zhendong Li",
+        "Yujie Zhao",
+        "Zhou Su",
+        "Xiao Tang",
+        "Zhiqing Wei",
+        "Ying Wang",
+        "Wen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12870",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.12882": {
+      "title": "GML-Based Optimization for Movable Antenna Wireless Networks: Challenges and Opportunities",
+      "authors": [
+        "Zhendong Li",
+        "Yujie Zhao",
+        "Zhou Su",
+        "Tom H. Luan",
+        "Zhiqing Wei",
+        "Ying Wang",
+        "Wen Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2608.12882",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2608.13200": {
+      "title": "GEM: A Generative Embedding Model Bridging Reasoning and Retrieval",
+      "authors": [
+        "Zhili Shen",
+        "Craig Macdonald"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13200",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2608.13522": {
+      "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+      "authors": [
+        "Zhe Ye",
+        "Hantao Lou",
+        "Yuechun Sun",
+        "Peiyang Song",
+        "Zhengxu Yan",
+        "Timothe Kasriel",
+        "Qingyang Zhang",
+        "Kaiyu Yang",
+        "Soonho Kong",
+        "Jingxuan He",
+        "Dawn Song"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13522",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.LO",
+        "cs.PL",
+        "cs.SE"
+      ]
+    },
+    "2608.13077": {
+      "title": "How Powerful are LLMs in Generating Formal Program Specifications?",
+      "authors": [
+        "Fanpeng Yang",
+        "Xing Li",
+        "Shuling Wang",
+        "Jie An",
+        "Zeyu Sun",
+        "Shenghua Feng",
+        "Wenhan Wang",
+        "Weiyi Wang",
+        "Naijun Zhan",
+        "Fanjiang Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2608.13077",
+      "categories": [
+        "cs.SE"
+      ]
+    }
+  }
+}

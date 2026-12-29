@@ -1,0 +1,879 @@
+{
+  "date": "2026-12-15",
+  "paper_count": 1435,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,435 new papers, with concentrated work on Gaussian Splatting and scene geometry",
+  "executive_overview": "1,435 papers were announced across 60 primary categories, led by cs.CV (349), cs.LG (283) and cs.RO (161). The other concentrated groups today are Unitree G1 and dexterous manipulation and LLM Agents and agentic software. The closest match to the listed interests is “Rethinking Vector Search in Databases with Local Indexes”. 32 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and scene geometry",
+      "summary": "71 papers. Distinctive terms: Gaussian Splatting, scene geometry, geometric, reconstruction, depth. Closest to the center of the group: Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce… (2612.20292): “We introduce Plato Gaussian Ray Tracing (PlatoGRT), which combines a single RGB image with co-located two-bounce LiDAR measurements to leverage their complementary strengths.” Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction (2612.22443): “We present COG4D, an object-complete 4D reconstruction framework that represents a scene as an observation-supported environment and persistent object entities, each with one prior-completed canonical geometry, one scene-relative scale, and time-varying poses.”",
+      "paper_ids": [
+        "2612.20292",
+        "2612.22443",
+        "2612.22924",
+        "2612.19778",
+        "2612.22321",
+        "2612.22925"
+      ],
+      "size": 71
+    },
+    {
+      "name": "Unitree G1 and dexterous manipulation",
+      "summary": "65 papers. Distinctive terms: Unitree G1, dexterous manipulation, motion, contact, demonstrations. Closest to the center of the group: Task-State Energy Fields for Safe Reactive Control under Contact Constraints: Theory and… (2612.21149): “Existing safety filters and energy-based governors either penalize every joint deviation from a nominal posture or decouple arm avoidance from the kinetic energy of the robot-object system.” PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs (2612.21807): “We propose PATH, a belief-guided shared control framework that continuously infers fine-grained manipulation intent from operator motion and 3-D scene geometry.”",
+      "paper_ids": [
+        "2612.21149",
+        "2612.21807",
+        "2612.22931",
+        "2612.22349",
+        "2612.19876",
+        "2612.19799"
+      ],
+      "size": 65
+    },
+    {
+      "name": "LLM Agents and agentic software",
+      "summary": "73 papers. Distinctive terms: LLM Agents, agentic software, tool, workflows, execution. Closest to the center of the group: A Specification-Driven Framework for AI-Assisted Legacy Software Modernization… (2612.22166): “We present an innovative specification-driven framework organized around three pillars: understand before modernizing, modernize with AI, and validate with confidence.” From Tasks to Projects: Long-Horizon Software Engineering Agents (2612.21569): “This work examines what changes when an agent must keep working on software it has already produced.”",
+      "paper_ids": [
+        "2612.22166",
+        "2612.21569",
+        "2612.20320",
+        "2612.22059",
+        "2612.21307",
+        "2612.22033"
+      ],
+      "size": 73
+    },
+    {
+      "name": "Vision-language models and video understanding",
+      "summary": "85 papers. Distinctive terms: vision-language models, video understanding, multimodal, VLMs, visual evidence. Closest to the center of the group: GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models (2612.22627): “To address this gap, we introduce GLOBALVQA, a challenging benchmark that characterizes the capabilities of VLMs in preserving both global and local visual perceptions.” MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for… (2612.20431): “To address these limitations, we propose MIGPruner, a training-free progressive visual token pruning framework guided by marginal information gain.”",
+      "paper_ids": [
+        "2612.22627",
+        "2612.20431",
+        "2612.20606",
+        "2612.19683",
+        "2612.21316",
+        "2612.18988"
+      ],
+      "size": 85
+    },
+    {
+      "name": "Vision-Language-Action Models and robotic manipulation",
+      "summary": "46 papers. Distinctive terms: Vision-Language-Action Models, robotic manipulation, VLA, success, demonstrations. Closest to the center of the group: KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer (2612.22208): “We propose KA-VLA, a kinematics-aware vision-language-action model that explicitly conditions action generation on robot morphology.” Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action… (2612.19798): “In this paper, we propose a localized behavior correction framework for flow-matching VLA policies.”",
+      "paper_ids": [
+        "2612.22208",
+        "2612.19798",
+        "2612.21448",
+        "2612.21677",
+        "2612.19612",
+        "2612.21757"
+      ],
+      "size": 46
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.21906",
+      "title": "Rethinking Vector Search in Databases with Local Indexes",
+      "plain_english": "We propose to rethink vector indexing in databases by adapting vector storage and lookup to the facilities of a DBMS, rather than bolting a vector library onto it. Doing so defeats many standing vector search problems: it achieves efficient ingestion at any scale, resilience against distribution drift, parallelism of all operations via row groups, and efficient execution of queries that contain both database and vector predicates.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,435 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.22068",
+      "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+      "plain_english": "We introduce QuantModelBench to test whether agents can develop procedures that generalize to future market periods across two established alpha-modeling tasks: factor timing and multifactor stock selection. Audits in research process further reveal frequent omissions from LLM in reproducibility and execution-constraint checks.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,435 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.22391",
+      "title": "Adaptive AI influence on collective beliefs: From convergence to runaway amplification",
+      "plain_english": "To address this gap, we propose a dynamical model of human-AI belief dynamics that extends classical opinion dynamics models to incorporate adaptive machine behavior and human trust. Our results suggest that human-AI belief dynamics depend critically on how AI's confidence and sycophancy are regulated.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,435 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.20208",
+      "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+      "plain_english": "A safety case is a structured, evidence-based argument that a system is acceptably safe for a defined application and environment.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,435 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.21946",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "plain_english": "To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 1,435 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.20481",
+      "title": "Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data",
+      "plain_english": "We develop a standards-guided agentic artificial intelligence (AI) framework for work-zone inspection using imagery and LiDAR point clouds collected by connected vehicles. Based on real-world work zone data, the four-stage workflow assessed an average of 92.2% of applicable checks and documented the evidence missing from the remaining checks.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,435 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.21973",
+      "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+      "plain_english": "We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based impact reporting. In a separate human evaluation on two public-sector systems, 28 evaluators trained in AI ethics and impact assessment prefer SCOPE over direct report generation in 86% of Thoroughness and 82% of Practical Usefulness judgments.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,435 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.22756",
+      "title": "Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution",
+      "plain_english": "We study active tool discovery as an acquisition-control problem, separating which capability to seek (target selection) from how to express the retrieval query (query rendering). On MCP-Atlas, it reaches 79.7% mean claim coverage versus 40.1% for BRIA and 54.7% for MCP-Zero.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,435 papers that day for Agents.",
+      "relevance_score": 10
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.20907",
+      "one_liner": "To address this gap, we propose SORCERER, a systematic methodology for deriving contextual legal requirements from case law in common-law jurisdictions."
+    },
+    {
+      "arxiv_id": "2612.22768",
+      "one_liner": "Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise."
+    },
+    {
+      "arxiv_id": "2612.21905",
+      "one_liner": "This study introduces Agent-targeted Social Engineering as an organizational information-processing vulnerability and examines how execution-level attack success varies across persuasion principles, LLMs, organizational domains, and model…"
+    },
+    {
+      "arxiv_id": "2612.19340",
+      "one_liner": "In Kyle (1985) that impact exists because the market maker reads order flow as a signal."
+    },
+    {
+      "arxiv_id": "2612.20951",
+      "one_liner": "We present AGenCode, a framework for synthesizing code policies through agent-driven development."
+    },
+    {
+      "arxiv_id": "2612.19590",
+      "one_liner": "We introduce EFFORT-Bench, a benchmark for information-conditional human-effort forecasting, built from 39,522 legal matters, 2.58 million timecard entries, and 3.11 million recorded team person-hours."
+    },
+    {
+      "arxiv_id": "2612.22542",
+      "one_liner": "We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models."
+    },
+    {
+      "arxiv_id": "2612.22688",
+      "one_liner": "In this paper, we present Coda, an inference engine that co-designs self-speculative decoding with hierarchical KV caching, with the observation that self-speculative decoding with sparse attention can enable efficient, lossless offloading…"
+    }
+  ],
+  "paper_index": {
+    "2612.19590": {
+      "title": "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work",
+      "authors": [
+        "Yanguang Liu",
+        "Hekun Huang",
+        "Mengnan Du"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19590",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.19798": {
+      "title": "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies",
+      "authors": [
+        "Yu-Jung Lin",
+        "Yi-Lun Lin",
+        "Chi-Pin Huang",
+        "Yu-Chiang Frank Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19798",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.22542": {
+      "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+      "authors": [
+        "Sumit Wadhwa",
+        "Victor Caetano",
+        "Ehsan Davani",
+        "Hemant Deshpande"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22542",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.22688": {
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "authors": [
+        "Yikang Yue",
+        "Yuqi Xue",
+        "Chen Wang",
+        "Alaa Youssef",
+        "Jian Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22688",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.21569": {
+      "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+      "authors": [
+        "Yanlin Li",
+        "Tianjie Ju",
+        "Kaixin Li",
+        "Yuchen Tian",
+        "Shidong Cao",
+        "Zhiyong Huang",
+        "Yanyu Chen",
+        "Xiangru Jian",
+        "Yan Yang",
+        "Pengfei Zhou",
+        "Meng Luo",
+        "Ziyang Luo",
+        "Hongzhan Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21569",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.21905": {
+      "title": "From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems",
+      "authors": [
+        "Minjung Park",
+        "Soyoun Kim",
+        "Jungbin Shin",
+        "Gyuyoun Na",
+        "Hyemin Lee",
+        "Sangmi Chai",
+        "H. Raghav Rao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21905",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2612.21946": {
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "authors": [
+        "Yifei Li",
+        "Zhehao Yin",
+        "Jie Yan",
+        "Zhensu Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21946",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.22068": {
+      "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+      "authors": [
+        "Jincen Luo",
+        "Rui Gao",
+        "Hao Liang",
+        "Wentao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22068",
+      "categories": [
+        "cs.CL",
+        "cs.CE"
+      ]
+    },
+    "2612.18988": {
+      "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+      "authors": [
+        "Mahyar Ghazanfari",
+        "Milad Heidari Sorkhehdizaj",
+        "Peng Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2612.18988",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.19683": {
+      "title": "CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding",
+      "authors": [
+        "Chaohong Guo",
+        "Chuming Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19683",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.19778": {
+      "title": "Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting",
+      "authors": [
+        "Zhaopeng Ma",
+        "Yaning Zhang",
+        "Wanlong Yu",
+        "Yufan Zhang",
+        "Pu Wang",
+        "Jungang Yang",
+        "Longguang Wang",
+        "Yingqian Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19778",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.19799": {
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+      "authors": [
+        "Denys Iliash",
+        "Weikun Peng",
+        "Qirui Wu",
+        "Sicheng He",
+        "Unnat Jain",
+        "Rao Fu",
+        "Manolis Savva",
+        "Angel X. Chang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19799",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.20292": {
+      "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+      "authors": [
+        "Eli Underwood",
+        "Tzofi Klinghoffer",
+        "Leslie M. Collins",
+        "Ramesh Raskar"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20292",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.20431": {
+      "title": "MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs",
+      "authors": [
+        "Liupeng Li",
+        "Zhongbo Cao",
+        "Zhenyu Lu",
+        "Haoqian Kang",
+        "Ke Chen",
+        "Jinpeng Wang",
+        "Yaowei Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20431",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ]
+    },
+    "2612.20481": {
+      "title": "Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data",
+      "authors": [
+        "Shixiao Liang",
+        "Bofeng Cao",
+        "Hangyu Li",
+        "Keshu Wu",
+        "Jiaxi Liu",
+        "Hang Zhou",
+        "Keke Long",
+        "Yang Zhou",
+        "Xiaopeng Li",
+        "David Noyce"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20481",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2612.20606": {
+      "title": "REGARD: Multi-Target Grounding and Relational Referring in Text-Rich Images",
+      "authors": [
+        "Yunxiang Zhang",
+        "Zongyi Li",
+        "Yan Hong",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20606",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.21316": {
+      "title": "Temporal Evidence Structuring for Long-Video Question Answering",
+      "authors": [
+        "JungKyoo Shin",
+        "Eunwoo Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21316",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.21448": {
+      "title": "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+      "authors": [
+        "Yixuan Han",
+        "Dan Wang",
+        "Xinrui Cui"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21448",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.21757": {
+      "title": "GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies",
+      "authors": [
+        "Iok Tong Lei",
+        "Ying Jie Yap",
+        "Zhidong Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21757",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.22321": {
+      "title": "DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting",
+      "authors": [
+        "Mahtab Dahaghin",
+        "David Svitov",
+        "Alessio Del Bue",
+        "Vittorio Murino",
+        "Bodo Rosenhahn"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22321",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2612.22443": {
+      "title": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
+      "authors": [
+        "Lei Yang",
+        "Yingchen Tian",
+        "Li Wang",
+        "Ziying Song",
+        "Shaoqing Xu",
+        "Haibao Yu",
+        "Jiahuan Zhang",
+        "Kaicheng Yu",
+        "Chen Lv"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22443",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.22627": {
+      "title": "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models",
+      "authors": [
+        "Erfan Nourbakhsh",
+        "Mohammad Sadegh Sirjani",
+        "Mimi Xie",
+        "Anthony Rios",
+        "Ke Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22627",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.22924": {
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni",
+        "Christian Richardt",
+        "Samuel Rota Bulò",
+        "Deva Ramanan",
+        "Srinivasa Narasimhan",
+        "Peter Kontschieder",
+        "Peter Hedman"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22924",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.22925": {
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "authors": [
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22925",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.21906": {
+      "title": "Rethinking Vector Search in Databases with Local Indexes",
+      "authors": [
+        "Leonardo Kuffo",
+        "Simon van Noort",
+        "Peter Boncz"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21906",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.19612": {
+      "title": "Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation",
+      "authors": [
+        "Jingzhou You",
+        "Cong Wan",
+        "Renbin Zhu",
+        "SongLin Dong",
+        "Zeyu Guo",
+        "Zeyang Zhao",
+        "Zhiheng Ma",
+        "Xinyuan Chang",
+        "Lin Peng",
+        "Jizhou Han",
+        "Qiang Wang",
+        "Chenfei Xu",
+        "Yihong Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19612",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.19876": {
+      "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+      "authors": [
+        "Junqi Yang",
+        "Dongping Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19876",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.20951": {
+      "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control",
+      "authors": [
+        "Zixuan Liu",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Lizhi Bi",
+        "Rui Wang",
+        "Jinlin Wang",
+        "Qixin Zeng",
+        "Lin Shao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20951",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2612.21149": {
+      "title": "Task-State Energy Fields for Safe Reactive Control under Contact Constraints: Theory and Application to Bimanual Robotic Manipulation",
+      "authors": [
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21149",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2612.21677": {
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "authors": [
+        "Yiyuan Yang",
+        "Guodong Long",
+        "Xiangpeng Yang",
+        "Dikai Liu",
+        "Qinghua Lu",
+        "Jing Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21677",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.21807": {
+      "title": "PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs",
+      "authors": [
+        "Mincheol Kim",
+        "Junwon Yang",
+        "Gyuhyeun Song",
+        "Cheolmin Park",
+        "Chang Ki Sung",
+        "Chanhyuk Lee",
+        "Carroll Eunbin Lee",
+        "Jun Seong Lee",
+        "Hyun Myung"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21807",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.22208": {
+      "title": "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
+      "authors": [
+        "Bing Huang",
+        "Xin Deng",
+        "Liulong Ma",
+        "Yunfan Fu",
+        "Bo Li",
+        "Yu Zhu",
+        "Yusheng Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22208",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.22349": {
+      "title": "SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning",
+      "authors": [
+        "Yixuan Li",
+        "Huangrui Li",
+        "Yongxin Liang",
+        "Yuhui Chen",
+        "Shengqian Chen",
+        "Ziheng Wang",
+        "Jian Su",
+        "Haoran Li",
+        "Dongbin Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22349",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.22931": {
+      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+      "authors": [
+        "Yuemin Mao",
+        "Richard Xu",
+        "Uksang Yoo",
+        "Romina Mir",
+        "Kalie Ching",
+        "Jonathan Francis",
+        "Jeffrey Ichnowski"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22931",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.21307": {
+      "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+      "authors": [
+        "Qinrun Dai",
+        "Chien-Wei Huang",
+        "Ruitong Liu",
+        "Guanhong Tao",
+        "Yueqi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21307",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.22059": {
+      "title": "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
+      "authors": [
+        "Ana Chachua",
+        "Mohamed Chahine Ghanem",
+        "Ramzi Djemai",
+        "Dominik Wojtczak",
+        "Lucas Carvalho Cordeiro"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22059",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.20320": {
+      "title": "α-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+      "authors": [
+        "Yifan Xiong",
+        "Hongyuan Liang",
+        "Zhenpeng Chen",
+        "Yiling Lou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20320",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.PL"
+      ]
+    },
+    "2612.20907": {
+      "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
+      "authors": [
+        "Sophia Jit",
+        "Nima Eshraghi",
+        "Wenxuan Liu",
+        "Mehul Soni",
+        "Hossam Amer",
+        "Takatoshi Lee",
+        "Xiaotong Xu",
+        "Lovedeep Gondara",
+        "Anna Su",
+        "Lina Marsso",
+        "Marsha Chechik"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20907",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.22166": {
+      "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+      "authors": [
+        "Enkhzol Dovdon",
+        "Marc Hutten",
+        "Cor Stienstra",
+        "Marco Boeve"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22166",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.20208": {
+      "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+      "authors": [
+        "Ibrahim Habli",
+        "Shaun Feakins",
+        "Laura Fearnley",
+        "John McDermid",
+        "Ana MacIntosh",
+        "Phillip Morgan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.20208",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2612.21973": {
+      "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+      "authors": [
+        "Yuna Park",
+        "Seunggeun Lee",
+        "Heejin Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.21973",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.22391": {
+      "title": "Adaptive AI influence on collective beliefs: From convergence to runaway amplification",
+      "authors": [
+        "Hao Cui",
+        "Guillaume Falmagne",
+        "Maxi San Miguel",
+        "Taha Yasseri"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22391",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CY"
+      ]
+    },
+    "2612.22768": {
+      "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
+      "authors": [
+        "Qing Xiao",
+        "Hancheng Cao",
+        "Arvind Karunakaran"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22768",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.19340": {
+      "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+      "authors": [
+        "Victoria Ruojie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.19340",
+      "categories": [
+        "econ.GN",
+        "q-fin.EC",
+        "q-fin.TR"
+      ]
+    },
+    "2612.22756": {
+      "title": "Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution",
+      "authors": [
+        "Mohammad Asadolahi",
+        "Amirfarhad Farhadi",
+        "Azadeh Zamanifar",
+        "Touraj BaniRostam",
+        "Samira Talebi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22756",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.22033": {
+      "title": "ExperienceCompiler: Grounding Agent Experience in Verified Instances",
+      "authors": [
+        "Hongjun Xu",
+        "Jiaxin Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2612.22033",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    }
+  }
+}

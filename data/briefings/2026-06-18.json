@@ -339,7 +339,7 @@
     "2606.19526": {
       "title": "SPINE: A Fault Injection Profiler for Quantized Neural Networks under Accumulated Faults",
       "authors": [
-        "Nathan GuimarÃ£es",
+        "Nathan Guimarães",
         "Ian Kersz",
         "Leonardo R. Gobatto",
         "Fabio Benevenuti",
@@ -422,7 +422,7 @@
       "authors": [
         "Nils Loose",
         "Jonas Sander",
-        "Felix MÃ¤chtle",
+        "Felix Mächtle",
         "Thomas Eisenbarth"
       ],
       "abs": "https://arxiv.org/abs/2606.19535",

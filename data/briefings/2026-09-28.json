@@ -1,0 +1,822 @@
+{
+  "date": "2026-09-28",
+  "paper_count": 565,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "565 new papers, with concentrated work on imitation learning and contact-rich manipulation",
+  "executive_overview": "565 papers were announced across 40 primary categories, led by cs.LG (121), cs.CV (93) and cs.RO (82). The other concentrated groups today are AI agents and agentic systems and question answering and final answer. The closest match to the listed interests is “The KV Cache Is the New Memory Wall”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Imitation learning and contact-rich manipulation",
+      "summary": "34 papers. Distinctive terms: imitation learning, contact-rich manipulation, demonstrations, policy learning, simulation. Closest to the center of the group: Impedance Cloning: Learning Equilibrium Point Parameters for Contact-Rich Manipulation (2609.30842): “We propose Impedance Cloning, which instead imitates the biomechanical priors that generate motion -- the stiffness and equilibrium point -- and thereby passively absorbs contact uncertainty.” Praxis: Distilling Physical Interaction Priors from Egocentric Videos for Generalizable… (2609.30735): “To bridge this gap, we introduce Praxis, a whole-body manipulation framework that combines physical interaction priors from one-shot egocentric video demonstrations with closed-loop posture calibration and online perception.”",
+      "paper_ids": [
+        "2609.30842",
+        "2609.30735",
+        "2609.30959",
+        "2609.31225",
+        "2609.31323",
+        "2609.31207"
+      ],
+      "size": 34
+    },
+    {
+      "name": "AI agents and agentic systems",
+      "summary": "38 papers. Distinctive terms: AI agents, agentic systems, authorization, lifecycle, tool. Closest to the center of the group: Authority at Commit Time: Reject-and-Rerun Semantics for Governed Agentic Systems (2609.31490): “We treat agents as proposal producers and a logically authoritative service as the sole authority for governed effects.” AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents (2609.31318): “We study authorized white-box pre-deployment auditing, where the auditor has access to the target repository and a controlled runtime, but successful attacks must still act through the task-defined attacker interface and be confirmed by an external verifier.”",
+      "paper_ids": [
+        "2609.31490",
+        "2609.31318",
+        "2609.30691",
+        "2609.30341",
+        "2609.30863",
+        "2609.30824"
+      ],
+      "size": 38
+    },
+    {
+      "name": "Question answering and final answer",
+      "summary": "43 papers. Distinctive terms: question answering, final answer, prompting, families, interventions. Closest to the center of the group: Do LLMs Understand Context? A Knowledge Graph-Based Evaluation Framework (2609.30484): “To fill this void, we propose a novel knowledge graph (KG) based evaluation framework for LLM contextual understanding in QA.” Words Speak Louder Than Order: A Behavioral Evaluation of Gemma 4 (2609.30716): “We evaluated this behavior on Google's pre-trained Gemma 4-e4b model across a targeted behavioral suite (n = 13 items, 784 forward passes in short, single-turn contexts) using a completely counterbalanced experimental design.”",
+      "paper_ids": [
+        "2609.30484",
+        "2609.30716",
+        "2609.30897",
+        "2609.31130",
+        "2609.30909",
+        "2609.31046"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Gaussian Splatting and fine details",
+      "summary": "41 papers. Distinctive terms: Gaussian Splatting, fine details, reconstruction, scene, rendering. Closest to the center of the group: TailorGS: Made-to-Measure Density Control for 3D Gaussian Splatting (2609.31248): “We introduce TailorGS, which unifies coverage-scaled exploration and coverage-weighted self-distillation under a non-redundant 3D scene coverage measure.” Spackle: Completing Large View Single Image NVS with Adaptive Gaussians (2609.30941): “To address this, we propose Spackle, a lightweight residual learning framework that mit- igates capacity competition without sacrificing efficiency.”",
+      "paper_ids": [
+        "2609.31248",
+        "2609.30941",
+        "2609.30741",
+        "2609.31620",
+        "2609.31339",
+        "2609.31572"
+      ],
+      "size": 41
+    },
+    {
+      "name": "Large-Scale Empirical and inference cost",
+      "summary": "44 papers. Distinctive terms: Large-Scale Empirical, inference cost, detectors, automated, value. Closest to the center of the group: Configuration, Not Conscience: A Large-Scale Empirical Study of LLM System Prompts (2609.31575): “We analyze a merged corpus of 407 leaked, reconstructed, or officially published system prompts from 62 vendors across four community collections, identifying 29 near-duplicate clusters covering 66 files.” A Large-Scale Empirical Study of Modern Phishing Email Content (2609.30683): “We present a content-focused measurement study of 2.9M distinct real-world phishing emails collected over 13 months (June 2025 - June 2026) in collaboration with the Anti-Phishing Working Group (APWG).”",
+      "paper_ids": [
+        "2609.31575",
+        "2609.30683",
+        "2609.31003",
+        "2609.31342",
+        "2609.30657",
+        "2609.31004"
+      ],
+      "size": 44
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.30854",
+      "title": "The KV Cache Is the New Memory Wall",
+      "plain_english": "We close with design rules for selecting a compression domain given hardware, context length, and quality budget. We derive closed-form arithmetic intensity as a decaying function of context length, parameterized by hardware topology for NVIDIA H100, NVIDIA B200, and AMD MI300X, including per-die bandwidth partitioning and the crossover lengths where KV traffic overtakes weight traffic.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 565 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.31191",
+      "title": "Rethinking Data Quality for AI-Driven Systems: Evidence from Practitioner Interviews",
+      "plain_english": "We interviewed 16 practitioners from nine organizations and analyzed the transcripts using reflexive thematic analysis and developed six themes from participants' accounts.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 565 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.30334",
+      "title": "What Will Remain Human in Software Architecture? A Focus Group Report",
+      "plain_english": "To explore how practitioners perceive this shift, specifically what changes, what remains, and what new responsibilities emerge, we conducted a focus group at the 31st European Conference on Pattern Languages of Programs, People, and Practices (EuroPLoP 2026).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 565 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.30747",
+      "title": "Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI",
+      "plain_english": "To address this gap, we introduce SustainAI, a water-aware, closed-loop framework incorporating environmental accountability into AI deployment. Across 3,270 inference runs, the system used about 335 mL of physical water, and 1,045 of the outputs (32.0%) were incorrect, showing that a substantial share of resources is spent on inaccurate responses.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 565 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.31188",
+      "title": "How can AI accelerate the green transition?",
+      "plain_english": "This paper analyses some of these effects and how they are perceived by society.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 565 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.31260",
+      "title": "Agentic Limit Order Books: Phase Transitions and Market Impact",
+      "plain_english": "We investigate the systemic macroscopic dynamics emerging from Limit Order Books (LOBs) populated exclusively by autonomous reinforcement-learning agentic traders. We show that agentic LOBs exhibit distinct phase boundaries separating orderly price discovery from hyper-volatile cascade states, governed by critical thresholds in the number of agents and observable market depth.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 565 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.31563",
+      "title": "Multi-agent Scaling Across Disjunctive and Compensatory Tasks",
+      "plain_english": "Across selected representative benchmarks, 13 open-weight models, and teams of up to 30 agents, we find qualitatively different scaling behavior. In contrast, scaling provides little benefit on Fermi estimation, despite its natural suitability for aggregation: item-level biases shared across the samples of a model account for about 87% of the squared error, so averaging reduces error by only about 6%.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 565 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.31606",
+      "title": "Learning Robot Policies from Sparse Success Signals via STL-Guided Stein Variational Policy Gradient",
+      "plain_english": "We present Signal Temporal Logic-guided Stein Variational Policy Gradient (STL-SVPG), a population-based method that uses smooth STL robustness as a trajectory-level training objective. STL-SVPG achieves the highest mean success rate among the compared methods on five of six benchmarks.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 565 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.30868",
+      "one_liner": "We propose VLA Latent-Conditioned RL (VLaRL), which enables residual RL for frozen VLAs to be trained in simulation and deployed on real robots without real-world RL or online adaptation."
+    },
+    {
+      "arxiv_id": "2609.30341",
+      "one_liner": "This article presents an architectural mediation approach based on the Model Context Protocol (MCP), implemented through the Eunomia Agent, to enable controlled interaction between large language model (LLM) agents and data space services."
+    },
+    {
+      "arxiv_id": "2609.31219",
+      "one_liner": "This allows them to perform digital research tasks at high speed."
+    },
+    {
+      "arxiv_id": "2609.31562",
+      "one_liner": "In this paper, we outline an infrastructure for AI resource management by developing the necessary foundations of scientific agent economies, markets, and institutions."
+    },
+    {
+      "arxiv_id": "2609.30604",
+      "one_liner": "To study agents on workflows like these, we introduce KNOWS, a benchmark of open-ended, complex, browser-based tasks that jointly evaluate these capabilities, with each task culminating in a produced artifact."
+    },
+    {
+      "arxiv_id": "2609.30614",
+      "one_liner": "Work on agents that generate governance artifacts evaluates output quality, not who may authorize an artifact for use."
+    },
+    {
+      "arxiv_id": "2609.31002",
+      "one_liner": "We present ZooWork-ShopRanker, a family of e-commerce rerankers (0.6B, 4B, and 8B) aligned to judge-labeled shopping preference."
+    },
+    {
+      "arxiv_id": "2609.31060",
+      "one_liner": "This paper is a comparative case study of the two incidents, based on published investigations and reconstructed agent records, read through those fields, and it brings into focus one distinction the message-board framing obscures."
+    }
+  ],
+  "paper_index": {
+    "2609.30484": {
+      "title": "Do LLMs Understand Context? A Knowledge Graph-Based Evaluation Framework",
+      "authors": [
+        "Subavarshana Arumugam",
+        "Mamta Nallaretnam",
+        "Kithuni Wickramasinghe",
+        "Chamath Gunapala",
+        "Pragatheeswaran Vipulanandan",
+        "Kamal Premaratne",
+        "Uthayasanker Thayasivam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30484",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.30854": {
+      "title": "The KV Cache Is the New Memory Wall",
+      "authors": [
+        "Tejinder Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30854",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ]
+    },
+    "2609.30604": {
+      "title": "The Hard Part Comes After Search: Benchmarking Web Agents on Synthesizing, Organizing, and Displaying Knowledge",
+      "authors": [
+        "Alexander Gill",
+        "Md Farhan Ishmam",
+        "Xuyen Nguyen",
+        "Neha Bhat",
+        "Parker Henry DeYoung",
+        "Fateme Hashemi Chaleshtori",
+        "Nathan Stringham",
+        "Kenneth Marino",
+        "Ana Marasović"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30604",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.30657": {
+      "title": "Prompt Injection Detection for Email Agents Through Attack Chain Modeling",
+      "authors": [
+        "Ahmad Hashmi",
+        "Dhyey Patel",
+        "Yunting Yin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30657",
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ]
+    },
+    "2609.30716": {
+      "title": "Words Speak Louder Than Order: A Behavioral Evaluation of Gemma 4",
+      "authors": [
+        "Amanda Fitch"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30716",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.30897": {
+      "title": "From annotation to reasoning: Culture in language models",
+      "authors": [
+        "Daniel Hershcovich",
+        "Alexander Conroy",
+        "Jens Bjerring-Hansen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30897",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.31002": {
+      "title": "ZooWork-ShopRanker: An Open, Preference-Aligned E-Commerce Reranker",
+      "authors": [
+        "Siqiao Xue",
+        "Shuxuan Liu",
+        "Ning Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31002",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.31046": {
+      "title": "Modeling Student Sensemaking with LLMs and Knowledge-Graph-Guided Inference",
+      "authors": [
+        "Özge Alacam",
+        "Zübeyde Demet Kirbulut Güneş",
+        "Funda Ekici",
+        "Nurcan Turan-Oluk",
+        "Dilay Dinçdemir",
+        "Hakkı Kadayıfçı",
+        "Sevinç Nihal Yeşiloğlu",
+        "Burcu Işık",
+        "Halil Tümay",
+        "Sinem Gencer"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31046",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.31130": {
+      "title": "Do we need to answer that question? Salience and Answerability of Potential Questions in Naturalistic Dialogue",
+      "authors": [
+        "Amandine Decker",
+        "Maxime Amblard",
+        "Ellen Breitholtz"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31130",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.31342": {
+      "title": "Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers",
+      "authors": [
+        "Md Shamim Ahmed",
+        "Lukas Galke Poech",
+        "Richard Röttger"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31342",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.30741": {
+      "title": "From Mono to Stereo: Accelerating Binocular Gaussian Splatting via Reprojection and Selective Patching",
+      "authors": [
+        "Hongfei Zhu",
+        "Ling Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30741",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.30941": {
+      "title": "Spackle: Completing Large View Single Image NVS with Adaptive Gaussians",
+      "authors": [
+        "Xuanzhi Liu",
+        "Yuhe Zhou",
+        "Xinyi Wu",
+        "Zhenyao Wu",
+        "Jinghao Chen",
+        "Ruize Han",
+        "Song Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30941",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.31207": {
+      "title": "Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling",
+      "authors": [
+        "Guanlin Li",
+        "Shifeng Bao",
+        "Yihan Zhao",
+        "Haitao Shen",
+        "Haoyang Li",
+        "Chen Zhao",
+        "Tong Yang",
+        "Jie Tang",
+        "Jing Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31207",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.31339": {
+      "title": "ChronoFuseGS: Multi-Temporal Gaussian Fusion with Per-Splat Persistence and Change Visualization",
+      "authors": [
+        "Tobias Batik",
+        "Diana Marin",
+        "Peter Kán",
+        "Hannes Kaufmann"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31339",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ]
+    },
+    "2609.31572": {
+      "title": "OC-GS: Gaussian Splatting for Irregular Turntable Capture",
+      "authors": [
+        "Jae Joong Lee",
+        "Bedrich Benes"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31572",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.31490": {
+      "title": "Authority at Commit Time: Reject-and-Rerun Semantics for Governed Agentic Systems",
+      "authors": [
+        "Jesus Salas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31490",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.30341": {
+      "title": "Bridging LLM Agents and Data Spaces: An Architectural Mediation Approach using the Model Context Protocol",
+      "authors": [
+        "Jaime Alonso Ruiz",
+        "Carlos Aparicio",
+        "Gabriel Huecas",
+        "Joaquín Salvachúa",
+        "Andres Munoz-Arcentales"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30341",
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2609.30735": {
+      "title": "Praxis: Distilling Physical Interaction Priors from Egocentric Videos for Generalizable Whole-Body Manipulation",
+      "authors": [
+        "Shuliang He",
+        "Ruiyan Xu",
+        "Bo Yue",
+        "Hengming Zhang",
+        "Huayi Zhou",
+        "Shuai Wang",
+        "Wei-Shi Zheng",
+        "Guiliang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30735",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30842": {
+      "title": "Impedance Cloning: Learning Equilibrium Point Parameters for Contact-Rich Manipulation",
+      "authors": [
+        "Hayato Takahashi",
+        "Ryoga Oishi",
+        "Yuki Kasuga",
+        "Toshiaki Tsuji"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30842",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30868": {
+      "title": "VLaRL: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL",
+      "authors": [
+        "Namiko Saito",
+        "Kinam Kim",
+        "Heecheol Kim",
+        "Katsushi Ikeuchi",
+        "Yasuyuki Matsushita"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30868",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.31225": {
+      "title": "Imp-ACT: Adaptive Impedance Control and Action Chunking with Transformers to Learn Contact-Rich Manipulation from Demonstrations",
+      "authors": [
+        "Luca Zanetti",
+        "Doganay Sirintuna",
+        "Idil Ozdamar",
+        "Pietro Balatti",
+        "Heng Zhang",
+        "Arash Ajoudani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31225",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.31323": {
+      "title": "See to Reach, Feel to Grasp: Learning A Blind Grasp Reflex for Anthropomorphic Robotic Hands",
+      "authors": [
+        "Alexander Alexiev",
+        "Tzu-Yuan Lin",
+        "Sang Min Kim",
+        "Ho Jae Lee",
+        "Yonghyeon Lee",
+        "Sangbae Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31323",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.31606": {
+      "title": "Learning Robot Policies from Sparse Success Signals via STL-Guided Stein Variational Policy Gradient",
+      "authors": [
+        "Hongrui Zheng",
+        "Cristian Ioan Vasile",
+        "Antonio Loquercio",
+        "Rahul Mangharam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31606",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.30683": {
+      "title": "A Large-Scale Empirical Study of Modern Phishing Email Content",
+      "authors": [
+        "Jaehwan Park",
+        "Woonghee Lee",
+        "Fujiao Ji",
+        "Doowon Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30683",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.30824": {
+      "title": "Crypto-bound identity-verified capability tokens for coordinating distributed AI agents: A proposal",
+      "authors": [
+        "Srikumar Subramanian",
+        "Shubhashis Sengupta"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30824",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.30909": {
+      "title": "Machine Unlearning for Large Language Models: Foundations, Advances, and Agentic Extensions",
+      "authors": [
+        "Xiaoyu Xu",
+        "Minxin Du",
+        "Li Bai",
+        "Junxu Liu",
+        "Yaxin Xiao",
+        "Kun Fang",
+        "Liu Yang",
+        "Huadi Zheng",
+        "Peizhao Hu",
+        "Qingqing Ye",
+        "Haibo Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30909",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.31003": {
+      "title": "Weaponizing Ground Truth: Data Poisoning Attacks by Exploiting Boundary Misalignment Between Antivirus Software and Learning-Based Detectors",
+      "authors": [
+        "Jieshuai Yang",
+        "Zhi Wang",
+        "Yan Jia",
+        "Zhenhua Wu",
+        "Jianfei Tang",
+        "Chenbin Su",
+        "Jingwei Ye",
+        "Jianwen Tian",
+        "Wanpeng Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31003",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.31004": {
+      "title": "GitHub Engagement Signals for CVE Prioritization: The GitHub Popularity Metric (GPM)",
+      "authors": [
+        "Jafar Akhoundali",
+        "Kristian Rietveld",
+        "Olga Gadyatskaya"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31004",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.31318": {
+      "title": "AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents",
+      "authors": [
+        "Weida Liang",
+        "Shi Qiu",
+        "Zhun Wang",
+        "Simon Sure",
+        "Xiaoyuan Liu",
+        "Tianneng Shi",
+        "Zhaorun Chen",
+        "Wenbo Guo",
+        "Dawn Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31318",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2609.31575": {
+      "title": "Configuration, Not Conscience: A Large-Scale Empirical Study of LLM System Prompts",
+      "authors": [
+        "Constantinos Patsakis",
+        "Vasilios Argyropoulos",
+        "Efthymios Alepis"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31575",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.30334": {
+      "title": "What Will Remain Human in Software Architecture? A Focus Group Report",
+      "authors": [
+        "Uwe van Heesch",
+        "Olaf Zimmermann",
+        "Christian Kohls"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30334",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.30863": {
+      "title": "Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development",
+      "authors": [
+        "Viktor Kjellberg",
+        "Srijita Basu",
+        "Simin Sun",
+        "Farnaz Fotrousi",
+        "Miroslaw Staron"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30863",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.31191": {
+      "title": "Rethinking Data Quality for AI-Driven Systems: Evidence from Practitioner Interviews",
+      "authors": [
+        "Hariharan Gopinath",
+        "Jan Bosch",
+        "Helena Holmström Olsson"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31191",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.30691": {
+      "title": "ADF-EA: A Unified Execution Assurance System for Agent Device Foundation",
+      "authors": [
+        "Xuechun Li",
+        "Jiaxin Liang",
+        "Jie Li",
+        "baolong Li",
+        "Jue Wang",
+        "Peng Yuan",
+        "Hang Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30691",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2609.31060": {
+      "title": "The Crowd in the Machine: A Crisis-Informatics Reading of the 2026 Autonomous Agent Incidents",
+      "authors": [
+        "Tomer Simon"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31060",
+      "categories": [
+        "cs.MA",
+        "cs.SI"
+      ]
+    },
+    "2609.31188": {
+      "title": "How can AI accelerate the green transition?",
+      "authors": [
+        "Jacques Sainte-Marie",
+        "Marie-Fleur Simmet",
+        "Fanny Terrier"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31188",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.31219": {
+      "title": "Research with AI Agents: How Agentic Systems Are Changing Scientific Work",
+      "authors": [
+        "Johannes Lotz",
+        "Markus Wenzel"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31219",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.31562": {
+      "title": "Agentic Economies for Autonomous Scientific Discovery",
+      "authors": [
+        "Nenad Tomasev",
+        "Matija Franklin",
+        "Atoosa Kasirzadeh",
+        "Vivek Natarajan",
+        "Alan Karthikesalingam",
+        "Sebastien Krier",
+        "Simon Osindero"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31562",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.31260": {
+      "title": "Agentic Limit Order Books: Phase Transitions and Market Impact",
+      "authors": [
+        "Jan Rosenzweig"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31260",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "q-fin.CP"
+      ]
+    },
+    "2609.30614": {
+      "title": "Subjects, Not Authors: The Authorship Hazard in Agentic Dataspaces",
+      "authors": [
+        "Seungho Lee",
+        "Changbin Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30614",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.DB",
+        "cs.MA"
+      ]
+    },
+    "2609.30959": {
+      "title": "VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment",
+      "authors": [
+        "Julien Poffet",
+        "Matthew Strong",
+        "Ankush Dhawan",
+        "Baiyu Shi",
+        "Shalika Neelaveni",
+        "Yujia Yuan",
+        "Zhenan Bao",
+        "Monroe Kennedy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30959",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.31620": {
+      "title": "Rethinking the Reconstruction-Generation Gap in Representation Autoencoders",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Junjie Ye",
+        "Jiawei Yang",
+        "Xiaoyan Cong",
+        "Haodong Zhang",
+        "Yongchao Huang",
+        "Haiyu Wu",
+        "Zongxia Li",
+        "Shihang Gui",
+        "Dawei Liu",
+        "Runhao Li",
+        "Jingcheng Ni",
+        "Chen Wei",
+        "Randall Balestriero",
+        "Yue Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31620",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.31248": {
+      "title": "TailorGS: Made-to-Measure Density Control for 3D Gaussian Splatting",
+      "authors": [
+        "Afif Boudaoud",
+        "Jiayi Liu",
+        "Alexandru Calotoiu",
+        "Torsten Hoefler"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31248",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.30747": {
+      "title": "Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI",
+      "authors": [
+        "Farnaz Farid",
+        "Tashfia Towkee",
+        "Sania Nasreen",
+        "Sami bin Azad"
+      ],
+      "abs": "https://arxiv.org/abs/2609.30747",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.DC",
+        "cs.HC"
+      ]
+    },
+    "2609.31563": {
+      "title": "Multi-agent Scaling Across Disjunctive and Compensatory Tasks",
+      "authors": [
+        "Carolina Fortuna",
+        "Blaz Bertalanic"
+      ],
+      "abs": "https://arxiv.org/abs/2609.31563",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ]
+    }
+  }
+}

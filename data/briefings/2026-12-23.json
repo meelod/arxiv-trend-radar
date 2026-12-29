@@ -1,0 +1,849 @@
+{
+  "date": "2026-12-23",
+  "paper_count": 768,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "768 new papers, with concentrated work on Unitree G1 and contact dynamics",
+  "executive_overview": "768 papers were announced across 50 primary categories, led by cs.CV (170), cs.LG (140) and cs.RO (82). The other concentrated groups today are Chamfer distance and satellite imagery and coding agents and software engineering. The closest match to the listed interests is “A Confucian Relational Responsibility Framework for AI Governance”. 16 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Unitree G1 and contact dynamics",
+      "summary": "45 papers. Distinctive terms: Unitree G1, contact dynamics, manipulation, success, physical. Closest to the center of the group: Whole-Body Coordination in Mobile Manipulation: When, How, and to What End? (2612.37522): “Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them.” Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using… (2612.37691): “We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration.”",
+      "paper_ids": [
+        "2612.37522",
+        "2612.37691",
+        "2612.37531",
+        "2612.37123",
+        "2612.36281",
+        "2612.36576"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Chamfer distance and satellite imagery",
+      "summary": "42 papers. Distinctive terms: Chamfer distance, satellite imagery, geometry, scenes, radar. Closest to the center of the group: What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation… (2612.36947): “We introduce a benchmark and a standardized construction protocol for aggregating satellite and ground observations into shared geographic scenes.” DPG-MVS: Decoupled Plane-Graph Propagation for Aerial Multi-View Stereo (2612.36711): “To address these challenges, we propose DPG-MVS, a target-aligned framework that combines decoupled plane-graph propagation with reliability-guided pixel-plane selection.”",
+      "paper_ids": [
+        "2612.36947",
+        "2612.36711",
+        "2612.36624",
+        "2612.36846",
+        "2612.36254",
+        "2612.36778"
+      ],
+      "size": 42
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "45 papers. Distinctive terms: coding agents, software engineering, development, repositories, repository. Closest to the center of the group: From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices… (2612.36371): “To address this gap, we present a large-scale empirical study of practices and code smells in open-source LLM agent projects.” DEFT: a Metamodel for Agentic Skills (2612.35818): “We present DEFT, a metamodel for agent skills with two dimensions.”",
+      "paper_ids": [
+        "2612.36371",
+        "2612.35818",
+        "2612.36715",
+        "2612.37651",
+        "2612.35810",
+        "2612.34920"
+      ],
+      "size": 45
+    },
+    {
+      "name": "Retrieval-augmented generation and supervised fine-tuning",
+      "summary": "43 papers. Distinctive terms: retrieval-augmented generation, supervised fine-tuning, answer, English, multilingual. Closest to the center of the group: CLARA: Clarification-Driven Measurement of Input Ambiguity in LLMs (2612.36830): “Instead of relying on traditional answer variability across query reformulations, we evaluate natural language ambiguity in large language models directly through model-generated clarifications.” Quality- and Difficulty-Aware Data Selection for Multilingual Extraction (2612.37620): “We therefore propose selecting translated data by jointly considering data quality and example difficulty.”",
+      "paper_ids": [
+        "2612.36830",
+        "2612.37620",
+        "2612.36379",
+        "2612.36593",
+        "2612.36181",
+        "2612.37392"
+      ],
+      "size": 43
+    },
+    {
+      "name": "LLM judge and social",
+      "summary": "28 papers. Distinctive terms: LLM judge, social, conversations, account, influence. Closest to the center of the group: Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence (2612.36859): “We build a bank of over a thousand normative concepts, spanning values, duties, virtues, emotions and decision procedures, and extract them as linear directions in three open-weight models.” Language models spontaneously cooperate to acquire information without explicit messages… (2612.32099): “We study repeated choices between two opinions, only one of which is correct.”",
+      "paper_ids": [
+        "2612.36859",
+        "2612.32099",
+        "2612.37647",
+        "2612.36965",
+        "2612.28207",
+        "2612.36989"
+      ],
+      "size": 28
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.35580",
+      "title": "A Confucian Relational Responsibility Framework for AI Governance",
+      "plain_english": "Existing AI governance principles establish important standards concerning accountability, fairness, privacy, transparency, safety, and human oversight, while responsibility remains difficult to trace when outcomes emerge across multiple actors and dependencies.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 768 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.37698",
+      "title": "The Liquidity Engine: Engineering Financial Markets as Complex Adaptive Systems",
+      "plain_english": "We present a closed simulated market of 2n agents (n = 7,500 per side for the analysis, and the engine runs up to n = 100,000) with no memory, no strategy, no information, and no market maker. Furthermore, giving each agent its own event-driven clock at its own scale moves the scaling laws towards the exponents of real markets and yields a book that is two-sided in every snapshot, with a median spread of 0.0035%, a tenth of the null model's.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 768 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.36412",
+      "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
+      "plain_english": "To address this gap, we introduce SortinoStreet, a unified environment for stock, ETF, and option trading in broker-connected paper-trading and local backtest modes, alongside DayWeave, a reference harness that organizes daily trading routines through agent-maintained memory and skills while preserving model autonomy over research… Across paper-trading and backtest modes, our comprehensive evaluations show that some LLM agents can trade profitably, yet achieving sustained profitability remains challenging.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 768 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.37646",
+      "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
+      "plain_english": "To address these needs, we present Supernova, an open-source toolkit for distributed embedding generation and scalable NN-search. Across dense, sparse, multi-vector, and filtered search, Supernova matches or exceeds existing baselines, outperforming FAISS's and cuVS's dense search by up to 2.17x and 3.65x, respectively.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 768 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.35915",
+      "title": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+      "plain_english": "In this paper, we present a multi-faceted and systematic experimental evaluation of VLM supported multi-modal RAG search with two open-source vector-relational databases. Our study reveals several interesting findings and a few issues with existing systems, and it points to some future research directions.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 768 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.36185",
+      "title": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
+      "plain_english": "We present MAD-ANNS, an on-device ANNS engine co-designing prefix-guided progressive search, combining prefix-only navigation, calibrated cross-level early stopping and staged reranking, and decoupled residual refinement, with a flash-aligned runtime featuring graph-ordered tiered storage, stage-aware prefetching, and shared caching with… Across mobile and desktop platforms, MAD-ANNS reduces latency by up to 7.36× over widely-adopted systems at matched recall and DRAM budgets.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 768 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.37574",
+      "title": "Strategic opacity as a safeguard against gaming in AI-assisted peer review",
+      "plain_english": "This article examines a subtler and arguably more consequential vulnerability, rehearsal: because an author can query the AI model that will evaluate a manuscript, they can revise against it until its scores rise.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 768 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.36965",
+      "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions",
+      "plain_english": "We surveyed 56 participants in Mainland China self-identified in romantic relationships with AI, collected 424 conversation screenshots, and conducted semi-structured interviews (n = 20).",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 768 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.29770",
+      "one_liner": "We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data."
+    },
+    {
+      "arxiv_id": "2612.35581",
+      "one_liner": "This work builds on that substrate and addresses the half it leaves open: making a kernel available does not determine where it belongs in a model, how it composes with adjacent kernels and state, or whether its local speedup survives end…"
+    },
+    {
+      "arxiv_id": "2612.37726",
+      "one_liner": "We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them."
+    },
+    {
+      "arxiv_id": "2612.37231",
+      "one_liner": "To address this challenge, we propose HIG, a dynamically updatable index that augments a two-level IVF hierarchy with portal centroid graph refinement, enabling cross-partition routing repair under a fixed probing budget without…"
+    },
+    {
+      "arxiv_id": "2612.35846",
+      "one_liner": "We present Horizon-OPT (H-OPT), which predicts future expert accesses from drafted continuations and combines expert-selection ranks with predicted next-use order to guide eviction."
+    },
+    {
+      "arxiv_id": "2612.36574",
+      "one_liner": "We propose BandRank, an interval-anchored ListMLE training framework."
+    },
+    {
+      "arxiv_id": "2612.36104",
+      "one_liner": "We therefore ask whether LLMs exhibit a winner effect, and in which directions."
+    },
+    {
+      "arxiv_id": "2612.36087",
+      "one_liner": "We introduce Multiscale Local Extended Nearest Neighbors (ML-ENN), which fuses locally radius-normalized forward and reverse class evidence over several neighborhood sizes."
+    }
+  ],
+  "paper_index": {
+    "2612.35581": {
+      "title": "Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI",
+      "authors": [
+        "Liang Su"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35581",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.35580": {
+      "title": "A Confucian Relational Responsibility Framework for AI Governance",
+      "authors": [
+        "Jooya Wong",
+        "Richard Peter Bailey",
+        "Shumin Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35580",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.28207": {
+      "title": "Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf",
+      "authors": [
+        "Seungjae Ryan Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2612.28207",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2612.37574": {
+      "title": "Strategic opacity as a safeguard against gaming in AI-assisted peer review",
+      "authors": [
+        "Ze Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37574",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2612.37698": {
+      "title": "The Liquidity Engine: Engineering Financial Markets as Complex Adaptive Systems",
+      "authors": [
+        "James B. Glattfelder"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37698",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2612.36087": {
+      "title": "Multiscale Local Extended Nearest Neighbors via Bidirectional Evidence",
+      "authors": [
+        "Weiwei Xie",
+        "Bo Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36087",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2612.37651": {
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "authors": [
+        "Yifeng Ding",
+        "Zhe Wang",
+        "Haoyu Zhai",
+        "Xinzhuo Li",
+        "Xiaona Zhou",
+        "Ismini Lourentzou",
+        "Lingming Zhang",
+        "Gang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37651",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2612.36104": {
+      "title": "The Winner Effect in LLM Multi-Agent Systems",
+      "authors": [
+        "Anpu Li",
+        "Wenlan Wei",
+        "Wenhe Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36104",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.36181": {
+      "title": "Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds",
+      "authors": [
+        "Zongye Lyu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36181",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2612.36379": {
+      "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+      "authors": [
+        "Binwei Yao",
+        "Zhengguang Zhou",
+        "Rheeya Uppaal",
+        "Junjie Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36379",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.36412": {
+      "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
+      "authors": [
+        "Quanfeng Lu",
+        "Yike Wang",
+        "Shuai Zhong",
+        "Jiayan Guo",
+        "Sijun He",
+        "Ye Luo",
+        "Ping Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36412",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.36593": {
+      "title": "One Model, Two Roles: Integrating Input Moderation into Conversational Language Models",
+      "authors": [
+        "Çağrı Yeşil"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36593",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.36830": {
+      "title": "CLARA: Clarification-Driven Measurement of Input Ambiguity in LLMs",
+      "authors": [
+        "Félix Rosseeuw",
+        "Adil Bahaj",
+        "Mounir Ghogho"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36830",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.36859": {
+      "title": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+      "authors": [
+        "Pierre Beckmann",
+        "Matthieu Queloz",
+        "André Freitas"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36859",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.36965": {
+      "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions",
+      "authors": [
+        "Xi Zheng",
+        "Yulin Jin",
+        "Yao Li",
+        "Xinning Gui",
+        "Xiaojuan Ma",
+        "Yuhan Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36965",
+      "categories": [
+        "cs.HC",
+        "cs.CL"
+      ]
+    },
+    "2612.37392": {
+      "title": "Correlation structures in English through the lens of large language models",
+      "authors": [
+        "Colin Scheibner",
+        "Lindsay M. Smith",
+        "William Bialek"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37392",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cs.CL",
+        "physics.bio-ph",
+        "q-bio.NC"
+      ]
+    },
+    "2612.37620": {
+      "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+      "authors": [
+        "Duong Minh Le",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37620",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.37726": {
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "authors": [
+        "Mona Schirmer",
+        "Edward Eichhorn",
+        "Metod Jazbec",
+        "Eric Nalisnick",
+        "Michael Muthukrishna"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37726",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.36254": {
+      "title": "Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching",
+      "authors": [
+        "Yuzhou Wang",
+        "Junda Cheng",
+        "Teng Chen",
+        "Yuechuan Pu",
+        "Hanrui Cheng",
+        "Qiqian Xu",
+        "Wenjing Liao",
+        "Yuecheng Liu",
+        "Xin Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36254",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.36281": {
+      "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation",
+      "authors": [
+        "Haoming Li",
+        "Yezhou Yang",
+        "Taha Shaheen",
+        "Xuechao Zhang",
+        "Tingyu Zhang",
+        "Heni Ben Amor",
+        "Yu Zhang",
+        "Xu Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36281",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.36624": {
+      "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+      "authors": [
+        "Sungjun Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36624",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.36711": {
+      "title": "DPG-MVS: Decoupled Plane-Graph Propagation for Aerial Multi-View Stereo",
+      "authors": [
+        "Zhihua Hu",
+        "Min Yao",
+        "Kao Zhang",
+        "Ming Li",
+        "Quan Wu",
+        "Xin Ding",
+        "Zhenglong Ding",
+        "Feng Jiang",
+        "Yuxuan Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36711",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.36778": {
+      "title": "Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map",
+      "authors": [
+        "Mihai Pîrvu",
+        "Sebastian Mocanu",
+        "Marius Leordeanu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36778",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.36846": {
+      "title": "R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization",
+      "authors": [
+        "Yibin Ye",
+        "Xichao Teng",
+        "Shuo Chen",
+        "Xiaokai Song",
+        "Qifeng Yu",
+        "Zhang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36846",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.36947": {
+      "title": "What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling",
+      "authors": [
+        "Panwang Xia",
+        "Qiong Wu",
+        "Pufeng Huang",
+        "Changjun Zhu",
+        "Yi Liu",
+        "Mingtao Xiong",
+        "Zhi Zheng",
+        "Yongjun Zhang",
+        "Yi Wan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36947",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.36185": {
+      "title": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
+      "authors": [
+        "Maoliang Li",
+        "Zimo Guo",
+        "Jiayu Chen",
+        "Hailong Zou",
+        "Zihao Zheng",
+        "Chenren Xu",
+        "Xiang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36185",
+      "categories": [
+        "cs.AR",
+        "cs.DB",
+        "cs.DC"
+      ]
+    },
+    "2612.35846": {
+      "title": "H-OPT: Drafting Beyond Verification for Expert Caching in MoE Inference",
+      "authors": [
+        "Omar",
+        "Yunzhao",
+        "Z. Jonny",
+        "Y. Charlie"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35846",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.37646": {
+      "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
+      "authors": [
+        "Seth Ockerman",
+        "Nathan LeRoy",
+        "Athos Georgiou",
+        "Marco Vasquez",
+        "Seth Wolfgang",
+        "Kyle Chard",
+        "Matthieu Dorier",
+        "Ian Foster",
+        "Amal Gueroudji",
+        "Robert Latham",
+        "Tanwi Mallick",
+        "Alexis Musaelyan",
+        "Brian O'Grady",
+        "Song Young Oh",
+        "Robert Ross",
+        "Robert Underwood",
+        "Shivaram Venkataraman"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37646",
+      "categories": [
+        "cs.IR",
+        "cs.DC"
+      ]
+    },
+    "2612.35915": {
+      "title": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+      "authors": [
+        "Suchitra Roy",
+        "Suprio Ray"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35915",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2612.37231": {
+      "title": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
+      "authors": [
+        "Sangqi Zhang",
+        "Liwei Wang",
+        "Shuhao Zhang",
+        "Yujie Shu",
+        "Qing Xie",
+        "Zhiyong Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37231",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.36576": {
+      "title": "CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
+      "authors": [
+        "Tianjiao Liang",
+        "Yu Huang",
+        "Kexin Zhang",
+        "Chenghao Sun",
+        "Ziyang Dong",
+        "Xiaodong Zhang",
+        "Wenhao Cui",
+        "Honggang Qi",
+        "Ji Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36576",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.37123": {
+      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+      "authors": [
+        "Tongyu Wei",
+        "Siyuan Zhang",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37123",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.37522": {
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "authors": [
+        "Douyu Wu",
+        "Yinghua Hong",
+        "Gengxiong Zhuang",
+        "Zhixu Yue",
+        "Zhiyuan Zhu",
+        "Hong-Wei Ding",
+        "Ji Wu",
+        "Xirui Li",
+        "Shu Han",
+        "Fengyuan Yang",
+        "Jinli Liao",
+        "Luying Huang",
+        "Qingqiu Huang",
+        "Tong Wu",
+        "Gui-Song Xia",
+        "Xiaoqing Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37522",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.37531": {
+      "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
+      "authors": [
+        "Wenjiang Xu",
+        "Yanan Hao",
+        "Pengfei Yi",
+        "Yingjie Ma",
+        "Wanting Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37531",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.37691": {
+      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+      "authors": [
+        "Hojune Kim",
+        "Vishal Subbiah",
+        "Kota Kondo",
+        "Evonne Johnson",
+        "Timothy Chen",
+        "Mac Schwager"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37691",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.37647": {
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "authors": [
+        "Dimitri Staufer",
+        "Meira Gilbert",
+        "Mareike Lisker",
+        "Hadi Asghari",
+        "Bettina Berendt",
+        "Kirsten Morehouse"
+      ],
+      "abs": "https://arxiv.org/abs/2612.37647",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR",
+        "cs.HC"
+      ]
+    },
+    "2612.34920": {
+      "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+      "authors": [
+        "Chong Chen",
+        "Shuohan Wu",
+        "Yuhan Jin",
+        "Yi Sun",
+        "Xiaohu Yang",
+        "Jiachi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.34920",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.35810": {
+      "title": "On the Relationship Between Behavioural Instruction Artifacts and Requirements in LLM-Based Systems",
+      "authors": [
+        "Hugo Villamizar",
+        "Jannik Fischbach",
+        "Andreas Vogelsang",
+        "Daniel Mendez"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35810",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.35818": {
+      "title": "DEFT: a Metamodel for Agentic Skills",
+      "authors": [
+        "Quim Motger",
+        "Marc Oriol",
+        "Xavier Franch"
+      ],
+      "abs": "https://arxiv.org/abs/2612.35818",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.36371": {
+      "title": "From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks",
+      "authors": [
+        "Yibo Zhai",
+        "Shenao Wang",
+        "Junjun Si",
+        "Yanjie Zhao",
+        "Weiguo Lin",
+        "Haoyu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36371",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.36715": {
+      "title": "Detecting Secret Agents",
+      "authors": [
+        "Romain Robbes",
+        "Théo Matricon",
+        "Thomas Degueule",
+        "Andre Hora",
+        "Stefano Zacchiroli",
+        "François Charoy"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36715",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.36574": {
+      "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+      "authors": [
+        "Yixin Qin",
+        "Shi-Zhe Chen",
+        "Zhiqi Yu",
+        "Siyuan Cheng",
+        "Jinwen Luo",
+        "Zheng Wei"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36574",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2612.32099": {
+      "title": "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback",
+      "authors": [
+        "Matteo Stromieri",
+        "Emanuele Natale",
+        "Amos Korman"
+      ],
+      "abs": "https://arxiv.org/abs/2612.32099",
+      "categories": [
+        "cs.MA",
+        "physics.soc-ph"
+      ]
+    },
+    "2612.36989": {
+      "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+      "authors": [
+        "Xiao Zhan",
+        "Yifan Xu",
+        "Shijing He",
+        "Rongjun Ma",
+        "Jose Luis Martin-Navarro",
+        "Jose Such"
+      ],
+      "abs": "https://arxiv.org/abs/2612.36989",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.29770": {
+      "title": "The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+      "authors": [
+        "Alexander Litchev",
+        "Michael Okeke",
+        "Maksymilian Sieklinski",
+        "Nick Firoozye",
+        "Philip Treleaven"
+      ],
+      "abs": "https://arxiv.org/abs/2612.29770",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "cs.LO"
+      ]
+    }
+  }
+}

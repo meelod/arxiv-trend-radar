@@ -1,0 +1,853 @@
+{
+  "date": "2026-10-22",
+  "paper_count": 632,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "632 new papers, with concentrated work on Unitree G1 and control objectives",
+  "executive_overview": "632 papers were announced across 45 primary categories, led by cs.LG (138), cs.CV (120) and cs.CL (91). The other concentrated groups today are diffusion language models and question answering and reinforcement learning and policy optimization. The closest match to the listed interests is “Quant-Arena: Benchmarking LLM Agents for Quantitative Trading Research”. 12 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Unitree G1 and control objectives",
+      "summary": "33 papers. Distinctive terms: Unitree G1, control objectives, motion, controller, humanoid. Closest to the center of the group: Preserving Operator Intent Under Actuation Constraints: Teleoperation of Manipulators… (2610.29565): “We propose an actuator-constraint-aware leader-follower teleoperation method that jointly models leader gravity compensation, leader-follower joint mapping, and follower differential-wrist control.” HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Compact Reference Tracking (2610.29903): “In this work, we present HuMiT, a whole-body teleoperation system built on a unified tracking policy that requires only a compact reference target, consisting of root height, root velocity, and the SE(3) poses of four sparse keypoints at the current frame…”",
+      "paper_ids": [
+        "2610.29565",
+        "2610.29903",
+        "2610.28948",
+        "2610.29964",
+        "2610.28712",
+        "2610.30044"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Diffusion language models and question answering",
+      "summary": "48 papers. Distinctive terms: diffusion language models, question answering, multilingual, speech recognition, linear decodability. Closest to the center of the group: Same Answer, Different Reasons: Trace-Level Divergence in Multilingual Large Language… (2610.29092): “We introduce a trace-level divergence framework that compares visible reasoning traces as structured sequences, decomposing agreement into structural similarity, order consistency, and holistic similarity, with pair-specific calibration to enable comparison…” Melange: A Synthetic Visual Bias Benchmark for Multi-modal Large Language Models (2610.29537): “To overcome these limitations, we introduce Melange, a wide-ranging synthetic visual benchmark covering seven categories for assessing social biases in MLLMs.”",
+      "paper_ids": [
+        "2610.29092",
+        "2610.29537",
+        "2610.25463",
+        "2610.29162",
+        "2610.29843",
+        "2610.29249"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Reinforcement learning and policy optimization",
+      "summary": "37 papers. Distinctive terms: reinforcement learning, policy optimization, RL, Markov Decision, rewards. Closest to the center of the group: A Model-Free Continuous-Time RL Algorithm from Discrete-Time Off-Policy Data with… (2610.28915): “In this paper, we study continuous-time reinforcement learning, where the state follows an unknown stochastic differential equation but only a fixed off-policy batch of discrete-time transitions is available.” Asymmetric On-Policy Distillation Learns In-Context Exploration (2610.30105): “In this work, we propose ASTEROID, a simple and effective student--teacher supervised learning framework that can learn test-time exploration.”",
+      "paper_ids": [
+        "2610.28915",
+        "2610.30105",
+        "2610.28785",
+        "2610.29965",
+        "2610.28699",
+        "2610.29427"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Prompt injection and coding agents",
+      "summary": "43 papers. Distinctive terms: prompt injection, coding agents, attack, threat model, policy documents. Closest to the center of the group: Who Verifies the Builder? Toward Independent Assurance for Agent-Produced Software (2610.28667): “This paper argues that agent-produced software requires an assurance plane that is structurally independent of the build plane.” How Much Does the Harness Matter, and for Whom? A Multi-Model Study of Context in… (2610.28802): “We study 24 model-runner configurations using an open-source harness on a production codebase whose vulnerabilities were non-public at scan time.”",
+      "paper_ids": [
+        "2610.28667",
+        "2610.28802",
+        "2610.29143",
+        "2610.29869",
+        "2610.29609",
+        "2610.29379"
+      ],
+      "size": 43
+    },
+    {
+      "name": "Video generation and geometric consistency",
+      "summary": "37 papers. Distinctive terms: video generation, geometric consistency, scenes, reconstruction, vector quantization. Closest to the center of the group: DriftNeRF: Cross-Ray Density Drifting for Sparse-View Neural Radiance Fields (2610.29106): “We attribute a specific, measurable defect to the objective itself: the rendering loss is a sum over independent rays and contains no term comparing densities that different rays assign to the same region of space, so nearby 3D points can settle on…” NeuralSRender: G-Buffer Guided Video Diffusion for Sim-to-Real Rendering (2610.29200): “To address this limitation, we propose NeuralSRender, a sim-to-real video translation framework that enhances the photorealism of synthetic videos while maintaining geometric consistency with the source scenes.”",
+      "paper_ids": [
+        "2610.29106",
+        "2610.29200",
+        "2610.28351",
+        "2610.29581",
+        "2610.30023",
+        "2610.29454"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.30113",
+      "title": "Quant-Arena: Benchmarking LLM Agents for Quantitative Trading Research",
+      "plain_english": "We introduce Quant-Arena, a benchmark and public leaderboard for end-to-end quantitative research on real A-share market data.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 632 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.28753",
+      "title": "Understanding the Inner Workings of a State-Space Foundation Model for Limit Order Books",
+      "plain_english": "This study therefore asks what these models actually learn about market microstructure. We find that, similarly to games where sequence models build an internal representation of the board, an 8.2M-parameter Mamba-3 state-space model trained autoregressively on the tokenized message stream of eight large-cap US equities learns an internal representation of the market and its dynamics.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 632 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.28830",
+      "title": "Artificial Intelligence and Job Design: A Dynamic Framework",
+      "plain_english": "In the advanced phase of AI integration, we introduce the alternative paths and varied trajectories through which AI, organizational structures, and individual work experiences evolve.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 632 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.29820",
+      "title": "UlaCache: Unified Logical Addressing for Sparse LLM Serving",
+      "plain_english": "We present UlaCache, a KV cache management system that provides unified logical addressing across GPU and CPU memory. For HY4 Preview on eight B300 GPUs, the corresponding throughput ratios are 1.27× and 1.93×.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 632 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.28671",
+      "title": "Accelerating CPU Speculative Decoding via Unified Graph Execution and Transactional KV Isolation",
+      "plain_english": "We introduce SubTernary, an execution framework that eliminates these costs through Unified Graph Caching and Transactional KV-Cache Isolation. SubTernary achieves a 1.35× speedup over llama.cpp speculative decoding and 3.99× over autoregressive decoding, maintaining O(1) rollback latency.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 632 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.29873",
+      "title": "HAWK: Heterogeneity-Aware KV Cache Transfer for Efficient GPU-NPU Phase-Disaggregated LLM Inference",
+      "plain_english": "Motivated by this observation, we explore a heterogeneous architecture that integrates GPUs and NPUs, mapping prefill to GPUs and decode to NPUs to achieve high performance and efficiency. We implement and evaluate HAWK on a system built with commercially available GPUs and NPUs, demonstrating performance within 7.88% of a GPU-only system under the same SLO constraints while achieving up to 1.26× higher power efficiency and 1.72× higher cost efficiency.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #3 of 632 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.29669",
+      "title": "Conflicted Records: Typed Adversarial Contracts for Auditable LLM Output Quality Enforcement",
+      "plain_english": "We present BiasGuard-D: two adversarial roles drawn from distinct model families exchange typed claim documents, a three-model quorum adjudicates by majority vote, and a combined referential-plus-semantic invariant validates the verdict.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 632 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.26867",
+      "title": "WaveCommitments: Private and Verifiable Speech-Agent Marketplaces",
+      "plain_english": "Thus, we introduce WaveCommitments, an end-to-end design that couples multivariate polynomial commitments with confidential asset valuation via Data Shapley inside a trusted execution environment. Our extensive experiments across three standard datasets and various tasks with state-of-the-art encoders, including Whisper, reveal that we speed up the strongest baselines by up to 18.1x while reducing their proof sizes by up to 43.2x.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #3 of 632 papers that day for Markets.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.25169",
+      "one_liner": "This study asks under what conditions proactive referral can be justified and to what extent companies' public policies disclose those conditions."
+    },
+    {
+      "arxiv_id": "2610.29544",
+      "one_liner": "This paper proposes RISK-KV, a quality-aware method for selective historical KV reconstruction in pretrained models."
+    },
+    {
+      "arxiv_id": "2610.29045",
+      "one_liner": "We introduce HumanCentric-Scenes-AI, a human-curated dataset of 296 AI-generated stimuli that depict people across four contexts in which people encounter AI-generated media."
+    },
+    {
+      "arxiv_id": "2610.28799",
+      "one_liner": "We investigate whether LLMs form internal representations corresponding to all 26 CATO factors."
+    },
+    {
+      "arxiv_id": "2610.28925",
+      "one_liner": "We use these measures to compare reward-level, advantage-level, loss-level, and PCGrad-based aggregation across two humanoid-control frameworks."
+    },
+    {
+      "arxiv_id": "2610.29689",
+      "one_liner": "We implement WaRP inside Lance's I/O scheduler and evaluate it on AWS S3."
+    },
+    {
+      "arxiv_id": "2610.29701",
+      "one_liner": "This paper examines the gap between policy evaluation and execution admission."
+    },
+    {
+      "arxiv_id": "2610.28639",
+      "one_liner": "We compare three interfaces: a classic, attribute-based filter interface (Filter), a GenAI chat interface (Chat), and a combined interface offering both (Hybrid)."
+    }
+  ],
+  "paper_index": {
+    "2610.28639": {
+      "title": "Can AI Chat Replace Traditional Search? Evidence from a RAG-based Live Events Experiment",
+      "authors": [
+        "Rakesh Allu",
+        "Evgeny Kagan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28639",
+      "categories": [
+        "cs.IR",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    "2610.28699": {
+      "title": "Reinforcement learning for hardware acceleration and system-level optimization on FPGA and integrated-circuit platforms: A survey",
+      "authors": [
+        "Hamza Kheddar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28699",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.AR",
+        "cs.PF",
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2610.28753": {
+      "title": "Understanding the Inner Workings of a State-Space Foundation Model for Limit Order Books",
+      "authors": [
+        "Valentin Mohl",
+        "Alexandre Bismuth",
+        "Aramis Marti-Shahandeh",
+        "George Nigmatulin",
+        "Kang Li",
+        "Stefan Zohren",
+        "Jakob Foerster",
+        "Mihai Cucuringu",
+        "Anisoara Calinescu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28753",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG"
+      ]
+    },
+    "2610.28785": {
+      "title": "Measure First, Then Allocate: Calibrated Rollout Budgets for MCP Agents in Reinforcement Learning",
+      "authors": [
+        "Hieu Tran",
+        "Zonghai Yao",
+        "Sunjae Kwon",
+        "Hong Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28785",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2610.28915": {
+      "title": "A Model-Free Continuous-Time RL Algorithm from Discrete-Time Off-Policy Data with End-to-End Guarantees",
+      "authors": [
+        "Chaorui Yao",
+        "Yuming Paul Zhang",
+        "Lin Yang",
+        "Yuhua Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28915",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2610.28925": {
+      "title": "One Policy, Many Styles: Where to Aggregate Preferences for Steerable Humanoid Control?",
+      "authors": [
+        "Ziqian Huang",
+        "Yuzhuo Chen",
+        "Shimin Zhang",
+        "Junyang He",
+        "Xinyue Annie Yang",
+        "Animesh Garg"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28925",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2610.29106": {
+      "title": "DriftNeRF: Cross-Ray Density Drifting for Sparse-View Neural Radiance Fields",
+      "authors": [
+        "Juntang Wang",
+        "Yihan Wang",
+        "Sheng'en Li",
+        "Hao Wu",
+        "Dongmian Zou",
+        "Shixin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29106",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.29427": {
+      "title": "One Act, Many Masks: Effect-Marginal Policy Optimization for Long-Horizon Agents",
+      "authors": [
+        "Shaojin Ma",
+        "Ruitao Wang",
+        "Pengyi Li",
+        "Jie Yang",
+        "Liangyu Chen",
+        "Gangyi Zhao",
+        "Hongyao Tang",
+        "Yan Zheng",
+        "Jianye Hao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29427",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2610.29581": {
+      "title": "Unlocking Spatial Grounding in Flow-Matching Models via SNR Tuning",
+      "authors": [
+        "Martin Thißen",
+        "Elke Hergenröther"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29581",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.29965": {
+      "title": "CORD: Conflict-Aware Optimization for Joint RL and Distillation in Agents",
+      "authors": [
+        "Wenhao Yu",
+        "Zhengcheng Wang",
+        "Jiahong Liu",
+        "Zexuan Qiu",
+        "Minda Hu",
+        "Shaohang Wei",
+        "Jiafei Lyu",
+        "Junyan Lyu",
+        "Haobo Fu",
+        "Irwin King"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29965",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2610.25463": {
+      "title": "DiaLong: Benchmarking Reminiscence in Long-Context Dialogues",
+      "authors": [
+        "Owen Bianchi",
+        "Samer Aslan",
+        "Ryunosuke Saito"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25463",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.26867": {
+      "title": "WaveCommitments: Private and Verifiable Speech-Agent Marketplaces",
+      "authors": [
+        "Oguzhan Baser",
+        "Kaan Kale",
+        "Sriram Vishwanath",
+        "Sandeep Chinchali"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26867",
+      "categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.MA",
+        "cs.SD"
+      ]
+    },
+    "2610.28799": {
+      "title": "Where Do Legal Factors Live in LLMs?",
+      "authors": [
+        "Li Zhang",
+        "Kevin Ashley"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28799",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.29092": {
+      "title": "Same Answer, Different Reasons: Trace-Level Divergence in Multilingual Large Language Models",
+      "authors": [
+        "Rui Sun",
+        "Peizhao Mei",
+        "Xiewei Cheng",
+        "Kaizhuo Chen",
+        "Taoran Li",
+        "Zhiyuan Yu",
+        "Varun Chandrasekaran"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29092",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.29143": {
+      "title": "VeeReview: Measuring Build-Verify Pairs in Agent-Authored Pull Requests from a V-Model Perspective",
+      "authors": [
+        "Gabriel Dautovi",
+        "Jie JW Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29143",
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ]
+    },
+    "2610.29162": {
+      "title": "Why is AI-generated language so hard to understand?",
+      "authors": [
+        "Thomas Hikaru Clark",
+        "Matias B. Martin",
+        "Kyle Mahowald"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29162",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.29249": {
+      "title": "MOSAIC: An Omni-Modal Benchmark for Long-Term Memory and Cross-Modal Reasoning in Conversational Agents",
+      "authors": [
+        "Hong Ting Tsang",
+        "Boyi Zhang",
+        "Haoyu Huang",
+        "Jiaxin Bai",
+        "Yufei Li",
+        "Yisen Gao",
+        "Zhongwei Xie",
+        "Hongyu Luo",
+        "Jeff Z. Pan",
+        "Yangqiu Song"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29249",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.29669": {
+      "title": "Conflicted Records: Typed Adversarial Contracts for Auditable LLM Output Quality Enforcement",
+      "authors": [
+        "Kardelen Subasi",
+        "Jarosław A. Chudziak"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29669",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2610.29843": {
+      "title": "Every Part Has Its Role: Part-of-Speech Effects in LLM Post-Training",
+      "authors": [
+        "Laya Iyer",
+        "Chen Shani"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29843",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.30113": {
+      "title": "Quant-Arena: Benchmarking LLM Agents for Quantitative Trading Research",
+      "authors": [
+        "Houde Qian",
+        "Zheng Jiang",
+        "Wenyi Li",
+        "Chenxi Xu",
+        "Xinjie Lin",
+        "Yuzhao Peng",
+        "Ruoyu Han",
+        "Youjie Zheng",
+        "Kaisen Yang",
+        "Qinhuai Na",
+        "You Fu",
+        "Calvin Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.30113",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CE"
+      ]
+    },
+    "2610.28351": {
+      "title": "RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction",
+      "authors": [
+        "Yuanxiang Ni",
+        "Xianliang Huang",
+        "Ruihan Hou",
+        "Feng Xie",
+        "Hao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28351",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.29045": {
+      "title": "HumanCentric-Scenes-AI: A Human-Curated Multimodal Dataset of AI-Generated Human-Centric Scenes Across Surveillance, Occupational Portraits, AI-Edited Images, and Short-Form Video",
+      "authors": [
+        "Nima Kamali",
+        "Sana Nasiri",
+        "Negar Kamali"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29045",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2610.29200": {
+      "title": "NeuralSRender: G-Buffer Guided Video Diffusion for Sim-to-Real Rendering",
+      "authors": [
+        "Yipeng Lu",
+        "Youqi Liao",
+        "Zhenyu Wang",
+        "Yuning Peng",
+        "Zhen Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29200",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.29454": {
+      "title": "BlazeVGGT: 13x Faster VGGT at 2,000 Frames via Camera Token without Training",
+      "authors": [
+        "Shujun Yao",
+        "Junhui Lin",
+        "Congying Han",
+        "Tiande Guo",
+        "Ziwen Liu",
+        "Bonan Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29454",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.29537": {
+      "title": "Melange: A Synthetic Visual Bias Benchmark for Multi-modal Large Language Models",
+      "authors": [
+        "Razieh Rezaei",
+        "Ehsaneddin Asgary",
+        "Masoud Jalili Sabet"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29537",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.30023": {
+      "title": "RealMe: Immersive Volumetric Video from Minimal Captures",
+      "authors": [
+        "Chenxu Zhou",
+        "Zhiyuan Yu",
+        "Yudong Jin",
+        "Yinji Shentu",
+        "Yu Zhang",
+        "Jiaming Sun",
+        "Xiaowei Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.30023",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.28671": {
+      "title": "Accelerating CPU Speculative Decoding via Unified Graph Execution and Transactional KV Isolation",
+      "authors": [
+        "Zhangdie Yuan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28671",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2610.29544": {
+      "title": "RISK-KV: Quality-Aware Selective KV Cache Reconstruction for Distributed LLM Inference",
+      "authors": [
+        "Wang Yuekai"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29544",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.29689": {
+      "title": "WaRP: Workload-Aware Request Planning for Vector Retrieval on Object Storage",
+      "authors": [
+        "Ruipeng Wan",
+        "Xinyu Zeng",
+        "Yiming Qiao",
+        "Huanchen Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29689",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2610.28712": {
+      "title": "Warping the Workspace: Expanding Visual Access with Adjustable Reach Mapping for Humanoid Teleoperation",
+      "authors": [
+        "Keigo Minamida",
+        "Koya Dendo",
+        "Yuto Nakamura",
+        "Jun Rekimoto"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28712",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ]
+    },
+    "2610.28948": {
+      "title": "COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation",
+      "authors": [
+        "Jiahui Yang",
+        "Jason Jingzhou Liu",
+        "Ray Muxin Liu",
+        "Andrew E. Wang",
+        "Kenneth Shaw",
+        "Deepak Pathak",
+        "Ruslan Salakhutdinov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28948",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.29565": {
+      "title": "Preserving Operator Intent Under Actuation Constraints: Teleoperation of Manipulators with Coupled Transmissions",
+      "authors": [
+        "Xuhan Miao",
+        "Zijin Han",
+        "Yutong Shen",
+        "Haidong Huang",
+        "Shanliushui Gao",
+        "Lei Zhang",
+        "Xiaocong Li",
+        "Chenguang Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29565",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.29964": {
+      "title": "Object- and Task-Aware Active Perception for Safe Navigation of Mobile Manipulators in Semi-Static Environments",
+      "authors": [
+        "Jingxing Qian",
+        "Xintong Du",
+        "Jun Yang",
+        "Siqi Zhou",
+        "Steven L. Waslander",
+        "Angela P. Schoellig"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29964",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.30044": {
+      "title": "SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation",
+      "authors": [
+        "Zhaohui Yang",
+        "Quanbao Lin",
+        "Chengqi Shi",
+        "Zhenglang Weng",
+        "Jicheng Lin",
+        "Boyu Chen",
+        "Tengjie Zhu",
+        "Guanzhu Ren",
+        "Jiahao Xu",
+        "Yang Feng",
+        "Xiaokang Yang",
+        "Yao Mu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.30044",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.28802": {
+      "title": "How Much Does the Harness Matter, and for Whom? A Multi-Model Study of Context in LLM-Driven Vulnerability Discovery",
+      "authors": [
+        "Ganni Galea Curmi",
+        "Ben Wilde"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28802",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2610.29379": {
+      "title": "Where AI Vulnerability Discovery Harnesses Go Quiet: Structural False Negatives and Hidden Vulnerabilities",
+      "authors": [
+        "Gadi Evron"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29379",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.29701": {
+      "title": "Beyond Policy Engines: Binding-Complete Execution Admission",
+      "authors": [
+        "Lin Wang",
+        "Mengting Wu",
+        "Yong Zhang",
+        "Jiang Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29701",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.29869": {
+      "title": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
+      "authors": [
+        "Arshan Dabirsiaghi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29869",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.28667": {
+      "title": "Who Verifies the Builder? Toward Independent Assurance for Agent-Produced Software",
+      "authors": [
+        "Sion Israel Sion",
+        "Alain April"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28667",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.29609": {
+      "title": "Who Verifies the Agent's Success Claim? Self-Report Leakage in GUI-Agent Completion Judging",
+      "authors": [
+        "Yunfeng Zhu",
+        "Shengcheng Yu",
+        "Zihan Li",
+        "Zhenyu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29609",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.25169": {
+      "title": "When Is Disclosing Private Conversations with AI to the State Justified? Proactive Referral Policies of Major U.S. AI Companies through the Lens of Contextual Integrity",
+      "authors": [
+        "Minjong Cheon",
+        "Hanseon Joo",
+        "Ook Lee",
+        "Jongchang Ahn"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25169",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.28830": {
+      "title": "Artificial Intelligence and Job Design: A Dynamic Framework",
+      "authors": [
+        "Amin Shirangi",
+        "Todd L. Pittinsky"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28830",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2610.29820": {
+      "title": "UlaCache: Unified Logical Addressing for Sparse LLM Serving",
+      "authors": [
+        "Isaac Zhu",
+        "Alan Cao",
+        "Hugh Yin",
+        "Rocky Wang",
+        "Orion Wang",
+        "Hscos Zhang",
+        "Jack Li",
+        "Jason Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29820",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.30105": {
+      "title": "Asymmetric On-Policy Distillation Learns In-Context Exploration",
+      "authors": [
+        "Sriyash Poddar",
+        "Yanda Bao",
+        "Jacob Krantz",
+        "Matthew Chang",
+        "Xavier Puig",
+        "Roozbeh Mottaghi",
+        "Natasha Jaques",
+        "Abhishek Gupta"
+      ],
+      "abs": "https://arxiv.org/abs/2610.30105",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.29873": {
+      "title": "HAWK: Heterogeneity-Aware KV Cache Transfer for Efficient GPU-NPU Phase-Disaggregated LLM Inference",
+      "authors": [
+        "Junhyeok Park",
+        "Jungeun Yoon",
+        "Kyungmin Kim",
+        "Hunsoon Lee",
+        "Shinyoung Ahn",
+        "Kangho Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29873",
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ]
+    },
+    "2610.29903": {
+      "title": "HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Compact Reference Tracking",
+      "authors": [
+        "Liu Cao",
+        "Botian Xu",
+        "Ruoqu Chen",
+        "Jiajun Liu",
+        "Mingzhi Pei",
+        "Zihao Wang",
+        "Zhongyu Li",
+        "Mengdi Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.29903",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

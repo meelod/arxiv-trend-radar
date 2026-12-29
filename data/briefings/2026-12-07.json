@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-07",
+  "paper_count": 646,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "646 new papers, with concentrated work on reinforcement learning and residual policy",
+  "executive_overview": "646 papers were announced across 46 primary categories, led by cs.CV (190), cs.LG (126) and cs.RO (67). The other concentrated groups today are LLM agents and calls and social media and did. The closest match to the listed interests is “EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG”. 15 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Reinforcement learning and residual policy",
+      "summary": "45 papers. Distinctive terms: reinforcement learning, residual policy, success, closed-loop, vision-language-action. Closest to the center of the group: SpecMotion: Toward Open-Ended Robot Motion Control (2612.06860): “We propose SpecMotion, an open-ended motion control framework built around parameterized motion specifications (PMS), extending foundation-model generalization to motion control.” AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments (2612.06980): “We present AutoStageRL, which turns one human video and a robot description into a trained policy for any type of embodiment.”",
+      "paper_ids": [
+        "2612.06860",
+        "2612.06980",
+        "2612.06958",
+        "2612.06775",
+        "2612.06597",
+        "2612.07790"
+      ],
+      "size": 45
+    },
+    {
+      "name": "LLM agents and calls",
+      "summary": "44 papers. Distinctive terms: LLM agents, calls, decision, execution, failures. Closest to the center of the group: Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution? (2612.07398): “Building on this observation, we propose SkillRSI, which compiles an agent's skill-guided trajectories into one prefab per task type, pairing a slotted, task-level procedure with rules verified against the trajectories.” Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence… (2612.06489): “We study how directed trust boundaries evolve when reliance can change both the evidence an observer receives and the capability being assessed.”",
+      "paper_ids": [
+        "2612.07398",
+        "2612.06489",
+        "2612.06385",
+        "2612.06455",
+        "2612.06884",
+        "2612.07455"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Social media and did",
+      "summary": "36 papers. Distinctive terms: social media, did, tests, evidence, answers. Closest to the center of the group: LLMs for Reliable and Robust Emotion Annotations in Financial Corpora (2612.07863): “Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance…” Capable but Unreliable: Automated Scientific Peer Review with Consumer-Size LLMs (2612.07120): “Thus, we present the \"Review Rewrite Loop\" (R2L), a pipeline to iteratively refine scientific texts, simulating the peer review, without any human input.”",
+      "paper_ids": [
+        "2612.07863",
+        "2612.07120",
+        "2612.07862",
+        "2612.06496",
+        "2612.07527",
+        "2612.06930"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Remote sensing and pose estimation",
+      "summary": "39 papers. Distinctive terms: remote sensing, pose estimation, LiDAR, RGB, map. Closest to the center of the group: PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera… (2612.06674): “We propose PhyMulti3D, a training-free, physics-guided framework that reconstructs depth from a single image and sparse radar or LiDAR measurements through explicit geometric modeling rather than a trained network.” LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision (2612.07129): “This paper presents LiV3R, a unified feed-forward registration model that supports both RGB camera and LiDAR inputs.”",
+      "paper_ids": [
+        "2612.06674",
+        "2612.07129",
+        "2612.06585",
+        "2612.07716",
+        "2612.06662",
+        "2612.07930"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Vision-language models and visual representations",
+      "summary": "31 papers. Distinctive terms: vision-language models, visual representations, multimodal, MLLMs, answer. Closest to the center of the group: Keeping the Image in Focus: Mitigating Visual Forgetting in LVLMs with Floating Visual… (2612.06761): “We examine how the positions assigned to visual tokens affect grounding during generation.” Learning to See Through Language: An Exploration of Language Modeling's Effect on Visual… (2612.06676): “We present the first systematic analysis of visual representations in MLLMs by probing popular model families across a broad suite of dense visual tasks and comparing each MLLM to its exact pre-MLLM vision encoder.”",
+      "paper_ids": [
+        "2612.06761",
+        "2612.06676",
+        "2612.07173",
+        "2612.06803",
+        "2612.06931",
+        "2612.07587"
+      ],
+      "size": 31
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.07423",
+      "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+      "plain_english": "We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 646 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.06582",
+      "title": "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+      "plain_english": "This study investigates the impact of AI literacy on the effectiveness of XAI in Human Resource Management (HRM) decision making. Mediation analysis reveals that AI literacy reliably enhances subjective perception, which in turn mediates 40-70% of the gains in objective understanding; direct effects are inconsistent.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 646 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.07865",
+      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+      "plain_english": "We introduce Adverse Decision Interpretability, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not meet the same requirement. Across six real-world credit-scoring datasets, our approach recovers on average 53.6% of the predictive performance gap between logistic regression and a leading tabular foundation model, with minimal black-box reliance.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 646 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.07519",
+      "title": "EuSpRIG at 25: From Cell Errors to Sociotechnical Risk in the Age of AI",
+      "plain_english": "This paper offers a reflective historical synthesis from the perspective of a twenty-five-year participant, arguing that EuSpRIG's enduring contribution lies not merely in identifying spreadsheet errors but in progressively deepening the conceptual framework through which spreadsheet systems are understood and controlled.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 646 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.06879",
+      "title": "DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions",
+      "plain_english": "We propose DecisionDiff, a conference-specific change-control protocol for recording which policy governed an AI-influenced review, meta-review, or program-chair action.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 646 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.07150",
+      "title": "ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks",
+      "plain_english": "To address this issue, we propose **ChunkingVDR**, a chunk-level multi-vector VDR framework. ChunkingVDR-8B achieves 96% of the retrieval performance of the best token-level multi-vector model while using only 1.99% of its storage and 12.05% of its latency, achieving a better balance between performance and efficiency.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 646 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.07902",
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "plain_english": "We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token serving. A more detailed comparison on the chat workload shows that CENTS achieves 1.70× and 2.04× higher throughput than optimized software-managed DRAM-SSD and SSD-backed caching, respectively.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 646 papers that day for AI inference.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2612.06699",
+      "title": "Vector Joins in a GPU SQL Engine",
+      "plain_english": "We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine. On complex SQL queries with integrated vector joins, Sirius is 48-2,600x faster than DuckDB and 4.2-87x faster than MaxVec.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #3 of 646 papers that day for Retrieval.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.07762",
+      "one_liner": "To address this problem, we propose Vision-Language Identity Reranking (VLIR), which jointly learns cross-modal matching and intra-modal identity association within a single VLM."
+    },
+    {
+      "arxiv_id": "2612.07134",
+      "one_liner": "In this work, we introduce CompactSkills, which combines skill compression with activation steering through a shared Skill Compressor and Skill Infusers."
+    },
+    {
+      "arxiv_id": "2612.07527",
+      "one_liner": "Overall, we show that online political discussions can be simulated convincingly enough to pass as human."
+    },
+    {
+      "arxiv_id": "2612.07780",
+      "one_liner": "We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users."
+    },
+    {
+      "arxiv_id": "2612.06923",
+      "one_liner": "To address these limitations, we present CURRY: a vision-Conditioned residUal leaRning fRamework for agile whole-bodY loco-manipulation."
+    },
+    {
+      "arxiv_id": "2612.07381",
+      "one_liner": "We study the problem of answering such queries with constant delay after linear-time preprocessing."
+    },
+    {
+      "arxiv_id": "2612.06884",
+      "one_liner": "This work studies 1,817 organizations of 14 LLM agents (GPT-6 Luna and DeepSeek V4.1) performing threshold-provision, congestion, and renewable-commons tasks."
+    },
+    {
+      "arxiv_id": "2612.06326",
+      "one_liner": "We present an open, reproducible study."
+    }
+  ],
+  "paper_index": {
+    "2612.06326": {
+      "title": "A Reproducible, Cross-Platform Study of Order-Book Data Structures in a Low-Latency Matching Engine",
+      "authors": [
+        "Yashwanth Devavarapu",
+        "Rakshitha Ireddi",
+        "Ashritha Gonuguntla"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06326",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.06385": {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "authors": [
+        "Muralidhar Kurni",
+        "Ramesh Krishnamaneni"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06385",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.07455": {
+      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "authors": [
+        "Guangyuan Wang",
+        "Wei Deng",
+        "Langlin Wan",
+        "Yinling Zhang",
+        "Shilong Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07455",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.07587": {
+      "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+      "authors": [
+        "Yiting Liu",
+        "Zhi-Hong Deng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07587",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.07865": {
+      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+      "authors": [
+        "Albert Dorador",
+        "Christophe Pérignon",
+        "Flore Sentenac"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07865",
+      "categories": [
+        "cs.LG",
+        "cs.CY"
+      ]
+    },
+    "2612.06496": {
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "authors": [
+        "Guillermo Bosch"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06496",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2612.06930": {
+      "title": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "authors": [
+        "Jing Lyu",
+        "Xiqin Liu",
+        "and Reka R. Jablonkai"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06930",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2612.07120": {
+      "title": "Capable but Unreliable: Automated Scientific Peer Review with Consumer-Size LLMs",
+      "authors": [
+        "David Exler",
+        "Martin Krüger",
+        "Markus Reischl"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07120",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.07134": {
+      "title": "CompactSkills: From Textual Skills to Latent Steering for LLM Agents",
+      "authors": [
+        "Weixuan Wang",
+        "Minghao Wu",
+        "Wei Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07134",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.07398": {
+      "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+      "authors": [
+        "Jiayang Yu",
+        "Jialun Zhong",
+        "Lei Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07398",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.07527": {
+      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+      "authors": [
+        "Alejandro de la Fuente Cuesta",
+        "Martín García Ortiz",
+        "Alex Casadevall Bover",
+        "Laia Castro Herrero",
+        "Rupert Kiddle",
+        "Paula Szewach",
+        "Itzá Camacho-de Domingo",
+        "Andreu Casas"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07527",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ]
+    },
+    "2612.07780": {
+      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "authors": [
+        "Satwik Ram Kodandaram",
+        "Monalika Padma Reddy",
+        "Xiaojun Bi",
+        "Jiawei Zhou",
+        "IV Ramakrishnan",
+        "Vikas Ashok"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07780",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ]
+    },
+    "2612.07862": {
+      "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "authors": [
+        "José-María Gutiérrez-Martínez",
+        "Luis de-Marcos",
+        "Manuel Goyanes"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07862",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.07863": {
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "authors": [
+        "Jamshed Kaikaus",
+        "Robert J. Brunner"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07863",
+      "categories": [
+        "cs.CL",
+        "q-fin.GN"
+      ]
+    },
+    "2612.06585": {
+      "title": "Low-Cost Laser-Line Sensing for small-Obstacle Detection and metric Localization on mobile Robots",
+      "authors": [
+        "Jan Andre Rudolph",
+        "Kaya Erbil",
+        "Markus Ulrich"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06585",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.06662": {
+      "title": "COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning",
+      "authors": [
+        "Sha Lu",
+        "Jixue Liu",
+        "Lin Liu",
+        "Jiuyong Li",
+        "Kaylen Smith",
+        "Stefan Peters"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06662",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.06674": {
+      "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+      "authors": [
+        "Chi-Shiang Gau",
+        "Konstantinos D. Polyzos",
+        "Amirhosein Javadi",
+        "Tara Javidi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06674",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.06676": {
+      "title": "Learning to See Through Language: An Exploration of Language Modeling's Effect on Visual Representations",
+      "authors": [
+        "Mark Endo",
+        "Shiye Su",
+        "Yuhui Zhang",
+        "Serena Yeung-Levy"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06676",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.06761": {
+      "title": "Keeping the Image in Focus: Mitigating Visual Forgetting in LVLMs with Floating Visual Position Embeddings",
+      "authors": [
+        "Zixian Guo",
+        "Yuqian Chen",
+        "Chun-Mei Feng",
+        "Zhilong Ji",
+        "Jinfeng Bai",
+        "Lei Zhang",
+        "Wangmeng Zuo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06761",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.06803": {
+      "title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+      "authors": [
+        "Yusen Peng",
+        "Valentin Hofmann",
+        "Yuki M Asano",
+        "Sachin Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06803",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.06931": {
+      "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+      "authors": [
+        "Zhifang Zhang",
+        "Weitong Chen",
+        "Olaf Maennel",
+        "Wei Emma Zhang",
+        "Lei Feng",
+        "Miao Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06931",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.07129": {
+      "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+      "authors": [
+        "Toyozo Shimada",
+        "Kenji Koide",
+        "Aoki Takanose",
+        "Taku Okawara",
+        "Mizuho Aoki",
+        "Shuji Oishi",
+        "Masashi Yokozuka",
+        "Hisashi Date"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07129",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.07150": {
+      "title": "ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks",
+      "authors": [
+        "Zeliang Li",
+        "Xiaofen Xing",
+        "Kailing Guo",
+        "JinChen Tang",
+        "Xiangmin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07150",
+      "categories": [
+        "cs.IR",
+        "cs.CV"
+      ]
+    },
+    "2612.07716": {
+      "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
+      "authors": [
+        "Alessandro Marinai",
+        "Shyam Nandan Rai",
+        "Carlo Masone",
+        "Tatiana Tommasi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07716",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.07762": {
+      "title": "Vision-Language Identity Reranking for Text-to-Image Person Retrieval",
+      "authors": [
+        "Jiayi Ni",
+        "Zac Wang",
+        "Cheng-Yen Yang",
+        "Sujit Biswas",
+        "Zheng Liu",
+        "Roopa Prabhu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07762",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ]
+    },
+    "2612.07930": {
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "authors": [
+        "Leandro Di Bella",
+        "Joseph Mimassi",
+        "Leon Denis",
+        "Adrian Munteanu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07930",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.06699": {
+      "title": "Vector Joins in a GPU SQL Engine",
+      "authors": [
+        "Dinh Huu Duc Nguyen",
+        "Yayen Lin",
+        "Corey Nolet",
+        "Xiangyao Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06699",
+      "categories": [
+        "cs.DB",
+        "cs.DC"
+      ]
+    },
+    "2612.07902": {
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "authors": [
+        "Hakbeom Jang",
+        "Inho Song",
+        "Younghun Min",
+        "Junki Park",
+        "Hoshik Kim",
+        "Sam H. Noh",
+        "Jongryool Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07902",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2612.07381": {
+      "title": "Lower Bounds and Linear-Time Dichotomies for Conjunctive Queries with Functional Dependencies and Partition Constraints",
+      "authors": [
+        "Kyle Deeds",
+        "Timo Camillo Merkl",
+        "Daniel Paul-Pena",
+        "C. Seshadhri",
+        "Vaishali Surianarayanan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07381",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.07423": {
+      "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+      "authors": [
+        "Jigyansha Jeevan Rout",
+        "Amlan Anurag"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07423",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2612.06597": {
+      "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "authors": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06597",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06775": {
+      "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "authors": [
+        "Zhaoqing He",
+        "Hang Li",
+        "Xian Pu",
+        "Li Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06775",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06860": {
+      "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+      "authors": [
+        "Banghai Zhang",
+        "Borui Xu",
+        "Wenyuan Shao",
+        "Xiaoyu Ma",
+        "Hantao Mei",
+        "Lianyu Hu",
+        "Zhanxi Wang",
+        "Yang Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06860",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06923": {
+      "title": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
+      "authors": [
+        "Zhixing Zhang",
+        "Yinhuai Wang",
+        "Zixuan Zhuang",
+        "Yansong Zhang",
+        "Qihan Zhao",
+        "Jiayang He",
+        "Koukou Luo",
+        "Ping Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06923",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06958": {
+      "title": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+      "authors": [
+        "JianHeng Song",
+        "Mingjie Pan",
+        "Yue Zhou",
+        "Sukai Wang",
+        "Runkun Ju",
+        "Xiaowei Cai",
+        "Shijie Wu",
+        "Shaowei Li",
+        "Long Zhang",
+        "Youlun Peng",
+        "Wangzheng Wang",
+        "JiangHan",
+        "Yifei Wei",
+        "Xiaoya Lu",
+        "Sen Chen",
+        "Zonghua Chen",
+        "Xindong He",
+        "Maoqing Yao",
+        "Guanghui Ren"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06958",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.06980": {
+      "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+      "authors": [
+        "Andrew Ting Yan Li",
+        "Zhelin Yang",
+        "Quentin Rouxel",
+        "Fei Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06980",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.07790": {
+      "title": "Belief-Based Geometric Policy Composition for Shared Autonomy",
+      "authors": [
+        "Kay Pompetzki",
+        "Cristiana de Farias",
+        "Joao Carvalho",
+        "Yaonan Zhu",
+        "Yasuhisa Hasegawa",
+        "Georgia Chalvatzaki",
+        "Jan Peters"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07790",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ]
+    },
+    "2612.07519": {
+      "title": "EuSpRIG at 25: From Cell Errors to Sociotechnical Risk in the Age of AI",
+      "authors": [
+        "Grenville Croll"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07519",
+      "categories": [
+        "cs.CY",
+        "cs.SE"
+      ]
+    },
+    "2612.06455": {
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "authors": [
+        "Kunlun Zhu",
+        "Hongyi Du",
+        "Junyu Lu",
+        "Zhenhailong Wang",
+        "Cheng Qian",
+        "Zhongzhu Zhou",
+        "Malavika Venu",
+        "Xiangru Tang",
+        "Xiaomin Li",
+        "Pan Lu",
+        "Shang Zhu",
+        "Jiaxuan You",
+        "James Zou",
+        "Heng Ji",
+        "Gene Robinson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06455",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2612.06884": {
+      "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+      "authors": [
+        "Shun Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06884",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2612.06582": {
+      "title": "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals",
+      "authors": [
+        "Yannick Kalff",
+        "Katharina Simbeck"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06582",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.06879": {
+      "title": "DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions",
+      "authors": [
+        "Md Manjurul Ahsan",
+        "Nishat Sarker",
+        "Azmine Toushik Wasi",
+        "Shivakumar Raman"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06879",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2612.06489": {
+      "title": "Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance",
+      "authors": [
+        "Abir Hadi"
+      ],
+      "abs": "https://arxiv.org/abs/2612.06489",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2612.07173": {
+      "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space",
+      "authors": [
+        "Tianrun Xu",
+        "Qixun Wang",
+        "Yue Sun",
+        "Yuan Wang",
+        "Fengyun Rao",
+        "Jing Lyu",
+        "Yifan Sun",
+        "Jing Liu",
+        "Feng Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2612.07173",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    }
+  }
+}

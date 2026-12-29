@@ -1,0 +1,864 @@
+{
+  "date": "2026-09-30",
+  "paper_count": 1130,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,130 new papers, with concentrated work on robot policies and robotic manipulation",
+  "executive_overview": "1,130 papers were announced across 46 primary categories, led by cs.LG (302), cs.CV (232) and cs.CL (144). The other concentrated groups today are motion planning and underwater robots and correct answers and Retrieval-augmented generation. The closest match to the listed interests is “An Empirical Study and Assessment of EU AI Act Compliance Checkers”. 18 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot policies and robotic manipulation",
+      "summary": "59 papers. Distinctive terms: robot policies, robotic manipulation, success, VLA, vision-language-action. Closest to the center of the group: WorldLine: Action-Driven Visual Simulation for Robotic Manipulation (2609.38059): “We introduce WorldLine, an action-driven visual simulator that decouples transferable dynamics learning from heterogeneous action grounding.” FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action… (2609.36416): “We present FineART, a densely annotated bimanual manipulation dataset comprising 40,543 episodes (1,718 hours) and 533,913 subtasks across 151 tasks.”",
+      "paper_ids": [
+        "2609.38059",
+        "2609.36416",
+        "2609.36691",
+        "2609.34911",
+        "2609.38078",
+        "2609.37398"
+      ],
+      "size": 59
+    },
+    {
+      "name": "Motion planning and underwater robots",
+      "summary": "49 papers. Distinctive terms: motion planning, underwater robots, contact, force, kinematic. Closest to the center of the group: QuadHand: A Compact Quadrotor Aerial Manipulator with MRC-SDF-Based Whole-Body Motion… (2609.35094): “This paper presents QuadHand, a compact quadrotor aerial manipulator with a 3-DoF arm, gripper, and battery-assisted passive CoG compensation module to reduce dominant arm-induced disturbances.” RoboCompiler: Graph-Native Compilation of Closed-Chain Robots for Consistent Modeling… (2609.35717): “This paper presents RoboCompiler, a graph-native framework that compiles a canonical mechanism graph into a shared mechanical interface.”",
+      "paper_ids": [
+        "2609.35094",
+        "2609.35717",
+        "2609.37734",
+        "2609.36602",
+        "2609.37181",
+        "2609.36676"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Correct answers and Retrieval-augmented generation",
+      "summary": "56 papers. Distinctive terms: correct answers, Retrieval-augmented generation, questions, answering, correctness. Closest to the center of the group: Knowing Is Not Choosing: What Explicit Verification Adds Beyond Generative Preference (2609.33142): “Prior work shows that models can carry latent factual knowledge and judge candidate answers; we show that these capabilities do not collapse into a single notion of \"knowing,\" and trace where information is gained, lost, or mismeasured between availability…” Relevance Is Not Sufficient Evidence: Detecting Evidence Gaps Before Generation in RAG (2609.37469): “We identify pitfalls in constructing insufficient-evidence tests: removing relevant evidence or pairing evidence with unrelated questions can reveal labels through lexical overlap or evidence position.”",
+      "paper_ids": [
+        "2609.33142",
+        "2609.37469",
+        "2609.37491",
+        "2609.37616",
+        "2609.35773",
+        "2609.36059"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Gaussian Splatting and spatial reasoning",
+      "summary": "47 papers. Distinctive terms: Gaussian Splatting, spatial reasoning, geometry, reconstruction, scene. Closest to the center of the group: GenNVS: Geometry-enhanced Novel View Synthesis via Disentangled 3D Prior (2609.34579): “We present GenNVS, a framework for geometry-enhanced novel view synthesis via a disentangled 3D prior.” GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space (2609.35734): “We propose GeoVerse, a framework that synthesizes world-consistent novel views by performing generation within the geometric latent space of a pretrained 3D foundation model and injecting appearance priors from a video generative model.”",
+      "paper_ids": [
+        "2609.34579",
+        "2609.35734",
+        "2609.36969",
+        "2609.36374",
+        "2609.37260",
+        "2609.38177"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Coding agents and software engineering",
+      "summary": "43 papers. Distinctive terms: coding agents, software engineering, tests, pull requests, tools. Closest to the center of the group: WitnessGym: Benchmarking Coding Agents on the Construction of Bug Witnesses (2609.36635): “We present WitnessGym, an automated framework for constructing bug-validation benchmarks through bug injection.” One Pipeline Does Not Fit All: TAILOR, a Type- and State-Aware Framework for CVE… (2609.37006): “To address this problem, we present TAILOR, a type- and state-aware multi-agent framework specialized for complex vulnerability reproduction.”",
+      "paper_ids": [
+        "2609.36635",
+        "2609.37006",
+        "2609.36161",
+        "2609.38237",
+        "2609.35841",
+        "2609.37985"
+      ],
+      "size": 43
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.36228",
+      "title": "An Empirical Study and Assessment of EU AI Act Compliance Checkers",
+      "plain_english": "In this paper, we present the first empirical study and assessment of AIACCs. We find that the quality of AIACCs varies significantly and that they currently can only serve as early-stage orientation tools.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,130 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.37457",
+      "title": "VeriWeave Govern: Evidence-Gated Deterministic Runtime Governance for Enterprise AI Agents",
+      "plain_english": "This article presents VeriWeave Govern, a deterministic runtime governance layer that evaluates structured agent actions against versioned policies, validates typed evidence, applies fixed deny > review > allow precedence, routes consequential actions to accountable human review, and records replayable tamper-evident audit state. VeriWeave achieves 0.9888 mean accuracy, 0.9836 macro-F1, zero observed aggregate false allows, and zero observed Governance Attack Success Rate on the evaluated cases.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,130 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.35833",
+      "title": "Neurosymbolic Routing for Reliable Reasoning on Resource-Constrained Edge Devices",
+      "plain_english": "We argue that much of this unreliability is avoidable. Since formatted queries never reach the model, the router answers them in 1-11 ms and, in its 30-token configuration, runs 8.8x faster and 2.8x more energy-efficient than Program-of-Thought.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,130 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.36054",
+      "title": "What if automating AI R&D triggers an intelligence explosion?",
+      "plain_english": "In this work, we assess this evidence, analyze an intelligence explosion's potential impacts, and propose policy responses.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,130 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.38260",
+      "title": "ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs",
+      "plain_english": "In this paper, we ask whether large language models (LLMs) appropriately adapt the application of a value across professional settings, while remaining consistent when contextual changes do not alter the relevant professional norm. In our main experiment, models achieve 95.9% mean action-level appropriateness, although the use of the correct domain-specific justification varies substantially across models, from 25.6% to 76.9%.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,130 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.36359",
+      "title": "Better Nearest Neighbor Graph Indices via (Efficient) LLM-Guided Pruning",
+      "plain_english": "We therefore propose LLM-Guided Graph Pruning (LGP), a general framework that addresses this mismatch directly by leveraging LLM reasoning to refine an existing ANN graph index itself.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,130 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.37094",
+      "title": "LLM-Based Multi-Agent Systems over Wireless Networks: A Joint Agent--Network Design Perspective",
+      "plain_english": "To address these challenges, this article develops a novel joint agent--network design perspective that coordinates decisions on both sides of the system. An illustrative vehicle-to-everything (V2X) case study shows that jointly adapting agent-side interaction decisions and network operations improves task completion under communication and edge-resource constraints, outperforming the conventional agent-only and wireless-only separate designs.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,130 papers that day for Agents.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.37614",
+      "title": "Digital Labor Platforms as Infrastructure of Extractivism",
+      "plain_english": "It proposes platform extractivism as a framework linking commodification, epistemic dominance, and reproduction through territory. Platform extractivism thus reveals AI as a labour-intensive and territorially embedded political-economic system under capitalism that perpetuates legacies of coloniality.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,130 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.37501",
+      "one_liner": "We propose RegLLM, a diagnostic harness for bounded autonomy in regulated agentic workflows."
+    },
+    {
+      "arxiv_id": "2609.38090",
+      "one_liner": "To address these challenges, we propose Mira, an algorithm-system co-design that enables high-capacity MoE inference on a single GPU."
+    },
+    {
+      "arxiv_id": "2609.37911",
+      "one_liner": "Generated query expansion can bridge this mismatch, but earlier work suggests that its value shrinks as the underlying retriever becomes stronger."
+    },
+    {
+      "arxiv_id": "2609.36481",
+      "one_liner": "This paper examines two key design dimensions of human-AI collaboration (autonomy and initiative) and explores the collaboration patterns that they generate."
+    },
+    {
+      "arxiv_id": "2609.36304",
+      "one_liner": "We examine the handoff through structured coding of 15 publicly documented access pathways captured on 19 September 2026, of which ten met prespecified inclusion criteria, and a process trace at one US university."
+    },
+    {
+      "arxiv_id": "2609.36011",
+      "one_liner": "We develop a framework to collect and organize empirical Bluesky activity into distinct user groups, then use a network-based dynamics model to investigate the mechanisms underlying their engagement."
+    },
+    {
+      "arxiv_id": "2609.37000",
+      "one_liner": "This paper reports the results of an online questionnaire survey with 29 MBSE stakeholders involved in cross-organizational collaboration."
+    },
+    {
+      "arxiv_id": "2609.37872",
+      "one_liner": "Order flow depletes this pool, and a generalized Langevin equation governs its recovery over several time scales."
+    }
+  ],
+  "paper_index": {
+    "2609.35773": {
+      "title": "Socrates-RAG: Premise-Directed Inquiry against Coordinated Evidence Poisoning",
+      "authors": [
+        "Renyu Zhao",
+        "Xinyuan Zou",
+        "Lanbin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35773",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.34911": {
+      "title": "Don't Throw Away the Tail: Action Upcycling for Policy Acceleration",
+      "authors": [
+        "Taesung Kwon",
+        "Jangho Park",
+        "Sunwoo Park",
+        "Youngmin Kim",
+        "Seonghyun Jin",
+        "Youngjun Jun",
+        "Kyumin Choi",
+        "Jong Chul Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2609.34911",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.37469": {
+      "title": "Relevance Is Not Sufficient Evidence: Detecting Evidence Gaps Before Generation in RAG",
+      "authors": [
+        "Suting Chen",
+        "Peichun Hua",
+        "Yunming Xiao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37469",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2609.37501": {
+      "title": "Evaluating Bounded Autonomy in Regulated Agentic AI: A Diagnostic Harness with Constitutional Rewards, Escalation Labels, and Runtime Governance",
+      "authors": [
+        "Dipankar Sarkar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37501",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.37616": {
+      "title": "Authority Bias in Language Models: Source Deference and User Agreement Are Not Interchangeable",
+      "authors": [
+        "Abhinav Rajeev Kumar",
+        "Paras Chopra"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37616",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2609.38090": {
+      "title": "Mira: Memory-Efficient MoE Inference Using Adaptive Caching and Predictive Expert Staging",
+      "authors": [
+        "Sanjali Yadav",
+        "Bahar Asgari"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38090",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.33142": {
+      "title": "Knowing Is Not Choosing: What Explicit Verification Adds Beyond Generative Preference",
+      "authors": [
+        "Yilong Li",
+        "Chengpo Yan",
+        "Aayan Arish",
+        "Suman Banerjee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.33142",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.35833": {
+      "title": "Neurosymbolic Routing for Reliable Reasoning on Resource-Constrained Edge Devices",
+      "authors": [
+        "Avyay Sadhu",
+        "Alvaro Velasquez",
+        "Lekai Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35833",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.36059": {
+      "title": "Mnemon: Raw Records, Fast Judgments, Slow Thoughts",
+      "authors": [
+        "Guangren Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36059",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2609.36691": {
+      "title": "Video2Skill: From Streaming Experience to Reusable Embodied Skills",
+      "authors": [
+        "Jianshu Zhang",
+        "Ce Zhang",
+        "Xiyuan Yang",
+        "Chenwei Xu",
+        "Haoran Lu",
+        "Yijiang Li",
+        "Yaqi Xie",
+        "Katia P. Sycara",
+        "Han Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36691",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.37491": {
+      "title": "Regime Boundary Alignment for Evidence-Gated Question Answering",
+      "authors": [
+        "Zeyan Li",
+        "Qirong Guo",
+        "SIyuan Qiu",
+        "Hu Xu",
+        "Chun Li",
+        "Jianfeng Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37491",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.38177": {
+      "title": "Imagine3D-LLM: Teaching MLLMs to Imagine 3D Scenes Before Answering",
+      "authors": [
+        "Jaewoo Jung",
+        "Hyeonseo Yu",
+        "Honggyu An",
+        "Jisang Han",
+        "Mungyeom Kim",
+        "Minkyeong Jeon",
+        "Heeseong Shin",
+        "Wonjun Moon",
+        "Federico Tombari",
+        "Daniel Barath",
+        "Marc Pollefeys",
+        "Seungryong Kim",
+        "Sunghwan Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38177",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ]
+    },
+    "2609.34579": {
+      "title": "GenNVS: Geometry-enhanced Novel View Synthesis via Disentangled 3D Prior",
+      "authors": [
+        "Yajiao Xiong",
+        "Youyu Luan",
+        "Xiaoyu Zhou",
+        "Yongtao Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.34579",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.35734": {
+      "title": "GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space",
+      "authors": [
+        "Kerui Ren",
+        "Tao Lu",
+        "Linning Xu",
+        "Changjian Jiang",
+        "Mu Huang",
+        "Chunhua Shen",
+        "Mulin Yu",
+        "Bo Dai"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35734",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.36374": {
+      "title": "OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute",
+      "authors": [
+        "Brandon Leblanc",
+        "Charalambos Poullis"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36374",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.36969": {
+      "title": "Prior-Driven Enhancements in 3D Gaussian Splatting: Normals and Depths Regularization",
+      "authors": [
+        "Gyeonggwan Lee",
+        "Seunghwan Hong",
+        "Junghun Suh"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36969",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.37260": {
+      "title": "Collision-Aware and Observation-Aligned Object-Centric Scene Reconstruction from Point Cloud",
+      "authors": [
+        "Yuxuan Xie",
+        "Xuan Yu",
+        "Rong Xiong",
+        "Yue Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37260",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.38059": {
+      "title": "WorldLine: Action-Driven Visual Simulation for Robotic Manipulation",
+      "authors": [
+        "Shenghe Zheng",
+        "Wenbo Li",
+        "Jiyao Zhang",
+        "Bin Xia",
+        "Haoyang Huang",
+        "Nan Duan",
+        "Jiaya Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38059",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.35094": {
+      "title": "QuadHand: A Compact Quadrotor Aerial Manipulator with MRC-SDF-Based Whole-Body Motion Planning",
+      "authors": [
+        "Rui Jin",
+        "Ruiyang Liu",
+        "Xinhang Xu",
+        "Haotian Jin",
+        "Yi Wang",
+        "Yizhuo Yang",
+        "Lihua Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35094",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.35717": {
+      "title": "RoboCompiler: Graph-Native Compilation of Closed-Chain Robots for Consistent Modeling, Control, and Simulation",
+      "authors": [
+        "Mehdi Heydari Shahna",
+        "Joongheon Kim",
+        "Jouni Mattila"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35717",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.36602": {
+      "title": "OTRetarget: Joint Robot and Object Motion Retargeting via Optimal Transport",
+      "authors": [
+        "Guillaume Besset",
+        "Erwann Carn",
+        "Timothée Carecchio",
+        "Valentin Tordjman-Levavasseur",
+        "Fabian Schramm",
+        "Yann de Mont-Marin",
+        "Justin Carpentier",
+        "Ajay Suresha Sathya"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36602",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.36676": {
+      "title": "Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations",
+      "authors": [
+        "Hyojae Park",
+        "Arjun S. Lakshmipathy",
+        "Nancy S. Pollard"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36676",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.37398": {
+      "title": "Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation",
+      "authors": [
+        "Xiangcheng Zhan",
+        "Zirui Chen",
+        "Yicheng Zhao",
+        "Ziteng Gao",
+        "Shuo Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37398",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    "2609.37734": {
+      "title": "Recompositional Robotics: Cross-Domain, Open-set, and Lifelong Modularity Beyond Morphology",
+      "authors": [
+        "Steven Swanbeck",
+        "Jonathan Salfity",
+        "Corrie Van Sice",
+        "Robert Blake Anderson",
+        "Mitch Pryor"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37734",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.38078": {
+      "title": "MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation",
+      "authors": [
+        "Bingxuan Li",
+        "Siqi Song",
+        "Yizhuo Wu",
+        "Jiarui Yao",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38078",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.36228": {
+      "title": "An Empirical Study and Assessment of EU AI Act Compliance Checkers",
+      "authors": [
+        "Zhen Tao",
+        "Alize Kahraman",
+        "Shidong Pan",
+        "Zhenchang Xing",
+        "Chiara Ullstein",
+        "Jens Grossklags",
+        "Chunyang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36228",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2609.37006": {
+      "title": "One Pipeline Does Not Fit All: TAILOR, a Type- and State-Aware Framework for CVE Reproduction",
+      "authors": [
+        "Ji He",
+        "Huang Zhang",
+        "Lijie Zheng",
+        "Lele Zheng",
+        "Yulong Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37006",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.35841": {
+      "title": "Beyond Rule-Based Mutation Testing: Test-Aware Mutant Generation Using Large Language Models",
+      "authors": [
+        "Nils Kiele",
+        "Zainab Saad",
+        "Zirui Wang",
+        "Steve Drew",
+        "Samira Ebrahimi Kahou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35841",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.36161": {
+      "title": "From Dead Code and Static Requirements to Working Engines: Software Revival with Coding Agents",
+      "authors": [
+        "Tianyu Liu",
+        "Dingyuan Dai",
+        "Yufan Du",
+        "Zhen Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36161",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.36635": {
+      "title": "WitnessGym: Benchmarking Coding Agents on the Construction of Bug Witnesses",
+      "authors": [
+        "Haomin Qi",
+        "Xiangzhe Xu",
+        "Yiming Huang",
+        "Jingbo Shang",
+        "Chengpeng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36635",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.37457": {
+      "title": "VeriWeave Govern: Evidence-Gated Deterministic Runtime Governance for Enterprise AI Agents",
+      "authors": [
+        "Kabeh Mohsenzadegan",
+        "Vahid Tavakkoli",
+        "Kyandoghere Kyamakya"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37457",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2609.37985": {
+      "title": "Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents",
+      "authors": [
+        "Zhenyu Qi",
+        "Haotang Li",
+        "Jinfu Chen",
+        "Huashan Chen",
+        "Yutong Zhao",
+        "Derui Zhu",
+        "Tomas Cerny",
+        "Bo Liu",
+        "Sen He"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37985",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2609.36359": {
+      "title": "Better Nearest Neighbor Graph Indices via (Efficient) LLM-Guided Pruning",
+      "authors": [
+        "Fangzhou Wu",
+        "Haike Xu",
+        "Sandeep Silwal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36359",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2609.37911": {
+      "title": "Generated Query Expansion Still Helps Strong Sparse Retrieval: A Controlled Study with SPLADE-v3",
+      "authors": [
+        "Ryan C. Barron",
+        "Cade W. Trotter",
+        "Maksim E. Eren",
+        "Kim Ø. Rasmussen",
+        "Liz D. Miller",
+        "Benjamin J. Migliori"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37911",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2609.36481": {
+      "title": "Human-AI Collaboration: From Paradoxes to Patterns",
+      "authors": [
+        "Michael Weiss"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36481",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.MA"
+      ]
+    },
+    "2609.37094": {
+      "title": "LLM-Based Multi-Agent Systems over Wireless Networks: A Joint Agent--Network Design Perspective",
+      "authors": [
+        "Chao Hu",
+        "Yuan Guo",
+        "Guanlin Wu",
+        "Yueling Che",
+        "Han Hu",
+        "Jie Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37094",
+      "categories": [
+        "cs.MA",
+        "eess.SP"
+      ]
+    },
+    "2609.36011": {
+      "title": "Group dynamics of engagement with AI topics on Bluesky",
+      "authors": [
+        "Bradley Huynh",
+        "Moyi Tian",
+        "Nancy Rodríguez"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36011",
+      "categories": [
+        "cs.SI",
+        "cs.CY",
+        "physics.soc-ph",
+        "stat.AP"
+      ]
+    },
+    "2609.36304": {
+      "title": "After the Award: The Authorization Gap in Academic Access to Frontier AI",
+      "authors": [
+        "Olga Lavinda"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36304",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.37614": {
+      "title": "Digital Labor Platforms as Infrastructure of Extractivism",
+      "authors": [
+        "Julian Posada"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37614",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.37872": {
+      "title": "A Generalized Langevin Model of Latent Liquidity and Concave Price Impact",
+      "authors": [
+        "Andrey Itkin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37872",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.CP",
+        "q-fin.MF",
+        "q-fin.ST"
+      ]
+    },
+    "2609.36416": {
+      "title": "FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation",
+      "authors": [
+        "Jade Choghari",
+        "Pepijn Kooijmans",
+        "Mansi Agarwal",
+        "Yusuf Umut Ciftci",
+        "Aseem Doriwala",
+        "Catherine Weaver",
+        "Mouli Sivapurapu",
+        "Kai Yang",
+        "Thomas Wolf",
+        "Jackson Lee",
+        "Pragna Mannam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36416",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.38237": {
+      "title": "A Trust Ledger and an Execution Check for CPG-Based C-to-Lean 4 Autoformalization: Separating Declined from Silently Incorrect Translations",
+      "authors": [
+        "Ishan K Singavarapu",
+        "Manish Bhatt"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38237",
+      "categories": [
+        "cs.PL",
+        "cs.CR"
+      ]
+    },
+    "2609.36054": {
+      "title": "What if automating AI R&D triggers an intelligence explosion?",
+      "authors": [
+        "Alan Chan",
+        "Christoph Winter",
+        "Andrew Barto",
+        "Jakub Pachocki",
+        "Geoffrey Hinton",
+        "Eric Horvitz",
+        "Yoshua Bengio",
+        "Dawn Song",
+        "Jack Clark",
+        "Hilary Greaves",
+        "Anton Korinek",
+        "Samuel Hammond",
+        "Thore Graepel",
+        "Ben Bariach",
+        "Philip H. S. Torr",
+        "Sheila A. McIlraith",
+        "Jeff Clune",
+        "Sam Manning",
+        "Girish Sastry",
+        "Tom Davidson",
+        "Daniel Eth",
+        "Sören Mindermann"
+      ],
+      "abs": "https://arxiv.org/abs/2609.36054",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.37000": {
+      "title": "Cross-Organizational SysML Model Integration: A Survey of Challenges and AI-Supported Tasks",
+      "authors": [
+        "Zirui Li",
+        "Torsten Brix",
+        "Stephan Husung"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37000",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.38260": {
+      "title": "ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs",
+      "authors": [
+        "Olivia Macmillan-Scott",
+        "Mirco Musolesi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38260",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.37181": {
+      "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+      "authors": [
+        "Jin Chen",
+        "Yiming Jiang",
+        "Chongyang Xu",
+        "Modi Shi",
+        "Shijia Peng",
+        "Li Chen",
+        "Tianyu Li",
+        "Mu Xu",
+        "Yilun Chen",
+        "Steven Hoi",
+        "Hongyang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37181",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    }
+  }
+}

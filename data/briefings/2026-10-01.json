@@ -1,0 +1,946 @@
+{
+  "date": "2026-10-01",
+  "paper_count": 993,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "993 new papers, with concentrated work on quantum algorithms and random oracle",
+  "executive_overview": "993 papers were announced across 52 primary categories, led by cs.LG (247), cs.CV (196) and cs.RO (130). The other concentrated groups today are humanoid robot and human motion and LLM agents and SWE-bench Verified. The closest match to the listed interests is “Executive Judgement in AI-Mediated Decision-Making Environments: A Process Theory of Formation, Qualification Attrition and Authorisation”. 26 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Quantum algorithms and random oracle",
+      "summary": "27 papers. Distinctive terms: quantum algorithms, random oracle, classical, messages, classically. Closest to the center of the group: On the Simplest Quantum-Secure Block Cipher (2609.40350): “In this work, we show that the two-round Even-Mansour cipher is information theoretically secure in the IPM against adversaries making polynomially-many adaptive forward and inverse quantum queries to all available oracles.” Need for Coherent Access in Constructing Quantum Cryptography (2609.40301): “We further show that logarithmic output length pseudorandom function-like states (PRFSs) exist relative to our oracles, giving an oracle separation between classically accessible logarithmic length PRFSs and superlogarithmic length PRSs.”",
+      "paper_ids": [
+        "2609.40350",
+        "2609.40301",
+        "2609.38915",
+        "2609.38387",
+        "2609.38945",
+        "2609.38894"
+      ],
+      "size": 27
+    },
+    {
+      "name": "Humanoid robot and human motion",
+      "summary": "40 papers. Distinctive terms: humanoid robot, human motion, manipulation, retargeting, whole-body. Closest to the center of the group: Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation (2609.35450): “We therefore study how to integrate such whole-body tactile information into vision-language-action (VLA) policies for contact-rich control.” Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies (2609.38537): “To assess Astra's capabilities as general-purpose embodied policies, we conduct comprehensive evaluations across six domains, examining direct control, cooperation with learned policies, and feedback-driven adaptation.”",
+      "paper_ids": [
+        "2609.35450",
+        "2609.38537",
+        "2609.39403",
+        "2609.38709",
+        "2609.39017",
+        "2609.39558"
+      ],
+      "size": 40
+    },
+    {
+      "name": "LLM agents and SWE-bench Verified",
+      "summary": "50 papers. Distinctive terms: LLM agents, SWE-bench Verified, execution, software engineering, recursive self-improvement. Closest to the center of the group: OpenCollab: A Multi-Agent Coding Framework with Programmable Collaboration and… (2609.38345): “To this end, we introduce OpenCollab, a multi-agent coding framework that provides a unified infrastructure for programmable collaboration and controllable runtime.” SelfSearch: Reward-Free Search for Self-Improving Agents (2609.37968): “We introduce SelfSearch, a reward-free search procedure in which agents modify themselves using records of previous self-improvement episodes.”",
+      "paper_ids": [
+        "2609.38345",
+        "2609.37968",
+        "2609.38335",
+        "2609.39957",
+        "2609.39065",
+        "2609.38662"
+      ],
+      "size": 50
+    },
+    {
+      "name": "Action generation and inference overhead",
+      "summary": "35 papers. Distinctive terms: action generation, inference overhead, VLA, manipulation, success. Closest to the center of the group: D^2-VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic… (2609.34792): “We present D^2-VLA, which combines dual memory and dual-frequency control at the KV-cache interface of a pretrained VLA.” MotionWeave: Learning Motion-Centered Future Dynamics for Vision-Language-Action Policies (2609.39324): “To address this issue, we propose MotionWeave, a motion-centric future-dynamics framework for action-chunk prediction with two modules: the Action-Induced Motion Grounder (AIMG) and the Horizon Residual Composer (HRC).”",
+      "paper_ids": [
+        "2609.34792",
+        "2609.39324",
+        "2609.38616",
+        "2609.39973",
+        "2609.39794",
+        "2609.39235"
+      ],
+      "size": 35
+    },
+    {
+      "name": "Reinforcement learning and policy optimization",
+      "summary": "38 papers. Distinctive terms: reinforcement learning, policy optimization, imitation learning, success, manipulation. Closest to the center of the group: EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation (2609.38905): “We introduce EmbodiRSI, an agentic system for recursive self-improvement (RSI) in a real-to-sim-to-real setting, where task-specific simulations are constructed from target deployment scenarios and used as low-cost environments for iterative policy…” Beyond Policy Alignment: Closing the Planning-Learning Loop for Robot Control with… (2609.39751): “We introduce PL-MPC (Planning-Learning MPC), which additionally modifies critic supervision and planner terminal-value estimation.”",
+      "paper_ids": [
+        "2609.38905",
+        "2609.39751",
+        "2609.39820",
+        "2609.39685",
+        "2609.39507",
+        "2609.39018"
+      ],
+      "size": 38
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.39442",
+      "title": "Executive Judgement in AI-Mediated Decision-Making Environments: A Process Theory of Formation, Qualification Attrition and Authorisation",
+      "plain_english": "This article develops a narrower process challenge: locally competent human and AI contributions can still culminate in an inadequately warranted organisational commitment when established operational assumptions, uncertainties or dependencies are lost or transformed before authorisation.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 993 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.39285",
+      "title": "The Concentration of Artificial Intelligence in Big Tech and Its Implications for Human Rights in the European Union",
+      "plain_english": "This article argues that such concentration transforms market power into a form of private governance over the conditions in which fundamental rights are exercised.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 993 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.39420",
+      "title": "QuantCode Model: Specializing Language Models for Executable Algorithmic Trading Code",
+      "plain_english": "We study two complementary mechanisms for specializing language models for this setting: continued pretraining on algorithmic-trading framework code and supervised fine-tuning (SFT) on agent-validated request-to-code pairs. Continued pretraining alone improves first-turn agentic success but lowers final success after repair from 47.5% to 32.5%, consistent with degraded instruction following, whereas SFT improves both.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 993 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.39341",
+      "title": "Understanding as No-Arbitrage: Bounded Dutch Books as a Definition and Training Objective for Language Models",
+      "plain_english": "Second, we prove that the exact optimum of standard next-token prediction is inherently incoherent across different question formats; the flaw lies in the training objective, not the architecture. Third, we show that uncertainty accumulates predictably along reasoning chains, making unjustified overconfidence an arbitrage opportunity in itself.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 993 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.38053",
+      "title": "VADER: Filtered Vector Search with Declarative Recall",
+      "plain_english": "In this paper, we present VADER, the first approach that eliminates hyperparameter tuning by introducing declarative recall for approximate filtered vector search. Through extensive experimental evaluation, we show that VADER achieves near-optimal early termination, while providing significant speedups of up to 53% faster and improved result quality of 28% compared to the best-performing baseline.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 993 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.38697",
+      "title": "Cascadia: A Control-Plane-Free Alternative to Hyperconverged AI Infrastructure",
+      "plain_english": "We present Cascadia, a system for serving large language models on fleets of commodity Intel AIPCs using their CPU, integrated-GPU, and NPU resources. A three-node Phi-3.5-mini NPU testbed delivered 3.10x the response throughput of its one-node configuration under ten concurrent requests; a separate four-node deployment recorded 4.06x the throughput of direct single-node serving.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 993 papers that day for AI inference.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.39537",
+      "title": "A Reusable Semantic Web Framework for Evidence-Grounded Fundamental Rights Impact Assessments under the EU AI Act",
+      "plain_english": "We present a reusable Semantic Web-based framework that consolidates this evidence for two high-risk public sector categories: employment and worker management (Annex III(4)) and access to essential public services (Annex III(5)(a)). Evaluation against a 69-record gold standard reveals that LLM-assisted classification of the employment domain achieves only κ= 0.045, a cautionary result for automated fairness-related evidence retrieval in this domain.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 993 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.38427",
+      "title": "Policy-Conditioned AI-Use Detection: An Evidentiary Framework for Academic Publishing",
+      "plain_english": "We argue that this target is misaligned with the decisions conferences and journals face, and propose policy-conditioned AI-use detection, an evidentiary framework for assessing whether a human--AI workflow complied with a stated rule.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #4 of 993 papers that day for AI policy.",
+      "relevance_score": 10
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.38983",
+      "one_liner": "We show this assumption fails systematically and reproducibly."
+    },
+    {
+      "arxiv_id": "2609.38545",
+      "one_liner": "We study markets with three observable voices: institutional statements (Say), media repetition (Echo) and revealed positioning (Do)."
+    },
+    {
+      "arxiv_id": "2609.39803",
+      "one_liner": "The question shifts from \"can we train it?\" to \"can we operate it, audit it, and change it safely?\" We report systems lessons in memory efficiency, reliability, and synchronization; set out what privacy, security, and decentralized trust…"
+    },
+    {
+      "arxiv_id": "2609.39068",
+      "one_liner": "We introduce SparseEngine, a ground-up, sparse-first inference engine whose shared lifecycle contract combines fine-grained hooks and method-owned cache management to preserve control over KV representations, computation, and state…"
+    },
+    {
+      "arxiv_id": "2609.37574",
+      "one_liner": "We present MERGE (Multi-LLM Ensemble for Retrieval via Generative Enrichment), a two-stage framework: three heterogeneous 7-8B open-source LLMs independently produce candidate expansions, and a larger LLM generatively synthesizes them into…"
+    },
+    {
+      "arxiv_id": "2609.39777",
+      "one_liner": "To address this gap, we introduce GraphMAS, a systematic benchmark of multi-agent coordination for graph learning."
+    },
+    {
+      "arxiv_id": "2609.39513",
+      "one_liner": "This study adopts a qualitative problem-discovery research design, integrating thematic analysis with philosophical analysis to examine the structural and normative barriers surrounding AI implementation in disease surveillance."
+    },
+    {
+      "arxiv_id": "2609.38981",
+      "one_liner": "We formalize deterministic LLM inference: under a fixed model and deployment configuration, requests with the same prompt and initial sampler state produce bitwise-identical logits at corresponding output positions across executions."
+    }
+  ],
+  "paper_index": {
+    "2609.37968": {
+      "title": "SelfSearch: Reward-Free Search for Self-Improving Agents",
+      "authors": [
+        "Jungwoo Yang",
+        "Injin Kong",
+        "Yohan Jo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37968",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.38545": {
+      "title": "Say, Echo, Do: Strategic Narratives and Revealed Positioning in Financial Markets",
+      "authors": [
+        "Ali Atiah Alzahrani"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38545",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG"
+      ]
+    },
+    "2609.38616": {
+      "title": "Correcting WHERE, Preserving HOW: Compositional Generalization for Vision-Language-Action Models via Referential Guidance",
+      "authors": [
+        "Yanyan Zhang",
+        "Disheng Liu",
+        "Xinpeng Li",
+        "Chaoda Song",
+        "Mohsen Hariri",
+        "Debargha Ganguly",
+        "Wang Yang",
+        "Kai Ye",
+        "Bryce Grant",
+        "Vipin Chaudhary",
+        "Yu Yin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38616",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.39324": {
+      "title": "MotionWeave: Learning Motion-Centered Future Dynamics for Vision-Language-Action Policies",
+      "authors": [
+        "Jingqiu Wang",
+        "Yan Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39324",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2609.39341": {
+      "title": "Understanding as No-Arbitrage: Bounded Dutch Books as a Definition and Training Objective for Language Models",
+      "authors": [
+        "Daniel Dragonevskiy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39341",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.39420": {
+      "title": "QuantCode Model: Specializing Language Models for Executable Algorithmic Trading Code",
+      "authors": [
+        "Alexey Chernysh",
+        "Orkhan Ekhtibarov",
+        "Dmitry Zmitrovich"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39420",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "q-fin.TR"
+      ]
+    },
+    "2609.39558": {
+      "title": "General Performance Guarantee for Human Torque Estimation-Based Task-Agnostic Assistive Exoskeleton Control",
+      "authors": [
+        "Duy Hoang",
+        "Bastien Berret",
+        "Olivier Bruneau",
+        "Laurent Fribourg"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39558",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2609.39777": {
+      "title": "GraphMAS: A Systematic Benchmark of Multi-Agent Coordination for Graph Learning",
+      "authors": [
+        "Jiayi Yang",
+        "Yifang Chen",
+        "Yuanfu Sun",
+        "Xinyan Ge",
+        "Qiaoyu Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39777",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.39957": {
+      "title": "Learning When and How to Intervene: A Hindsight-Distilled Sentinel for Coding Agents",
+      "authors": [
+        "Jiangrui Zhao",
+        "Chenglong Li",
+        "Meng Zhang",
+        "Xiaoting Du"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39957",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.37574": {
+      "title": "MERGE: Multi-LLM Ensemble for Retrieval via Generative Enrichment",
+      "authors": [
+        "Tzu-I Ho",
+        "Yung-Yu Shih",
+        "Shang-Yu Su",
+        "Dongzhe Wang",
+        "Yun-Nung Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.37574",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2609.34792": {
+      "title": "D^2-VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation",
+      "authors": [
+        "Zijian Ye",
+        "Chengqi Wei",
+        "Wei Huang",
+        "Anlin Zheng",
+        "Chunyu Zou",
+        "Liangyu Wu",
+        "Zikang Zhao",
+        "Zhenjie Peng",
+        "Yushuo Yang",
+        "Shuman Zhao",
+        "Zhongrui Wang",
+        "Xiaojuan Qi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.34792",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.39235": {
+      "title": "The Planning Limits of Latent World Models",
+      "authors": [
+        "Ali Alrasheed",
+        "Basim Azam",
+        "Naveed Akhtar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39235",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.38697": {
+      "title": "Cascadia: A Control-Plane-Free Alternative to Hyperconverged AI Infrastructure",
+      "authors": [
+        "Matias Parij",
+        "Pawan Paudel",
+        "Tate Berenbaum",
+        "Muthaiah Venkatachalam"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38697",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ]
+    },
+    "2609.38981": {
+      "title": "Vosti: Specifying, Implementing, and Verifying Deterministic LLM Inference",
+      "authors": [
+        "Jianxing Qin",
+        "Alexander Du",
+        "Danfeng Zhang",
+        "Matthew Lentz",
+        "Danyang Zhuo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38981",
+      "categories": [
+        "cs.DC",
+        "cs.PL"
+      ]
+    },
+    "2609.38053": {
+      "title": "VADER: Filtered Vector Search with Declarative Recall",
+      "authors": [
+        "Manos Chatzakis",
+        "Duo Lu",
+        "Helena Caminal",
+        "Yannis Chronis",
+        "Fatma Özcan",
+        "Yannis Papakonstantinou",
+        "Timofey Asyrkin",
+        "Sebastian Infante Murguia",
+        "Itai Rosenblatt",
+        "Themis Palpanas"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38053",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2609.35450": {
+      "title": "Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation",
+      "authors": [
+        "Zihao Wang",
+        "Shutong Liu",
+        "Siqi Zheng",
+        "Liu Cao",
+        "Ruoqu Chen",
+        "Rundong Liu",
+        "Yanchao Yang",
+        "Mengdi Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.35450",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.38537": {
+      "title": "Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies",
+      "authors": [
+        "Galbot Team",
+        "Xuchuan Chen",
+        "Xiaoqian Cheng",
+        "Yu Deng",
+        "Lihe Ding",
+        "Shaocong Dong",
+        "Xiangjun Gao",
+        "Haozhe Jia",
+        "Zekai Li",
+        "Zhoujian Li",
+        "Yunrui Lian",
+        "Sikai Liang",
+        "Chenghuai Lin",
+        "Dairu Liu",
+        "Jiahang Liu",
+        "Qingtao Liu",
+        "Yuxuan Ma",
+        "Zekun Qi",
+        "Jiayi Su",
+        "He Wang",
+        "Ruochen Xu",
+        "Tianyu Xu",
+        "Xudong Xu",
+        "Zhe Xu",
+        "Mi Yan",
+        "Siming Yan",
+        "Li Yi",
+        "Ruixi Yu",
+        "Jinlu Zhang",
+        "Yintianrun Zhang",
+        "Zhikai Zhang",
+        "Zhizheng Zhang",
+        "Yixin Zheng",
+        "Weiyi Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38537",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.38709": {
+      "title": "CEER2: Directional and Tunable End-Effector and Root Compliance for Humanoid Loco-Manipulation",
+      "authors": [
+        "Xinyuan Luo",
+        "Chunyuan Yang",
+        "Boyuan Chen",
+        "Xianyi Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38709",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39017": {
+      "title": "OccluDex: Hierarchical 3D Visuo-Tactile Representation Learning for Egocentric Dexterous Manipulation under Self-Occlusion",
+      "authors": [
+        "Ziheng Xu",
+        "Yueyuan Chen",
+        "Xinyuan He",
+        "Guoxing Liu",
+        "Yuanshuo Tan",
+        "Huiming Pan",
+        "Bin He",
+        "Shuo Jiang",
+        "Peter B. Shull"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39017",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39018": {
+      "title": "Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools",
+      "authors": [
+        "Shijia Ge",
+        "Alex Zhou",
+        "Jianshu Zeng",
+        "Yexing Wan",
+        "Di Wu",
+        "Zelin Zheng",
+        "Yazhe Wang",
+        "Zhiqi Jia",
+        "Xuan Shangguan",
+        "Jay Zhu",
+        "Yijun Liu",
+        "Lingyu He",
+        "Sihang Wu",
+        "Xiao He",
+        "Hongcheng Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39018",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.39403": {
+      "title": "IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining",
+      "authors": [
+        "Huimin Pan",
+        "Yufan Ren",
+        "Kunpeng Song",
+        "Siyang Wang",
+        "Xiwen Zhang",
+        "Xiaoyun Hu",
+        "Zhuoxu Duan",
+        "Hanrui Zheng",
+        "Jialeng Ni",
+        "Nathan Zhao",
+        "Sibo Ma",
+        "Zhenxuan Fan",
+        "Zhongyang Che",
+        "Danny Bao",
+        "Jiacheng Wei",
+        "Jerry Bai",
+        "Xiaoyu Yue",
+        "Xiaoyang Guo",
+        "Chenyi Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39403",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39507": {
+      "title": "LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation",
+      "authors": [
+        "Zijie Diao",
+        "Yitong Chen",
+        "Sicheng Xie",
+        "Tianyi Lu",
+        "Wujian Peng",
+        "Guojin Zhong",
+        "Houze Xu",
+        "Ziyi Ye",
+        "Zuxuan Wu",
+        "Yu-Gang Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39507",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39685": {
+      "title": "RoboCoach: World Models as Active Coaches for Compositional Robot Skills",
+      "authors": [
+        "Jiajun Liu",
+        "Yifan Chen",
+        "Yichao Liu",
+        "Jiayi Zhang",
+        "Ruoqu Chen",
+        "Shaoxuan Xie",
+        "Guocai Yao",
+        "Mengdi Xu",
+        "Sen Cui",
+        "Changshui Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39685",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.39751": {
+      "title": "Beyond Policy Alignment: Closing the Planning-Learning Loop for Robot Control with Learned World Models",
+      "authors": [
+        "Kowndinya Boyalakuntla",
+        "Yuhan Liu",
+        "Abdeslam Boularias"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39751",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39820": {
+      "title": "Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models",
+      "authors": [
+        "Mingyue Cui",
+        "Zheyuan Liu",
+        "Yihan Zhu",
+        "Zheyuan Zhang",
+        "Meng Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39820",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.39973": {
+      "title": "EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action",
+      "authors": [
+        "Hao Wang",
+        "Jiajun Wen",
+        "Jingzhi Liu",
+        "Shuoshuo Xue",
+        "Zhiliang Chen",
+        "Min Lin",
+        "Yicheng Chang",
+        "Xiaoyu Guo",
+        "Yukang Zhuo",
+        "Zheng Chong",
+        "Yunshuang Nie",
+        "Jian Zhang",
+        "Weijia Liufu",
+        "Qingman Wu",
+        "Heming Xu",
+        "Bingchang Song",
+        "Dantong Wu",
+        "Zhiyuan Wang",
+        "Hang Xu",
+        "Jianhua Han",
+        "Bokui Chen",
+        "Shen Zhao",
+        "Rui Li",
+        "Xiaodan Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39973",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.38387": {
+      "title": "On Removing Interaction from Quantum Proofs",
+      "authors": [
+        "Nicholas Spooner",
+        "Max Tromanhauser"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38387",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2609.38894": {
+      "title": "Quantum Time-Lock Puzzles in the Quantum Random Oracle Model",
+      "authors": [
+        "Prabhanjan Ananth",
+        "Yao-Ting Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38894",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2609.38915": {
+      "title": "Semi-Quantum Cryptography with Certified Deletion",
+      "authors": [
+        "Yael Tauman Kalai",
+        "Justin Raizes"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38915",
+      "categories": [
+        "cs.CR",
+        "quant-ph"
+      ]
+    },
+    "2609.38945": {
+      "title": "Certified Randomness with Optimal Rate",
+      "authors": [
+        "Siddhartha Jain",
+        "Saachi Mutreja",
+        "Bhaskar Roberts"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38945",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2609.38983": {
+      "title": "Approval Laundering: Systematizing Approval--Execution Binding Failures in AI Coding-Agent Harnesses",
+      "authors": [
+        "Yang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38983",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2609.39065": {
+      "title": "Can Agents Trust Their Skills? Uncovering Unsafe Chains of Trust in Skill-Based LLM Agents",
+      "authors": [
+        "Yan Wang",
+        "Zhihao Zhang",
+        "Ke Chen",
+        "Kai Chen",
+        "Yaqin Zhang",
+        "Duohe Ma",
+        "Jun Dai",
+        "Xiaoyan Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39065",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2609.38335": {
+      "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
+      "authors": [
+        "Hantian Ding",
+        "Chloe Bi",
+        "Jiacheng Zhu",
+        "John Yang",
+        "Matt Deitke",
+        "Pengcheng Yin",
+        "Zijian Wang",
+        "Rui Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38335",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2609.39285": {
+      "title": "The Concentration of Artificial Intelligence in Big Tech and Its Implications for Human Rights in the European Union",
+      "authors": [
+        "Marcin Marciniak"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39285",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.39442": {
+      "title": "Executive Judgement in AI-Mediated Decision-Making Environments: A Process Theory of Formation, Qualification Attrition and Authorisation",
+      "authors": [
+        "Richard Hill"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39442",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.39513": {
+      "title": "From Knowledge to Legitimacy: A Philosophical Problem Discovery of AI Implementation Readiness in Public Health Disease Surveillance",
+      "authors": [
+        "Tithi Mitra",
+        "Souvik Pramanik",
+        "Most. Aysha Siddika Sumona",
+        "Ahmed Faizul Haque Dhrubo",
+        "Farhana Sharmin",
+        "Mohammad Abdul Qayum"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39513",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.39537": {
+      "title": "A Reusable Semantic Web Framework for Evidence-Grounded Fundamental Rights Impact Assessments under the EU AI Act",
+      "authors": [
+        "Faith Olopade",
+        "Delaram Golpayegani",
+        "David Lewis"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39537",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2609.38427": {
+      "title": "Policy-Conditioned AI-Use Detection: An Evidentiary Framework for Academic Publishing",
+      "authors": [
+        "Jairo Diaz-Rodriguez",
+        "Mumin Jia"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38427",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.39803": {
+      "title": "From Pilots to Production: Lessons in Cross-Institutional Federated Training and Artificial Intelligence for Science",
+      "authors": [
+        "Olivera Kotevska",
+        "Max Carlson",
+        "Yan Gao",
+        "Francis Jeanson",
+        "Yijiang Li",
+        "Mohammad Naseri",
+        "Minseok Ryu",
+        "Sahil Tyagi",
+        "Jerry Watkins",
+        "Feiyi Wang",
+        "Ravi Madduri",
+        "Kibaek Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39803",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2609.38345": {
+      "title": "OpenCollab: A Multi-Agent Coding Framework with Programmable Collaboration and Controllable Runtime",
+      "authors": [
+        "Chun-Wah Hsu",
+        "Kai Gong",
+        "Yu Wu",
+        "Xianhe Chen",
+        "Mengyang Liu",
+        "Jie Li",
+        "Hanyu Li",
+        "Zhixuan Liu",
+        "Naisheng Tang",
+        "Jiaying Chi",
+        "Ziheng Fan",
+        "Xuning He",
+        "Xiaokang Yang",
+        "Xue Jiang",
+        "Yihong Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38345",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2609.38662": {
+      "title": "CollabFlow: Recursive Self-Improvement of Agent Collaboration",
+      "authors": [
+        "Xiao Huang",
+        "Mingda Zhang",
+        "Junming Zhang",
+        "Qiang Huang",
+        "Hanwen Zhang",
+        "Yue Dai",
+        "Zijia Wang",
+        "Xiaoying Tang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38662",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2609.38905": {
+      "title": "EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation",
+      "authors": [
+        "Haoran Lang",
+        "Haotao Lu",
+        "Shiyu Sang",
+        "Haoyang Luo",
+        "Guo Chen",
+        "Qun Li",
+        "Jingyi Yu",
+        "Ye Shi",
+        "Jingya Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.38905",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.39068": {
+      "title": "SparseEngine: Sparse-First Inference Engine",
+      "authors": [
+        "Jitai Hao",
+        "Quansheng Gu",
+        "Qiang Huang",
+        "Jun Yu"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39068",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2609.40301": {
+      "title": "Need for Coherent Access in Constructing Quantum Cryptography",
+      "authors": [
+        "Minki Hhan",
+        "Changhun Oh",
+        "Vaughn Sohn"
+      ],
+      "abs": "https://arxiv.org/abs/2609.40301",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    },
+    "2609.39794": {
+      "title": "Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory",
+      "authors": [
+        "Zaijing Li",
+        "Rui Shao",
+        "Bing Hu",
+        "Haoyu Zhang",
+        "Dongmei Jiang",
+        "Liqiang Nie"
+      ],
+      "abs": "https://arxiv.org/abs/2609.39794",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.40350": {
+      "title": "On the Simplest Quantum-Secure Block Cipher",
+      "authors": [
+        "Gorjan Alagic",
+        "Joseph Carolan",
+        "Christian Majenz",
+        "Saliha Tokat"
+      ],
+      "abs": "https://arxiv.org/abs/2609.40350",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ]
+    }
+  }
+}

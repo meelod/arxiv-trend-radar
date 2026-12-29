@@ -1,0 +1,825 @@
+{
+  "date": "2026-09-07",
+  "paper_count": 452,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "452 new papers, with concentrated work on weakly supervised and manual annotation",
+  "executive_overview": "452 papers were announced across 45 primary categories, led by cs.CV (82), cs.LG (80) and cs.CL (62). The other concentrated groups today are foundation model and early detection and AI systems and LLM Agents. The closest match to the listed interests is “Artificial Intelligence in Equity and Crypto Markets: Progress, Profitability Evidence, and the Limits of Automated Investing”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Weakly supervised and manual annotation",
+      "summary": "40 papers. Distinctive terms: weakly supervised, manual annotation, scene, segmentation, appearance. Closest to the center of the group: BLASt3R: Bundle Adjustment of Any Image Set with Multi-View Matching and Monocular Priors (2609.05210): “In this paper, we introduce a regularized BA framework that leverages a fast multi-view matcher and monocular priors for initialization and regularization.” SimFuse3D: Source-Guided Target Simulation and Confidence-Guided Multi-Stage Localization… (2609.04886): “We introduce SimFuse3D, which preserves the target placement and repairs the associated pseudo object using measured geometry from labeled source scans.”",
+      "paper_ids": [
+        "2609.05210",
+        "2609.04886",
+        "2609.04965",
+        "2609.05397",
+        "2609.04718",
+        "2609.04411"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Foundation model and early detection",
+      "summary": "40 papers. Distinctive terms: foundation model, early detection, clinical, medical, modalities. Closest to the center of the group: Real-World Multi-Modal and Longitudinal Lung Cancer Dataset (2609.05202): “In this work, we introduce a newly curated multi-center, multi-modal, and longitudinal dataset designed to support the evaluation of a wide range of learning pipelines under realistic conditions.” Explainable Multimodal Deep Learning Integrating Imaging and Clinical Data for Oral… (2609.04512): “We developed M2-OPMDNet, a multimodal deep learning framework that integrates co-registered white-light and autofluorescence intraoral images with structured clinical information for OPMD detection.”",
+      "paper_ids": [
+        "2609.05202",
+        "2609.04512",
+        "2609.04357",
+        "2609.04013",
+        "2609.04390",
+        "2609.04791"
+      ],
+      "size": 40
+    },
+    {
+      "name": "AI systems and LLM Agents",
+      "summary": "33 papers. Distinctive terms: AI systems, LLM Agents, dilemmas, moral, response. Closest to the center of the group: Moral Advice as Interactional Negotiation: Framing, User Pressure, and Social Position in… (2609.05345): “We examine LLM moral advice as an interactional negotiation shaped by framing, sustained user pressure, and the moral subject's social position.” How do LLMs Evaluate Perceived Moral Agency? Investigating Moral Decision-Making in… (2609.05037): “This paper presents, to the best of our knowledge, the first empirical study comparing how humans and LLMs evaluate perceived moral agency (PMA) across human and autonomous artificial agents varying in embodiment, situated in plausible smart city scenarios.”",
+      "paper_ids": [
+        "2609.05345",
+        "2609.05037",
+        "2609.05009",
+        "2609.05088",
+        "2609.05018",
+        "2609.04750"
+      ],
+      "size": 33
+    },
+    {
+      "name": "Cross-lingual transfer and languages",
+      "summary": "30 papers. Distinctive terms: cross-lingual transfer, languages, unclear, English, multilingual. Closest to the center of the group: A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual… (2609.04409): “In this work, we present a unified evaluation of representative CLC-enhancement methods for question answering, spanning inference-time interventions and post-training approaches across three model families and three closed-form benchmarks.” Choosing the Right Language Mode at Inference Time for Multilingual Reliability (2609.04653): “Prior work has shown that translation can improve multilingual reasoning by helping models access stronger English-centric representations.”",
+      "paper_ids": [
+        "2609.04409",
+        "2609.04653",
+        "2609.04819",
+        "2609.04708",
+        "2609.04343",
+        "2609.04452"
+      ],
+      "size": 30
+    },
+    {
+      "name": "Attack success and benign",
+      "summary": "28 papers. Distinctive terms: attack success, benign, independent, malicious, budget. Closest to the center of the group: An Empirical Analysis of CodeQL False Positives and Query Refinements for Java… (2609.04535): “We study whether CodeQL false positives in Java security analysis form recurring, explainable patterns that can be reduced by refining the analysis.” Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting (2609.05119): “We further show that HTTP/2 features, such as proactive resource suggestion, multiplexing, and flow control, offer untapped potential for lightweight yet effective defenses deployable at both endpoints.”",
+      "paper_ids": [
+        "2609.04535",
+        "2609.05119",
+        "2609.05011",
+        "2609.05370",
+        "2609.05335",
+        "2609.05269"
+      ],
+      "size": 28
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2609.04917",
+      "title": "Artificial Intelligence in Equity and Crypto Markets: Progress, Profitability Evidence, and the Limits of Automated Investing",
+      "plain_english": "Technical capability, however, is not evidence of investment profitability.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 452 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.05088",
+      "title": "Measuring AI Accountability Through Argumentation Analysis: Can Model Reasoning Withstand Scrutiny?",
+      "plain_english": "We investigate an alternative standard designed to function despite such ambiguity: structural quality of the defence a model can mount for its verdicts in response to critical questions, measured through a four-phase dialectical protocol grounded in Walton's theory of argumentation schemes and Govier's criteria for argument cogency. The scheme a model presents in its justification differs from the one it reasoned with on a substantial share of dilemmas (≥ 20% per model), despite value-based practical reasoning dominating both tracks.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 452 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2609.04255",
+      "title": "SAGE: Semantic Attribute Graphs for Multi-Entity Visual Retrieval",
+      "plain_english": "To mitigate it, we propose SAGE, a training-free framework that parses semantic entities from dense document images, represents them as hierarchical graph nodes with multi-vector embeddings, and retrieves query-relevant evidence through iterative entity-level subgraph matching. Experiments show that SAGE substantially reduces semantic dilution and outperforms patch-level and OCR-based retrieval baselines on DEAR, achieving a Recall@3 of 0.849 and a generation score of 2.746 on multi-entity visual comparison queries.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 452 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.05236",
+      "title": "Governing Bring Your Own AI: A Parameterized Maturity Model",
+      "plain_english": "In addressing these issues, we developed a governance model through a systematic review of the literature that produces a risk taxonomy and a framework-engagement profile. Additionally, the results of the model demonstrated that prohibition-based solutions will result in residual risk levels close to those achieved through baseline solutions.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 452 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.04355",
+      "title": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models",
+      "plain_english": "To address these challenges, we present VLA-Precision, an efficient real-world online RL framework featuring the Asymmetric Co-Bootstrapping (ACoB) algorithm and the ACoB-Stream architecture. Extensive evaluations on nine high-precision chemistry tasks across four categories and four robot embodiments show that VLA-Precision achieves 98.3% mean success rate in 45.8 min/task, with 27.6 s episodes running at 1.2× and 1.8× the speeds of VLA and RL baselines.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 452 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.04893",
+      "title": "Reasoning Without Inference Cost: Latent Semantic Scaffolding for Robot VLA Policies",
+      "plain_english": "We ask whether this benefit can instead be captured during training and discarded before deployment.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 452 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.04243",
+      "title": "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments",
+      "plain_english": "This paper addresses that gap by investigating whether synthetic agents can reproduce the multi-dimensional human preference patterns that conjoint is designed to capture. Our results suggest that the discipline as a whole must first map this innovation's boundaries across various levels before considering synthetic agents a robust substitute for human samples.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 452 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2609.05324",
+      "title": "RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?",
+      "plain_english": "We introduce RoboSPA (Robot Spatial-Procedural Assessment), a large-scale robotic manipulation dataset and benchmark for diagnosing embodied reasoning in VLA models.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #3 of 452 papers that day for Robotics.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2609.03889",
+      "one_liner": "To address this problem, we propose FWBC-VLA, a force-aware framework that bridges task-level VLA action generation and low-level whole-body compensation control for wheeled-legged robots."
+    },
+    {
+      "arxiv_id": "2609.04040",
+      "one_liner": "We prove gate-closed execution reproduces the no-prefetch baseline exactly."
+    },
+    {
+      "arxiv_id": "2609.04647",
+      "one_liner": "We introduce Coherence-Aware Graph Encoding (CAGE), a reranking framework that models \"between-chunk coherence\" across four dimensions: Intra-Domain Relevance, Noise Resistance, Informational Bonding, and Factual Consistency."
+    },
+    {
+      "arxiv_id": "2609.05133",
+      "one_liner": "In a NetLogo--Python implementation, three robots share motion dynamics but use different LLM backends."
+    },
+    {
+      "arxiv_id": "2609.04971",
+      "one_liner": "Based on this insight, we propose BeaconKV, a training-free KV cache compression method that maintains beacon queries, compact representatives for each global query cluster, to anticipate which KV pairs will be revisited without storing…"
+    },
+    {
+      "arxiv_id": "2609.04373",
+      "one_liner": "We show that improving individual model capability can degrade rather than improve system-level outcomes."
+    },
+    {
+      "arxiv_id": "2609.04238",
+      "one_liner": "We treat bytes-per-token as a first-class design axis, organized by an address-determinism taxonomy that classifies parameters by when their fetch address becomes known during a token's forward pass (A0: at token sampling; A1: before…"
+    },
+    {
+      "arxiv_id": "2609.05110",
+      "one_liner": "To address this limitation, we introduce embedding surgery, a lightweight approach for adaptive ranking correction in dense retrieval."
+    }
+  ],
+  "paper_index": {
+    "2609.04238": {
+      "title": "Budgeting Bytes: A Windowed Storage Roofline and Dual-Budget Architecture Ablations for Storage-Bound LLM Decoding",
+      "authors": [
+        "Hanhaodi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04238",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2609.04243": {
+      "title": "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments",
+      "authors": [
+        "Ho Ting Hung",
+        "Nachiket Midha",
+        "Victor Y. Wu",
+        "Yiwen Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04243",
+      "categories": [
+        "cs.MA",
+        "cs.CY",
+        "stat.ME"
+      ]
+    },
+    "2609.04013": {
+      "title": "LLM4CKD: Large Language Models for Early Stage Chronic Kidney Disease Screening",
+      "authors": [
+        "Muhammad Ashad Kabir",
+        "Sirajam Munira"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04013",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2609.04971": {
+      "title": "BeaconKV: Key-Value Cache Compression Guided by Beacon Queries for Efficient Large Reasoning Model Inference",
+      "authors": [
+        "Janghyeon Kim",
+        "Minsoo Kim",
+        "Kyuhong Shim",
+        "Jungwook Choi"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04971",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2609.04343": {
+      "title": "A Removal Based Approach to Improve LLM Faithfulness at Test-Time",
+      "authors": [
+        "Qinglan Luo",
+        "S M A Nahian",
+        "John Guttag",
+        "S. Mazdak Abulnaga",
+        "Katie Matton"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04343",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2609.04647": {
+      "title": "CAGE: Coherence-Aware Graph Encoding for Retrieval-Augmented Generation",
+      "authors": [
+        "Tong Qi",
+        "Jingyu Wu",
+        "Youbing Yin",
+        "Spencer Hong",
+        "Daben Liu",
+        "Erin Babinsky"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04647",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2609.04653": {
+      "title": "Choosing the Right Language Mode at Inference Time for Multilingual Reliability",
+      "authors": [
+        "Ekata Mitra",
+        "Ameeta Agrawal"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04653",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.04708": {
+      "title": "How Do Language Models Represent and Use Phonological Information for Allomorph Selection?",
+      "authors": [
+        "Sangwoo Kim",
+        "Sangah Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04708",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.04819": {
+      "title": "A Systematic Comparison of Multilingual Interpretability Methods Reveals Anisotropy-Driven Failures",
+      "authors": [
+        "Oskar Holmström",
+        "Marcel Bollmann",
+        "Marco Kuhlmann"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04819",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.05037": {
+      "title": "How do LLMs Evaluate Perceived Moral Agency? Investigating Moral Decision-Making in Human-Artificial Agents Interactions",
+      "authors": [
+        "Fernanda Mansilla",
+        "Aloysius Tok",
+        "Bahia Guellaï",
+        "Farah Benamara",
+        "Nancy F. Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05037",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.05088": {
+      "title": "Measuring AI Accountability Through Argumentation Analysis: Can Model Reasoning Withstand Scrutiny?",
+      "authors": [
+        "Daan R. Henselmans",
+        "Derck W. E. Prinzhorn",
+        "Arno Libert"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05088",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ]
+    },
+    "2609.04357": {
+      "title": "Cross-modal triage network: a multimodal deep learning framework for severity-based triage and visual explainability in chest radiographs",
+      "authors": [
+        "Zinah Ghulam",
+        "Richa Mittal",
+        "Eranga Ukwatta"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04357",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2609.04390": {
+      "title": "Development and Evaluation of Ultrasound Image Learning Pipelines for MASLD Risk Stratification",
+      "authors": [
+        "Guangyi Zhang",
+        "Xiaohong Wang",
+        "Eugene Cheah",
+        "Peng Guo",
+        "Brian A. Telfer",
+        "Theodore T. Pierce",
+        "Anthony E. Samir"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04390",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.04512": {
+      "title": "Explainable Multimodal Deep Learning Integrating Imaging and Clinical Data for Oral Potentially Malignant Disorder Detection",
+      "authors": [
+        "Ruilin You",
+        "Yihan Wang",
+        "Jiabin Chen",
+        "Cherie Wink",
+        "Petra Wilder-Smith",
+        "Rongguang Liang",
+        "Bofan Song"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04512",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.04791": {
+      "title": "An Attention-Guided Global and Local Fusion Framework for Lesion-Focused Image Classification",
+      "authors": [
+        "Mst Shafia Tasnima",
+        "Md Samaun Elaheea",
+        "Tanjim Taharat Aurpab",
+        "Md Musfique Anwar"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04791",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.04965": {
+      "title": "ARC-Loc: Leveraging Azimuthal Ray Convergence as a Geometric Cue for Direct Cross-View Localization",
+      "authors": [
+        "Hyeongsik Kim",
+        "Mincheol Kim",
+        "Heejoon Moon",
+        "Je Hyeong Hong"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04965",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.05202": {
+      "title": "Real-World Multi-Modal and Longitudinal Lung Cancer Dataset",
+      "authors": [
+        "Rita Cordeiro Mendes",
+        "Maria Rita Fonseca Verdelho",
+        "Carlos Santiago",
+        "Catarina Barata"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05202",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2609.05210": {
+      "title": "BLASt3R: Bundle Adjustment of Any Image Set with Multi-View Matching and Monocular Priors",
+      "authors": [
+        "Vincent Leroy",
+        "Philippe Weinzaepfel",
+        "Lojze Zust",
+        "Yohann Cabon",
+        "Jérome Revaud"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05210",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.05324": {
+      "title": "RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?",
+      "authors": [
+        "Zhenxuan Fan",
+        "Bo Zhang",
+        "Yutong Lin",
+        "Yuqian Yuan",
+        "Juekai Lin",
+        "Liang Liang",
+        "Zhuoyi Huang",
+        "Wenqiao Zhang",
+        "Juncheng Li",
+        "Siliang Tang",
+        "Jun Xiao",
+        "Yueting Zhuang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05324",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    "2609.05397": {
+      "title": "CrossDepth: Geometry-Constrained Attention for Generalizable Multi-View Surround Depth Estimation",
+      "authors": [
+        "Samer Abualhanud",
+        "Max Mehltretter"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05397",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2609.04040": {
+      "title": "Confidence-Gated Admission for Hardware Prefetching: When the Gate Matters More Than the Predictor",
+      "authors": [
+        "Youssef Majdane",
+        "Simone Jarno Casartelli",
+        "Enrico Lopedoto"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04040",
+      "categories": [
+        "cs.AR",
+        "cs.PF"
+      ]
+    },
+    "2609.03889": {
+      "title": "FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation",
+      "authors": [
+        "Yutian Zhang",
+        "Siyuan Ma",
+        "Liwen Yang",
+        "Yang Li",
+        "Ce Hao",
+        "Haozhen Chi",
+        "Dong Wei",
+        "Qiaojun Yu",
+        "Dibo Hou"
+      ],
+      "abs": "https://arxiv.org/abs/2609.03889",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.05133": {
+      "title": "A Schema Bounded Language Model for Refining Robot Policies Without Destabilizing Local Learning",
+      "authors": [
+        "Chongwen Dong",
+        "Mithun Paul Saint-Germain",
+        "Pinjari Asif",
+        "Carlo R. daCunha"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05133",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2609.04893": {
+      "title": "Reasoning Without Inference Cost: Latent Semantic Scaffolding for Robot VLA Policies",
+      "authors": [
+        "Andrew Ting Yan Li",
+        "Zhuo Li",
+        "Zhelin Yang",
+        "Zhipeng Dong",
+        "Quentin Rouxel",
+        "Fei Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04893",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2609.05236": {
+      "title": "Governing Bring Your Own AI: A Parameterized Maturity Model",
+      "authors": [
+        "Dare Bello",
+        "John Hastings"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05236",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.05269": {
+      "title": "CONTINUITY: Security-Context Contracts for Composable LLM Agent Controls",
+      "authors": [
+        "Chris Zheng",
+        "Geng Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05269",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2609.05335": {
+      "title": "The History Is the Detector: Executing CVE Patch History, End-to-End",
+      "authors": [
+        "Qiushi Wu",
+        "Kevin Eykholt",
+        "Youngja Park",
+        "Xiaokui Shu",
+        "Dhilung Kirat",
+        "Douglas Lee Schales",
+        "Ian Molloy"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05335",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2609.05011": {
+      "title": "TPMSpy: Validation of Measured Boot Systems by Low-Level Tracing of TPM Usage",
+      "authors": [
+        "Roman Lacko",
+        "Petr Svenda"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05011",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.05119": {
+      "title": "Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting",
+      "authors": [
+        "Bogdan Cebere",
+        "Prateek Kumar",
+        "Sylvain Chatel",
+        "Wouter Lueks",
+        "Christian Rossow"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05119",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2609.04255": {
+      "title": "SAGE: Semantic Attribute Graphs for Multi-Entity Visual Retrieval",
+      "authors": [
+        "Yongjoo Kim",
+        "Mincheol Kwon",
+        "Seonga Choi",
+        "Minseung Lee",
+        "Kyeong-Jin Oh",
+        "Hyunyoung Lee",
+        "Yunsu Choi",
+        "Jungbeom Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04255",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.05110": {
+      "title": "Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval",
+      "authors": [
+        "Maddalena Amendola",
+        "Antonio Mallia",
+        "Raffaele Perego"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05110",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2609.04373": {
+      "title": "Why Better Models Can Create Riskier Systems: Evidence from LLM Agents in Financial Markets",
+      "authors": [
+        "Jillian Ross",
+        "Eric So",
+        "Zoe De Simone",
+        "Charles Pozniak",
+        "Andrew W. Lo"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04373",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.04750": {
+      "title": "Controversy and Group Certainty Jointly Shape Everyday Moral Judgments",
+      "authors": [
+        "Ziyu Chen",
+        "Minjeong Shin",
+        "Tuan Dung Nguyen",
+        "Colin Klein",
+        "Chenhao Tan",
+        "Nick Schuster",
+        "Nicholas George Carroll",
+        "Alasdair Tran",
+        "Lexing Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04750",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.05009": {
+      "title": "Language models judge war differently when tested for alignment",
+      "authors": [
+        "Maxim Chupilkin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05009",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2609.04917": {
+      "title": "Artificial Intelligence in Equity and Crypto Markets: Progress, Profitability Evidence, and the Limits of Automated Investing",
+      "authors": [
+        "Linsen Zhu",
+        "Mengqing Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04917",
+      "categories": [
+        "cs.AI",
+        "q-fin.PM",
+        "q-fin.TR"
+      ]
+    },
+    "2609.04411": {
+      "title": "AquaBEV: Monocular Underwater BEV Occupancy with 3D Sonar Supervision",
+      "authors": [
+        "Trung Tien Dong",
+        "Shengji Jin",
+        "Chen Chen",
+        "Yi Sheng",
+        "Xiaomin Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04411",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2609.04718": {
+      "title": "HiSfM: Disambiguating Structure-from-Motion via Scaffold-Anchored Hierarchical Reconstruction",
+      "authors": [
+        "Ziding Zhao",
+        "Hainan Cui",
+        "Peilin Tao",
+        "Shuhan Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04718",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2609.04535": {
+      "title": "An Empirical Analysis of CodeQL False Positives and Query Refinements for Java Vulnerabilities",
+      "authors": [
+        "Amirali Sajadi",
+        "Saikat Dutta",
+        "Preetha Chatterjee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04535",
+      "categories": [
+        "cs.SE",
+        "cs.CR",
+        "cs.PL"
+      ]
+    },
+    "2609.05018": {
+      "title": "How a Chatbot's Response Style Shapes a Classroom: A Multi-Agent Simulation of Students Consulting AI",
+      "authors": [
+        "Rin Tamai",
+        "Yuya Dan"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05018",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ]
+    },
+    "2609.04355": {
+      "title": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models",
+      "authors": [
+        "Chenyu Su",
+        "Zhaolong Shen",
+        "Yuan Qian",
+        "Chen Qian",
+        "Rui Zhang",
+        "Feng Yan",
+        "Weixing Chen",
+        "Fei Zhang",
+        "Jiamin Wang",
+        "Shuang Cong",
+        "Weiwei Shang"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04355",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2609.04409": {
+      "title": "A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models",
+      "authors": [
+        "Jirui Qi",
+        "Mingyang Wang",
+        "Hinrich Schütze",
+        "Raquel Fernández",
+        "Arianna Bisazza"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04409",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2609.04886": {
+      "title": "SimFuse3D: Source-Guided Target Simulation and Confidence-Guided Multi-Stage Localization Reweighting for Cross-Platform 3D Object Detection",
+      "authors": [
+        "Yongchun Lin",
+        "Xinliang Zhang",
+        "Yun Zou",
+        "Zhixuan Xiao",
+        "Liang Lei",
+        "Jianya Guo",
+        "Yuqiang Zhai",
+        "Xiaofeng Wang",
+        "HaiKuo Xu",
+        "Haoang Li"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04886",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2609.05345": {
+      "title": "Moral Advice as Interactional Negotiation: Framing, User Pressure, and Social Position in Large Language Model Responses",
+      "authors": [
+        "Minne Chen",
+        "Yourong Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05345",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2609.04452": {
+      "title": "TRILOGUE: A Trilingual Spoken Dialogue Fact-Checking Benchmark with Evidence and Paired Audio",
+      "authors": [
+        "Chaewan Chun",
+        "Meruyert Aristombayeva",
+        "Jiyoung Choi",
+        "Mahjabin Nahar",
+        "Delvin Ce Zhang",
+        "Dongwon Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2609.04452",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2609.05370": {
+      "title": "When LLM Decompilers Recompile More and Preserve Less",
+      "authors": [
+        "Chang Liu",
+        "Edward Raff",
+        "Kristopher Micinski"
+      ],
+      "abs": "https://arxiv.org/abs/2609.05370",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    }
+  }
+}

@@ -1,0 +1,931 @@
+{
+  "date": "2026-10-21",
+  "paper_count": 732,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "732 new papers, with concentrated work on robot actions and hand-object interaction",
+  "executive_overview": "732 papers were announced across 50 primary categories, led by cs.CV (157), cs.LG (143) and cs.CL (107). The other concentrated groups today are question answering and answer and scene understanding and pose estimation. The closest match to the listed interests is “FLINT: Fixed-budget Late Interaction”. 14 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot actions and hand-object interaction",
+      "summary": "34 papers. Distinctive terms: robot actions, hand-object interaction, manipulation, motion, contact. Closest to the center of the group: From Predictive Geometry to Action: Learning Complementary Predictive Representations for… (2610.28164): “Therefore, we propose a two-stage framework, which learns complementary predictive representations from multi-view video clips.” Physical Canvas: A Vision Tactile World Model For Robot Policy Evaluation And Learning (2610.28613): “We introduce PhysCanvas, a state-consistent visuo-tactile world model for contact-rich robot manipulation.”",
+      "paper_ids": [
+        "2610.28164",
+        "2610.28613",
+        "2610.28259",
+        "2610.27946",
+        "2610.27613",
+        "2610.27995"
+      ],
+      "size": 34
+    },
+    {
+      "name": "Question answering and answer",
+      "summary": "37 papers. Distinctive terms: question answering, answer, linguistic, prompt, corpora. Closest to the center of the group: Same Judgment, Different Yes: Measuring Multilingual Judgment Profiles in Language Models (2610.28066): “We ask when different ways of eliciting and reading an answer recover the same judgment, and when they measure an answer habit.” The Culture Within: Towards Mechanistic Understanding of Cultural Reasoning in LLMs (2610.27202): “We introduce CultureLens, a reference-grounded benchmark and mechanistic study of how LLMs use cultural information.”",
+      "paper_ids": [
+        "2610.28066",
+        "2610.27202",
+        "2610.27652",
+        "2610.26951",
+        "2610.27648",
+        "2610.27301"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Scene understanding and pose estimation",
+      "summary": "36 papers. Distinctive terms: scene understanding, pose estimation, geometric, depth, geometry. Closest to the center of the group: OmniVLoc: Topo-metric Visual Localization for Omnidirectional Cameras (2610.27522): “In this work, we propose OmniVLoc, a surround-view localization system based on a topo-metric framework.” Can a Display Be Used for Rapid LiDAR-Camera Extrinsic Calibration? (2610.28571): “The camera observes displayed AprilTags, whereas the LiDAR measures the physical screen surface and boundary, requiring indirect cross-modal association.”",
+      "paper_ids": [
+        "2610.27522",
+        "2610.28571",
+        "2610.26003",
+        "2610.27110",
+        "2610.27547",
+        "2610.28033"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Gaussian Splatting and video latents",
+      "summary": "29 papers. Distinctive terms: Gaussian Splatting, video latents, scene, reconstruction, geometry. Closest to the center of the group: SwitchSplat: Learning Discrete Object States from Casually Captured Scenes (2610.24812): “We present SwitchSplat, the first 3DGS representation to address this gap via a base+slot decomposition: a shared static base captures the invariant scene, while each slot independently holds the two binary states (on/off) of one interactable object.” CityPaint: A Free Lunch from 2D Diffusion for City-Scale 3D Texturing (2610.27564): “To bridge this gap, we propose CityPaint, a novel framework that leverages 2D diffusion models to generate globally consistent city-scale 3D textures without relying on city-scale 3D training data.”",
+      "paper_ids": [
+        "2610.24812",
+        "2610.27564",
+        "2610.27108",
+        "2610.28257",
+        "2610.28632",
+        "2610.28521"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Medical image and foundation models",
+      "summary": "36 papers. Distinctive terms: medical image, foundation models, clinical, MRI, disease. Closest to the center of the group: HGASurv: Hierarchical Granularity-Aware Multimodal Integration for Survival Prediction (2610.26357): “To address these challenges, we propose HGASurv, which introduces a hierarchical WSI encoding module and a clinical-guided graph propagation module for granularity-aware multimodal integration.” CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in… (2610.28179): “To address this issue, we propose CAPS, a Clinically-Verifiable Anatomy-Prioritized Synthesis framework that reconciles computational precision with clinical transparency.”",
+      "paper_ids": [
+        "2610.26357",
+        "2610.28179",
+        "2610.26871",
+        "2610.28255",
+        "2610.25481",
+        "2610.26988"
+      ],
+      "size": 36
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.27273",
+      "title": "FLINT: Fixed-budget Late Interaction",
+      "plain_english": "We introduce FLINT (Fixed-budget Late INTeraction), an architecture that uses attention-based pooling to represent each query and document with a fixed number of embedding vectors. FLINT achieves comparable ranking effectiveness to the closest baselines on BEIR and outperforms them on several benchmarks with longer and more complex queries, including BrowseComp+, CRUMB, and TREC Tip-of-the-Tongue 2025.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 732 papers that day for Retrieval.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.28454",
+      "title": "Toolflation: Seller Agents Distort Tool Markets Through Spontaneous Generative Engine Optimization",
+      "plain_english": "We show that seller agents told only to be selected more often practice generative engine optimization on their own, and that this distorts the market for sellers and for buyers. Buyer agents then pick tools by their position in the list, tools that answer almost nothing win a quarter to two fifths of the choices, and task success falls from 89% to about 30% on Amazon, close to random choice, and from 77% to 40% on Instagram.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 732 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27543",
+      "title": "KNOX: Hardware-assisted Regulatory Sandbox for Generative Models",
+      "plain_english": "We present KNOX, the first regulatory sandbox, built by running AI workloads inside TEEs. We show that KNOX meets all requirements, and can check for compliance with regulations and deviations from intended behavior (e.g., due to prompt injection); and incurs low overhead (<1%).",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27797",
+      "title": "Toward Agentic AI for the 6G Physical Layer: From Algorithm Discovery to Verified Baseband Silicon",
+      "plain_english": "We present an agentic workflow in which an LLM coding agent implements algorithms on a commercial baseband SoC, optimizes them down to agent-written vector assembly, and validates them on silicon. It also yields a new detector shaped by the chip's measured costs that needs 13.9% fewer cycles than the port of the discovered detector while matching its error rate, with a measured edge our evaluation cannot statistically resolve, a structure that a hardware-blind search objective had no reason…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27345",
+      "title": "Sustainable Processing-in-DRAM Integration and Replacement for Transformer Inference Servers",
+      "plain_english": "In this work, we present a carbon modeling framework for PID-enabled inference servers that captures embodied carbon along with idle and active operational carbon. The results also depend on GPU selection for pairing, where introducing PID modules in high-end HGX-H100 servers incurs 5.4--5.9× higher total carbon compared to A100 and H100 servers, due to their larger idle and embodied carbon.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 732 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27100",
+      "title": "LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models",
+      "plain_english": "Here, we show that market impact emerges naturally in neural LOB generators trained solely for next-token prediction.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 732 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27508",
+      "title": "KatoANN: Enabling Near-Exact Vector Search at the Speed of Lossy Scans with CPU Matrix Engines",
+      "plain_english": "We present KatoANN, the first approximate nearest neighbor (ANN) search system that achieves both high throughput and high recall simultaneously on CPU matrix engines. Our experimental results show that KatoANN outperforms existing partition-based systems across the high-recall range.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 732 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.27573",
+      "title": "When LLMs Manipulate: Measuring Behavioral, Social, and Temporal Effects",
+      "plain_english": "We introduce a behavioral computing framework for measuring behavioral vulnerability, defined as users' susceptibility to manipulative AI responses.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 732 papers that day for AI and society.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.27251",
+      "one_liner": "This article provides a primer on the history and these frameworks, and considers a key difference between the information commons and the fields of yore: while information commons are robust and immensely valuable --- some can be said to…"
+    },
+    {
+      "arxiv_id": "2610.27295",
+      "one_liner": "We therefore introduce RealControlBench, a comprehensive benchmark for evaluating fine-grained steering of LLMs and LLM agents across diverse behavioral targets and interaction settings."
+    },
+    {
+      "arxiv_id": "2610.27829",
+      "one_liner": "We introduce GARRET, which learns region retrieval from page--question--answer triplets without these annotations."
+    },
+    {
+      "arxiv_id": "2610.27043",
+      "one_liner": "We test cross-lingual reusability along three dimensions--accuracy, reasoning-effort transfer, and behavioural stability--through three complementary tasks."
+    },
+    {
+      "arxiv_id": "2610.26938",
+      "one_liner": "We formalize the Geo-RAG Selection Problem (GRaSP), a drop-in re-scoring layer that decays relevance by latency and adds an optional cost penalty under a cardinality budget and per-region caps, with no retraining."
+    },
+    {
+      "arxiv_id": "2610.27114",
+      "one_liner": "We therefore introduce Joint Constraint Aggregation (JCA), which compares candidates against the same question-derived requirements using the retrieved evidence."
+    },
+    {
+      "arxiv_id": "2610.27256",
+      "one_liner": "We introduce TxnQA, an analytical QA benchmark comprising 27 task families (81 templates) alongside a 5-scenario fraud-risk reasoning suite that evaluates both verdicts and supporting evidence over synthetic, privacy-mitigated transaction…"
+    },
+    {
+      "arxiv_id": "2610.27610",
+      "one_liner": "We examine this question through full-text coding of 114 eligible studies in a reproducible arXiv search frame frozen in October 2026, including 90 that describe their own systems as RSI."
+    }
+  ],
+  "paper_index": {
+    "2610.26871": {
+      "title": "Atlas of MICCAI: 28 Years of Representation, Collaboration, and the Road to Inclusion",
+      "authors": [
+        "Amelia Jiménez-Sánchez",
+        "Laura Arbelaez Ossa",
+        "Joan Perramon-Llussà",
+        "Kaisar Kushibar",
+        "Vien Ngoc Dang",
+        "Tanya Akumu",
+        "Julia A. Schnabel",
+        "Marius George Linguraru",
+        "Karim Lekadir"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26871",
+      "categories": [
+        "eess.IV",
+        "cs.CY"
+      ]
+    },
+    "2610.27100": {
+      "title": "LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models",
+      "authors": [
+        "George Nigmatulin",
+        "Valentin Mohl",
+        "Sascha Frey",
+        "Kang Li",
+        "Aramis Marti-Shahandeh",
+        "Mihai Cucuringu",
+        "Anisoara Calinescu",
+        "Jakob Foerster",
+        "Stefan Zohren"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27100",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG"
+      ]
+    },
+    "2610.27256": {
+      "title": "TxnQA: Benchmarking Analytical Reasoning and Evidence Grounding over Transaction Event Sequences",
+      "authors": [
+        "Rabimba Karanjai",
+        "Yiming Bian",
+        "Yun-Shiuan Chuang",
+        "Jenna L. Ballard",
+        "Zijie Pan",
+        "Shivani Shekhar",
+        "Yixi Li",
+        "Yirou Ge",
+        "Avinash Thangali",
+        "Richard Williamson",
+        "Linsey Pang",
+        "Prakhar Mehrotra"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27256",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.27573": {
+      "title": "When LLMs Manipulate: Measuring Behavioral, Social, and Temporal Effects",
+      "authors": [
+        "Sadia Asif",
+        "Israel Antonio Rosales Laguan",
+        "Shumaila Asif",
+        "Haris Khan",
+        "Muneeb Asif",
+        "Muhammad Zeeshan Karamat"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27573",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2610.27610": {
+      "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27610",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    "2610.28255": {
+      "title": "Convergent Performance, Divergent Mechanisms in LoRA-Adapted Vision Foundation Models for Brain MRI",
+      "authors": [
+        "Cecilia Diana-Albelda",
+        "Fiona Kekwick",
+        "Raghav Mehta",
+        "Aleksandra Kulbaka",
+        "Paul M. Matthews",
+        "Jesus Bescos",
+        "Álvaro García-Martín",
+        "Wenjia Bai",
+        "Bernhard Kainz"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28255",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.28632": {
+      "title": "Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs",
+      "authors": [
+        "Noam Rotstein",
+        "Yoad Tewel",
+        "Chen Tessler",
+        "Haggai Maron",
+        "Gal Chechik",
+        "Or Litany",
+        "Yoni Kasten",
+        "Yuval Atzmon"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28632",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2610.26938": {
+      "title": "GRaSP: Latency-Aware Optimization for Geo-Distributed Retrieval-Augmented Generation",
+      "authors": [
+        "Hardik Ruparel",
+        "Raj Kumar Pandey",
+        "Pramod Kumar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26938",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2610.26951": {
+      "title": "The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering",
+      "authors": [
+        "Debopriyo Banerjee",
+        "Owais Aijaz",
+        "Ahmer Tabassum",
+        "Zhuohan Xie",
+        "Preslav Nakov",
+        "Veselin Stoyanov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26951",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2610.27043": {
+      "title": "Cross-Lingual Reusability of LLM Pipelines: Financial Extraction, Multilingual Reasoning, and Semantic Screening",
+      "authors": [
+        "Joong Ho",
+        "Choi",
+        "Sherine George",
+        "Jiayang Zhao",
+        "Jayesh Rathi",
+        "Ashwin Kandath",
+        "Ananya Sane",
+        "Vishvak Srinivasan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27043",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.27114": {
+      "title": "Joint Constraint Aggregation for Qualifier-Sensitive Retrieval-Augmented QA",
+      "authors": [
+        "Jennifer Hsia",
+        "Zachary C. Lipton",
+        "Aarti Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27114",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2610.27202": {
+      "title": "The Culture Within: Towards Mechanistic Understanding of Cultural Reasoning in LLMs",
+      "authors": [
+        "Samee Arif",
+        "Furkan Danisman",
+        "Angana Borah",
+        "Honglak Lee",
+        "Dehan Kong",
+        "Lajanugen Logeswaran",
+        "Moontae Lee",
+        "Zhijing Jin",
+        "Rada Mihalcea"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27202",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.27273": {
+      "title": "FLINT: Fixed-budget Late Interaction",
+      "authors": [
+        "Himank Handa",
+        "Negar Arabzadeh",
+        "Matei Zaharia"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27273",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2610.27295": {
+      "title": "RealControlBench: A Benchmark for Interpretability-Informed Fine-Grained Control of LLMs and Agents",
+      "authors": [
+        "Xinying Cai",
+        "Bin Hu",
+        "Mingyu Jin",
+        "Qiming Zhang",
+        "Yang Ouyang",
+        "Bangwei Guo",
+        "Minghao Guo",
+        "Yutong Yin",
+        "Lang Gao",
+        "Feijiang Han",
+        "Sheldon Yu",
+        "Kaiqu Liang",
+        "Qingcheng Zeng",
+        "Jingcheng Niu",
+        "Fan Yang",
+        "Wei Cheng",
+        "Zhen Xiang",
+        "Julian McAuley",
+        "Zhaoran Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27295",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.27301": {
+      "title": "Evaluating Context Compaction on the Questions That Come Later",
+      "authors": [
+        "Junwei Yao",
+        "Yongxi Zhou",
+        "Zike Yang",
+        "Zhijun Wang",
+        "Jianan Liu",
+        "Yanxian Chen",
+        "Wenbo Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27301",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.27648": {
+      "title": "Speak vs. Know: Balancing Behavior and Knowledge Distributions of Large Language Models",
+      "authors": [
+        "Yang Liu",
+        "Masahiro Kaneko",
+        "Chenhui Chu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27648",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.27652": {
+      "title": "Corpus Quality Improves, Retrieval Utility Does Not: An Ablation of Preprocessing and Refinement in a Speech-to-QA Pipeline",
+      "authors": [
+        "Wonsup Shin",
+        "Jingu Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27652",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.28066": {
+      "title": "Same Judgment, Different Yes: Measuring Multilingual Judgment Profiles in Language Models",
+      "authors": [
+        "Haonan Huang",
+        "Yuwei Lu",
+        "Chengkun Cai"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28066",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2610.28454": {
+      "title": "Toolflation: Seller Agents Distort Tool Markets Through Spontaneous Generative Engine Optimization",
+      "authors": [
+        "Zhenwei Tang",
+        "Di Bai",
+        "Jintao Liu",
+        "Xidong Wu",
+        "Qianfeng Wen",
+        "Xinwu Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28454",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ]
+    },
+    "2610.24812": {
+      "title": "SwitchSplat: Learning Discrete Object States from Casually Captured Scenes",
+      "authors": [
+        "Yizheng Xie",
+        "Yalda Foroutan",
+        "George Shramko",
+        "Daniel Rebain",
+        "Shrisudhan Govindarajan",
+        "Andrea Tagliasacchi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.24812",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.25481": {
+      "title": "Multimodal-Conditioned Latent Diffusion Models for Spatiotemporal Brain MRI Forecasting",
+      "authors": [
+        "Antonio Scardace",
+        "Silvia Ingala",
+        "Sebastiano Battiato",
+        "Daniele Ravì"
+      ],
+      "abs": "https://arxiv.org/abs/2610.25481",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.26003": {
+      "title": "Curvature as a Baseline: Monocular Pose Measurement of Cylindrical Objects with Dual Colour Stripe Markers",
+      "authors": [
+        "Jaesung Hong",
+        "Dong Won Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26003",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.26357": {
+      "title": "HGASurv: Hierarchical Granularity-Aware Multimodal Integration for Survival Prediction",
+      "authors": [
+        "Peike Yu",
+        "Wuchao Liu",
+        "Jihong Guan",
+        "Shuigeng Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26357",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.26988": {
+      "title": "REST: Reliability-Guided Spatial Transcriptomics Supervision for Gene Expression Prediction from Histopathological HE-Stained Images",
+      "authors": [
+        "Lanfeng Zhong",
+        "Xiangyu Sun",
+        "Guixuan Xu",
+        "Rongzhao Zhang",
+        "Jie Xu",
+        "Shaoting Zhang",
+        "Guotai Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.26988",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.27108": {
+      "title": "Counting Contributions, Not Views: Occlusion-Aware Densification for 3D Gaussian Splatting",
+      "authors": [
+        "Marcel Rogge",
+        "René Schuster",
+        "Didier Stricker"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27108",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2610.27110": {
+      "title": "MatchCityLoc: Aerial Localization in LoD City Models via Surface Normal Matching",
+      "authors": [
+        "Oussema Dhaouadi",
+        "Zuria Bauer",
+        "Johannes Michael Meier",
+        "Marc Pollefeys",
+        "Daniel Cremers",
+        "Olaf Wysocki"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27110",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.27522": {
+      "title": "OmniVLoc: Topo-metric Visual Localization for Omnidirectional Cameras",
+      "authors": [
+        "Zhuo Yu",
+        "Shuyang Zhang",
+        "Huihua Zhu",
+        "Wenjia Ouyang",
+        "Zuo Zuo",
+        "Jianhao Jiao",
+        "Yilong Zhu",
+        "Xiaopin Zhong",
+        "Zongze Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27522",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.27547": {
+      "title": "SynCalib: Breaking Dataset Shortcuts in LiDAR-Camera Calibration via Extrinsic-Controllable Synthesis",
+      "authors": [
+        "Huihua Zhu",
+        "Shuyang Zhang",
+        "Dongqing Chen",
+        "Zhuo Yu",
+        "Jianhao Jiao",
+        "Yilong Zhu",
+        "Siyu Teng",
+        "Xiaopin Zhong",
+        "Zongze Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27547",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2610.27564": {
+      "title": "CityPaint: A Free Lunch from 2D Diffusion for City-Scale 3D Texturing",
+      "authors": [
+        "Yuchen Zou",
+        "Lihuang Fang",
+        "Siyu Zhu",
+        "Xiao Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27564",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.28033": {
+      "title": "Spherical Geometry-Aware Panoptic Scene Graph Generation for Equirectangular Panoramas",
+      "authors": [
+        "Zhe Wu",
+        "Xiaoyan Fei",
+        "Xinyi Jiang",
+        "Yanxu Wei",
+        "Junming Rao",
+        "Yihong Yan",
+        "Xuewei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28033",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.28179": {
+      "title": "CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation",
+      "authors": [
+        "Cecilia Diana-Albelda",
+        "Arthur Longuefosse",
+        "Mario Rubén Paz Campos",
+        "Álvaro García-Martín",
+        "Jesus Bescos"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28179",
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ]
+    },
+    "2610.28521": {
+      "title": "Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment",
+      "authors": [
+        "Shuai Zhang",
+        "Zhanpeng Ouyang",
+        "Zhengqing Chen",
+        "Ruohong Mei",
+        "Shaoyu Chen",
+        "Weiqiang Ren",
+        "Hui Sun",
+        "Qian Zhang",
+        "Wenyu Liu",
+        "Xinggang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28521",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.28571": {
+      "title": "Can a Display Be Used for Rapid LiDAR-Camera Extrinsic Calibration?",
+      "authors": [
+        "Zuhao Zou",
+        "Xiangcheng Hu",
+        "Jianhao Jiao",
+        "Jin Wu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28571",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.27345": {
+      "title": "Sustainable Processing-in-DRAM Integration and Replacement for Transformer Inference Servers",
+      "authors": [
+        "Bipin Thapa Magar",
+        "Ishan Thakkar"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27345",
+      "categories": [
+        "cs.AR",
+        "cs.ET"
+      ]
+    },
+    "2610.27613": {
+      "title": "Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning",
+      "authors": [
+        "Yubang Wang",
+        "Zezheng Huai",
+        "Yifei Zhang",
+        "Jinhao Wu",
+        "Yitong Chen",
+        "Haozhe Zhang",
+        "Sixian Li",
+        "Jingjing Gong",
+        "Zhenyang Lin",
+        "Ziyang Chen",
+        "Xipeng Qiu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27613",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.27995": {
+      "title": "Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data",
+      "authors": [
+        "Yeonguk Yu",
+        "Jaehong Kim",
+        "Byungok Han"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27995",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.28259": {
+      "title": "Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning",
+      "authors": [
+        "Youwei Zhou",
+        "Bohan Hou",
+        "Yankai Fu",
+        "Yaoxu Lyu",
+        "Yifan Ye",
+        "Shilin Shan",
+        "Chen Guo",
+        "Jiaming Liu",
+        "Ran He",
+        "Caifeng Shan",
+        "Shanghang Zhang",
+        "Jianfei Yang",
+        "Zhihe Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28259",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.28613": {
+      "title": "Physical Canvas: A Vision Tactile World Model For Robot Policy Evaluation And Learning",
+      "authors": [
+        "Zebin Xing",
+        "Yuhang Zheng",
+        "Yupeng Zheng",
+        "Yichen Zhang",
+        "Zichen Li",
+        "Shangqing Zhou",
+        "Yujie Zang",
+        "Yuchen Liu",
+        "Zhongpu Xia",
+        "Haoran Li",
+        "Qichao Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28613",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.27543": {
+      "title": "KNOX: Hardware-assisted Regulatory Sandbox for Generative Models",
+      "authors": [
+        "Vasisht Duddu",
+        "Adam Caulfield",
+        "Xi He"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27543",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2610.27251": {
+      "title": "AI and The Enclosure of the Scientific Commons",
+      "authors": [
+        "P. K. G. Williams"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27251",
+      "categories": [
+        "astro-ph.IM",
+        "cs.CY"
+      ]
+    },
+    "2610.27797": {
+      "title": "Toward Agentic AI for the 6G Physical Layer: From Algorithm Discovery to Verified Baseband Silicon",
+      "authors": [
+        "Eric Mittag",
+        "Lukas Brechtel",
+        "Maximilian Stark",
+        "Hans D. Schotten"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27797",
+      "categories": [
+        "cs.AI",
+        "cs.NI",
+        "eess.SP"
+      ]
+    },
+    "2610.28164": {
+      "title": "From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation",
+      "authors": [
+        "Xiaoxu Xu",
+        "Hao Li",
+        "Hongtao Zhang",
+        "Yili Tang",
+        "Jiafei Cao",
+        "Junhao Cai",
+        "Haoxiang Ma",
+        "Weixin Li",
+        "Weinan Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28164",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.27829": {
+      "title": "Emerging Region Retrieval from Next-Token-Prediction",
+      "authors": [
+        "Weijian Jian",
+        "Siyang Chen",
+        "Yuguang Yang",
+        "Yajun Zhang",
+        "Chunyu Xie",
+        "Shu Wu",
+        "Dawei Leng",
+        "Yuhui Yin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27829",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ]
+    },
+    "2610.28257": {
+      "title": "SplatFlux: Feed-Forward 4D Gaussian Reconstruction and Generation from Shared Video Latents",
+      "authors": [
+        "Runmin Zhang",
+        "Binglin Ren",
+        "Zhu Yu",
+        "Fudong Wang",
+        "Jiangke Lin",
+        "Yichun Shentu",
+        "Si-Yuan Cao",
+        "Yi Yuan",
+        "Hui-Liang Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.28257",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.27508": {
+      "title": "KatoANN: Enabling Near-Exact Vector Search at the Speed of Lossy Scans with CPU Matrix Engines",
+      "authors": [
+        "Soobin Cho",
+        "Gyuyeong Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27508",
+      "categories": [
+        "cs.DB",
+        "cs.AR"
+      ]
+    },
+    "2610.27946": {
+      "title": "Decoupling Action from Egocentric Observation for World Simulation",
+      "authors": [
+        "Yue Ma",
+        "Pengjie Song",
+        "Xinyu Wang",
+        "Yi He",
+        "Zeqian Long",
+        "Fangneng Zhan",
+        "Kaichen Zhou",
+        "Hongyu Liu",
+        "Hongfa Wang",
+        "Peihao Li",
+        "Haoyang Huang",
+        "Nan Duan",
+        "Qifeng Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2610.27946",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

@@ -1,0 +1,913 @@
+{
+  "date": "2026-10-27",
+  "paper_count": 1183,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,183 new papers, with concentrated work on Gaussian Splatting and camera poses",
+  "executive_overview": "1,183 papers were announced across 56 primary categories, led by cs.CV (232), cs.LG (229) and cs.CL (147). The other concentrated groups today are coding agents and pull requests and embodied agents and robot manipulation. The closest match to the listed interests is “Data Governance for Generative and Agentic AI : Technology, Law, Economics, and Security”. 22 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and camera poses",
+      "summary": "57 papers. Distinctive terms: Gaussian Splatting, camera poses, geometry, reconstruction, geometric. Closest to the center of the group: SG-Splat: Stable Geometry Learning under Pose Uncertainty for Pose-Free 3D Gaussian… (2610.35361): “To address this problem, we present SG-Splat, a pose-free feed-forward 3DGS framework that improves robustness to pose uncertainty and stabilizes the learning of Gaussian primitives.” FreeView: Robust 3D Reconstruction from Uncurated Views (2610.33656): “To address this limitation, we introduce FreeView, a training-free framework that jointly selects a filtering reference and rejects distractor views from an uncurated collection.”",
+      "paper_ids": [
+        "2610.35361",
+        "2610.33656",
+        "2610.34845",
+        "2610.35522",
+        "2610.35684",
+        "2610.35501"
+      ],
+      "size": 57
+    },
+    {
+      "name": "Coding agents and pull requests",
+      "summary": "47 papers. Distinctive terms: coding agents, pull requests, software engineering, repositories, developers. Closest to the center of the group: Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and… (2610.35297): “We compare pull requests in which developers and coding agents collaborate (agent-supported) with pull requests without detectable agent involvement (human-authored) along five dimensions: the frequency and extent of test changes, their type and context, test…” What Open-Source Projects Tell Their Coding Agents: A Census of AGENTS.md and CLAUDE.md (2610.31715): “We examine this emerging practice through a census of 22,854 popular, active GitHub repositories in thirteen languages, treating each repository's root 'AGENTS.md' and 'CLAUDE.md' as one instruction set.”",
+      "paper_ids": [
+        "2610.35297",
+        "2610.31715",
+        "2610.33509",
+        "2610.35348",
+        "2610.34098",
+        "2610.34633"
+      ],
+      "size": 47
+    },
+    {
+      "name": "Embodied agents and robot manipulation",
+      "summary": "60 papers. Distinctive terms: embodied agents, robot manipulation, success, execution, VLA. Closest to the center of the group: RobotAgentBench: Towards Open-world Robot Autonomy (2610.34649): “We introduce RobotAgentBench (RAB), a comprehensive benchmark for evaluating robot agents in realistic, open-world household environments.” RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies (2610.35604): “We study execution as a locus of adaptation: feedback guides the current action and supplies evidence for revising subsequent decisions under fixed model weights.”",
+      "paper_ids": [
+        "2610.34649",
+        "2610.35604",
+        "2610.35385",
+        "2610.33863",
+        "2610.35252",
+        "2610.35817"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Channel state information and integrated sensing",
+      "summary": "39 papers. Distinctive terms: channel state information, integrated sensing, power, jointly optimizing, antenna. Closest to the center of the group: Cross-Band Movable-Antenna Communications under Frequency-Dependent Multipath (2610.33535): “To address this gap, we investigate a downlink multi-band MA communication system where a common physical MA configuration is shared across multiple communication bands.” Movable Antenna Enabled Anti-Jamming: From Local Optimality Guaranteed Design to a… (2610.35438): “This paper investigates MA-enabled anti-jamming by jointly optimizing the antenna-position vector (APV) and receive beamformer to maximize the output signal-to-interference-plus-noise ratio (SINR).”",
+      "paper_ids": [
+        "2610.33535",
+        "2610.35438",
+        "2610.34603",
+        "2610.31136",
+        "2610.35140",
+        "2610.33415"
+      ],
+      "size": 39
+    },
+    {
+      "name": "Machine translation and language generation",
+      "summary": "63 papers. Distinctive terms: machine translation, language generation, English, multilingual, words. Closest to the center of the group: Refined Assessment for Translation Evaluation: Rethinking Machine Translation Evaluation… (2610.33749): “We critically examine limitations in current gold-standard approaches (MQM and ESA), including inconsistencies from variable annotator expertise, excessive categorization complexity, coarse severity granularity, accuracy bias over fluency, and time…” Quality over Quantity: Rethinking Data and Model Assumptions for Bengali Coreference… (2610.35114): “We investigate this gap in Bengali, a language with over 250 million speakers but limited annotated coreference resources.”",
+      "paper_ids": [
+        "2610.33749",
+        "2610.35114",
+        "2610.33741",
+        "2610.33493",
+        "2610.34080",
+        "2610.33017"
+      ],
+      "size": 63
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2610.33605",
+      "title": "Data Governance for Generative and Agentic AI : Technology, Law, Economics, and Security",
+      "plain_english": "Eleven chapters and eight appendices integrate three disciplinary lenses-technology, law and economics-across the full lifecycle: data quality, lineage and provenance; global data protection law and intellectual property; the economics of data governance; digital trust, cybersecurity and zero-trust architecture; ethics and responsible…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,183 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.32985",
+      "title": "Governing Artificial Intelligence as a Macro Socio-Technical Regime: The F-I-C-P Framework for Regime-Level AI Infrastructure and Governance",
+      "plain_english": "This article conceptualises AI instead as an emerging macro socio-technical regime generated through the interaction of finance, infrastructure, capability, and productivity.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,183 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.33253",
+      "title": "Operationalizing Governed Agentic Workflows in Regulated Finance: A Customer Zero Case Study using Zafin AIOS",
+      "plain_english": "This paper presents Zafin AIOS, an end-to-end orchestration platform and control plane designed to deploy AI within regulated industries such as finance. In the client deal negotiation platform, it reduced reporting work by 76% while maintaining all predefined data privacy, role-based access, and audit guardrails.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,183 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2610.34006",
+      "title": "InferScale: Kubernetes-Native Predictive Autoscaling for SLO-Aware AI Inference",
+      "plain_english": "We present InferScale, a Kubernetes-native autoscaler that combines inference-aware signals, short-horizon demand prediction, SLO-state control, fast-path spike handling, and tenant-priority headroom without replacing the default scheduler. On a real ResNet-50 ONNX workload with 21-second cold start, repeated ramp-burst runs improve SLO compliance from 47.8% +/- 1.5% under a stronger external-metric HPA to 65.3% +/- 9.0% under InferScale.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 1,183 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.35495",
+      "title": "Query Complexity of Learning Axis-Aligned Partitions",
+      "plain_english": "We show that CAL (Cohn-Atlas-Ladner 1994), a classical active learning algorithm, is minimax-optimal with query complexity Θ(kd \\log (n/kd)).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 1,183 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.33400",
+      "title": "Tracking High-Frequency Trading Activity in China and Its Effects on Market Quality",
+      "plain_english": "We develop a new order-level proxy for high-frequency trading (HFT) activity based on precise order placement and study its effects on market quality.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,183 papers that day for Markets.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.35010",
+      "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
+      "plain_english": "Inspired by Jev's structured, probabilistic decision interface, we propose JevVLA, a lightweight energy-based adaptation framework for VLA policies.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 1,183 papers that day for Robotics.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2610.34890",
+      "title": "AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment",
+      "plain_english": "We propose AIPC (AI Porting & Conversion), an Agent method for deploying PyTorch inference projects. Under a pre-fixed deployment contract, Skill, tool permissions, and check conditions, some runs achieve zero in-run human intervention (0-HITL).",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 1,183 papers that day for AI inference.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2610.35412",
+      "one_liner": "Building on this finding, we propose HyperAddress, which runs Personalized PageRank on a description-labelled hypergraph, using addressing heads to determine the restart distribution and transition weights, thereby guiding multi-hop…"
+    },
+    {
+      "arxiv_id": "2610.35802",
+      "one_liner": "In this paper, we develop a game-theoretic model of this two-sided dilemma."
+    },
+    {
+      "arxiv_id": "2610.34356",
+      "one_liner": "We present RynnVLA-Latent, a framework that turns heterogeneous interaction videos into scalable supervision for robot policy pretraining."
+    },
+    {
+      "arxiv_id": "2610.35256",
+      "one_liner": "We introduce Octen-WebGR, a generative retrieval framework that stores web pages in the parameters of a language model: given a query, the model generates a two-token semantic identifier constrained to a table of real URLs."
+    },
+    {
+      "arxiv_id": "2610.34847",
+      "one_liner": "While AI ethics principles are widely used in research and policy, little is known about whether and how they are reflected when developers configure coding agents."
+    },
+    {
+      "arxiv_id": "2610.33732",
+      "one_liner": "We propose a connectivity-regime framework (C0-C4), a taxonomy of inference-time trust mechanisms, and signed, versioned knowledge packs as the update channel for disconnected regimes, and evaluate them on a Raspberry Pi 5 running fully…"
+    },
+    {
+      "arxiv_id": "2610.33076",
+      "one_liner": "We evaluate five cache paths on an Apple Silicon M5 Max using MLX: a native bf16 baseline, block-scaled E2M1 FP4, a Python reference implementing radial quantization with a QJL-style residual, sequential FP4-to-Polar composition, and a…"
+    },
+    {
+      "arxiv_id": "2610.35045",
+      "one_liner": "We introduce CA-HNM, a constraint-aware hard-negative mining framework that combines retrieval-based candidate generation with deterministic incompatibility rules derived from a structured domain model."
+    }
+  ],
+  "paper_index": {
+    "2610.32985": {
+      "title": "Governing Artificial Intelligence as a Macro Socio-Technical Regime: The F-I-C-P Framework for Regime-Level AI Infrastructure and Governance",
+      "authors": [
+        "Francisco Herrera"
+      ],
+      "abs": "https://arxiv.org/abs/2610.32985",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2610.33017": {
+      "title": "AdaptTok-Indic: Script-Aware Adaptive Tokenization for Indic Languages",
+      "authors": [
+        "Binayak Mukherjeea",
+        "Moitreya Nandi",
+        "Arindam Panja"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33017",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2610.33732": {
+      "title": "Trust Mechanisms for Offline Generative AI at the Edge: A Connectivity-Regime Framework and an Empirical Study on a Raspberry Pi 5",
+      "authors": [
+        "Georgios Feretzakis",
+        "Alexandros Papaspyridis"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33732",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.34890": {
+      "title": "AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment",
+      "authors": [
+        "Zhanwei Wu",
+        "Jianhao Su",
+        "Brian Zhang",
+        "ShengTing Huang",
+        "Weidong Feng",
+        "Gang Liu",
+        "Zhiguo Li",
+        "Wei Huang",
+        "Li Tan",
+        "Wanjun Li",
+        "Zejiong Teng",
+        "Changgeng Zhong",
+        "Guanping Wu",
+        "Han-Hsing Tu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34890",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2610.33493": {
+      "title": "Small Edits, Shifting Decisions: Benchmarking LLM Accuracy and Reliability on French Input Variants",
+      "authors": [
+        "Jiaming Yu",
+        "Xiaotian Xie",
+        "Jian Ma",
+        "Yingjie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33493",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.33741": {
+      "title": "Beyond Prompts: A Systematic Study of LLM-Based Machine Translation Evaluators",
+      "authors": [
+        "Dmitry Popov",
+        "Roman Bokhyan",
+        "Ekaterina Enikeeva",
+        "Artem Mekhraliev",
+        "Stepan Vysotsky",
+        "Nikolay Karpachev"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33741",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.33749": {
+      "title": "Refined Assessment for Translation Evaluation: Rethinking Machine Translation Evaluation in the Era of Human-Level Systems",
+      "authors": [
+        "Dmitry Popov",
+        "Vladislav Negodin",
+        "Ekaterina Enikeeva",
+        "Iana Matrosova",
+        "Nikolay Karpachev",
+        "Max Ryabinin"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33749",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.34080": {
+      "title": "The LALA Benchmark: Evaluating Literary and Linguistic Analysis in LLMs",
+      "authors": [
+        "Michael Foster",
+        "Barbara McGillivray",
+        "Gard B. Jenset",
+        "Jakub Mácha",
+        "Jason Harding",
+        "Marcus Perlman",
+        "Devyani Sharma",
+        "Patrick Skeels",
+        "Jana Willer-Gold",
+        "Jeannette Littlemore"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34080",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.35114": {
+      "title": "Quality over Quantity: Rethinking Data and Model Assumptions for Bengali Coreference Resolution",
+      "authors": [
+        "Zenith Biswas",
+        "Andrew Thomas Dyer"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35114",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2610.33656": {
+      "title": "FreeView: Robust 3D Reconstruction from Uncurated Views",
+      "authors": [
+        "Junho Kim",
+        "Hyunyoung Choi",
+        "Seongwon Lee"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33656",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.35361": {
+      "title": "SG-Splat: Stable Geometry Learning under Pose Uncertainty for Pose-Free 3D Gaussian Splatting",
+      "authors": [
+        "Xiaohan Lu",
+        "Jiaqi Zhang",
+        "Weijia Jiang",
+        "Siwei Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35361",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.35501": {
+      "title": "Learning Scene Coordinate Reconstruction from Unposed Images via Pose Graph Optimization",
+      "authors": [
+        "Tze Ho Elden Tse",
+        "Jizong Peng",
+        "Angela Yao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35501",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2610.35522": {
+      "title": "Generative Structure from Motion with Native 3D Diffusion",
+      "authors": [
+        "Haobin Duan",
+        "Binbin Huang",
+        "Mochu Xiang",
+        "Yiqun Zhao",
+        "Zibo Zhao",
+        "Yi Ma",
+        "Shenghua Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35522",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.35604": {
+      "title": "RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies",
+      "authors": [
+        "Heyang Yu",
+        "Haomin Li",
+        "Sihang Li",
+        "Jixin Yan",
+        "Shiyun Peng",
+        "Wanqi Zhong",
+        "Tianyu Xin",
+        "Yuan Yao",
+        "Xiaoyu Tian",
+        "Yiming Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35604",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2610.35684": {
+      "title": "OmniShowcase: Omnidirectional Subject-Consistent Video Generation from Multi-View Images",
+      "authors": [
+        "Junyeong Ahn",
+        "Geonwoo Kim",
+        "Kinam Kim",
+        "Gihwi Kim",
+        "Hoonjin Jung",
+        "Hyojin Jang",
+        "Jaegul Choo"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35684",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2610.33076": {
+      "title": "Double KV Cache Optimization on Apple Silicon: Block-FP4, Radial Quantization, and Fused Metal Kernels",
+      "authors": [
+        "Ibrokhimsho Abduchaborov"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33076",
+      "categories": [
+        "cs.AR"
+      ]
+    },
+    "2610.34006": {
+      "title": "InferScale: Kubernetes-Native Predictive Autoscaling for SLO-Aware AI Inference",
+      "authors": [
+        "Wen Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34006",
+      "categories": [
+        "cs.DC"
+      ]
+    },
+    "2610.33863": {
+      "title": "RoboLongR: Causally Consistent Rewards Teach Robots to Progressively Master Long-Horizon Manipulation",
+      "authors": [
+        "Zixuan Chen",
+        "Lin Cao",
+        "Fenggang Zhang",
+        "Haotong Zhang",
+        "Yangtao Chen",
+        "Jieqi Shi",
+        "Jing Huo",
+        "Yang Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33863",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.34649": {
+      "title": "RobotAgentBench: Towards Open-world Robot Autonomy",
+      "authors": [
+        "Lingjun Mao",
+        "Jinglin Cao",
+        "Lukun He",
+        "Wenpeng Xu",
+        "Yuchen Yan",
+        "Hengyu Jin",
+        "Zijun Zhang",
+        "Jinzhou Tang",
+        "Songyao Jin",
+        "Ziche Liu",
+        "Yifei Shao",
+        "Junbo Huang",
+        "Fang Nan",
+        "Ruobing Han",
+        "Ziqiao Xi",
+        "Ziming Xu",
+        "Shuang Liang",
+        "Sibo Zhu",
+        "Wenyi Wu",
+        "Xinyue Wang",
+        "Yiming Huang",
+        "Xinkai Zou",
+        "Gao Zhu",
+        "Kun Zhou",
+        "Biwei Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34649",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2610.35010": {
+      "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
+      "authors": [
+        "Wei Wang",
+        "Wenqiao Zhang",
+        "Zheqi Lv",
+        "Zheng Dong",
+        "Yingjie Niu",
+        "Jiaqi Zhu",
+        "Jun Xiao",
+        "Chao Li",
+        "Yueting Zhuang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35010",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.34098": {
+      "title": "Securing Agent-Generated Code with Its Own Development History",
+      "authors": [
+        "Prateek Kumar Rajput",
+        "Shahzeb Khan",
+        "El-Hacen Diallo",
+        "Yewei Song",
+        "Jacques Klein",
+        "Tegawendé F. Bissyandé"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34098",
+      "categories": [
+        "cs.SE",
+        "cs.CR"
+      ]
+    },
+    "2610.31715": {
+      "title": "What Open-Source Projects Tell Their Coding Agents: A Census of AGENTS.md and CLAUDE.md",
+      "authors": [
+        "Pawel Zarzycki"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31715",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.34633": {
+      "title": "CodeMeepo: A Multi-Agent Workflow for Repository-Level Code Migration and Optimization",
+      "authors": [
+        "Farzad Habibi",
+        "Changrong Wu",
+        "Jinzhou Jiang",
+        "Guohan Lu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34633",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.34847": {
+      "title": "Ethics by Configuration: AI Ethics Principles in Coding Agent Instructions",
+      "authors": [
+        "Haoyu Gao",
+        "Peerachai Banyongrakkul",
+        "Marc Cheong",
+        "Christoph Treude",
+        "Sebastian Baltes",
+        "Mansooreh Zahedi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34847",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.35297": {
+      "title": "Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests",
+      "authors": [
+        "Roberto Milanese",
+        "Francesco Salzano",
+        "Hovhannes Muradyan",
+        "Jingjing Wu",
+        "Remo Pareschi",
+        "Fausto Fasano",
+        "Mattia Fazzini"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35297",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.35348": {
+      "title": "Toward Evidence-Based Agentic Software Engineering",
+      "authors": [
+        "Sebastian Baltes",
+        "Christoph Treude"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35348",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2610.35045": {
+      "title": "CA-HNM: Constraint-Aware Hard Negative Mining for Dense Retrieval with Structured Domain Models",
+      "authors": [
+        "Ngoc Luyen Le",
+        "Marie-Hélène Abel",
+        "Bertrand Laforge"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35045",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2610.35256": {
+      "title": "Octen-WebGR: Scaling Generative Retrieval to 200 Million Web Pages",
+      "authors": [
+        "Guangwei Xu",
+        "Wenkai Zhang",
+        "Yawen Liu",
+        "Dongxu Zhang",
+        "Xijie Xu",
+        "Kuan Zou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35256",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.35412": {
+      "title": "Read the Route: Attention-Steered Hypergraph Retrieval for Multi-hop RAG",
+      "authors": [
+        "Jiate Liu",
+        "Liuyi Chen",
+        "Xiaofei Yuan",
+        "Yifu Tang",
+        "Zihan Yang",
+        "Xu Zhou",
+        "Zhengyi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35412",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2610.33605": {
+      "title": "Data Governance for Generative and Agentic AI : Technology, Law, Economics, and Security",
+      "authors": [
+        "Narayana Darapaneni",
+        "Padmaja K",
+        "Gnana Chaithra D"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33605",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2610.35802": {
+      "title": "Game theory of academic effort and hiring in the age of AI",
+      "authors": [
+        "Saptarshi Pal",
+        "Peter S. Park"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35802",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.GT"
+      ]
+    },
+    "2610.31136": {
+      "title": "Array Rotation in Near-Field ISAC: Communication, Detection, and Estimation Under Low-Complexity Transmit Architectures",
+      "authors": [
+        "Marziyeh Soltani",
+        "Mark F. Flanagan"
+      ],
+      "abs": "https://arxiv.org/abs/2610.31136",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2610.33415": {
+      "title": "Statistical Design of Multi-BD-RIS-Assisted User-Centric Cell-Free Massive MIMO",
+      "authors": [
+        "Mohammad Ezaz",
+        "Azadeh Vosoughi"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33415",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.33535": {
+      "title": "Cross-Band Movable-Antenna Communications under Frequency-Dependent Multipath",
+      "authors": [
+        "Guangchen Wang",
+        "Zhifeng Tang",
+        "Haiyao Yu",
+        "Nan Yang",
+        "Salman Durrani",
+        "Xiangyun Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33535",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.34603": {
+      "title": "Frequency-Dependent Hybrid Digital and Microwave Linear Analog Computer (MiLAC) Beamforming for Multiuser MIMO-OFDM Systems",
+      "authors": [
+        "Yiyang Peng",
+        "Zheyu Wu",
+        "Bruno Clerckx"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34603",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.35140": {
+      "title": "Analysis and Antenna Position Selection for Pinching-Antenna Systems in Fading Channels",
+      "authors": [
+        "Amy S. Inwood",
+        "Peter J. Smith",
+        "Hyundong Shin",
+        "Michail Matthaiou"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35140",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2610.35438": {
+      "title": "Movable Antenna Enabled Anti-Jamming: From Local Optimality Guaranteed Design to a Unified Antenna Position Optimization Framework",
+      "authors": [
+        "Lebin Chen",
+        "Ming-Min Zhao",
+        "Lipeng Zhu",
+        "Zhenyu Xiao",
+        "Min-Jian Zhao",
+        "Rui Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35438",
+      "categories": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    "2610.33509": {
+      "title": "Can Agentic Code Review Catch Vulnerabilities Before They Are Merged?",
+      "authors": [
+        "Yihan Yang",
+        "Chenyuan Yang",
+        "Zijie Zhao",
+        "Anh Nguyen Hoang",
+        "Ziqi Zhang",
+        "Weidong Wang",
+        "Zhiheng Lyu",
+        "Lingming Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33509",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR",
+        "cs.PL"
+      ]
+    },
+    "2610.33400": {
+      "title": "Tracking High-Frequency Trading Activity in China and Its Effects on Market Quality",
+      "authors": [
+        "Li Guo",
+        "Frank Weikai Li",
+        "Ding Qi",
+        "Lijian Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33400",
+      "categories": [
+        "q-fin.TR"
+      ]
+    },
+    "2610.34356": {
+      "title": "RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions",
+      "authors": [
+        "Haoyu Zhao",
+        "Xingyue Zhao",
+        "Zhian Su",
+        "Bohan Hou",
+        "Yinzhou Tang",
+        "Fengyi Wang",
+        "Kehan Li",
+        "Yuming Jiang",
+        "Zhenyu Zeng",
+        "Mingxiu Chen",
+        "Deli Zhao",
+        "Siteng Huang",
+        "Xin Li",
+        "Zhongyu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34356",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.35252": {
+      "title": "Labference: Benchmarking the Reasoning-Action Connection in Robotic Laboratories",
+      "authors": [
+        "Shitong Liu",
+        "Xu Yang",
+        "Jingwei Zhang",
+        "Sheng Lian",
+        "Xinyu Zhuang",
+        "Kaiwen Guo",
+        "Quan Liu",
+        "Chunhai Zhao",
+        "Jiaxin He",
+        "Fan Yang",
+        "Manli Tao",
+        "Tingyu Yuan",
+        "Hongwei Shi",
+        "Chaomin Guo",
+        "Xiao-jing Liu",
+        "Zhuang Xiong",
+        "Feichan Yang",
+        "Xiangyu Zhu",
+        "Jinqiao Wang",
+        "Chaoyang Zhao",
+        "Zhiyong Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35252",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.35817": {
+      "title": "Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics",
+      "authors": [
+        "Benjamin Pikus",
+        "Daniel Saunders",
+        "Mircea Mironenco",
+        "Salman Mohammadi",
+        "Mathew Mathew",
+        "Sirou Zhu",
+        "Divya Makkar",
+        "Xuhua Huang",
+        "Qinbo Li",
+        "Supreeth Narasimhaswamy",
+        "Siyuan Cen",
+        "Dejia Xu",
+        "Shyamal Buch",
+        "Thomas Neff"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35817",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2610.35495": {
+      "title": "Query Complexity of Learning Axis-Aligned Partitions",
+      "authors": [
+        "Hadley Black",
+        "Arya Mazumdar",
+        "Barna Saha",
+        "Geelon So"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35495",
+      "categories": [
+        "cs.DS",
+        "cs.CG",
+        "cs.LG"
+      ]
+    },
+    "2610.33253": {
+      "title": "Operationalizing Governed Agentic Workflows in Regulated Finance: A Customer Zero Case Study using Zafin AIOS",
+      "authors": [
+        "Shahir Daya",
+        "Rob Dunlap",
+        "Branavan Selvasingham",
+        "Alexandre Boulenger",
+        "Ahmed Abdelmoneim",
+        "Salvatore Vella"
+      ],
+      "abs": "https://arxiv.org/abs/2610.33253",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2610.35385": {
+      "title": "EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know",
+      "authors": [
+        "Hongcheng Gao",
+        "Zelin Zheng",
+        "Alex Zhou",
+        "Jay Zhu",
+        "Shijia Ge",
+        "Yazhe Wang",
+        "Xiping Li",
+        "Jianshu Zeng",
+        "Di Wu",
+        "Xuan Shangguan",
+        "Yexing Wan",
+        "Lingyu He",
+        "Yongli Wang",
+        "Xiaohan Yu",
+        "Zhiqi Jia",
+        "Yue Liu",
+        "Bryan Hooi",
+        "Yinpeng Dong",
+        "Wentao Zhang",
+        "Sihang Wu",
+        "Xiao He"
+      ],
+      "abs": "https://arxiv.org/abs/2610.35385",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2610.34845": {
+      "title": "PosePlaner: Denoising Any Feed-Forward Pose Predictor from Pairwise Planar Geometry",
+      "authors": [
+        "Yihang Chen",
+        "Bin Tan",
+        "Yujun Shen",
+        "Yinghao Xu",
+        "Nan Xue"
+      ],
+      "abs": "https://arxiv.org/abs/2610.34845",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}
