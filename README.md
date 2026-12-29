@@ -2,7 +2,7 @@
 
 ![arxiv-trend-radar](docs/hero.png)
 
-Live: [arxiv-trend-radar.vercel.app](https://arxiv-trend-radar.vercel.app)
+Live: [radar.meelodwaheed.com](https://radar.meelodwaheed.com)
 
 A pipeline that ingests the daily arXiv firehose across 15 categories, ranks it against a set of interests, keeps running reading lists by topic (AI policy first), and once a week clusters the last 90 days of papers to show **which research directions are gaining ground**.
 
@@ -101,4 +101,4 @@ If you change service-worker behavior, bump `VERSION` in [`public/sw.js`](./publ
 
 ## License
 
-All rights reserved. See [LICENSE](./LICENSE).
+All rights reserved. You may read this code, but not reuse or modify it, and not use it to train AI models. See [LICENSE](./LICENSE).
