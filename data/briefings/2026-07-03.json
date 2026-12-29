@@ -1,0 +1,379 @@
+{
+  "date": "2026-07-03",
+  "paper_count": 20,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "20 new papers, with concentrated work on people and empirical",
+  "executive_overview": "20 papers were announced across 3 primary categories, led by cs.CY (18), cs.HC (1) and cs.AI (1). The other concentrated groups today are accountability and simultaneously. The closest match to the listed interests is “A Practice Auditing Framework for Large Language Model Use: Collective Empiricism, Pseudo-Rational Cognition, and Governance of AI-Generated Content”. 0 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "People and empirical",
+      "summary": "6 papers. Distinctive terms: people, empirical. Closest to the center of the group: Synthetic Contact with AI Reduces Cross-Partisan Animosity (2607.02181): “Across five preregistered studies (total N = 3,960 U.S. partisans), we test whether brief conversations with AI chatbots representing the political outgroup can substitute for the contact people shun.” AI usage patterns are shaped by perceived gains in human agency (2607.02313): “We analyze deep ethnographic data from a study of daily AI chatbot users (n = 51) in the United States, Germany, and Singapore to illuminate conversational AI usage in situated context as a sociotechnical practice.”",
+      "paper_ids": [
+        "2607.02181",
+        "2607.02313",
+        "2607.02245",
+        "2607.01251",
+        "2607.02467",
+        "2607.01258"
+      ],
+      "size": 6
+    },
+    {
+      "name": "Accountability and simultaneously",
+      "summary": "6 papers. Distinctive terms: accountability, simultaneously, regulatory, survey, governance. Closest to the center of the group: Artificial Intelligence-Enabled Accounting Information Systems and Fraud Detection in… (2607.01257): “This study examined the influence of AI-enabled AIS on auditing and fraud detection effectiveness within Nigeria's financial services sector while additionally evaluating the moderating role of NLP.” Three Futures for the Diagnostic Radiologist: A Structured Disagreement About What AI… (2607.01253): “Imaging AI is already changing how worklists are organized, how reports are generated, and which cases require a radiologist's attention.”",
+      "paper_ids": [
+        "2607.01257",
+        "2607.01253",
+        "2607.01256",
+        "2607.01252",
+        "2607.02144",
+        "2607.01913"
+      ],
+      "size": 6
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2607.01248",
+      "title": "A Practice Auditing Framework for Large Language Model Use: Collective Empiricism, Pseudo-Rational Cognition, and Governance of AI-Generated Content",
+      "plain_english": "This paper proposes a practice auditing framework for LLM use and AI-generated content governance.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 20 papers that day for Agents.",
+      "relevance_score": 7
+    },
+    {
+      "arxiv_id": "2607.02467",
+      "title": "Human Capital, Not Model Benchmarks, Predicts Hybrid Intelligence in Forecasting",
+      "plain_english": "Using a real-money prediction market (Polymarket) as an objective, externally resolved benchmark, this pilot shows that the value of human-AI collaboration depends on a specific, measurable form of human capital.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 20 papers that day for Markets.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.01255",
+      "title": "Beyond Detection: Redesigning Assessment and Governande of Generative AI at the Universidad Politécnica de Madrid (UPM)",
+      "plain_english": "So far, the dominant reaction has been defensive, this is, most institutions frame the debate around AI detection, plagiarism, academic integrity and a presumed drop in student effort, prioritizing basic training for academic staff over students.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 20 papers that day for Robotics.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.01913",
+      "title": "From Battlefield to Boardroom: Strategic Red Teaming as an Epistemic Governance Instrument in the Age of AI",
+      "plain_english": "This technical report reframes strategic red teaming as a board-level governance discipline for testing the assumptions under which AI-enabled strategies are approved, funded, and supervised.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 20 papers that day for AI policy.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.01460",
+      "title": "Social-Annotate: Self-Healing Browser Extension to Annotate and Collect Social Media Data",
+      "plain_english": "To address these challenges, we present Social-Annotate, a flexible browser extension that facilitates direct data collection on online platforms.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 20 papers that day for Retrieval.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.01257",
+      "title": "Artificial Intelligence-Enabled Accounting Information Systems and Fraud Detection in Nigeria's Financial Services Sector: The Moderating Role of Natural Language Processing",
+      "plain_english": "This study examined the influence of AI-enabled AIS on auditing and fraud detection effectiveness within Nigeria's financial services sector while additionally evaluating the moderating role of NLP. The findings revealed that AI-enabled AIS significantly improves auditing and fraud detection effectiveness, particularly through prevention, detection, data analysis, and investigative capabilities.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 20 papers that day for AI policy.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.02144",
+      "title": "Taxing Artificial Intelligence",
+      "plain_english": "In this paper, we explore the viability of AI taxation.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 20 papers that day for AI and society.",
+      "relevance_score": 6
+    },
+    {
+      "arxiv_id": "2607.01256",
+      "title": "AI Assistance for Human Review of Default Judgments",
+      "plain_english": "In an audit of 188 debt collection cases granted default judgment by the Superior Court of Los Angeles, we find that 4% contained major defects that should have entirely prevented default judgment, 10% contained inconsistencies requiring reduced judgments, and 32% contained errors requiring amendment prior to judgment. Statutory requirements demanding extensive document search realized the largest gains, with error reductions and time savings from AI assistance up to 62% and 34%, respectively, relative to unassisted user performance and with differences statistically significant (p < 0.05).",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 20 papers that day for Retrieval.",
+      "relevance_score": 6
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2607.01251",
+      "one_liner": "In this work, we propose an alternative paradigm: disagreement resolution, which reframes the interaction mechanism from adversarial debate to collaborative truth seeking."
+    },
+    {
+      "arxiv_id": "2607.02313",
+      "one_liner": "We analyze deep ethnographic data from a study of daily AI chatbot users (n = 51) in the United States, Germany, and Singapore to illuminate conversational AI usage in situated context as a sociotechnical practice."
+    },
+    {
+      "arxiv_id": "2607.02181",
+      "one_liner": "Across five preregistered studies (total N = 3,960 U.S. partisans), we test whether brief conversations with AI chatbots representing the political outgroup can substitute for the contact people shun."
+    },
+    {
+      "arxiv_id": "2606.28749",
+      "one_liner": "Existing instruments assess reliance solely by frequency of use, a measure that, as this study shows, inadvertently rewards dependence on AI rather than recognizing students' own intellectual contribution."
+    },
+    {
+      "arxiv_id": "2607.01258",
+      "one_liner": "We analyze trends in energy consumption, carbon emissions and resource depletion."
+    },
+    {
+      "arxiv_id": "2607.01247",
+      "one_liner": "This paper evaluates six contemporary large language model (LLM) configurations, Gemini 3.1 Pro Extended, Gemini 3.5 Flash, ChatGPT 5.5 Pro Extended, ChatGPT 5.5 Thinking, Claude Pro Opus 4.7, and Claude Sonnet 4.6, as grading assistants…"
+    },
+    {
+      "arxiv_id": "2607.02245",
+      "one_liner": "This paper presents Copewell, a novel multi-agent swarm system designed to expand access to mental wellness support through human-centered AI principles."
+    },
+    {
+      "arxiv_id": "2607.01246",
+      "one_liner": "We present a model-based approach for estimating resource consumption and CO_2e per HTTP request without requiring fine-grained production power telemetry."
+    }
+  ],
+  "paper_index": {
+    "2607.01246": {
+      "title": "Measure Once, Model Everywhere: Model-Based Per-Request Resource Consumption for HTTP",
+      "authors": [
+        "Geerd-Dietger Hoffmann",
+        "Verena Majuntke"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01246",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.01247": {
+      "title": "LLMs as Teaching Assistants for Mathematics Exam Grading: Reliability, and Practical Usability",
+      "authors": [
+        "Aastha Sapkota",
+        "M. G. Sarwar Murshed"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01247",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01248": {
+      "title": "A Practice Auditing Framework for Large Language Model Use: Collective Empiricism, Pseudo-Rational Cognition, and Governance of AI-Generated Content",
+      "authors": [
+        "Yang Zhao",
+        "Yingshuo Li",
+        "Zeyu Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01248",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01251": {
+      "title": "Collaborative Disagreement Resolution for Scalable Oversight",
+      "authors": [
+        "Yuyang Jiang",
+        "Chacha Chen",
+        "Teng Wu",
+        "Liwen Sun",
+        "Han Liu",
+        "Shi Feng",
+        "Chenhao Tan"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01251",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01252": {
+      "title": "How Indian Dermatologists are Utilizing Artificial Intelligence for Clinical Practice and Workflow Management: A Nationwide Survey with a Special Focus on atopic dermatitis",
+      "authors": [
+        "Dipayan Sengupta",
+        "Saumya Panda",
+        "Sandipan Dhar",
+        "Dipankar De",
+        "Deepika Pandhi",
+        "Narayanan B"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01252",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01253": {
+      "title": "Three Futures for the Diagnostic Radiologist: A Structured Disagreement About What AI Actually Changes",
+      "authors": [
+        "Jan Beger",
+        "Amine Korchi",
+        "Christoph A. Agten"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01253",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.01255": {
+      "title": "Beyond Detection: Redesigning Assessment and Governande of Generative AI at the Universidad Politécnica de Madrid (UPM)",
+      "authors": [
+        "Jessica Díaz",
+        "Sonia Linio",
+        "Fernando Pescador",
+        "Daniel Martin-Fabiani"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01255",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01256": {
+      "title": "AI Assistance for Human Review of Default Judgments",
+      "authors": [
+        "Theodora Worledge",
+        "Othman Bensouda Koraichi",
+        "Daniel Bernal",
+        "Aviv Caspi",
+        "Tatsunori Hashimoto",
+        "Carlos Guestrin",
+        "David Freeman Engstrom"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01256",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01257": {
+      "title": "Artificial Intelligence-Enabled Accounting Information Systems and Fraud Detection in Nigeria's Financial Services Sector: The Moderating Role of Natural Language Processing",
+      "authors": [
+        "Timothy Oluwapelumi Adeyemi",
+        "Abigail Omotola Ojogbede"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01257",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2607.01258": {
+      "title": "The Rising Unsustainability of AI Graphics Cards Production",
+      "authors": [
+        "Clément Morand",
+        "Aurélie Névéol",
+        "Anne-Laure Ligozat"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01258",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2606.28749": {
+      "title": "Four Types of LLM Reliance and Their Predictors Among Undergraduate Writers: A Mixed-Methods Study at a Minority-Serving R1 University",
+      "authors": [
+        "Shahin Hossain"
+      ],
+      "abs": "https://arxiv.org/abs/2606.28749",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2607.01460": {
+      "title": "Social-Annotate: Self-Healing Browser Extension to Annotate and Collect Social Media Data",
+      "authors": [
+        "Ali Najafi",
+        "Ismail Uluturk",
+        "Onur Varol"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01460",
+      "categories": [
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2607.01913": {
+      "title": "From Battlefield to Boardroom: Strategic Red Teaming as an Epistemic Governance Instrument in the Age of AI",
+      "authors": [
+        "Jeroen Janssen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.01913",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.02144": {
+      "title": "Taxing Artificial Intelligence",
+      "authors": [
+        "Juliette Faivre",
+        "Sarah H. Cen"
+      ],
+      "abs": "https://arxiv.org/abs/2607.02144",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.02181": {
+      "title": "Synthetic Contact with AI Reduces Cross-Partisan Animosity",
+      "authors": [
+        "Benjamin Lira",
+        "Noah Castelo",
+        "Stefano Puntoni",
+        "Olivier Toubia"
+      ],
+      "abs": "https://arxiv.org/abs/2607.02181",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2607.02245": {
+      "title": "Copewell: A Multi-Agent Swarm Architecture for Equitable Mental Wellness Support",
+      "authors": [
+        "Seren Yenikent",
+        "Jack Vinijtrongjit",
+        "Katherine Ng"
+      ],
+      "abs": "https://arxiv.org/abs/2607.02245",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2607.02313": {
+      "title": "AI usage patterns are shaped by perceived gains in human agency",
+      "authors": [
+        "Ian Beacock",
+        "Rachel Xu",
+        "Laura Murray",
+        "Patrick Anson",
+        "Beth Goldberg",
+        "Devika Kumar",
+        "Jun Lee",
+        "Rebekah Park",
+        "Anoop Sinha"
+      ],
+      "abs": "https://arxiv.org/abs/2607.02313",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2607.02467": {
+      "title": "Human Capital, Not Model Benchmarks, Predicts Hybrid Intelligence in Forecasting",
+      "authors": [
+        "Vivienne Ming"
+      ],
+      "abs": "https://arxiv.org/abs/2607.02467",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    }
+  }
+}

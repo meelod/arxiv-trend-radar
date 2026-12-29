@@ -1,0 +1,891 @@
+{
+  "date": "2026-06-09",
+  "paper_count": 935,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "935 new papers, with concentrated work on reference architecture and software engineering",
+  "executive_overview": "935 papers were announced across 50 primary categories, led by cs.LG (217), cs.CV (186) and cs.CL (122). The other concentrated groups today are humanoid robots and robotic manipulation and reinforcement learning and obstacle avoidance. The closest match to the listed interests is “Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit”. 30 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Reference architecture and software engineering",
+      "summary": "56 papers. Distinctive terms: reference architecture, software engineering, tool, execution, runtime. Closest to the center of the group: Data Agents Under Attack: Vulnerabilities in LLM-Driven Analytical Systems (2606.08661): “To address this gap, we present a systematic security study of data agents.” ATTAIN: Automated Exploit Failure Analysis through Trace-Driven Diff Analysis (2606.09060): “We present ATTAIN, a trace-driven diff analysis framework with three modules to assess vulnerability presence across evolving library versions.”",
+      "paper_ids": [
+        "2606.08661",
+        "2606.09060",
+        "2606.09084",
+        "2606.09062",
+        "2606.09549",
+        "2606.07792"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Humanoid robots and robotic manipulation",
+      "summary": "32 papers. Distinctive terms: humanoid robots, robotic manipulation, contact, motion, dexterous. Closest to the center of the group: MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation (2606.09215): “We present MotionWAM, a real-time WAM that drives autonomous humanoid loco-manipulation from a single egocentric camera by conditioning the policy on the intermediate denoising features of a video world model.” OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation (2606.08548): “In this paper, we propose OASIS, a simulation-data-driven framework for humanoid loco-manipulation.”",
+      "paper_ids": [
+        "2606.09215",
+        "2606.08548",
+        "2606.08057",
+        "2606.08278",
+        "2606.09243",
+        "2606.08103"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Reinforcement learning and obstacle avoidance",
+      "summary": "40 papers. Distinctive terms: reinforcement learning, obstacle avoidance, autonomous, robotics, environments. Closest to the center of the group: Path Planning Using Deep Deterministic Policy Gradient: A Reinforcement Learning Approach (2606.07855): “To solve this challenge, we propose a method based on Deep Deterministic Policy Gradient (DDPG) and model the threat as possibly multiple circular 'no-go' zones.” Real-Time and Accurate Collision-Free Teleoperation via Differentiable Constraint-Based… (2606.08725): “We compare the resulting trajectory planning method against state-of-the-art techniques in simulation with varying numbers of obstacles and evaluate it on a UR5e manipulator in a real-world teleoperation test.”",
+      "paper_ids": [
+        "2606.07855",
+        "2606.08725",
+        "2606.09610",
+        "2606.08039",
+        "2606.08186",
+        "2606.08136"
+      ],
+      "size": 40
+    },
+    {
+      "name": "LLM agents and memory systems",
+      "summary": "36 papers. Distinctive terms: LLM agents, memory systems, interactions, coordination, evaluating. Closest to the center of the group: Benchmarking Open-Ended Multi-Agent Coordination in Language Agents (2606.08340): “We introduce alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics.” Silent Failure in LLM Agent Systems: The Entropy Principle and the Inevitable Disorder of… (2606.08162): “Through systematic analysis of over 40,000 controlled trials and long-term production observations spanning 100,000+ agent interactions, we identify a common structural logic underlying these failures.”",
+      "paper_ids": [
+        "2606.08340",
+        "2606.08162",
+        "2606.09032",
+        "2606.08274",
+        "2606.08200",
+        "2606.07603"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Vision-Language-Action Models and VLA models",
+      "summary": "34 papers. Distinctive terms: Vision-Language-Action Models, VLA models, manipulation, success, real-robot. Closest to the center of the group: ProbeAct: Probe-Guided Training-Free Failure Recovery in Vision-Language-Action Models (2606.09740): “We propose PROBEACT, a training-free runtime intervention frame-6 work that detects and recovers from grasping and placement failures in pre-7 trained VLA policies without modifying their weights or requiring additional8 demonstrations.” Two Bridges, One Pathway: From VLMs to Generalizable VLAs with Embodied… (2606.08520): “We argue that this gap can be bridged gradually with the right intermediate data.”",
+      "paper_ids": [
+        "2606.09740",
+        "2606.08520",
+        "2606.08288",
+        "2606.09827",
+        "2606.09009",
+        "2606.09572"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2606.08285",
+      "title": "Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit",
+      "plain_english": "This article presents a PRISMA-ScR systematic scoping review with a nested execution-reproducibility evidence audit.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 935 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.07539",
+      "title": "Prompt Governance? On Governing Technologies Governed by Natural Language",
+      "plain_english": "Towards this, we systematically evaluate (i) how researchers discuss and treat system-level instructions in the literature, focusing on large language models (LLMs) as they isolate language effects; (ii) how policymakers position system-level instructions as governance objects, incorporating analysis of two policy frameworks (US Exec. Further, we show how divergent claims complicate policy approaches that treat system-level instructions as stable, interpretable control mechanisms.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 935 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.07764",
+      "title": "Reimagining Open Source and Openness in AI: Co-Creating Responsible Technological Futures",
+      "plain_english": "This paper presents findings from a multi-sectoral workshop grounded in futures thinking and participatory design methods. Second, it identifies four core tensions that emerged as participants translated high-level aspirations into concrete actions, revealing conflicting interpretations of openness regarding its purpose (as an end or a means), its scope (expansion versus meaningful access), and its operation (mandatory…",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 935 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.08232",
+      "title": "Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment",
+      "plain_english": "Alongside the trade log and rejection-sample corpus (CC-BY-4.0), we deposit audit.py (MIT), an assertion-based reproduction script that exits zero iff every headline number reproduces from the deposited CSVs.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #2 of 935 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.07802",
+      "title": "Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment",
+      "plain_english": "We argue that existing AI governance frameworks suffer from a critical blind spot by treating cultural impact as secondary to economic and safety concerns.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 935 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.07543",
+      "title": "Concerns and Strategic Responses of Older Workers Navigating Generative AI in Bridge Employment",
+      "plain_english": "Through in-depth semi-structured interviews with 21 professionals, we examine how OWs navigate GenAI-driven disruptions while pursuing bridge roles, focusing on their concerns about GenAI integration and their responses to these changes.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 935 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.08806",
+      "title": "Governance Controls for AI-Generated Test Artifacts in Autonomous Software Testing",
+      "plain_english": "To enhance the reliability, transparency, and trustworthiness of AI-generated testing artifacts, this research introduces the concept of Governance-Aware Autonomous Testing Framework (GATF). The proposed framework successfully reduced the governance-related risks by 89.6% and demonstrated 94.3% accuracy in governance, 96.5% artifact reliability, 94.2% compliance accuracy, and 90.8% explainability performance.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 935 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.07843",
+      "title": "RACT: Retrieval Augmented Column-Table Learning and Prediction for Multi-Table Schema Matching",
+      "plain_english": "In multi-table holistic schema matching, columns with similar semantic meaning may reside in tables with different contexts due to heterogeneous schema designs, where similarity-based techniques are inadequate. In subsequent matching experiments, constraining the column search space via top-t tables improves both average matching precision and completeness by up to +70%.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 935 papers that day for Retrieval.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2606.09408",
+      "one_liner": "We present an ethnographic study of an alternative approach to data work, developed by a civic-tech initiative that builds datasets for training and benchmarking online safety systems."
+    },
+    {
+      "arxiv_id": "2606.09227",
+      "one_liner": "We propose a shift from reactive automation to autonomous governance through \"Professional Proxies\"-role-based agentic workflows executing within hardware-isolated trust zones."
+    },
+    {
+      "arxiv_id": "2606.07654",
+      "one_liner": "Therefore, we propose MM-Matryoshka, a 2D Matryoshka training framework for budget-elastic Visual Document Retrieval (VDR), enabling ColPali-style multi-vector retrieval elastic along both dimension and layer."
+    },
+    {
+      "arxiv_id": "2606.09833",
+      "one_liner": "We introduce CollabSkill, a framework for evaluating human-agent collaboration on real-world occupational tasks."
+    },
+    {
+      "arxiv_id": "2606.08283",
+      "one_liner": "A Hawkish Agent (inflation-tightening prior), a Dovish Agent (growth-easing prior), a Debate Agent, and a deterministic z-score Rule Agent each receive identical FRED macro z-scores and route their tilt signals through the same portfolio…"
+    },
+    {
+      "arxiv_id": "2606.08278",
+      "one_liner": "Humanoid foundation models are advancing faster than we can evaluate them."
+    },
+    {
+      "arxiv_id": "2606.09138",
+      "one_liner": "In this paper, we propose AgentWorld, a data factory that bridges heterogeneous agent runtimes and training engines through a Gateway Server and a Data Pool, reframing LLM agent training around a unified data lifecycle from interaction…"
+    },
+    {
+      "arxiv_id": "2606.09006",
+      "one_liner": "It appears that sustainability and AI research converge on the features of wicked problems that are complex, interconnected and dynamic."
+    }
+  ],
+  "paper_index": {
+    "2606.07539": {
+      "title": "Prompt Governance? On Governing Technologies Governed by Natural Language",
+      "authors": [
+        "Anna Neumann",
+        "Holli Sargeant",
+        "Jatinder Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07539",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.07543": {
+      "title": "Concerns and Strategic Responses of Older Workers Navigating Generative AI in Bridge Employment",
+      "authors": [
+        "Aditya Nayak",
+        "Aakash Gautam",
+        "Rama Adithya Varanasi"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07543",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2606.07603": {
+      "title": "MetaEvo: A Meta-Optimization Framework for Experience-Driven Agent Evolution",
+      "authors": [
+        "Bowen Ren",
+        "Heyan Huang",
+        "Yinghao Li",
+        "Yang Gao"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07603",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.07764": {
+      "title": "Reimagining Open Source and Openness in AI: Co-Creating Responsible Technological Futures",
+      "authors": [
+        "Genevieve Smith",
+        "Hiral Patel",
+        "Steven Luo",
+        "Monica G. Bobra",
+        "Judy Brewer",
+        "Cathryn Carson",
+        "Isadora Cruxen",
+        "Shachee Doshi",
+        "Maximilian Gahntz",
+        "Nicholas Garcia",
+        "Natalia Luka",
+        "Meredith M. Lee",
+        "Min Kyung Lee",
+        "Woohyeuk Lee",
+        "Jarrod Millman",
+        "Ricardo Miron Torres",
+        "Chinasa T. Okolo",
+        "Cailean Osborne",
+        "Derek Slater",
+        "Katie Steen-James",
+        "Nikko Stevens",
+        "Jennifer Tridgell",
+        "David Gray Widder"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07764",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.07792": {
+      "title": "MOLOT System Card: Malicious Operational Logic Observation Transformer",
+      "authors": [
+        "Daniil Lopatkin",
+        "Maksim Mitrofanov",
+        "Stanislav Rakovsky",
+        "Aleksandr Khalikov"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07792",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2606.07843": {
+      "title": "RACT: Retrieval Augmented Column-Table Learning and Prediction for Multi-Table Schema Matching",
+      "authors": [
+        "Leonard Traeger",
+        "Enas Khwaileh",
+        "Andreas Behrend",
+        "George Karabatis"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07843",
+      "categories": [
+        "cs.DB",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2606.08200": {
+      "title": "Online Agent-as-a-Judge: Situation-Generating Evaluation for Interactive Agents",
+      "authors": [
+        "Hyogon Ryu",
+        "Jeonghwan Kim",
+        "Yewon Lim",
+        "Chaeun Lee",
+        "Jeongwook Kim",
+        "Donghoon Ham"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08200",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.07654": {
+      "title": "MM-Matryoshka: Towards Budget-Elastic Visual Document Retrieval via a 2D Multimodal Matryoshka Training Framework",
+      "authors": [
+        "Haowen Xiang",
+        "Yibo Yan",
+        "Jiahao Huo",
+        "Yu Huang",
+        "Yi Cao",
+        "Mingdong Ou",
+        "Xuming Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07654",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2606.08103": {
+      "title": "Revisiting Articulated Parts Perception in Robot Manipulation",
+      "authors": [
+        "Xiaoqian Wu",
+        "Yejie Guo",
+        "Xiaoyang Chen",
+        "Lixin Yang",
+        "Cewu Lu",
+        "Yong-Lu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08103",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2606.09009": {
+      "title": "Scaling by Diversified Experience for Vision-Language-Action Models",
+      "authors": [
+        "Leiyu Wang",
+        "Zhaofengnian Wang",
+        "Xueqi Li",
+        "Luoyi Fan",
+        "Cewu Lu",
+        "Nanyang Ye"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09009",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.09243": {
+      "title": "EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video",
+      "authors": [
+        "Yuan Zeng",
+        "Yujia Shi",
+        "Tiao Tan",
+        "Xingting Li",
+        "Yaqi Qin",
+        "Zongqing Lu",
+        "Wenming Yang",
+        "Jing-Hao Xue",
+        "Qingmin Liao"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09243",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2606.09827": {
+      "title": "MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models",
+      "authors": [
+        "Hao Shi",
+        "Weiye Li",
+        "Bin Xie",
+        "Yulin Wang",
+        "Renping Zhou",
+        "Tiancai Wang",
+        "Xiangyu Zhang",
+        "Ping Luo",
+        "Gao Huang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09827",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2606.08661": {
+      "title": "Data Agents Under Attack: Vulnerabilities in LLM-Driven Analytical Systems",
+      "authors": [
+        "Kuncan Wang",
+        "Ziting Wang",
+        "Peizhuo Lv",
+        "Haoyang Li",
+        "Guoliang Li",
+        "Gao Cong",
+        "Wei Dong"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08661",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2606.07855": {
+      "title": "Path Planning Using Deep Deterministic Policy Gradient: A Reinforcement Learning Approach",
+      "authors": [
+        "Qiang Le",
+        "Yaguang Yang",
+        "Isaac E. Weintraub"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07855",
+      "categories": [
+        "cs.RO",
+        "math.OC"
+      ]
+    },
+    "2606.08039": {
+      "title": "MuJoCo-Drones-Gym: A GPU-Accelerated Multi-Drone Simulator for Control and Reinforcement Learning",
+      "authors": [
+        "Manan Tayal"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08039",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08057": {
+      "title": "EgoAERO: Learning Dexterous Manipulation from a Single Egocentric Video without Object Assets",
+      "authors": [
+        "Yichen Niu",
+        "Haoran Lv",
+        "Xinrui Zhang",
+        "Xueyao Wan",
+        "Shiyu Gao",
+        "Ying Ai",
+        "Hui Xu",
+        "Yongqi Hu",
+        "Hengyi Zhang",
+        "Yang Xie",
+        "Zhaxizhuoma",
+        "Yue Zhao",
+        "Zhenshan Bing",
+        "Yan Ding",
+        "Jianxing Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08057",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2606.08136": {
+      "title": "Learning Predictive Control with Deep Koopman Operators for Autonomous Vehicle Motion Planning",
+      "authors": [
+        "Xinglong Zhang",
+        "Yongqian Xiao",
+        "Haotian Cao",
+        "Xing Zhou",
+        "Xin Yin",
+        "Xin Xu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08136",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08186": {
+      "title": "Propeller-Assisted Robust 3D Hopping Robot with Hierarchical Force Allocation",
+      "authors": [
+        "Chuhan Zhang",
+        "Hongbo Zhang",
+        "Yanlin Chen",
+        "Yunxi Tang",
+        "Yun-Hui Liu",
+        "Mingyi Liu",
+        "Xiangyu Chu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08186",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08288": {
+      "title": "MotionVLA: Injecting Geometric Motion into Vision-Language-Action Model",
+      "authors": [
+        "Shanglin Yuan",
+        "Weiheng Zhao",
+        "Xianda Guo",
+        "Wei Sui",
+        "Li Yu",
+        "Wenyu Liu",
+        "Xinggang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08288",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08520": {
+      "title": "Two Bridges, One Pathway: From VLMs to Generalizable VLAs with Embodied Trajectory-Coupled Data",
+      "authors": [
+        "Linqi Yin",
+        "Shiduo Zhang",
+        "Shenling Qiu",
+        "Chenxin Li",
+        "Zhaoyang Fu",
+        "Lei Xiao",
+        "Xiang Wang",
+        "Chenchen Yang",
+        "Zhe Xu",
+        "Pengfang Qian",
+        "Jingjing Gong",
+        "Xipeng Qiu",
+        "Xuanjing Huang",
+        "Yu-Gang Jiang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08520",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08725": {
+      "title": "Real-Time and Accurate Collision-Free Teleoperation via Differentiable Constraint-Based Trajectory Planning",
+      "authors": [
+        "Max Grobbel",
+        "Tristan Schneider",
+        "Daniel Flögel",
+        "Sören Hohmann"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08725",
+      "categories": [
+        "cs.RO",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2606.09215": {
+      "title": "MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation",
+      "authors": [
+        "Jia Zheng",
+        "Teli Ma",
+        "Yudong Fan",
+        "Zifan Wang",
+        "Shuo Yang",
+        "Junwei Liang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09215",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.09572": {
+      "title": "CT-VAM: A Cerebello-Thalamic-Inspired Vision-Action Model for Efficient Visuomotor Control",
+      "authors": [
+        "Jiacheng Li",
+        "Yize Guo",
+        "Jiabin Guo",
+        "Qingchen Liu",
+        "Jiahu Qin"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09572",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2606.09610": {
+      "title": "Shape Formation for the Cooperative Transportation of Arbitrary Objects Using Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Mohamed Sayed",
+        "Wolfram Burgard",
+        "Tanja Katharina Kaiser"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09610",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2606.09740": {
+      "title": "ProbeAct: Probe-Guided Training-Free Failure Recovery in Vision-Language-Action Models",
+      "authors": [
+        "Fan Zhang",
+        "Seongbin Park",
+        "Baharan Mirzasoleiman",
+        "Shariar Talebi",
+        "Nader Sehatbakhsh"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09740",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.09062": {
+      "title": "Security-First Approach to API Pipeline Development with Zero-Trust Architecture",
+      "authors": [
+        "Mahima Agarwal",
+        "Keshav Ranjan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09062",
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ]
+    },
+    "2606.09084": {
+      "title": "Context-Fractured Decomposition Attacks on Tool-Using LLM Agents: Exploiting Artifact Provenance Gaps",
+      "authors": [
+        "Xiaofeng Lin",
+        "Yukai Yang",
+        "Daniel Guo",
+        "Sahil Arun Nale",
+        "Charles Fleming",
+        "Guang Cheng"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09084",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.09227": {
+      "title": "Trustworthy Smart Fabs via Professional Proxies: Scaling Safe and Sustainable by Design (SSbD) through Industrial Data Spaces",
+      "authors": [
+        "Han-Teng Liao",
+        "Chang-Yi Kao",
+        "Karen Ang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09227",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CE",
+        "cs.CY",
+        "cs.HC",
+        "cs.SI"
+      ]
+    },
+    "2606.08806": {
+      "title": "Governance Controls for AI-Generated Test Artifacts in Autonomous Software Testing",
+      "authors": [
+        "Dimple Bajaj",
+        "Deepak Khetan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08806",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2606.09060": {
+      "title": "ATTAIN: Automated Exploit Failure Analysis through Trace-Driven Diff Analysis",
+      "authors": [
+        "Xinwei Mao",
+        "Zirui Chen",
+        "Xing Hu",
+        "Xin Xia"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09060",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2606.08162": {
+      "title": "Silent Failure in LLM Agent Systems: The Entropy Principle and the Inevitable Disorder of Autonomous Agents",
+      "authors": [
+        "Dexing Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08162",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2606.07802": {
+      "title": "Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment",
+      "authors": [
+        "Subramanyam Sahoo"
+      ],
+      "abs": "https://arxiv.org/abs/2606.07802",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2606.09006": {
+      "title": "Sustainability and Artificial Intelligence: Necessary, Challenging, and Promising Intersections",
+      "authors": [
+        "Han-Teng Liao",
+        "Zijia Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09006",
+      "categories": [
+        "cs.SI",
+        "cs.AI",
+        "cs.CY",
+        "cs.ET"
+      ]
+    },
+    "2606.09408": {
+      "title": "Can Data Work be Reparative?",
+      "authors": [
+        "Srravya Chandhiramowuli",
+        "Ding Wang",
+        "Alex Taylor"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09408",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2606.08283": {
+      "title": "Macro Economists in the Machine: A Multi-Agent LLM Framework for Commodity-Related ETF Portfolio Construction",
+      "authors": [
+        "Yiqing Wang",
+        "Dehao Dai",
+        "Ding Ma",
+        "Kerui Geng"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08283",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.TR"
+      ]
+    },
+    "2606.08274": {
+      "title": "Toward Human-Centered Multi-Agent Systems: Integrating Cognition, Culture, Values, and Cooperation in AI Agents",
+      "authors": [
+        "Safia Baloch",
+        "Rahemeen Khan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08274",
+      "categories": [
+        "cs.MA"
+      ]
+    },
+    "2606.09833": {
+      "title": "CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks",
+      "authors": [
+        "Yijia Shao",
+        "Zora Zhiruo Wang",
+        "Neel Ahuja",
+        "Yicheng Wang",
+        "Bowen Liu",
+        "Diyi Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09833",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2606.08285": {
+      "title": "Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit",
+      "authors": [
+        "Junyi Yao",
+        "Zihao Zheng",
+        "Baichuan Li",
+        "Jiayu Long"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08285",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "q-fin.CP",
+        "q-fin.TR"
+      ]
+    },
+    "2606.08232": {
+      "title": "Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment",
+      "authors": [
+        "Arati Uday Kamat"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08232",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.CP",
+        "q-fin.RM",
+        "q-fin.ST"
+      ]
+    },
+    "2606.08278": {
+      "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+      "authors": [
+        "Songlin Wei",
+        "Zhenhao Ni",
+        "Jie Liu",
+        "Zhenyu Zhao",
+        "Junjie Ye",
+        "Hongyi Jing",
+        "Junkai Xia",
+        "Xiawei Liu",
+        "Michael Leong",
+        "Liang Heng",
+        "Di Huang",
+        "Yue Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08278",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.09138": {
+      "title": "AgentWorld: A Data Factory for Training LLM Agents from Multi-Turn Interactions",
+      "authors": [
+        "Daoyu Wang",
+        "Mingyue Cheng",
+        "Qingchuan Li",
+        "Shuo Yu",
+        "Jie Ouyang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09138",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2606.09549": {
+      "title": "SecureClaw: Clawing Back Control of LLM Agents",
+      "authors": [
+        "Yuhan Ma",
+        "Stefan Schmid"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09549",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.08548": {
+      "title": "OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation",
+      "authors": [
+        "Zehao Yu",
+        "Jiakun Zheng",
+        "Weiji Xie",
+        "Jiyuan Shi",
+        "Chenyun Zhang",
+        "Chenjia Bai",
+        "Xuelong Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08548",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.08340": {
+      "title": "Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "authors": [
+        "Kale-ab Abebe Tessera",
+        "Andras Szecsenyi",
+        "Cameron Barker",
+        "Alexander Rutherford",
+        "Davide Paglieri",
+        "Aidan Scannell",
+        "Henry Gouk",
+        "Elliot J. Crowley",
+        "Tim Rocktäschel",
+        "Amos Storkey"
+      ],
+      "abs": "https://arxiv.org/abs/2606.08340",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2606.09032": {
+      "title": "Bridging the Agent-World Gap: Language World Models for LLM-based Agents",
+      "authors": [
+        "Yixia Li",
+        "Hongru Wang",
+        "Peng Lai",
+        "Zhiwen Ruan",
+        "He Zhu",
+        "Youxin Zhu",
+        "Ganlong Zhao",
+        "Minda Hu",
+        "Yun Chen",
+        "Sibei Yang",
+        "Peng Li",
+        "Jeff Z. Pan",
+        "Jia Pan",
+        "Guanhua Chen",
+        "Yang Liu",
+        "Guanbin Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09032",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  }
+}

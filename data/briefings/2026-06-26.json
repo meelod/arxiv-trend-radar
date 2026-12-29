@@ -1,0 +1,787 @@
+{
+  "date": "2026-06-26",
+  "paper_count": 403,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "403 new papers, with concentrated work on robotic manipulation and contact dynamics",
+  "executive_overview": "403 papers were announced across 36 primary categories, led by cs.LG (75), cs.CV (68) and cs.CL (50). The other concentrated groups today are chain-of-thought reasoning and factual knowledge and AI agent and governance. The closest match to the listed interests is “OpenFinGym: A Verifiable Multi-Task Gym Environment for Evaluating Quant Agents”. 11 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and contact dynamics",
+      "summary": "37 papers. Distinctive terms: robotic manipulation, contact dynamics, simulation, environments, humanoid. Closest to the center of the group: PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable… (2606.27146): “We present PhysReflect-VLA, a plug-and-play execution-time reliability framework that augments VLA policies with physical feasibility evaluation and structured self-reflection in a closed-loop control pipeline.” A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots (2606.26425): “We evaluate our system across capability, speed, reliability, and speed of behavior creation, adaptation, extension, and combination.”",
+      "paper_ids": [
+        "2606.27146",
+        "2606.26425",
+        "2606.27268",
+        "2606.26801",
+        "2606.26855",
+        "2606.26603"
+      ],
+      "size": 37
+    },
+    {
+      "name": "Chain-of-thought reasoning and factual knowledge",
+      "summary": "36 papers. Distinctive terms: chain-of-thought reasoning, factual knowledge, retrieval, similarity, corpora. Closest to the center of the group: KARLA: Knowledge-base Augmented Retrieval for Language Models (2606.26807): “We propose a new method that allows an LLM to automatically pull in factual knowledge from a knowledge base during token generation.” Soft Token Alignment for Cross-Lingual Reasoning (2606.26466): “We propose SOLAR, an auxiliary objective for supervised fine-tuning that aligns soft-token representations across languages, using English as a pivot.”",
+      "paper_ids": [
+        "2606.26807",
+        "2606.26466",
+        "2606.27306",
+        "2606.26986",
+        "2606.27009",
+        "2606.26753"
+      ],
+      "size": 36
+    },
+    {
+      "name": "AI agent and governance",
+      "summary": "29 papers. Distinctive terms: AI agent, governance, boundaries, decisions, tool. Closest to the center of the group: A Deterministic Control Plane for LLM Coding Agents (2606.26924): “We propose a deterministic control plane above the harness that maps one-to-one to these gaps.” The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for… (2606.27045): “We present the Spec Growth Engine, a lightweight framework that addresses both failure modes through a machine-readable spec graph whose nodes carry explicit contract/design separation, a Spine context assembler that scopes agent context to an ownership path…”",
+      "paper_ids": [
+        "2606.26924",
+        "2606.27045",
+        "2606.26524",
+        "2606.26721",
+        "2606.26573",
+        "2606.26211"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Attack success and supply chain",
+      "summary": "29 papers. Distinctive terms: attack success, supply chain, mutation, automated, protocol. Closest to the center of the group: Chai: Agentic Discovery of Cryptographic Misuse Vulnerabilities (2606.26933): “In this work, we present Chai, an AI-based system that discovers and validates cryptographic misuse vulnerabilities through naturally occurring signals.” Beyond Takedown: Measuring Malicious Go Module Persistence in the Wild (2606.26291): “We demonstrate that purely GitHub-centric searches fail to identify the full extent of the compromise and are only effective for as long as the affected code is present on the platform.”",
+      "paper_ids": [
+        "2606.26933",
+        "2606.26291",
+        "2606.27027",
+        "2606.26479",
+        "2606.26590",
+        "2606.27059"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Reinforcement learning and policy optimization",
+      "summary": "29 papers. Distinctive terms: reinforcement learning, policy optimization, reward shaping, RL, trajectories. Closest to the center of the group: PlanRL: A Trajectory Planning Architecture for Reinforcement Learning-based Driving… (2606.26858): “To address these limitations, we propose a novel trajectory planning architecture for RL driving experts that integrates an RL policy with a polynomial-based trajectory planner.” Mesh-RL: Coupled subgrid reinforcement learning (2606.26333): “We propose Mesh-RL, a spatial domain-decomposition framework inspired by the finite element method and domain decomposition theory, which partitions the environment into overlapping subgrids and enforces boundary-consistent temporal-difference updates.”",
+      "paper_ids": [
+        "2606.26858",
+        "2606.26333",
+        "2606.26392",
+        "2606.26397",
+        "2606.26790",
+        "2606.27348"
+      ],
+      "size": 29
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2606.26350",
+      "title": "OpenFinGym: A Verifiable Multi-Task Gym Environment for Evaluating Quant Agents",
+      "plain_english": "We introduce OpenFinGym, a unified gym environment for quantitative-finance agent development that covers forecasting, market generation, real-time trading, and fraud detection under a single execution and verification interface. Existing platforms typically focus on a single task, and can therefore overstate agent competence and fail to reveal weaknesses in generalization, real-market interaction, and financially meaningful decision-making.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 403 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.26099",
+      "title": "Benchmarking Open-Weight Foundation Models for Global AI Technical Governance",
+      "plain_english": "There is, however, growing evidence that such models produce significantly less accurate responses for countries that are underrepresented in their training data-a pattern described in existing literature as geographic bias.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 403 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.26298",
+      "title": "Governing Actions, Not Agents: Institutional Attestation as a Governance Model for Autonomous AI Systems",
+      "plain_english": "We formalise this institutional pattern as a computational governance model for AI agent systems.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 403 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.26114",
+      "title": "Dream machine -- the next creative economy",
+      "plain_english": "We examine the structural transformation of creative industries under generative artificial intelligence, drawing on 374 primary sources spanning policy documents, industry data, creator surveys, and platform analytics. Analysis of the UK Government's 2025 consultation on AI and copyright (over 11,500 responses, 88% opposing expanded AI training rights) reveals deep structural tensions between technology firms and creative workers.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 403 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.26118",
+      "title": "The Open Source Economic Index of AI Adoption and Capability",
+      "plain_english": "To measure adoption, we develop an open-source economic index that uses publicly available user-LLM chat data and O*NET tasks to replicate studies produced by frontier AI labs, finding that occupations in the finance, computer science, and arts sectors are those with the highest adoption rates.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 403 papers that day for AI and society.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.26861",
+      "title": "Cascaded Multi-Granularity Pruning for On-Device LLM Inference in Industrial IoT",
+      "plain_english": "This article presents a cascaded multi-granularity pruning framework that removes layers, attention heads, and feed-forward channels in coarse-to-fine order, with lightweight low-rank recovery between stages to re-estimate component importance. Deployed on an industrial slewing bearing fault diagnosis platform with NVIDIA DGX Spark, compressed models reduce inference latency by up to 67.2% and peak memory by 62.5%, demonstrating viability for IIoT edge inference.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 403 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.27280",
+      "title": "Exact and Deterministic Patch Descriptor Retrieval via Hierarchical Normalization",
+      "plain_english": "We present a patch descriptor retrieval method that returns the exact nearest neighbour -- provably identical to exhaustive full-vector search -- while evaluating only a small fraction of the database, and does so deterministically: the same (database, query) pair always produces the same result, independent of run order, thread count… At K=16, alpha=1/8, FPR@95 rises from 0.0062 to 0.0064 on trevi at 7.2x speed-up, with 98.8% of entries bypassing full evaluation.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 403 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.26579",
+      "title": "An exploratory behavioral and electroencephalographic study of artificial intelligence-assisted learning modes in high school students",
+      "plain_english": "This study investigates whether distinct AI interaction modes (Tutor, Collaborator, Solver) influence frontal EEG spectral activity.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 403 papers that day for AI and society.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2606.26200",
+      "one_liner": "As algorithms increasingly determine access to economic and social opportunities, it has become widely recognized that these systems are deeply embedded with the structural inequalities and prejudices of their environments."
+    },
+    {
+      "arxiv_id": "2606.26588",
+      "one_liner": "We propose ReStruct, a zero-shot method built on a neural automaton policy that decomposes a visuomotor policy into a high-level state-machine skeleton and a low-level residual controller."
+    },
+    {
+      "arxiv_id": "2606.27032",
+      "one_liner": "We study this in HydroDam, a pumped-storage arbitrage environment, using a fixed Double DQN agent."
+    },
+    {
+      "arxiv_id": "2606.26369",
+      "one_liner": "In this work, we show that in stark contrast with utility-centric objectives, scoring is sub-optimal in achieving all utility-fairness trade-offs."
+    },
+    {
+      "arxiv_id": "2606.26289",
+      "one_liner": "Yet most existing studies treat human contributors as a static backdrop, and the available evidence on human participation after agent adoption mainly concerns newcomer outcomes."
+    },
+    {
+      "arxiv_id": "2606.26344",
+      "one_liner": "In this paper, we focus on tile based AI accelerator programs and present Axon, a synthesizing superoptimizer for tensor programs: it uses program synthesis to automatically generate target instructions from semantics specifications, and…"
+    },
+    {
+      "arxiv_id": "2606.26855",
+      "one_liner": "In this paper, we present a self-supervised framework that bootstraps from sparse demonstrations and progressively expands its behavioral repertoire, enabling the learning of a goal-conditioned policy that automatically explores the goal…"
+    },
+    {
+      "arxiv_id": "2606.26441",
+      "one_liner": "We argue that a GPU should not run a faster traversal."
+    }
+  ],
+  "paper_index": {
+    "2606.26099": {
+      "title": "Benchmarking Open-Weight Foundation Models for Global AI Technical Governance",
+      "authors": [
+        "Jason Hung"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26099",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2606.26114": {
+      "title": "Dream machine -- the next creative economy",
+      "authors": [
+        "Peter Woodbridge",
+        "John J. O'Hare"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26114",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2606.26118": {
+      "title": "The Open Source Economic Index of AI Adoption and Capability",
+      "authors": [
+        "Seamus Somerstep",
+        "Aritra Guha",
+        "Divesh Srivastava",
+        "Yuekai Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26118",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.26200": {
+      "title": "Statistical and Structural Approaches to Algorithmic Fairness",
+      "authors": [
+        "Antonio Ferrara"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26200",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ]
+    },
+    "2606.26333": {
+      "title": "Mesh-RL: Coupled subgrid reinforcement learning",
+      "authors": [
+        "Behnam Gheshlaghi",
+        "Bahador Rashidi",
+        "Shahin Atakishiyev"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26333",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2606.26369": {
+      "title": "Scoring Is Not Enough: Addressing Gaps in Utility-fairness Trade-offs for Ranking",
+      "authors": [
+        "Shubham Singh",
+        "Ian A. Kash",
+        "Mesrob I. Ohannessian"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26369",
+      "categories": [
+        "cs.IR",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2606.26397": {
+      "title": "Deterministic Pareto-Optimal Policy Synthesis for Multi-Objective Reinforcement Learning",
+      "authors": [
+        "Aniruddha Joshi",
+        "Niklas Lauffer",
+        "Sanjit Seshia"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26397",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.26479": {
+      "title": "Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents",
+      "authors": [
+        "Praneeth Narisetty",
+        "Shiva Nagendra Babu Kore",
+        "Uday Kumar Reddy Kattamanchi",
+        "Jayaram Kumarapu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26479",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2606.26590": {
+      "title": "Empirical Software Engineering TerraProbe: A Layered-Oracle Framework for Detecting Deceptive Fixes in LLM-Assisted Terraform",
+      "authors": [
+        "Manar Alsaid",
+        "Chimdumebi Nebolisa",
+        "Faris Abbas"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26590",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2606.27009": {
+      "title": "Semantic Early-Stopping for Iterative LLM Agent Loops",
+      "authors": [
+        "Sahil Shrivastava"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27009",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    "2606.27032": {
+      "title": "State Representation Matters in Deep Reinforcement Learning: Application to Energy Trading",
+      "authors": [
+        "Jesper Klicks",
+        "Sander Vržina",
+        "Vincent François-Lavet"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27032",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.26344": {
+      "title": "Axon: A Synthesizing Superoptimizer for Tensor Programs",
+      "authors": [
+        "Akash Kothari",
+        "Shaowei Zhu",
+        "Daniel Kroening",
+        "Chungha Sung"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26344",
+      "categories": [
+        "cs.PL",
+        "cs.CL",
+        "cs.PF"
+      ]
+    },
+    "2606.26753": {
+      "title": "ConvMemory v3: A Validity Context Layer for Conversational Memory via Target-Conditioned Relation Verification",
+      "authors": [
+        "Taiheng Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26753",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2606.26790": {
+      "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
+      "authors": [
+        "Shuo Yang",
+        "Jinyang Wu",
+        "Zhengxi Lu",
+        "Yuhao Shen",
+        "Fan Zhang",
+        "Lang Feng",
+        "Shuai Zhang",
+        "Haoran Luo",
+        "Zheng Lian",
+        "Zhengqi Wen",
+        "Jianhua Tao"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26790",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.26807": {
+      "title": "KARLA: Knowledge-base Augmented Retrieval for Language Models",
+      "authors": [
+        "Francois Crespin",
+        "Fabian M. Suchanek",
+        "Nils Holzenberger"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26807",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2606.26861": {
+      "title": "Cascaded Multi-Granularity Pruning for On-Device LLM Inference in Industrial IoT",
+      "authors": [
+        "Jinghan Wang",
+        "Yanjun Chen",
+        "Wei Zhang",
+        "Xiaotong Huang",
+        "Tianchen Liu",
+        "Gaoliang Peng"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26861",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.26986": {
+      "title": "ReaORE: Reasoning-Guided Progressive Open Relation Extraction Empowered by Large Reasoning Models",
+      "authors": [
+        "Xin Lin",
+        "Liang Zhang",
+        "Guoqi Ma",
+        "Hongyao Tu",
+        "Jinsong Su"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26986",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2606.26801": {
+      "title": "Improving Vision-Language-Action Model Fine-Tuning with Structured Stage and Keyframe Supervision",
+      "authors": [
+        "Yuan Xu",
+        "Yixiang Chen",
+        "Kai Wang",
+        "Jiabing Yang",
+        "Peiyan Li",
+        "Qisen Ma",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26801",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2606.27280": {
+      "title": "Exact and Deterministic Patch Descriptor Retrieval via Hierarchical Normalization",
+      "authors": [
+        "Koichi Sato"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27280",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.26425": {
+      "title": "A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots",
+      "authors": [
+        "Duncan William Calvert"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26425",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.26858": {
+      "title": "PlanRL: A Trajectory Planning Architecture for Reinforcement Learning-based Driving Experts",
+      "authors": [
+        "Joonhee Lim",
+        "Yongjae Lee",
+        "Jangho Shin",
+        "Dongsuk Kum"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26858",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.27146": {
+      "title": "PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable Vision-Language-Action Policies",
+      "authors": [
+        "Jiayu Yang",
+        "Tao Yang",
+        "Weijun Li",
+        "Xiang Chang",
+        "Fei Chao",
+        "Changjing Shang",
+        "Qiang Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27146",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.27268": {
+      "title": "E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation",
+      "authors": [
+        "Wen Ye",
+        "Peiyan Li",
+        "Tingyu Yuan",
+        "Yuan Xu",
+        "Xiangnan Wu",
+        "Chaoyang Zhao",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang",
+        "Liang Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27268",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2606.27348": {
+      "title": "Bridging Performance and Generalization in Reinforcement Learning for Agile Flight",
+      "authors": [
+        "Jonathan Green",
+        "Jiaxu Xing",
+        "Nico Messikommer",
+        "Angel Romero",
+        "Davide Scaramuzza"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27348",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.26211": {
+      "title": "Data Facts: A Metadata Schema for Structured Data Exchange in the NANDini Multi-Agent Ecosystem",
+      "authors": [
+        "Jin Gao",
+        "Maria Gorskikh",
+        "Pradyumna Chari",
+        "Brittany Box",
+        "Mukul Kemla",
+        "Pratik Behera",
+        "Abhishek Mehta",
+        "Ramesh Raskar"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26211",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.26291": {
+      "title": "Beyond Takedown: Measuring Malicious Go Module Persistence in the Wild",
+      "authors": [
+        "Minjae Bae",
+        "Carter Yagemann"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26291",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.26298": {
+      "title": "Governing Actions, Not Agents: Institutional Attestation as a Governance Model for Autonomous AI Systems",
+      "authors": [
+        "Jakob Salfeld-Nebgen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26298",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2606.26524": {
+      "title": "VIGIL: Runtime Enforcement of Behavioral Specifications in AI Agent Skills",
+      "authors": [
+        "Ying Li",
+        "Yanju Chen",
+        "Hongbo Wen",
+        "Bosi Zhang",
+        "Hanzhi Liu",
+        "Peiran Wang",
+        "Yu Feng",
+        "Yuan Tian"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26524",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.26924": {
+      "title": "A Deterministic Control Plane for LLM Coding Agents",
+      "authors": [
+        "Padmaraj Madatha"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26924",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    "2606.26933": {
+      "title": "Chai: Agentic Discovery of Cryptographic Misuse Vulnerabilities",
+      "authors": [
+        "Corban Villa",
+        "Sohee Kim",
+        "Austin Chu",
+        "Alon Shakevsky",
+        "Raluca Ada Popa"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26933",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.27027": {
+      "title": "ShareLock: A Stealthy Multi-Tool Threshold Poisoning Attack Against MCP",
+      "authors": [
+        "Liwei Liu",
+        "Tianzhu Han",
+        "Zijian Liu",
+        "Zishu Dong",
+        "Na Ruan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27027",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.27059": {
+      "title": "Type-based information flow analysis for π-calculus with a dynamically extensible security lattice",
+      "authors": [
+        "Yukihiro Oda",
+        "Eijiro Sumii"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27059",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.26721": {
+      "title": "Knowledge-Based Pull Requests: A Trusted Workflow for Agent-Mediated Knowledge Collaboration",
+      "authors": [
+        "Xinyu Zhang",
+        "Weiwei Sun"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26721",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ]
+    },
+    "2606.26573": {
+      "title": "Pingquanqi (Equalizer): A Cross-Domain Sociotechnical Framework for Human-Agent Interaction Governance",
+      "authors": [
+        "Yu Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26573",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2606.26579": {
+      "title": "An exploratory behavioral and electroencephalographic study of artificial intelligence-assisted learning modes in high school students",
+      "authors": [
+        "Kashika Khurana",
+        "Ally Liew"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26579",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2606.26603": {
+      "title": "Bridging Handheld and Teleoperated Supervision for Contact-Rich Manipulation via State-Gated Experts",
+      "authors": [
+        "Vidullan Surendran",
+        "Neehar Peri",
+        "David Watkins"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26603",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.26392": {
+      "title": "MPC-Injection: Biasing Off-Policy Locomotion RL Toward Controller-Induced Behavior Basins",
+      "authors": [
+        "Roy Xing",
+        "Seyoung Ree",
+        "Brian Plancher"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26392",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.27045": {
+      "title": "The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for AI-Assisted Software Development",
+      "authors": [
+        "Hartwig Grabowski"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27045",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2606.27306": {
+      "title": "Multilingual Reasoning Cascades Need More Context",
+      "authors": [
+        "Arnav Mazumder",
+        "Dengjia Zhang",
+        "Shuyue Stella Li",
+        "Yulia Tsvetkov",
+        "Niyati Bafna"
+      ],
+      "abs": "https://arxiv.org/abs/2606.27306",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.26441": {
+      "title": "GPUSparse: Fast and Exact Learned Sparse Retrieval on a GPU-Resident Inverted Index",
+      "authors": [
+        "Ashutosh Sharma"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26441",
+      "categories": [
+        "cs.IR",
+        "cs.DC"
+      ]
+    },
+    "2606.26350": {
+      "title": "OpenFinGym: A Verifiable Multi-Task Gym Environment for Evaluating Quant Agents",
+      "authors": [
+        "Kaicheng Zhang",
+        "Wen Ge",
+        "Lei Jiang",
+        "Weixin Yang",
+        "Jordan Langham-Lopez",
+        "Jialin Yu",
+        "Lukasz Szpruch",
+        "Hao Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26350",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.26466": {
+      "title": "Soft Token Alignment for Cross-Lingual Reasoning",
+      "authors": [
+        "Jiayi He",
+        "Jungsoo Park",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26466",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.26289": {
+      "title": "Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption",
+      "authors": [
+        "Weixing Zhang",
+        "Bowen Jiang",
+        "Tianhai Liu",
+        "Jialong Li",
+        "Anne Koziolek"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26289",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2606.26588": {
+      "title": "Inference-Time Robot Behavior Steering through Physically-Aware Reconfiguration of Task-Structure",
+      "authors": [
+        "Yiyuan Pan",
+        "Hanjiang Hu",
+        "Shangtao Li",
+        "Xusheng Luo",
+        "Changliu Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26588",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.26855": {
+      "title": "Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking",
+      "authors": [
+        "Kanish Thiagarajan",
+        "Pranav Debbad",
+        "Victor Dhédin",
+        "Shafeef Omar",
+        "Majid Khadiv"
+      ],
+      "abs": "https://arxiv.org/abs/2606.26855",
+      "categories": [
+        "cs.RO"
+      ]
+    }
+  }
+}

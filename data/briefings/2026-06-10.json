@@ -1,0 +1,797 @@
+{
+  "date": "2026-06-10",
+  "paper_count": 531,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "531 new papers, with concentrated work on robotic manipulation and imitation learning",
+  "executive_overview": "531 papers were announced across 47 primary categories, led by cs.LG (153), cs.CV (79) and cs.CL (58). The other concentrated groups today are post-training alignment and linear attention and on-chain and privacy. The closest match to the listed interests is “RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference”. 9 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robotic manipulation and imitation learning",
+      "summary": "44 papers. Distinctive terms: robotic manipulation, imitation learning, motion, success, observations. Closest to the center of the group: GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation (2606.10025): “We present GHOST, a framework for learning visuomotor manipulation policies that generalize beyond the training distribution.” Dexterous Point Policy: Learning Point-based Dexterous Hand Policies from Human… (2606.10614): “To address this, we introduce Dexterous Point Policy, a framework that learns dexterous manipulation policies directly from human videos and requires no robot demonstrations.”",
+      "paper_ids": [
+        "2606.10025",
+        "2606.10614",
+        "2606.10818",
+        "2606.10568",
+        "2606.10743",
+        "2606.10363"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Post-training alignment and linear attention",
+      "summary": "55 papers. Distinctive terms: post-training alignment, linear attention, speech, languages, sequence length. Closest to the center of the group: OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages (2606.09553): “As such, we introduce OpenBibleTTS, which is a large-scale benchmark for low-resource speech synthesis spanning 37 underrepresented languages.” Unifying Data, Memory, and Compute Efficiency in LLM training: A Survey (2606.10706): “On the data axis, we review selection and pruning methods that maximize learning per token, ranging from scalable proxy signals based on learning dynamics to gradient- and influence-based scoring, as well as difficulty-aware and curriculum-style strategies.”",
+      "paper_ids": [
+        "2606.09553",
+        "2606.10706",
+        "2606.10657",
+        "2606.10675",
+        "2606.10842",
+        "2606.10621"
+      ],
+      "size": 55
+    },
+    {
+      "name": "On-chain and privacy",
+      "summary": "34 papers. Distinctive terms: on-chain, privacy, cryptographic, Linux, attacks. Closest to the center of the group: Proof of Source of Funds: Efficient On-chain Provenance of Cryptoassets (2606.10172): “In this work, we propose a paradigm shift: moving from platform-side surveillance to user-side provenance.” snaproot: Decentralized File Integrity Verification Using Blockchain-Anchored… (2606.10625): “In this paper, we present snaproot, a lightweight system that implements the hash-anchoring paradigm of Haber and Stornetta on the Solana blockchain to provide efficient, decentralized file integrity verification. snaproot generates a SHA-256 hash of a file…”",
+      "paper_ids": [
+        "2606.10172",
+        "2606.10625",
+        "2606.10173",
+        "2606.10097",
+        "2606.10631",
+        "2606.10281"
+      ],
+      "size": 34
+    },
+    {
+      "name": "LLM agents and prompt injection",
+      "summary": "29 papers. Distinctive terms: LLM agents, prompt injection, agentic, attack, adversarial. Closest to the center of the group: AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable… (2606.10484): “To address these challenges, we propose AgentCanary, a comprehensive security evaluation framework for autonomous AI agents.” Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation (2606.10749): “We find that prompt injection and tool-mediated control-flow hijacking still dominate the field, while persistent state corruption and multi-agent propagation are becoming central emerging concerns.”",
+      "paper_ids": [
+        "2606.10484",
+        "2606.10749",
+        "2606.11007",
+        "2606.10525",
+        "2606.11070",
+        "2606.10662"
+      ],
+      "size": 29
+    },
+    {
+      "name": "Remote sensing and object detection",
+      "summary": "34 papers. Distinctive terms: remote sensing, object detection, imagery, geometry, spatial. Closest to the center of the group: Fusing Satellite Imagery and Planimetric Maps for Cross-View Localization (2606.10166): “To combine the strengths of both modalities, we propose a new fusion module that augments standard encoders and demonstrates that integrating satellite imagery with planimetric maps improves state-of-the-art single-modality methods.” Geometric Coastline Localization using Vision-Language Models (2606.10468): “Using the New Zealand Coastal Change Dataset (NZCCD) and LINZ aerial imagery, we develop CoastlineVLM-7B, a vision-language model built on the GeoChat-7B/LLaVA-1.5 architecture that jointly performs coastline presence detection, proxy-type classification, and…”",
+      "paper_ids": [
+        "2606.10166",
+        "2606.10468",
+        "2606.09882",
+        "2606.10350",
+        "2606.10541",
+        "2606.10819"
+      ],
+      "size": 34
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2606.09937",
+      "title": "RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference",
+      "plain_english": "We introduce RKSC (Reasoning-Aware KV Cache Sharing), a training-free inference framework that eliminates two structural redundancies in multi-branch LLM reasoning pipelines. Across five model families (7B-10B), four benchmarks, and 1,000 evaluated problems, RKSC achieves a mean speedup of 3.008x over the No-KV baseline (peak 3.990x), a 1.66x mean improvement over vLLM-equivalent prefix caching, with a CGEE-induced error rate of only 0.37% (6 errors out of 1,616 verify…",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 531 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.10544",
+      "title": "From Stacks to Circuits: A Regenerative Socio-Technical Roadmap for AI Infrastructure within Planetary Boundaries",
+      "plain_english": "This study proposes a Regenerative Socio-Technical roadmap that repurposes the Sustainable Production and Consumption system map to reframe artificial intelligence infrastructure as a system-of-systems governed ultimately by planetary limits.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 531 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.09916",
+      "title": "IntentKV: Cross-Turn Intent-Aware KV Cache Pruning for Agent Inference",
+      "plain_english": "We introduce IntentKV, learned KV pruning that keeps the base LLM frozen. On the 100 longest BCP queries that all methods complete on Qwen2.5-14B, IntentKV-8k further cuts worst-case peak request tokens from 92.3k to 20.5k, a 77.8% reduction, and worst-case raw KV reads from 411M to 31M, a 92.6% reduction.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #2 of 531 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2606.10288",
+      "title": "MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds",
+      "plain_english": "We propose a model-assisted reinforcement learning (RL) framework that combines both perspectives in three steps: (1) generate a safe reference trajectory using simplified models; (2) train a privileged teacher policy guided by a control Lyapunov function (CLF) reward built around the safe reference trajectory; and (3) distill the… We show that this model-assistance procedure produces physically grounded locomotion, improving sample efficiency, reducing the need for a complex learning curriculum, and achieving smoother locomotion behavior alongside stepping stone performance comparable to model-free baselines.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #1 of 531 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2606.10159",
+      "title": "Gaming AI-Assisted Peer Reviews Poses New Risks to the Scientific Community",
+      "plain_english": "Here we show that AI-mediated peer review is vulnerable to a simple, low-cost manipulation: superficial rephrasing of the manuscript abstract. When the original AI review suggests 'reject', the success rate rises to more than 50%.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 531 papers that day for AI and society.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2606.10267",
+      "title": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
+      "plain_english": "In this paper, we present a systematic study of Hi-VLA design for robot manipulation.",
+      "interest": "Robotics",
+      "why_it_matters": "Ranks #2 of 531 papers that day for Robotics.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2606.11063",
+      "title": "CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs",
+      "plain_english": "We introduce CIAware-Bench, a benchmark for measuring control intervention (CI) awareness across frontier models.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 531 papers that day for AI policy.",
+      "relevance_score": 8
+    },
+    {
+      "arxiv_id": "2606.10749",
+      "title": "Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation",
+      "plain_english": "We find that prompt injection and tool-mediated control-flow hijacking still dominate the field, while persistent state corruption and multi-agent propagation are becoming central emerging concerns.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 531 papers that day for Agents.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2606.11070",
+      "one_liner": "To address these limitations, we introduce T1-Bench, a high-fidelity, comprehensive benchmark for evaluating agentic systems in realistic customer-facing, multi-domain environments, featuring interleaved scenarios that require structured…"
+    },
+    {
+      "arxiv_id": "2606.10125",
+      "one_liner": "We propose a stratified greedy algorithm that maximizes a heteroscedastic information-gain objective."
+    },
+    {
+      "arxiv_id": "2606.10173",
+      "one_liner": "We present a feature-boundary audit method combining six privacy-failure surfaces, a five-dimension rubric with separate evidence grades, and records for adjacent data and authority paths."
+    },
+    {
+      "arxiv_id": "2606.10614",
+      "one_liner": "To address this, we introduce Dexterous Point Policy, a framework that learns dexterous manipulation policies directly from human videos and requires no robot demonstrations."
+    },
+    {
+      "arxiv_id": "2606.10621",
+      "one_liner": "We introduce STORM (Stepwise Token Optimization with Reward-guided beaM search), a self-supervised framework for lexical query expansion."
+    },
+    {
+      "arxiv_id": "2606.10025",
+      "one_liner": "We present GHOST, a framework for learning visuomotor manipulation policies that generalize beyond the training distribution."
+    },
+    {
+      "arxiv_id": "2606.10305",
+      "one_liner": "We introduce RM, a multi-task stage-aware reward model that combines an action-primitive-based stage estimator with a multi-gate Mixture-of-Experts (MMoE) value head to produce dense per-step rewards across manipulation tasks."
+    },
+    {
+      "arxiv_id": "2606.10711",
+      "one_liner": "This paper aims to help precipitate that conversation, to identify normative principles that can guide it, and to advocate for policies that enable users' appropriately delegated agents to act online on their behalf, with as few curbs on…"
+    }
+  ],
+  "paper_index": {
+    "2606.10097": {
+      "title": "Secrets Best Not Shared: DNS Privacy Enhancements for the Constrained IoT",
+      "authors": [
+        "Martine S. Lenders",
+        "Thomas C. Schmidt",
+        "Matthias Wählisch"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10097",
+      "categories": [
+        "cs.CR",
+        "cs.NI"
+      ]
+    },
+    "2606.09882": {
+      "title": "WHU-Infra3D: A Full-stack Multi-modal Dataset and Benchmark for 3D Roadside Infrastructure Inventory",
+      "authors": [
+        "Chong Liu",
+        "Luxuan Fu",
+        "Xuyu Feng",
+        "Zhen Dong",
+        "Bisheng Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09882",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2606.09916": {
+      "title": "IntentKV: Cross-Turn Intent-Aware KV Cache Pruning for Agent Inference",
+      "authors": [
+        "Junjie Li",
+        "Jiong Lou",
+        "Jie Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09916",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.09937": {
+      "title": "RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference",
+      "authors": [
+        "Anirudh Sekar"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09937",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2606.10025": {
+      "title": "GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation",
+      "authors": [
+        "Sriram Krishna",
+        "Ben Eisner",
+        "Haotian Zhan",
+        "Ying Yuan",
+        "Haoyu Zhen",
+        "Chuang Gan",
+        "Shubham Tulsiani",
+        "David Held"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10025",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2606.10159": {
+      "title": "Gaming AI-Assisted Peer Reviews Poses New Risks to the Scientific Community",
+      "authors": [
+        "Lin Li",
+        "Qi Zhang",
+        "Xander Davies",
+        "Jianing Qiu",
+        "Yarin Gal"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10159",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2606.10706": {
+      "title": "Unifying Data, Memory, and Compute Efficiency in LLM training: A Survey",
+      "authors": [
+        "Vanessa Schmidt",
+        "Huy Hoang Nguyen",
+        "Cédric Jung",
+        "Shirin Salehi",
+        "Anke Schmeink"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10706",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.09553": {
+      "title": "OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages",
+      "authors": [
+        "David Guzmán",
+        "Luel Hagos Beyene",
+        "Jesujoba Oluwadara Alabi",
+        "Yejin Jeon",
+        "Dietrich Klakow",
+        "David Ifeoluwa Adelani"
+      ],
+      "abs": "https://arxiv.org/abs/2606.09553",
+      "categories": [
+        "cs.CL",
+        "cs.SD"
+      ]
+    },
+    "2606.10657": {
+      "title": "Are We Evaluating Knowledge or Phrasing? Mitigating MCQA Sensitivity with ParaEval",
+      "authors": [
+        "João Maria Janeiro",
+        "Mathurin Videau",
+        "Andrea Caciolai",
+        "Benjamin Piwowarski",
+        "Patrick Gallinari",
+        "Loic Barrault"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10657",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.10675": {
+      "title": "Multilingual Word-Level Forced Alignment with Self-Supervised Representations and Learned Dynamic Programming",
+      "authors": [
+        "Roy Weber",
+        "Meidan Zehavi",
+        "Rotem Rousso",
+        "Joseph Keshet"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10675",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ]
+    },
+    "2606.10842": {
+      "title": "ConvMemory v2: A Recall-Preserving Top-10 Evidence Reranker for Conversational Memory Retrieval",
+      "authors": [
+        "Taiheng Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10842",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2606.11070": {
+      "title": "T1-Bench: Benchmarking Multi-Scenario Agents in Real-World Domains",
+      "authors": [
+        "Genta Indra Winata",
+        "Amartya Chakraborty",
+        "Yuzhen Lin",
+        "Swasthi P Rao",
+        "Shikhhar Siingh",
+        "Houhan Lu",
+        "Nadia Bathaee",
+        "Sriharsha Hatwar",
+        "Paresh Dashore",
+        "Anmol Jain",
+        "Kshitij Tayal",
+        "Xiuzhu Lin",
+        "Anirban Das",
+        "Sambit Sahu",
+        "Shi-Xiong Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.11070",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2606.10166": {
+      "title": "Fusing Satellite Imagery and Planimetric Maps for Cross-View Localization",
+      "authors": [
+        "Quang Long Ho Ngo",
+        "Zimin Xia",
+        "Alexandre Alahi"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10166",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.10350": {
+      "title": "Multi-Angular Reflectance Anisotropy Observed from UAV Multispectral Imagery",
+      "authors": [
+        "Zhenqiang Qin",
+        "Chenguang Dai",
+        "Min Wang",
+        "Xian Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10350",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.10541": {
+      "title": "GRAR: Glass-induced Reflection Artifact Removal in LiDAR Point Clouds",
+      "authors": [
+        "Wanpeng Shao",
+        "Zeyi Guo",
+        "Bo Zhang",
+        "Yifei Xue",
+        "Tie Ji",
+        "Yizhen Lao"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10541",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.10818": {
+      "title": "IMPACT: Learning Internal-Model Predictive Control for Forceful Robotic Manipulation",
+      "authors": [
+        "Jiawei Gao",
+        "Chaoqi Liu",
+        "Peilin Wu",
+        "Haonan Chen",
+        "Yilun Du"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10818",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2606.10819": {
+      "title": "Earth-OneVision: Extending Remote Sensing Multimodal Large Language Models to More Sensor Modalities and Tasks",
+      "authors": [
+        "Miaoxin Cai",
+        "Guanqun Wang",
+        "Wei Zhang",
+        "Guangyao Zhou",
+        "Yin Zhuang",
+        "Tong Zhang",
+        "Hao Wang",
+        "He Chen",
+        "Jun Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10819",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2606.10305": {
+      "title": "SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation",
+      "authors": [
+        "Qianzhong Chen",
+        "Hau Zheng",
+        "Justin Yu",
+        "Suning Huang",
+        "Jiankai Sun",
+        "Ken Goldberg",
+        "Chuan Wen",
+        "Pieter Abbeel",
+        "Yide Shentu",
+        "Philipp Wu",
+        "Mac Schwager"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10305",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.10363": {
+      "title": "HiMem-WAM: Hierarchical Memory-Gated World Action Models for Robotic Manipulation",
+      "authors": [
+        "Xiaoquan Sun",
+        "Ruijian Zhang",
+        "Chen Cao",
+        "Yihan Sun",
+        "Jiahui Chen",
+        "Zetian Xu",
+        "Bo Chen",
+        "Haijier Chen",
+        "Zhen Yang",
+        "Jiarun Zhu",
+        "Yijun Hong",
+        "JingZhe Xu",
+        "Jingrui Pang",
+        "Mingqi Yuan",
+        "Jiayu Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10363",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.10568": {
+      "title": "VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models",
+      "authors": [
+        "Guiyu Zhao",
+        "Longteng Guo",
+        "Junyou Zhu",
+        "Jun Fu",
+        "Yanghong Mei",
+        "Bin Cao",
+        "Jie Jiang",
+        "Xingjian He",
+        "Jing Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10568",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.10172": {
+      "title": "Proof of Source of Funds: Efficient On-chain Provenance of Cryptoassets",
+      "authors": [
+        "Alireza Kavousi",
+        "István András Seres",
+        "Zhipeng Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10172",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.10484": {
+      "title": "AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments",
+      "authors": [
+        "Peiyang Li",
+        "Songping Wang",
+        "Yi Huang",
+        "Yanhua Shi",
+        "Chenhao Zhang",
+        "Qi Li",
+        "Yueming Lyu",
+        "Caifeng Shan",
+        "Fengting Li",
+        "Chao Feng",
+        "Chuanqun Zhu",
+        "Liang Chen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10484",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.10525": {
+      "title": "Assessing Automated Prompt Injection Attacks in Agentic Environments",
+      "authors": [
+        "David Hofer",
+        "Edoardo Debenedetti",
+        "Florian Tramèr"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10525",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.10625": {
+      "title": "snaproot: Decentralized File Integrity Verification Using Blockchain-Anchored Cryptographic Hashing",
+      "authors": [
+        "Arslan Brömme",
+        "Tarkan Yavas"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10625",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2606.10631": {
+      "title": "From Transactions to Records: Reconceptualizing Blockchain Systems through a Lifecycle Lens",
+      "authors": [
+        "Tom Barbereau",
+        "Ruggero Montalto",
+        "Christian Beyer"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10631",
+      "categories": [
+        "econ.GN",
+        "cs.CR",
+        "q-fin.EC"
+      ]
+    },
+    "2606.10544": {
+      "title": "From Stacks to Circuits: A Regenerative Socio-Technical Roadmap for AI Infrastructure within Planetary Boundaries",
+      "authors": [
+        "Han-Teng Liao",
+        "Karen Ang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10544",
+      "categories": [
+        "cs.SI",
+        "cs.CY",
+        "cs.NI",
+        "cs.SY",
+        "econ.GN",
+        "eess.SY",
+        "q-fin.EC"
+      ]
+    },
+    "2606.10711": {
+      "title": "The Agentic Web Requires New Normative Infrastructure",
+      "authors": [
+        "Cameron Pattison",
+        "Matthew Boulos",
+        "Noam Kolt",
+        "Changbai Li",
+        "Tiziano Piccardi",
+        "Seth Lazar"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10711",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.10749": {
+      "title": "Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation",
+      "authors": [
+        "Yuchen Ling",
+        "Shengcheng Yu",
+        "Zhenyu Chen",
+        "Chunrong Fang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10749",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.10621": {
+      "title": "STORM: Stepwise Token Optimization with Reward-Guided Beam Search",
+      "authors": [
+        "Arthur Satouf",
+        "Giulio D'Erasmo",
+        "Yuxuan Zong",
+        "Habiboulaye Amadou Boubacar",
+        "Pablo Piantanida",
+        "Benjamin Piwowarski"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10621",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2606.10267": {
+      "title": "What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents",
+      "authors": [
+        "Jiaheng Hu",
+        "Mohit Shridhar",
+        "Caden Lu",
+        "Dhruv Shah",
+        "Hao-Tien Lewis Chiang",
+        "Jie Tan",
+        "Annie Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10267",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.10468": {
+      "title": "Geometric Coastline Localization using Vision-Language Models",
+      "authors": [
+        "Rafia Malik",
+        "Bernhard Pfahringer",
+        "Karin Bryan",
+        "Mark Dickson",
+        "Eibe Frank"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10468",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.10743": {
+      "title": "Hand-centric Human-to-Robot Trajectory Transfer from Video Demonstrations via Object Category-agnostic Temporal Localization",
+      "authors": [
+        "Yitian Shi",
+        "Di Wen",
+        "Zhengqi Han",
+        "Zicheng Guo",
+        "Yu Hu",
+        "Edgar Welte",
+        "Kunyu Peng",
+        "Rainer Stiefelhagen",
+        "Rania Rayyes"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10743",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.10125": {
+      "title": "Robust Active Learning for Few-Shot Example Selection in Text-to-SQL",
+      "authors": [
+        "Arash Pourhabib"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10125",
+      "categories": [
+        "stat.ML",
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2606.10281": {
+      "title": "Benchmarking and Exploring the Capabilities of LLMs for Attack Investigations",
+      "authors": [
+        "Aniket Anand",
+        "Yiwei Hou",
+        "Daniel Fields",
+        "Alex Kantchelian",
+        "David Tao",
+        "Kurt Thomas",
+        "Grant Ho"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10281",
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ]
+    },
+    "2606.11063": {
+      "title": "CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs",
+      "authors": [
+        "Joachim Schaeffer",
+        "Alexander Panfilov",
+        "Thomas Jiralerspong",
+        "Guillaume Lajoie",
+        "Jonas Geiping",
+        "Yoshua Bengio",
+        "Roland S. Zimmermann"
+      ],
+      "abs": "https://arxiv.org/abs/2606.11063",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.10662": {
+      "title": "Decentralized Multi-Agent Systems with Shared Context",
+      "authors": [
+        "Yuzhen Mao",
+        "Jerry Gu",
+        "Aadi Chauhan",
+        "Qizheng Zhang",
+        "Hangoo Kang",
+        "Azalia Mirhoseini"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10662",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2606.10288": {
+      "title": "MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds",
+      "authors": [
+        "Codrin Crismariu",
+        "Ryan K. Cosner"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10288",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.11007": {
+      "title": "Understanding and mitigating the risks of OpenClaw for non-technical users: A practical guide with Skill",
+      "authors": [
+        "Junchang Zheng",
+        "Junfeng Tan",
+        "Jialiang Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2606.11007",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2606.10614": {
+      "title": "Dexterous Point Policy: Learning Point-based Dexterous Hand Policies from Human Demonstrations",
+      "authors": [
+        "Beomjun Kim",
+        "Seong Hyeon Park",
+        "Seunghoon Sim",
+        "Seungjun Moon",
+        "Sanghyeok Lee",
+        "Jinwoo Shin"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10614",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2606.10173": {
+      "title": "Local Is Not a Sufficient Privacy Boundary: Governing OS-Integrated On-Device AI",
+      "authors": [
+        "Jonghyun Chung",
+        "Sanket Badhe"
+      ],
+      "abs": "https://arxiv.org/abs/2606.10173",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    }
+  }
+}

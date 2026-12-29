@@ -1,0 +1,860 @@
+{
+  "date": "2026-06-02",
+  "paper_count": 1133,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "1,133 new papers, with concentrated work on Gaussian Splatting and view synthesis",
+  "executive_overview": "1,133 papers were announced across 55 primary categories, led by cs.LG (259), cs.CV (256) and cs.CL (158). The other concentrated groups today are channel estimation and power consumption and reasoning traces and final answer. The closest match to the listed interests is “Understanding the Role of Algorithm Registers in AI Governance Through Comparative Analysis of China and the UK”. 33 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Gaussian Splatting and view synthesis",
+      "summary": "50 papers. Distinctive terms: Gaussian Splatting, view synthesis, reconstruction, geometry, rendering. Closest to the center of the group: Beyond Static Gaussians: An Empirical Investigation of Architectural Paradigms for… (2606.00452): “This paper presents a comprehensive analysis of dynamic 3DGS methods, categorizing them into two paradigms: structure-guided methods employing auxiliary representations (deformation fields, canonical spaces, grids) to model temporal changes, and…” WebSpline: Structure-Informed Splines for Real-Time 3D Gaussians from Monocular Videos (2606.02096): “To address this challenge, we propose WebSpline, a novel dynamic 3D Gaussian framework that enables structurally coherent and high-fidelity reconstruction from monocular videos with fast rendering.”",
+      "paper_ids": [
+        "2606.00452",
+        "2606.02096",
+        "2606.00352",
+        "2606.00450",
+        "2606.02068",
+        "2606.00817"
+      ],
+      "size": 50
+    },
+    {
+      "name": "Channel estimation and power consumption",
+      "summary": "36 papers. Distinctive terms: channel estimation, power consumption, wireless, array, antenna. Closest to the center of the group: LO-Free Joint Communication and Sensing via Inter-Antenna Cross-Correlation and… (2606.01902): “This work proposes an LO-free JCAS receiver architecture that leverages pairwise inter-branch correlation processing to suppress the common carrier component and to synthesize relative-phase observables across the antenna array, enabling both data…” A Hybrid Near-field Indoor Channel Model for THz Bands Based on Surface Scattering… (2606.01574): “To address these challenges, this paper proposes a hybrid near-field channel model utilizing surface scattering characteristics based on distinct measurement campaigns.”",
+      "paper_ids": [
+        "2606.01902",
+        "2606.01574",
+        "2606.01454",
+        "2606.01191",
+        "2606.00977",
+        "2606.01564"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Reasoning traces and final answer",
+      "summary": "55 papers. Distinctive terms: reasoning traces, final answer, chain-of-thought, correct, prompts. Closest to the center of the group: An Enigma of Artificial Reason: Investigating the Production-Evaluation Gap in Large… (2606.01462): “We investigate this with the Valid-Answer-Invalid-Reasoning (VAIR) dataset: math problems and solutions with trivial reasoning flaws but valid answers, designed to isolate reasoning evaluation from the confound of reasoning production.” Unveiling the Limits of Large Language Models in Inferring Pragmatic Meaning from… (2606.01845): “In this work, we present the first systematic evaluation of LLMs' ability to infer pragmatic meaning in dialogue consisting solely of non-verbal responses.”",
+      "paper_ids": [
+        "2606.01462",
+        "2606.01845",
+        "2606.01637",
+        "2606.01584",
+        "2606.01148",
+        "2606.01020"
+      ],
+      "size": 55
+    },
+    {
+      "name": "Robotic manipulation and robot learning",
+      "summary": "44 papers. Distinctive terms: robotic manipulation, robot learning, embodied, vision-language-action, VLA. Closest to the center of the group: World Models for Robotic Manipulation: A Survey (2606.00113): “We survey world models for robotic manipulation through three questions: what future representation is predicted, how prediction is connected to action, and when prediction is used in the robot-learning pipeline.” τ_0-WM: A Unified Video-Action World Model for Robotic Manipulation (2606.01027): “We present τ_0-World Model (τ_0-WM), a unified video-action world model that integrates policy learning, video prediction, and action evaluation within a single future-predictive framework.”",
+      "paper_ids": [
+        "2606.00113",
+        "2606.01027",
+        "2606.01095",
+        "2606.02486",
+        "2606.01247",
+        "2606.00267"
+      ],
+      "size": 44
+    },
+    {
+      "name": "LLM Agents and tool calls",
+      "summary": "44 papers. Distinctive terms: LLM Agents, tool calls, agentic, execution, orchestration. Closest to the center of the group: Characterizing How Complex Agentic AI Systems Handle General Tasks: A Trace-Based… (2606.01725): “This paper presents GAIATrace, the first token-level trace dataset of two state-of-the-art agentic systems (MiroThinker and OWL) running GAIA, a benchmark composed of a heterogeneous mix of general-purpose tasks.” Multi-Agent Computer Use (2606.01533): “In this paper, we argue that we should instead move towards evaluating and building multi-agent computer use (MACU) systems.”",
+      "paper_ids": [
+        "2606.01725",
+        "2606.01533",
+        "2606.02304",
+        "2606.01815",
+        "2606.01508",
+        "2606.00708"
+      ],
+      "size": 44
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2606.00035",
+      "title": "Understanding the Role of Algorithm Registers in AI Governance Through Comparative Analysis of China and the UK",
+      "plain_english": "This paper therefore asks how do algorithm registers differ across jurisdictions, and what do these differences reveal about their roles in AI governance?",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 1,133 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.00044",
+      "title": "Algorithmic Authority and the Clinical Standard of Care",
+      "plain_english": "Reframing AI \\enquote{hallucination} as structurally analogous to well-documented human cognitive failures such as confirmation bias and premature diagnostic closure, I show that both failure modes demand a unified governance response.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 1,133 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.00182",
+      "title": "The New Social Image: How AI Competency and AI Proactivity Influence Self- and Peer-Perceptions in the Workplace",
+      "plain_english": "Based on our findings, we argue that designing AI for the future of work solely around performance metrics may not be adequate. Our results showed that AI with low competency or low proactivity generally improved feelings related to ownership, meaningfulness, satisfaction, and role dynamics, and also increased positive affect while reducing negative affect.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 1,133 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.02347",
+      "title": "Are Algorithm Registers Transparent? Perspectives from Germany",
+      "plain_english": "We repurpose this proposal as an audit instrument, extracting structured checklists from the transparency goals and subgoals it formulates. Our audit reveals that several adaptations are likely needed for these registers to serve as an useful transparency instrument.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 1,133 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.01228",
+      "title": "Institutional Trust and the Domestic AI Advantage: Evidence from DeepSeek and ChatGPT Users in China",
+      "plain_english": "This study argues that trust in AI is not merely a technical response to performance but a product of institutional refraction. These findings reveal that institutional trust has emerged as a core dimension of AI trust formation.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 1,133 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.00013",
+      "title": "A phenomenon of AI-conformity: how algorithms change human moral decision-making",
+      "plain_english": "As artificial intelligence (AI) becomes increasingly integrated into everyday life it may also create a novel source of influence giving rise to algorithmic conformity, mechanisms of which are poorly understood. The results indicated that an AI model with a reasoning component affected the opinion of participants to a degree comparable to that of a human majority.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #3 of 1,133 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.00060",
+      "title": "Machine Learning-Based Bitcoin Trading Under Transaction Costs: Evidence From Walk-Forward Forecasting",
+      "plain_english": "This paper investigates whether machine learning forecasts of hourly BTC-USDT returns can be converted into economically meaningful trading performance after transaction costs. The strongest long-only XGBoost strategy produces annualised returns above 65% with a Sharpe ratio above one.",
+      "interest": "Markets",
+      "why_it_matters": "Ranks #1 of 1,133 papers that day for Markets.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2606.00189",
+      "title": "Learning to Construct Practical Agentic Systems",
+      "plain_english": "In this paper we propose principled approaches to designing and optimizing practical agentic systems. These learning methods generally outperform hand-engineered agents.",
+      "interest": "Agents",
+      "why_it_matters": "Ranks #1 of 1,133 papers that day for Agents.",
+      "relevance_score": 9
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2606.00088",
+      "one_liner": "We present the first empirical study of shadow AI in CI environments, characterising it as a systemic socio-technical condition of assurance erosion."
+    },
+    {
+      "arxiv_id": "2606.00037",
+      "one_liner": "We argue that update opacity is best understood as a diachronic failure of epistemic accessibility: the problem is that materially relevant changes may fail to remain accessible to human users in forms that support understanding…"
+    },
+    {
+      "arxiv_id": "2606.01517",
+      "one_liner": "This paper argues, drawing on two auditable cases in the Brazilian Public Service, that the determining barrier to adoption observed in these units was not technological but training-related, and describes the four-layer structured…"
+    },
+    {
+      "arxiv_id": "2606.00047",
+      "one_liner": "We formalise the concept of non-model gains and provide a taxonomy of three distinct vectors of capability gain: inference gain (scaling compute at test-time), systems gain (post-training enhancements such as scaffolds), and asset gain…"
+    },
+    {
+      "arxiv_id": "2606.00734",
+      "one_liner": "In this paper, we propose EMA, a Filtering ANNS algorithm that supports multi-predicate queries over mixed numerical and categorical attributes as well as efficient dynamic updates."
+    },
+    {
+      "arxiv_id": "2606.00946",
+      "one_liner": "We present Lodestar, a novel learning-based request routing system for distributed GPU clusters."
+    },
+    {
+      "arxiv_id": "2606.01065",
+      "one_liner": "We introduce Leyline, a serving-side primitive that closes this gap."
+    },
+    {
+      "arxiv_id": "2606.01070",
+      "one_liner": "We propose DART (Dense Adaptive Reranking at Test-time), which resolves this dilemma by adapting the scoring function at inference time."
+    }
+  ],
+  "paper_index": {
+    "2606.00013": {
+      "title": "A phenomenon of AI-conformity: how algorithms change human moral decision-making",
+      "authors": [
+        "Yana Venerina",
+        "Dmitry Koch",
+        "Nare Meloyan",
+        "Gerda Prutko",
+        "Valeriia Lelik",
+        "Victoria Taova",
+        "Andrey Kurpatov"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00013",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2606.00035": {
+      "title": "Understanding the Role of Algorithm Registers in AI Governance Through Comparative Analysis of China and the UK",
+      "authors": [
+        "Yulu Pi",
+        "Wenlong Li",
+        "Jatinder Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00035",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.00037": {
+      "title": "Update Opacity: Epistemic Accessibility and Governance Under AI System Change",
+      "authors": [
+        "Andrea Ferrario",
+        "Joshua Hatherley"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00037",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2606.00044": {
+      "title": "Algorithmic Authority and the Clinical Standard of Care",
+      "authors": [
+        "Aizierjiang Aiersilan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00044",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.IR",
+        "cs.SI",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2606.00047": {
+      "title": "Comprehensive AI governance requires addressing non-model gains",
+      "authors": [
+        "Arthur Goemans",
+        "Dan Altman",
+        "Noemi Dreksler",
+        "Jonas Freund",
+        "Milan Gandhi",
+        "Zhengdong Wang",
+        "Sarah Cogan",
+        "Sebastien Krier",
+        "Demetra Brady",
+        "Lewis Ho",
+        "Allan Dafoe"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00047",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    "2606.00060": {
+      "title": "Machine Learning-Based Bitcoin Trading Under Transaction Costs: Evidence From Walk-Forward Forecasting",
+      "authors": [
+        "Andrei Bysik",
+        "Robert Ślepaczuk"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00060",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "cs.LG"
+      ]
+    },
+    "2606.00088": {
+      "title": "From Frontier to Shadow AI: A Simmering Threat to Assurance and Security in Critical Infrastructure",
+      "authors": [
+        "Mohan Baruwal Chhetri",
+        "Shahroz Tariq",
+        "Tooba Aamir",
+        "Marthie Grobler",
+        "Chandra Thapa",
+        "Ronal Singh"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00088",
+      "categories": [
+        "cs.CR",
+        "cs.CY"
+      ]
+    },
+    "2606.00946": {
+      "title": "Lodestar: An Online-Learning LLM Inference Router",
+      "authors": [
+        "Gangmuk Lim",
+        "Wanyu Zhao",
+        "Brighten Godfrey",
+        "Jiaxin Shan",
+        "Le Xu",
+        "Liguang Xie"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00946",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.01020": {
+      "title": "Tackling the Root of Misinformation by Teaching Laypeople about Logical Fallacies via Socratic Questioning and Critical Argumentation",
+      "authors": [
+        "Minjing Shi",
+        "Junling Wang",
+        "Jingwei Ni",
+        "Sankalan Pal Chowdhury",
+        "Mrinmaya Sachan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01020",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.01065": {
+      "title": "Leyline: KV Cache Directives for Agentic Inference",
+      "authors": [
+        "Bole Ma",
+        "Jan Eitzinger",
+        "Harald Koestler"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01065",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.01070": {
+      "title": "Test-Time Training for Zero-Resource Dense Retrieval Reranking",
+      "authors": [
+        "Shiyan Liu",
+        "Yichen Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01070",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.01533": {
+      "title": "Multi-Agent Computer Use",
+      "authors": [
+        "Jing Yu Koh",
+        "Ruslan Salakhutdinov",
+        "Daniel Fried"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01533",
+      "categories": [
+        "cs.MA",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2606.01148": {
+      "title": "Not All Explanations Simulate Equally: Comparing Verbalized Feature Attributions and Self-Generated Rationales",
+      "authors": [
+        "Pingjun Hong",
+        "Benjamin Roth"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01148",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.01584": {
+      "title": "Identifying High-Confidence Social Biases in LLMs for Trustworthy Conversational Tutoring Agents",
+      "authors": [
+        "Aitor Arronte Alvarez",
+        "Naiyi Xie Fincham"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01584",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2606.01815": {
+      "title": "CRAB-Bench: Evaluating LLM Agents under Complex Task Dependencies and Human-aligned User Simulation",
+      "authors": [
+        "Danqing Wang",
+        "Akshay Sivaraman",
+        "Lei Li"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01815",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.01845": {
+      "title": "Unveiling the Limits of Large Language Models in Inferring Pragmatic Meaning from Non-Verbal Responses",
+      "authors": [
+        "Sugyeong Eo",
+        "Heuiseok Lim"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01845",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2606.00352": {
+      "title": "HiGS: A Hierarchical Rendering Architecture for Real-Time 3D Gaussian Splatting",
+      "authors": [
+        "Dawid Pająk",
+        "Martin Bisson",
+        "Rodolfo Lima"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00352",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2606.00450": {
+      "title": "Optimizing 3D Gaussian Splatting via Point Cloud Upsampling",
+      "authors": [
+        "Adrian Ramlal",
+        "Yan Song Hu",
+        "John S. Zelek"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00450",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2606.00452": {
+      "title": "Beyond Static Gaussians: An Empirical Investigation of Architectural Paradigms for Dynamic 3D Scene Reconstruction",
+      "authors": [
+        "Adrian Ramlal",
+        "John S. Zelek"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00452",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    "2606.00817": {
+      "title": "Directed Distance Fields for Constant-Time Ray Queries on Gaussian Splatting",
+      "authors": [
+        "Subhankar MIshra"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00817",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ]
+    },
+    "2606.02068": {
+      "title": "Fast and Lightweight Novel View Synthesis with Differentiable Multiplane Image",
+      "authors": [
+        "Kaidi Zhang",
+        "Guanxu Zhu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.02068",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2606.02096": {
+      "title": "WebSpline: Structure-Informed Splines for Real-Time 3D Gaussians from Monocular Videos",
+      "authors": [
+        "Jongmin Park",
+        "Jeonghwan Yun",
+        "Minh-Quan Viet Bui",
+        "Munchurl Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2606.02096",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2606.00113": {
+      "title": "World Models for Robotic Manipulation: A Survey",
+      "authors": [
+        "Fangyuan Wang",
+        "Ziyuan Wang",
+        "Guorui Pei",
+        "Mengshi Zhang",
+        "Canxi Liang",
+        "Jun Hu",
+        "Zhongxuan Li",
+        "Jinsong Wu",
+        "Ning Han",
+        "Zeqing Zhang",
+        "Jiaming Qi",
+        "Hongmin Wu",
+        "Shiyao Zhang",
+        "Pai Zheng",
+        "Jia Pan",
+        "David Navarro-Alarcon",
+        "Sichao Liu",
+        "Peng Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00113",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.01095": {
+      "title": "Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA",
+      "authors": [
+        "Hung Mai",
+        "Bin Zhu",
+        "Tuan Do"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01095",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    "2606.01508": {
+      "title": "Agent Operating Systems (AOS): Integrating Agentic Control Planes into, and Beyond, Traditional Operating Systems",
+      "authors": [
+        "Ankur Sharma",
+        "Deep Shah"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01508",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2606.01228": {
+      "title": "Institutional Trust and the Domestic AI Advantage: Evidence from DeepSeek and ChatGPT Users in China",
+      "authors": [
+        "Jiashen Huang",
+        "Yu Jia",
+        "Xu Pan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01228",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    "2606.00977": {
+      "title": "Electromagnetic Digital Twin-Enabled Closed-Loop Beam Management in ISAC Systems",
+      "authors": [
+        "Yubin Luo",
+        "Takumi Takahashi",
+        "Li Yu",
+        "Zhaohui Yang",
+        "Jianhua Zhang",
+        "Hideki Ochiai"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00977",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2606.01191": {
+      "title": "Experimental Demonstration of a Real Time Wideband OFDM Generation in Sub-THz",
+      "authors": [
+        "Eray Güven",
+        "Nesrine Benchoubane",
+        "Güneş Karabulut Kurt"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01191",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2606.01454": {
+      "title": "FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Networks",
+      "authors": [
+        "Ish Kumar Jain",
+        "Rohith Reddy Vennam",
+        "Dinesh Bharadia"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01454",
+      "categories": [
+        "eess.SP",
+        "cs.NI"
+      ]
+    },
+    "2606.01564": {
+      "title": "Deconstructing the Composite Channel for Beyond Diagonal RIS: Channel Estimation and Beamforming Design",
+      "authors": [
+        "Fazal-E Asim",
+        "André L. F. de Almeida",
+        "Bruno Sokal",
+        "Behrooz Makki",
+        "Gabor Fodor"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01564",
+      "categories": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ]
+    },
+    "2606.01574": {
+      "title": "A Hybrid Near-field Indoor Channel Model for THz Bands Based on Surface Scattering Characteristics",
+      "authors": [
+        "Yongchao He",
+        "Taihao Zhang",
+        "Cunhua Pan",
+        "Hong Ren",
+        "Chenzhou Lin",
+        "Tian Qiu",
+        "Bingchang Hua",
+        "Cheng-Xiang Wang",
+        "Jiangzhou Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01574",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2606.01902": {
+      "title": "LO-Free Joint Communication and Sensing via Inter-Antenna Cross-Correlation and Graph-Based Spatial Phase Inference",
+      "authors": [
+        "Hasan Atalay Günel",
+        "Mohaned Chraiti",
+        "Ali Görçin"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01902",
+      "categories": [
+        "eess.SP"
+      ]
+    },
+    "2606.00182": {
+      "title": "The New Social Image: How AI Competency and AI Proactivity Influence Self- and Peer-Perceptions in the Workplace",
+      "authors": [
+        "Kuntal Ghosh",
+        "Marc Hassenzahl",
+        "Shadan Sadeghian"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00182",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2606.01517": {
+      "title": "The Main Barrier to AI Adoption in the Public Sector Is Lack of Training: How a Structured Method Accompanied Productivity Gains in Two Brazilian Government Cases",
+      "authors": [
+        "Vinicius Santana Gomes"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01517",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.00708": {
+      "title": "MOSAIC: Modular Orchestration for Structured Agentic Intelligence and Composition",
+      "authors": [
+        "Yifan Bao",
+        "Xinyu Xi",
+        "Xinyu Liu",
+        "Wen Ge",
+        "Lei Jiang",
+        "Kevin Zhang",
+        "Raad Khraishi",
+        "Yihao Ang",
+        "Anthony K. H. Tung",
+        "Lukasz Szpruch",
+        "Hao Ni"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00708",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.01027": {
+      "title": "τ_0-WM: A Unified Video-Action World Model for Robotic Manipulation",
+      "authors": [
+        "Pengfei Zhou",
+        "Shengcong Chen",
+        "Di Chen",
+        "Jiaxu Wang",
+        "Rongjun Jin",
+        "Bingwen Zhu",
+        "Yike Pan",
+        "Songen Gu",
+        "Kuanning Wang",
+        "Shufeng Nan",
+        "Xingyu Qiu",
+        "Chenhao Qiu",
+        "Pu Yang",
+        "Yunuo Cai",
+        "Jianxiong Gao",
+        "Yifan Li",
+        "Yanwei Fu",
+        "Xiangyu Yue",
+        "Zhi Chen",
+        "Jianlan Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01027",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.02347": {
+      "title": "Are Algorithm Registers Transparent? Perspectives from Germany",
+      "authors": [
+        "Iman Peljto",
+        "Xenia Heilmann",
+        "Mattia Cerrato"
+      ],
+      "abs": "https://arxiv.org/abs/2606.02347",
+      "categories": [
+        "cs.CY"
+      ]
+    },
+    "2606.00189": {
+      "title": "Learning to Construct Practical Agentic Systems",
+      "authors": [
+        "Aditya Kumar",
+        "Zhihan Lei",
+        "Jerry Yan",
+        "Joshua W. Momo",
+        "Lauhitya Reddy",
+        "Rafael Enrique Cabrera Jimenez",
+        "Cassandra A. Cohen",
+        "Arthur Kajiyama",
+        "William W. Cohen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00189",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2606.01725": {
+      "title": "Characterizing How Complex Agentic AI Systems Handle General Tasks: A Trace-Based Simulation Study",
+      "authors": [
+        "Donghwan Kim",
+        "Prakhar Singh",
+        "Younghoon Min",
+        "Jongryool Kim",
+        "Jongse Park",
+        "Kiwan Maeng"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01725",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2606.02486": {
+      "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+      "authors": [
+        "Shahram Najam Syed",
+        "Arthur Jakobsson",
+        "Haoran Hao",
+        "Jeffrey Ichnowski"
+      ],
+      "abs": "https://arxiv.org/abs/2606.02486",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2606.00267": {
+      "title": "StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement",
+      "authors": [
+        "Junwon Seo",
+        "Sushant Veer",
+        "Ran Tian",
+        "Wenhao Ding",
+        "Apoorva Sharma",
+        "Karen Leung",
+        "Edward Schmerling",
+        "Marco Pavone",
+        "Andrea Bajcsy"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00267",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ]
+    },
+    "2606.02304": {
+      "title": "Unified Context Evolution for LLM Agents",
+      "authors": [
+        "Zixuan Zhu",
+        "Yitong Hu",
+        "Yong Dai",
+        "Junfeng Fang",
+        "Chunyang Jiang",
+        "Senkang Hu",
+        "Yuzhi Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2606.02304",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2606.00734": {
+      "title": "EMA: Approximate Nearest Neighbor Search with General Attribute Filtering and Dynamic Updates",
+      "authors": [
+        "Mocheng Li",
+        "Xiao Yan",
+        "Baotong Lu",
+        "James Cheng",
+        "Chenhao Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2606.00734",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2606.01462": {
+      "title": "An Enigma of Artificial Reason: Investigating the Production-Evaluation Gap in Large Reasoning Models",
+      "authors": [
+        "Mingzhong Sun",
+        "Teresa Yeo",
+        "Armando Solar-Lezama",
+        "Tan Zhi-Xuan"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01462",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2606.01637": {
+      "title": "Easier to Mislead Than to Correct: Harmful and Beneficial Revision in LLM Conformity",
+      "authors": [
+        "Jiaming Qu",
+        "Lucheng Fu",
+        "Yibo Hu"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01637",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2606.01247": {
+      "title": "Target Viewpoint Reproduction: Benchmarking and Post-Training Vision-Language Models for Active Spatial Control",
+      "authors": [
+        "Liyang Li",
+        "Muzhi Zhu",
+        "Zhiyue Zhao",
+        "Hengyu Zhao",
+        "Ke Liu",
+        "Linhao Zhong",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "abs": "https://arxiv.org/abs/2606.01247",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  }
+}

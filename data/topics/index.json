@@ -86,7 +86,7 @@
   "name": "Retrieval and data",
   "blurb": "Vector search, RAG, databases and recommendation.",
   "count": 600,
-  "from": "2026-06-23",
+  "from": "2026-06-22",
   "to": "2026-12-24",
   "subtopics": []
  },
