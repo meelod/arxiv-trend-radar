@@ -85,7 +85,7 @@
   "slug": "retrieval",
   "name": "Retrieval and data",
   "blurb": "Vector search, RAG, databases and recommendation.",
-  "count": 600,
+  "count": 597,
   "from": "2026-06-16",
   "to": "2026-12-24",
   "subtopics": []
