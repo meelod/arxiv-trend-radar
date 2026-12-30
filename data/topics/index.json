@@ -3,13 +3,13 @@
   "slug": "ai-policy",
   "name": "AI policy",
   "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
-  "count": 1938,
+  "count": 1945,
   "from": "2026-02-01",
-  "to": "2026-12-25",
+  "to": "2026-12-29",
   "subtopics": [
    {
     "name": "Regulation and law",
-    "count": 646
+    "count": 649
    },
    {
     "name": "Frontier AI safety governance",
@@ -17,7 +17,7 @@
    },
    {
     "name": "Audits, standards and accountability",
-    "count": 575
+    "count": 576
    },
    {
     "name": "Geopolitics and security",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Fairness and civil rights",
-    "count": 138
+    "count": 139
    },
    {
     "name": "Privacy, data and copyright",
@@ -37,7 +37,7 @@
    },
    {
     "name": "Government and democracy",
-    "count": 294
+    "count": 295
    },
    {
     "name": "Energy and environment",
@@ -50,8 +50,8 @@
   "name": "AI safety",
   "blurb": "Alignment, jailbreaks, interpretability and oversight of capable models.",
   "count": 600,
-  "from": "2026-10-14",
-  "to": "2026-12-25",
+  "from": "2026-10-16",
+  "to": "2026-12-29",
   "subtopics": []
  },
  {
@@ -59,8 +59,8 @@
   "name": "Inference and hardware",
   "blurb": "Serving, KV caches, quantization, accelerators and the memory wall.",
   "count": 600,
-  "from": "2026-11-03",
-  "to": "2026-12-25",
+  "from": "2026-11-04",
+  "to": "2026-12-29",
   "subtopics": []
  },
  {
@@ -68,8 +68,8 @@
   "name": "Agents",
   "blurb": "Tool use, multi-agent systems, coding agents and agent evaluation.",
   "count": 600,
-  "from": "2026-12-10",
-  "to": "2026-12-25",
+  "from": "2026-12-14",
+  "to": "2026-12-29",
   "subtopics": []
  },
  {
@@ -77,8 +77,8 @@
   "name": "Robotics",
   "blurb": "Manipulation, humanoids, vision-language-action models and sim-to-real.",
   "count": 600,
-  "from": "2026-12-11",
-  "to": "2026-12-25",
+  "from": "2026-12-15",
+  "to": "2026-12-29",
   "subtopics": []
  },
  {
@@ -87,16 +87,16 @@
   "blurb": "Vector search, RAG, databases and recommendation.",
   "count": 600,
   "from": "2026-06-22",
-  "to": "2026-12-24",
+  "to": "2026-12-29",
   "subtopics": []
  },
  {
   "slug": "markets",
   "name": "Markets",
   "blurb": "Trading, market microstructure and finance with machine learning.",
-  "count": 466,
+  "count": 469,
   "from": "2026-02-02",
-  "to": "2026-12-25",
+  "to": "2026-12-29",
   "subtopics": []
  }
 ]
