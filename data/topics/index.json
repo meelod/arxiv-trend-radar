@@ -3,9 +3,9 @@
   "slug": "ai-policy",
   "name": "AI policy",
   "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
-  "count": 1945,
+  "count": 1949,
   "from": "2026-02-01",
-  "to": "2026-12-29",
+  "to": "2026-12-30",
   "subtopics": [
    {
     "name": "Regulation and law",
@@ -17,15 +17,15 @@
    },
    {
     "name": "Audits, standards and accountability",
-    "count": 576
+    "count": 577
    },
    {
     "name": "Geopolitics and security",
-    "count": 107
+    "count": 108
    },
    {
     "name": "Jobs and the economy",
-    "count": 172
+    "count": 173
    },
    {
     "name": "Fairness and civil rights",
@@ -37,7 +37,7 @@
    },
    {
     "name": "Government and democracy",
-    "count": 295
+    "count": 296
    },
    {
     "name": "Energy and environment",
@@ -51,7 +51,7 @@
   "blurb": "Alignment, jailbreaks, interpretability and oversight of capable models.",
   "count": 600,
   "from": "2026-10-16",
-  "to": "2026-12-29",
+  "to": "2026-12-30",
   "subtopics": []
  },
  {
@@ -59,8 +59,8 @@
   "name": "Inference and hardware",
   "blurb": "Serving, KV caches, quantization, accelerators and the memory wall.",
   "count": 600,
-  "from": "2026-11-04",
-  "to": "2026-12-29",
+  "from": "2026-11-05",
+  "to": "2026-12-30",
   "subtopics": []
  },
  {
@@ -68,8 +68,8 @@
   "name": "Agents",
   "blurb": "Tool use, multi-agent systems, coding agents and agent evaluation.",
   "count": 600,
-  "from": "2026-12-14",
-  "to": "2026-12-29",
+  "from": "2026-12-15",
+  "to": "2026-12-30",
   "subtopics": []
  },
  {
@@ -78,7 +78,7 @@
   "blurb": "Manipulation, humanoids, vision-language-action models and sim-to-real.",
   "count": 600,
   "from": "2026-12-15",
-  "to": "2026-12-29",
+  "to": "2026-12-30",
   "subtopics": []
  },
  {
@@ -94,9 +94,9 @@
   "slug": "markets",
   "name": "Markets",
   "blurb": "Trading, market microstructure and finance with machine learning.",
-  "count": 469,
+  "count": 472,
   "from": "2026-02-02",
-  "to": "2026-12-29",
+  "to": "2026-12-30",
   "subtopics": []
  }
 ]
