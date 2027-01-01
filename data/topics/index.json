@@ -3,13 +3,13 @@
   "slug": "ai-policy",
   "name": "AI policy",
   "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
-  "count": 1949,
+  "count": 1952,
   "from": "2026-02-01",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "subtopics": [
    {
     "name": "Regulation and law",
-    "count": 649
+    "count": 651
    },
    {
     "name": "Frontier AI safety governance",
@@ -17,11 +17,11 @@
    },
    {
     "name": "Audits, standards and accountability",
-    "count": 577
+    "count": 579
    },
    {
     "name": "Geopolitics and security",
-    "count": 108
+    "count": 109
    },
    {
     "name": "Jobs and the economy",
@@ -50,8 +50,8 @@
   "name": "AI safety",
   "blurb": "Alignment, jailbreaks, interpretability and oversight of capable models.",
   "count": 600,
-  "from": "2026-10-16",
-  "to": "2026-12-30",
+  "from": "2026-10-19",
+  "to": "2026-12-31",
   "subtopics": []
  },
  {
@@ -59,8 +59,8 @@
   "name": "Inference and hardware",
   "blurb": "Serving, KV caches, quantization, accelerators and the memory wall.",
   "count": 600,
-  "from": "2026-11-05",
-  "to": "2026-12-30",
+  "from": "2026-11-06",
+  "to": "2026-12-31",
   "subtopics": []
  },
  {
@@ -69,7 +69,7 @@
   "blurb": "Tool use, multi-agent systems, coding agents and agent evaluation.",
   "count": 600,
   "from": "2026-12-15",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "subtopics": []
  },
  {
@@ -77,8 +77,8 @@
   "name": "Robotics",
   "blurb": "Manipulation, humanoids, vision-language-action models and sim-to-real.",
   "count": 600,
-  "from": "2026-12-15",
-  "to": "2026-12-30",
+  "from": "2026-12-16",
+  "to": "2026-12-31",
   "subtopics": []
  },
  {
@@ -86,17 +86,17 @@
   "name": "Retrieval and data",
   "blurb": "Vector search, RAG, databases and recommendation.",
   "count": 600,
-  "from": "2026-06-22",
-  "to": "2026-12-29",
+  "from": "2026-06-23",
+  "to": "2026-12-31",
   "subtopics": []
  },
  {
   "slug": "markets",
   "name": "Markets",
   "blurb": "Trading, market microstructure and finance with machine learning.",
-  "count": 472,
+  "count": 473,
   "from": "2026-02-02",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "subtopics": []
  }
 ]
