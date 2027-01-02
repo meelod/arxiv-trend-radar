@@ -3,9 +3,9 @@
   "slug": "ai-policy",
   "name": "AI policy",
   "blurb": "Regulation, governance and the social effects of AI: the papers behind policy debates.",
-  "count": 1952,
+  "count": 1957,
   "from": "2026-02-01",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "subtopics": [
    {
     "name": "Regulation and law",
@@ -17,7 +17,7 @@
    },
    {
     "name": "Audits, standards and accountability",
-    "count": 579
+    "count": 580
    },
    {
     "name": "Geopolitics and security",
@@ -37,7 +37,7 @@
    },
    {
     "name": "Government and democracy",
-    "count": 296
+    "count": 298
    },
    {
     "name": "Energy and environment",
@@ -51,7 +51,7 @@
   "blurb": "Alignment, jailbreaks, interpretability and oversight of capable models.",
   "count": 600,
   "from": "2026-10-19",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "subtopics": []
  },
  {
@@ -59,8 +59,8 @@
   "name": "Inference and hardware",
   "blurb": "Serving, KV caches, quantization, accelerators and the memory wall.",
   "count": 600,
-  "from": "2026-11-06",
-  "to": "2026-12-31",
+  "from": "2026-11-09",
+  "to": "2027-01-01",
   "subtopics": []
  },
  {
@@ -68,8 +68,8 @@
   "name": "Agents",
   "blurb": "Tool use, multi-agent systems, coding agents and agent evaluation.",
   "count": 600,
-  "from": "2026-12-15",
-  "to": "2026-12-31",
+  "from": "2026-12-16",
+  "to": "2027-01-01",
   "subtopics": []
  },
  {
@@ -77,8 +77,8 @@
   "name": "Robotics",
   "blurb": "Manipulation, humanoids, vision-language-action models and sim-to-real.",
   "count": 600,
-  "from": "2026-12-16",
-  "to": "2026-12-31",
+  "from": "2026-12-17",
+  "to": "2027-01-01",
   "subtopics": []
  },
  {
@@ -86,17 +86,17 @@
   "name": "Retrieval and data",
   "blurb": "Vector search, RAG, databases and recommendation.",
   "count": 600,
-  "from": "2026-06-23",
-  "to": "2026-12-31",
+  "from": "2026-06-24",
+  "to": "2027-01-01",
   "subtopics": []
  },
  {
   "slug": "markets",
   "name": "Markets",
   "blurb": "Trading, market microstructure and finance with machine learning.",
-  "count": 473,
+  "count": 474,
   "from": "2026-02-02",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "subtopics": []
  }
 ]

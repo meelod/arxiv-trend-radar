@@ -1,0 +1,886 @@
+{
+  "date": "2027-01-01",
+  "paper_count": 679,
+  "model": "bge-small-en-v1.5 (no LLM)",
+  "language": "English",
+  "headline": "679 new papers, with concentrated work on robot-use agents and robotic manipulation",
+  "executive_overview": "679 papers were announced across 45 primary categories, led by cs.LG (154), cs.CV (122) and cs.RO (88). The other concentrated groups today are LLM Agents and software engineering and video generation and camera trajectories. The closest match to the listed interests is “Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems”. 9 papers stood out strongly against at least one interest.",
+  "themes": [
+    {
+      "name": "Robot-use agents and robotic manipulation",
+      "summary": "41 papers. Distinctive terms: robot-use agents, robotic manipulation, success, demonstrations, physical. Closest to the center of the group: PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive… (2612.49205): “We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, language, and contact, supervised by per-group distributions of safe demonstrated interaction and recurring interaction prototypes, and…” PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic… (2612.50682): “To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation.”",
+      "paper_ids": [
+        "2612.49205",
+        "2612.50682",
+        "2612.50474",
+        "2612.50234",
+        "2612.50057",
+        "2612.50307"
+      ],
+      "size": 41
+    },
+    {
+      "name": "LLM Agents and software engineering",
+      "summary": "49 papers. Distinctive terms: LLM Agents, software engineering, checks, pass, runs. Closest to the center of the group: Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic… (2612.51150): “Motivated by this insight, we propose GraphMeta, a metamorphic testing framework that queries the same agent on equivalent handoff versions, checks whether every output traces to the same origin, and turns disagreements into prioritized developer examples or…” Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems (2612.49650): “We present Spire, an agentic verification framework that iteratively drives both parts toward stronger correctness guarantees without mid-run human supervision.”",
+      "paper_ids": [
+        "2612.51150",
+        "2612.49650",
+        "2612.50241",
+        "2612.47494",
+        "2612.49728",
+        "2612.50907"
+      ],
+      "size": 49
+    },
+    {
+      "name": "Video generation and camera trajectories",
+      "summary": "36 papers. Distinctive terms: video generation, camera trajectories, scene, views, geometry. Closest to the center of the group: FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins (2612.51199): “We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video.” E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis (2612.50051): “We present E3G, a framework for efficient, spatially consistent 3D scene generation.”",
+      "paper_ids": [
+        "2612.51199",
+        "2612.50051",
+        "2612.51197",
+        "2612.50274",
+        "2612.49943",
+        "2612.49472"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Place recognition and absolute trajectory error",
+      "summary": "38 papers. Distinctive terms: place recognition, absolute trajectory error, imagery, LiDAR, map. Closest to the center of the group: Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial… (2612.50360): “We propose a classifier-guided hierarchical index with varying reference density for large-scale aerial visual place recognition.” ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic… (2612.51029): “We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map.”",
+      "paper_ids": [
+        "2612.50360",
+        "2612.51029",
+        "2612.50437",
+        "2612.50580",
+        "2612.50694",
+        "2612.50793"
+      ],
+      "size": 38
+    },
+    {
+      "name": "Social media and answer",
+      "summary": "37 papers. Distinctive terms: social media, answer, does, questions, removed. Closest to the center of the group: How Labels Can Make Language Models Overlook Answers in Their Own Notes (2612.50702): “When an application sends those notes back with a new question, the model can reply UNKNOWN even though they contain the answer.” Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users (2612.50619): “Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution.”",
+      "paper_ids": [
+        "2612.50702",
+        "2612.50619",
+        "2612.50351",
+        "2612.48449",
+        "2612.49349",
+        "2612.49875"
+      ],
+      "size": 37
+    }
+  ],
+  "top_picks": [
+    {
+      "arxiv_id": "2612.49412",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "plain_english": "We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. With knowledge covering 54 of these faults, the framework significantly raised the share that simulated engineers accepted as real from 68% for an agent alone to 87%, with hardly any wrong findings.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #1 of 679 papers that day for AI policy.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.49711",
+      "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+      "plain_english": "We therefore ask how similar countries are in what they discuss about GAI and how favorably they discuss it, and where associations with national culture appear within these response patterns. Hofstede's six cultural dimensions were jointly associated with general GAI Sentiment, accounting for 28% of its between-country variation, while showing little association with GAI Interest or issue-specific GAI Sentiment.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #1 of 679 papers that day for AI and society.",
+      "relevance_score": 10
+    },
+    {
+      "arxiv_id": "2612.50371",
+      "title": "ENDOR: The Battle of Declarative Recall in Vector Search",
+      "plain_english": "We present ENDOR, the first systematic benchmark of early termination-based declarative recall methods for ANNS, integrating state-of-the-art approaches for k-NN graphs and IVF and evaluating them beyond average recall. Patience-based methods achieve high throughput and low memory overheads, but lower result quality and require extensive tuning.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #1 of 679 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.49614",
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "plain_english": "We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a 600~mm × 600~mm glass panel, with specialized nodes for prefill and decoding. PanAgretti achieves up to 7.7× decoding speedup over an NVLink-based system and 2.3× over a wafer-scale silicon-interposer system.",
+      "interest": "AI inference",
+      "why_it_matters": "Ranks #1 of 679 papers that day for AI inference.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.50941",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "plain_english": "We present Verifier^2, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #2 of 679 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.50427",
+      "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+      "plain_english": "To address these limitations, we propose STLQ++, an efficient shallow MCQ method that improves accuracy while accelerating both index construction and retrieval. Experiments on million- and billion-scale datasets demonstrate that STLQ++ generally achieves lower reconstruction error and favorable recall-throughput trade-offs than existing methods, while substantially reducing construction cost relative to STLQ.",
+      "interest": "Retrieval",
+      "why_it_matters": "Ranks #2 of 679 papers that day for Retrieval.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.49367",
+      "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+      "plain_english": "We investigate these limitations through an empirical study of 41 runtime guardrails and 100 publicly reported incidents involving third-party AI agents and tools. We find that 31 of 41 guardrails depend on tool-specific descriptions or rules, while 19 rely on that information without any re-check.",
+      "interest": "AI policy",
+      "why_it_matters": "Ranks #3 of 679 papers that day for AI policy.",
+      "relevance_score": 9
+    },
+    {
+      "arxiv_id": "2612.51058",
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "plain_english": "To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations.",
+      "interest": "AI and society",
+      "why_it_matters": "Ranks #2 of 679 papers that day for AI and society.",
+      "relevance_score": 8
+    }
+  ],
+  "worth_noting": [
+    {
+      "arxiv_id": "2612.50316",
+      "one_liner": "We compare them by the expected weighted tolerance of what is certified, with no cost imputed to a refusal."
+    },
+    {
+      "arxiv_id": "2612.49242",
+      "one_liner": "Drawing on an August 2024 survey of 497 software developers, we examine perceptions of code quality across eight dimensions at the individual and team levels, their relationships with perceived productivity and organizational outcomes, and…"
+    },
+    {
+      "arxiv_id": "2612.49463",
+      "one_liner": "We developed a multi-agent system to search documents and query structured data."
+    },
+    {
+      "arxiv_id": "2612.50755",
+      "one_liner": "We introduce FIRMAS, a Financial Investment Review Multi-Agent System."
+    },
+    {
+      "arxiv_id": "2612.49914",
+      "one_liner": "Frameworks such as ReAct, Code-as-Policies, and CodeAct assume this layer already exists; we ask whether the same LLM can also synthesize it."
+    },
+    {
+      "arxiv_id": "2612.50345",
+      "one_liner": "We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV."
+    },
+    {
+      "arxiv_id": "2612.50328",
+      "one_liner": "In this paper we introduce three specific areas of research leading to deployment of models like Gemma 3 (270M) onto Cortex-M55-class commodity chips."
+    },
+    {
+      "arxiv_id": "2612.49626",
+      "one_liner": "Past work has found that sycophancy can entrench people's attitudes and reduce their willingness to repair interpersonal conflicts."
+    }
+  ],
+  "paper_index": {
+    "2612.49472": {
+      "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
+      "authors": [
+        "Youngrae Kim",
+        "Srinivas Kaza",
+        "Stephen Lombardi",
+        "Tiancheng Sun",
+        "Kathryn Heal",
+        "C. -C. Jay Kuo",
+        "Peter Anthony Beerel",
+        "Xuan Luo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49472",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ]
+    },
+    "2612.50057": {
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Ning Zhang",
+        "Yu Qiu",
+        "Chenhui Wang",
+        "Xiaoyu Yue",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Yixiao Ge"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50057",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.50307": {
+      "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+      "authors": [
+        "Yuzhe Gu",
+        "Reva Agarwal",
+        "Andrew Tao",
+        "Benjamin Irving",
+        "Xiaoliang \"David'' Wei",
+        "Yi Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50307",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2612.50328": {
+      "title": "EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers",
+      "authors": [
+        "Arnab Sanyal",
+        "Sandeep P. Chinchali",
+        "Gourav Datta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50328",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ]
+    },
+    "2612.50619": {
+      "title": "Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users",
+      "authors": [
+        "Daisuke Kikuta"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50619",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.50702": {
+      "title": "How Labels Can Make Language Models Overlook Answers in Their Own Notes",
+      "authors": [
+        "Weiye Yuan",
+        "Xue Yuan",
+        "Zishuo Guo"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50702",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.51029": {
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "authors": [
+        "Saqib Alam Ansari",
+        "Jaya Sreevalsan-Nair",
+        "Atef Abdrabou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.51029",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.51058": {
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "authors": [
+        "Lexin Zhou",
+        "Michel Liao",
+        "Ruiyu Wang",
+        "Kaiqu Liang",
+        "Boyi Wei",
+        "Zeyu Shen",
+        "Wenhao Chai",
+        "James Zhang",
+        "Luxi He",
+        "Hayoung Jung",
+        "Siji Chen",
+        "Bo Peng",
+        "Narutatsu Ri",
+        "Chenyue Li",
+        "Kylie Zhang",
+        "Zirui Cheng",
+        "Joie Zhang",
+        "Zhuofu Chen",
+        "Zhifei Li",
+        "Jiashi Yin",
+        "Ethan Kim",
+        "Chengyue Zhang",
+        "Kincaid MacDonald",
+        "Nimra Nadeem",
+        "Patty Liu",
+        "Naicheng He",
+        "Sunny Yu",
+        "Kei Yasoda",
+        "Kai Yamagami",
+        "Blossom Metevier",
+        "Chung Peng Lee",
+        "Dominik Stammbach",
+        "Thomas L. Griffiths",
+        "Peter Henderson"
+      ],
+      "abs": "https://arxiv.org/abs/2612.51058",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.48449": {
+      "title": "What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement",
+      "authors": [
+        "Konstantin Krestnikov"
+      ],
+      "abs": "https://arxiv.org/abs/2612.48449",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.49349": {
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "authors": [
+        "Yifei Wang",
+        "Benedictus Kent Rachmat",
+        "Sky Chenwei Wan",
+        "Nils Holzenberger",
+        "Fabian M. Suchanek",
+        "Tianjun Hou",
+        "Zheng Zhang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49349",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.49875": {
+      "title": "Stored or Computed? Separating Compositional from Holistic Representations of Binomials in Language Models",
+      "authors": [
+        "Zachary Nicholas Houghton",
+        "Emily Morgan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49875",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.50351": {
+      "title": "Preserving decisions when shortening rating scales in language evaluation benchmarks",
+      "authors": [
+        "Bin Wen",
+        "Xinyu Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50351",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.50755": {
+      "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+      "authors": [
+        "Loris Bergeron",
+        "Jérôme François",
+        "Radu State",
+        "Jean Hilger"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50755",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    "2612.49943": {
+      "title": "ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction",
+      "authors": [
+        "Xiaohan Lu",
+        "Haocheng Tang",
+        "Jiaqi Zhang",
+        "Chuanmin Jia",
+        "Siwei Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49943",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.50051": {
+      "title": "E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis",
+      "authors": [
+        "Zhaopei Han",
+        "Xiaoyu Zhang",
+        "Xiaojun Xiang",
+        "Shuolin Xu",
+        "Feng Zhou",
+        "Jingjiao You",
+        "Guofeng Zhang",
+        "Haomin Liu"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50051",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.50274": {
+      "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+      "authors": [
+        "Jinjian Zhao",
+        "Jiahao Chang",
+        "Yushuang Wu",
+        "Xianzu Wu",
+        "Yan-Pei Cao",
+        "Zi-Xin Zou",
+        "Xiaoguang Han"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50274",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.50580": {
+      "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
+      "authors": [
+        "Tolga Demirdal",
+        "Bora Güneş",
+        "Arda Alnıak",
+        "Afşar Saranlı",
+        "M. Mert Ankaralı",
+        "Sinan Kalkan",
+        "A. Aydın Alatan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50580",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.50682": {
+      "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+      "authors": [
+        "Jian Liu",
+        "Shujuan Chen",
+        "Jian Xiao",
+        "Junyao Song",
+        "Yuchang Zhu",
+        "Na Zhao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50682",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    "2612.50694": {
+      "title": "Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F",
+      "authors": [
+        "Racine AI Team",
+        "Paul Lemaistre",
+        "André-Louis Rochet"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50694",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    "2612.50793": {
+      "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "authors": [
+        "Huaiyuan Peng",
+        "Bimei Wang",
+        "Jingwen Zhao",
+        "Wenjun Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50793",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.51197": {
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "authors": [
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.51197",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.51199": {
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.51199",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "2612.49614": {
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "authors": [
+        "Tianqi Zhang",
+        "Jason Kong",
+        "Ryan Baum",
+        "Benjamin Scott",
+        "Yuyang Wang",
+        "Yue Pan",
+        "Junda Chen",
+        "Chien-Yi Yang",
+        "Mingu Kang",
+        "Alex Meng",
+        "Keren Bergman",
+        "Tajana Rosing"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49614",
+      "categories": [
+        "cs.AR",
+        "cs.AI",
+        "cs.ET"
+      ]
+    },
+    "2612.50241": {
+      "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents",
+      "authors": [
+        "Zenghui Guan"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50241",
+      "categories": [
+        "cs.SE",
+        "cs.DC"
+      ]
+    },
+    "2612.50371": {
+      "title": "ENDOR: The Battle of Declarative Recall in Vector Search",
+      "authors": [
+        "Manos Chatzakis",
+        "Chao Zhang",
+        "Renée J. Miller",
+        "Themis Palpanas"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50371",
+      "categories": [
+        "cs.DB"
+      ]
+    },
+    "2612.50427": {
+      "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+      "authors": [
+        "Kuizhi Liu",
+        "Xindi Ma",
+        "Xiangyu Wang",
+        "Keyong Hong",
+        "Junying Zhang",
+        "Qi Jiang",
+        "Chen Gong",
+        "Jianfeng Ma"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50427",
+      "categories": [
+        "cs.DB",
+        "cs.IR"
+      ]
+    },
+    "2612.49205": {
+      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+      "authors": [
+        "Hongyu Lan",
+        "Chengxiao Dong",
+        "Alessio Caporali",
+        "Lei Zhang",
+        "Xingbang Tang",
+        "Qian Chen",
+        "Lisha Huang",
+        "Fabio Tosi",
+        "Stefano Mattoccia",
+        "Jianwei Zhang",
+        "Gianluca Palli",
+        "Claudio Melchiorri",
+        "Matteo Poggi",
+        "Ziren Gong"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49205",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.49914": {
+      "title": "Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents",
+      "authors": [
+        "Yifan Wang",
+        "Zekun Wu",
+        "Kleyton Da Costa",
+        "Clara Crommen",
+        "Hana Emma Hadidi",
+        "Philip Colin Treleaven",
+        "Adriano Koshiyama"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49914",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.50234": {
+      "title": "KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation",
+      "authors": [
+        "Qijin Song",
+        "Weibang Bai"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50234",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.50360": {
+      "title": "Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization",
+      "authors": [
+        "Xingyu Shao",
+        "Chao Chen",
+        "Liangzheng Sun",
+        "Mengfan He",
+        "Minglei Li",
+        "Chunyu Li",
+        "Ziyang Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50360",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.50437": {
+      "title": "EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight",
+      "authors": [
+        "Chunyu Li",
+        "Haolong Wang",
+        "Chao Chen",
+        "Junhui Liu",
+        "Jiaqi Jiang",
+        "Jiayuan Shan",
+        "Jianan Wang",
+        "Ziyang Meng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50437",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.50474": {
+      "title": "L^2WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+      "authors": [
+        "Jeong-Jung Kim",
+        "Dooyeol Koh",
+        "Changki Sung",
+        "Chang-Hyun Kim"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50474",
+      "categories": [
+        "cs.RO"
+      ]
+    },
+    "2612.49728": {
+      "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+      "authors": [
+        "Haotian Luo",
+        "Linxi Jiang",
+        "Xinyou Huang",
+        "Zhijie Liu",
+        "Zhiqiang Lin"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49728",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.47494": {
+      "title": "Adaloom: A Self-Improving Autonomous Software Factory with Shared Context and Isolated Execution",
+      "authors": [
+        "Gopi Balasingam",
+        "Karnan Seevaratnam"
+      ],
+      "abs": "https://arxiv.org/abs/2612.47494",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.49242": {
+      "title": "My Code vs. Our Code: The Many Facets of Code Quality Across Individual and Team Contexts",
+      "authors": [
+        "Shwetha Srinath",
+        "Alex Kyllo",
+        "Brian Houck"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49242",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.49367": {
+      "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+      "authors": [
+        "Noshin Ulfat",
+        "Soneya Binta Hossain"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49367",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.49650": {
+      "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+      "authors": [
+        "Ruize Tang",
+        "Tianyu Chen",
+        "Chris Hawblitzel",
+        "Jacob R. Lorch",
+        "Shan Lu",
+        "Pedro Henrique Penna",
+        "Jinlang Wang",
+        "Fan Yang",
+        "Xian Zhang",
+        "Lidong Zhou"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49650",
+      "categories": [
+        "cs.SE",
+        "cs.OS"
+      ]
+    },
+    "2612.50907": {
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "authors": [
+        "Fang Niu",
+        "Leqi Zheng",
+        "Siyu Lin",
+        "Yichen Gong",
+        "Gan Luo",
+        "Xiaomeng Hu",
+        "Max Zhang",
+        "Yue Chen",
+        "Tong Zhang",
+        "Jiwei Tang",
+        "Songyuanyi Lu",
+        "Zeyu Zheng"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50907",
+      "categories": [
+        "cs.SE"
+      ]
+    },
+    "2612.50941": {
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "authors": [
+        "Dingjie Song",
+        "Yaoyao Qian",
+        "Lichao Sun",
+        "Tianyu Shi",
+        "Eric Yang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50941",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    "2612.51150": {
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "authors": [
+        "Ruiyang Huang",
+        "Chenxi Wang",
+        "Lei Wei",
+        "Fengrui Liu",
+        "Haoyu Wang",
+        "Junxiang Wu",
+        "Tinghe Zhang",
+        "Yifan Wu",
+        "Ying Li"
+      ],
+      "abs": "https://arxiv.org/abs/2612.51150",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ]
+    },
+    "2612.49463": {
+      "title": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+      "authors": [
+        "Yichen Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49463",
+      "categories": [
+        "cs.IR",
+        "cs.MA"
+      ]
+    },
+    "2612.49412": {
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "authors": [
+        "Phuc Truong Loc Nguyen",
+        "Truong Thanh Hung Nguyen",
+        "Nguyen Truong Toan To",
+        "Hung Cao"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49412",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ]
+    },
+    "2612.50345": {
+      "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+      "authors": [
+        "Jonah McFadden",
+        "Lianqi Yuan",
+        "Stanislav Ponomarev",
+        "Bishal Thapa",
+        "Christopher Brinton"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50345",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ]
+    },
+    "2612.49626": {
+      "title": "Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences",
+      "authors": [
+        "Kevin Hernandez",
+        "Daniel Vennemeyer",
+        "Meryl Ye",
+        "Steve Rathje"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49626",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.49711": {
+      "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+      "authors": [
+        "Shinichi Honna",
+        "Tsukasa Tanihara",
+        "Taichi Murayama"
+      ],
+      "abs": "https://arxiv.org/abs/2612.49711",
+      "categories": [
+        "cs.CY",
+        "cs.SI"
+      ]
+    },
+    "2612.50316": {
+      "title": "Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abs": "https://arxiv.org/abs/2612.50316",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.TR",
+        "stat.ME"
+      ]
+    }
+  }
+}
